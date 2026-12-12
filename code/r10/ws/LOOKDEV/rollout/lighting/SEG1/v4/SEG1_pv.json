@@ -1,0 +1,258 @@
+{
+ "tag": "SEG1",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/SEG1_in.blend",
+ "range": [
+  332,
+  486
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SEG1.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 332,
+   "end": 346,
+   "calib": 339,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      1.1776,
+      1.3818,
+      1.6957
+     ],
+     "contrast": 1.15,
+     "sunglow": 0.846,
+     "beams": 1.5
+    },
+    "light": {
+     "sun_screen": [
+      0.05,
+      0.85
+     ]
+    }
+   }
+  },
+  {
+   "idx": 4,
+   "start": 363,
+   "end": 404,
+   "calib": 383,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.167,
+      0.1862,
+      0.2172
+     ],
+     "contrast": 0.8,
+     "sunglow": 0.38,
+     "ghosts": 0
+    },
+    "light": {
+     "sun_screen": [
+      0.4,
+      0.95
+     ],
+     "titan_key_strength": 35.0,
+     "fog_density": 0.0004
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 405,
+   "end": 480,
+   "calib": 442,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.8788,
+      0.98,
+      1.143
+     ],
+     "contrast": 1.385,
+     "sunglow": 0.0,
+     "beams": 0,
+     "ghosts": 0
+    }
+   }
+  },
+  {
+   "idx": 6,
+   "start": 481,
+   "end": 486,
+   "calib": 483,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.703,
+      0.784,
+      0.9144
+     ],
+     "contrast": 1.15,
+     "sunglow": 0.0,
+     "beams": 0,
+     "ghosts": 0
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  339,
+  370,
+  395,
+  420,
+  465,
+  483
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "332": 1.0,
+   "363": 1.0,
+   "405": 0.8037,
+   "481": 0.7529
+  },
+  "lref_mul": {}
+ },
+ "set": [],
+ "grade_bypass": [],
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.35
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.4
+  }
+ ],
+ "light": [
+  {
+   "start": 332,
+   "end": 346,
+   "calib": 339,
+   "camera": "S1A high approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 13.548,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.05,
+    0.85
+   ],
+   "fog": 0.0015,
+   "rot_p90": 0.706,
+   "pan_p90": 0.0135,
+   "fast": false
+  },
+  {
+   "start": 363,
+   "end": 404,
+   "calib": 383,
+   "camera": "S1B low tracking",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.916,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.4,
+    0.95
+   ],
+   "fog": 0.0004,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0787,
+   "fast": true
+  },
+  {
+   "start": 405,
+   "end": 480,
+   "calib": 442,
+   "camera": "S1C tilt / orbit / whip",
+   "face_frac": 0.072,
+   "closeup": true,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 1.962,
+   "fstop": 6.67,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.001,
+   "rot_p90": 7.21,
+   "pan_p90": 0.2101,
+   "fast": true
+  },
+  {
+   "start": 481,
+   "end": 486,
+   "calib": 483,
+   "camera": "S1C tilt / orbit / whip",
+   "face_frac": 0.047,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 1.952,
+   "fstop": 6.67,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.0015,
+   "rot_p90": 3.929,
+   "pan_p90": 0.0795,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 332,
+   "calib": 339,
+   "strength": 0.8,
+   "contrast": 1.15
+  },
+  {
+   "start": 363,
+   "calib": 383,
+   "strength": 0.8,
+   "contrast": 0.8
+  },
+  {
+   "start": 405,
+   "calib": 442,
+   "strength": 0.7,
+   "contrast": 1.385
+  },
+  {
+   "start": 481,
+   "calib": 483,
+   "strength": 1.0,
+   "contrast": 1.15
+  }
+ ],
+ "fast_shots": [
+  363,
+  405,
+  481
+ ],
+ "fx_lights_volume_scaled": [
+  "ENVC cool overhead sky bounce"
+ ],
+ "extra_lights": null,
+ "build_s": 90.1
+}

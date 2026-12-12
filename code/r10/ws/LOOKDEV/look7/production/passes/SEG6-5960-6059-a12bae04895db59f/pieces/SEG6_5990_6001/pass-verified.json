@@ -1,0 +1,138 @@
+{
+ "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+ "name": "SEG6_5990_6001",
+ "frames": {
+  "5990": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05990.png",
+   "sha256": "cb12aeb617633c21e6ec116ae5be383c69272b78fd63d60e3a9d91def2925025",
+   "time": 2995.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5991": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05991.png",
+   "sha256": "1b25f5624d47ecfa7a05a8706941356dd5e3c8352c834063eecc6f2ee181b3bb",
+   "time": 2995.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5992": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05992.png",
+   "sha256": "faa72a35178f6362dfda7aa8e6a4eb9d71a0438f9594aa7ad008059a665f9022",
+   "time": 2996.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5993": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05993.png",
+   "sha256": "ddaedc17423679f770fc2fd98fefece1df72356e7d41759788c9c552a57210f6",
+   "time": 2996.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5994": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05994.png",
+   "sha256": "e2eed4e6022bf95556b7eb6ac31165cc7b7045a29c463bf8ae66a0ef3f6874ea",
+   "time": 2997.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5995": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05995.png",
+   "sha256": "7b5c8f49b183d39038f0673892cd15655eddcc3e1a389d2c25df344172ad6b10",
+   "time": 2997.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5996": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05996.png",
+   "sha256": "a61bf58c7d8e61787227d3c25b0818a56ae14e2b01db1237b52cc2e49a47a09b",
+   "time": 2998.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5997": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05997.png",
+   "sha256": "f0cb638b0360ce1972d8ba057a532909d8be81b096effad052bcf2089e5680b4",
+   "time": 2998.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5998": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05998.png",
+   "sha256": "c3551a2aba7d545a38df76518b4b766b0eaa8eb4c4bc17fe560dc3a4b0daf932",
+   "time": 2999.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5999": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_05999.png",
+   "sha256": "3938cbf48d7ce89b5d5a617bf907ac0a8b9cdcf7727b55773a16cf763c2f6d9a",
+   "time": 2999.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "6000": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_06000.png",
+   "sha256": "cdb5f83b04fd145a753c1d21f0a2aa11dfa1d4603b906222390195c0d192bda5",
+   "time": 3000.0,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "6001": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG6-5960-6059-a12bae04895db59f/pieces/SEG6_5990_6001/5990-6001/frames/f_06001.png",
+   "sha256": "2a994d842ca6f19c1d9ca2276973c1f00a03c90a15a94fc80831ccd489223a81",
+   "time": 3000.5,
+   "camera": "S1 2980 Dracaene CU",
+   "recipe": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  }
+ }
+}

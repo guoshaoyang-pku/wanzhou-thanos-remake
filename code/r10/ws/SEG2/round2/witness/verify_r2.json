@@ -1,0 +1,8126 @@
+{
+ "summary": {
+  "markers": [
+   [
+    730,
+    "S20 approach"
+   ],
+   [
+    761,
+    "S21 blade clash"
+   ],
+   [
+    779,
+    "S22 counter close"
+   ],
+   [
+    796,
+    "S23 Titan recoil"
+   ],
+   [
+    836,
+    "S24 impact insert"
+   ],
+   [
+    852,
+    "S25 exchange"
+   ],
+   [
+    955,
+    "B00"
+   ],
+   [
+    990,
+    "B00"
+   ]
+  ],
+  "cuts_observed": [
+   761,
+   779,
+   796,
+   836,
+   852,
+   955
+  ],
+  "S20": {
+   "frames": 31,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 123.1
+  },
+  "S21": {
+   "frames": 18,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 114.1
+  },
+  "S22": {
+   "frames": 17,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 112.0
+  },
+  "S23": {
+   "frames": 40,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 134.1
+  },
+  "S24": {
+   "frames": 16,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 147.9
+  },
+  "S25": {
+   "frames": 103,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 72.5
+  },
+  "B00": {
+   "frames": 35,
+   "own_frames": 0,
+   "own_pct": 0.0,
+   "own_list": [],
+   "hero_vs_titan": [],
+   "hero_sword_vs_titan_body": [],
+   "hero_body_vs_titan_sword": [],
+   "sword_vs_sword": [],
+   "drac_vs_titan": [],
+   "drac_vs_titan_sword": [],
+   "max_arm_abduction_deg": 42.8
+  },
+  "contacts": {
+   "743": 0.0119,
+   "766": 0.0119,
+   "777": 0.0119,
+   "795": 0.0119,
+   "843": 0.1121
+  }
+ },
+ "rows": [
+  {
+   "f": 730,
+   "cam": "S20 approach",
+   "lens": 54.12,
+   "own": 0,
+   "titan_box": [
+    0.859,
+    0.5,
+    0.282,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.4,
+    44.2
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2602,
+    0.2317,
+    0.0782,
+    0.4634
+   ],
+   "gap_tip_titan_steel": 8.2408,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    56.5,
+    123.1
+   ],
+   "hero_min_z": 1.1949,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 731,
+   "cam": "S20 approach",
+   "lens": 56.72,
+   "own": 0,
+   "titan_box": [
+    0.8612,
+    0.5,
+    0.2776,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.5,
+    40.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2632,
+    0.2409,
+    0.0826,
+    0.4818
+   ],
+   "gap_tip_titan_steel": 8.116,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    55.1,
+    123.1
+   ],
+   "hero_min_z": 1.1625,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 732,
+   "cam": "S20 approach",
+   "lens": 63.46,
+   "own": 0,
+   "titan_box": [
+    0.8729,
+    0.5,
+    0.2542,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.6,
+    44.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.271,
+    0.2651,
+    0.0937,
+    0.5302
+   ],
+   "gap_tip_titan_steel": 7.8434,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    51.5,
+    123.1
+   ],
+   "hero_min_z": 1.1302,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 733,
+   "cam": "S20 approach",
+   "lens": 72.97,
+   "own": 0,
+   "titan_box": [
+    0.8843,
+    0.5,
+    0.2313,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.8,
+    45.5
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2823,
+    0.2988,
+    0.1106,
+    0.5975
+   ],
+   "gap_tip_titan_steel": 7.4569,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.4,
+    123.1
+   ],
+   "hero_min_z": 1.098,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 734,
+   "cam": "S20 approach",
+   "lens": 83.82,
+   "own": 0,
+   "titan_box": [
+    0.886,
+    0.5,
+    0.2281,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.0,
+    43.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2952,
+    0.3379,
+    0.1316,
+    0.6757
+   ],
+   "gap_tip_titan_steel": 6.9838,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.8,
+    123.1
+   ],
+   "hero_min_z": 1.0469,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 735,
+   "cam": "S20 approach",
+   "lens": 93.59,
+   "own": 0,
+   "titan_box": [
+    0.8686,
+    0.5,
+    0.2629,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.3,
+    45.5
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3081,
+    0.377,
+    0.1529,
+    0.7541
+   ],
+   "gap_tip_titan_steel": 6.4416,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    35.8,
+    123.1
+   ],
+   "hero_min_z": 0.9226,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 736,
+   "cam": "S20 approach",
+   "lens": 95.0,
+   "own": 0,
+   "titan_box": [
+    0.8382,
+    0.5,
+    0.3235,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.5,
+    35.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3192,
+    0.4009,
+    0.1625,
+    0.8019
+   ],
+   "gap_tip_titan_steel": 5.9378,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    32.3,
+    123.1
+   ],
+   "hero_min_z": 0.8835,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 737,
+   "cam": "S20 approach",
+   "lens": 95.0,
+   "own": 0,
+   "titan_box": [
+    0.8047,
+    0.5,
+    0.3905,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.8,
+    51.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.327,
+    0.4204,
+    0.1699,
+    0.8409
+   ],
+   "gap_tip_titan_steel": 5.3778,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    30.8,
+    121.0
+   ],
+   "hero_min_z": 0.6917,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 738,
+   "cam": "S20 approach",
+   "lens": 95.0,
+   "own": 0,
+   "titan_box": [
+    0.7683,
+    0.5,
+    0.4634,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.0,
+    53.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3289,
+    0.4369,
+    0.177,
+    0.8738
+   ],
+   "gap_tip_titan_steel": 4.8679,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    31.3,
+    114.9
+   ],
+   "hero_min_z": 0.6263,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 739,
+   "cam": "S20 approach",
+   "lens": 91.46,
+   "own": 0,
+   "titan_box": [
+    0.743,
+    0.5,
+    0.514,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    54.7
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3737,
+    0.4496,
+    0.2243,
+    0.8992
+   ],
+   "gap_tip_titan_steel": 4.3124,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    32.7,
+    104.5
+   ],
+   "hero_min_z": 0.3981,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 740,
+   "cam": "S20 approach",
+   "lens": 87.24,
+   "own": 0,
+   "titan_box": [
+    0.7152,
+    0.5,
+    0.5697,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    56.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4729,
+    0.4576,
+    0.347,
+    0.9153
+   ],
+   "gap_tip_titan_steel": 3.6212,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    33.5,
+    86.9
+   ],
+   "hero_min_z": 0.1873,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 741,
+   "cam": "S20 approach",
+   "lens": 88.81,
+   "own": 0,
+   "titan_box": [
+    0.7322,
+    0.5,
+    0.5356,
+    1.0
+   ],
+   "titan_arm_deg": [
+    61.8,
+    76.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5625,
+    0.4626,
+    0.4939,
+    0.9252
+   ],
+   "gap_tip_titan_steel": 2.236,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    33.5,
+    51.7
+   ],
+   "hero_min_z": 0.1161,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 742,
+   "cam": "S20 approach",
+   "lens": 91.05,
+   "own": 0,
+   "titan_box": [
+    0.6952,
+    0.5,
+    0.6097,
+    1.0
+   ],
+   "titan_arm_deg": [
+    62.3,
+    75.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.616,
+    0.4798,
+    0.6443,
+    0.8751
+   ],
+   "gap_tip_titan_steel": 0.8636,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    33.5,
+    43.6
+   ],
+   "hero_min_z": 0.1551,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 743,
+   "cam": "S20 approach",
+   "lens": 71.47,
+   "own": 0,
+   "titan_box": [
+    0.6483,
+    0.5,
+    0.7034,
+    1.0
+   ],
+   "titan_arm_deg": [
+    59.2,
+    87.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5365,
+    0.4828,
+    0.4097,
+    0.8339
+   ],
+   "gap_tip_titan_steel": 0.0119,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.2,
+    41.9
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 744,
+   "cam": "S20 approach",
+   "lens": 63.86,
+   "own": 0,
+   "titan_box": [
+    0.6832,
+    0.5,
+    0.6337,
+    1.0
+   ],
+   "titan_arm_deg": [
+    61.7,
+    90.7
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5239,
+    0.4907,
+    0.3462,
+    0.7827
+   ],
+   "gap_tip_titan_steel": 0.1989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.7,
+    41.9
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 745,
+   "cam": "S20 approach",
+   "lens": 61.31,
+   "own": 0,
+   "titan_box": [
+    0.6997,
+    0.5,
+    0.6006,
+    1.0
+   ],
+   "titan_arm_deg": [
+    61.2,
+    92.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5103,
+    0.4974,
+    0.3041,
+    0.7378
+   ],
+   "gap_tip_titan_steel": 0.2989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.8,
+    66.9
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 746,
+   "cam": "S20 approach",
+   "lens": 61.7,
+   "own": 0,
+   "titan_box": [
+    0.6683,
+    0.5,
+    0.6635,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    87.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4919,
+    0.5004,
+    0.266,
+    0.7186
+   ],
+   "gap_tip_titan_steel": 0.6198,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.6,
+    41.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 747,
+   "cam": "S20 approach",
+   "lens": 63.51,
+   "own": 0,
+   "titan_box": [
+    0.6872,
+    0.5,
+    0.6256,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    92.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4674,
+    0.5026,
+    0.2246,
+    0.7167
+   ],
+   "gap_tip_titan_steel": 0.8039,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    52.9,
+    41.6
+   ],
+   "hero_min_z": 0.0283,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 748,
+   "cam": "S20 approach",
+   "lens": 63.82,
+   "own": 0,
+   "titan_box": [
+    0.7074,
+    0.5,
+    0.5852,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    97.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4502,
+    0.5065,
+    0.1793,
+    0.7136
+   ],
+   "gap_tip_titan_steel": 0.9615,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    51.7,
+    41.6
+   ],
+   "hero_min_z": 0.0324,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 749,
+   "cam": "S20 approach",
+   "lens": 63.02,
+   "own": 0,
+   "titan_box": [
+    0.7236,
+    0.5,
+    0.5528,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    101.7
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4407,
+    0.5066,
+    0.1457,
+    0.7192
+   ],
+   "gap_tip_titan_steel": 1.0791,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    49.8,
+    41.5
+   ],
+   "hero_min_z": 0.0296,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 750,
+   "cam": "S20 approach",
+   "lens": 62.26,
+   "own": 0,
+   "titan_box": [
+    0.7361,
+    0.5,
+    0.5279,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    102.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4479,
+    0.5073,
+    0.1483,
+    0.7226
+   ],
+   "gap_tip_titan_steel": 1.1801,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    47.5,
+    41.5
+   ],
+   "hero_min_z": 0.0266,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 751,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.7417,
+    0.5,
+    0.5165,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    101.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4507,
+    0.5091,
+    0.1416,
+    0.7211
+   ],
+   "gap_tip_titan_steel": 1.2524,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    45.1,
+    41.5
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 752,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.734,
+    0.5,
+    0.532,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    97.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4447,
+    0.4996,
+    0.1423,
+    0.7113
+   ],
+   "gap_tip_titan_steel": 1.2815,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    43.0,
+    41.5
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 753,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.7165,
+    0.5,
+    0.5669,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    93.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4229,
+    0.4819,
+    0.1316,
+    0.7
+   ],
+   "gap_tip_titan_steel": 1.2565,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    41.5,
+    41.5
+   ],
+   "hero_min_z": 0.0064,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 754,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.6819,
+    0.5,
+    0.6361,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.4,
+    105.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3972,
+    0.4645,
+    0.1385,
+    0.6943
+   ],
+   "gap_tip_titan_steel": 1.1062,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.6,
+    41.6
+   ],
+   "hero_min_z": 0.009,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 755,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.6444,
+    0.5,
+    0.7112,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.4,
+    91.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3866,
+    0.4602,
+    0.199,
+    0.6867
+   ],
+   "gap_tip_titan_steel": 0.9375,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.4,
+    41.7
+   ],
+   "hero_min_z": 0.011,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 756,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.6081,
+    0.5,
+    0.7838,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    66.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3704,
+    0.4628,
+    0.272,
+    0.6937
+   ],
+   "gap_tip_titan_steel": 0.7669,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.7,
+    67.0
+   ],
+   "hero_min_z": 0.0075,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 757,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.587,
+    0.5,
+    0.826,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    55.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3395,
+    0.4695,
+    0.3409,
+    0.7108
+   ],
+   "gap_tip_titan_steel": 0.7517,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    41.5,
+    42.2
+   ],
+   "hero_min_z": 0.0447,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 758,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.5359,
+    0.5,
+    0.8357,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.1,
+    50.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2867,
+    0.4794,
+    0.3922,
+    0.7334
+   ],
+   "gap_tip_titan_steel": 0.8002,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    43.1,
+    42.4
+   ],
+   "hero_min_z": 0.0058,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 759,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.4418,
+    0.5,
+    0.8151,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.0,
+    49.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2117,
+    0.482,
+    0.4233,
+    0.7429
+   ],
+   "gap_tip_titan_steel": 0.9019,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    45.1,
+    42.6
+   ],
+   "hero_min_z": 0.005,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 760,
+   "cam": "S20 approach",
+   "lens": 61.15,
+   "own": 0,
+   "titan_box": [
+    0.3683,
+    0.5,
+    0.7366,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.7,
+    47.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.1675,
+    0.4849,
+    0.3349,
+    0.7555
+   ],
+   "gap_tip_titan_steel": 0.9945,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    47.5,
+    42.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 761,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.5,
+    47.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5412,
+    0.5,
+    0.9177,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.0067,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    49.8,
+    42.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.044
+  },
+  {
+   "f": 762,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.2,
+    35.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5508,
+    0.5,
+    0.8983,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.7634,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    51.7,
+    42.7
+   ],
+   "hero_min_z": 0.0046,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 763,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.0,
+    48.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5632,
+    0.5,
+    0.8736,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.4955,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    52.9,
+    42.5
+   ],
+   "hero_min_z": 0.0071,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 764,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    61.0,
+    43.0
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5677,
+    0.5,
+    0.8068,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.2156,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.6,
+    42.3
+   ],
+   "hero_min_z": 0.0118,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 765,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    63.3,
+    66.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5629,
+    0.5,
+    0.7142,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.1989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.8,
+    42.0
+   ],
+   "hero_min_z": 0.0071,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 766,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    62.0,
+    73.0
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5635,
+    0.5,
+    0.6284,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.0119,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.7,
+    41.9
+   ],
+   "hero_min_z": 0.0571,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 767,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    63.3,
+    74.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5953,
+    0.5,
+    0.6193,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.1989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.2,
+    41.9
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 768,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    60.8,
+    83.7
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6318,
+    0.5,
+    0.6372,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.2989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    52.1,
+    41.8
+   ],
+   "hero_min_z": 0.0166,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 769,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    55.6,
+    101.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6642,
+    0.5,
+    0.6715,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.5539,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    50.4,
+    41.7
+   ],
+   "hero_min_z": 0.0421,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 770,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    55.8,
+    80.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6688,
+    0.5,
+    0.6624,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.7791,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    48.1,
+    41.6
+   ],
+   "hero_min_z": 0.0074,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 771,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.0,
+    82.2
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6595,
+    0.5,
+    0.6811,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.0139,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    45.7,
+    41.6
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.0986
+  },
+  {
+   "f": 772,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.3,
+    81.5
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6173,
+    0.5,
+    0.7654,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.2742,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    43.6,
+    41.6
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.087
+  },
+  {
+   "f": 773,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.5,
+    84.0
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6502,
+    0.5,
+    0.6996,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.3978,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    41.9,
+    41.6
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 774,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    56.8,
+    114.1
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6947,
+    0.5,
+    0.6106,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.161,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.8,
+    41.6
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 775,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    61.8,
+    90.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.7151,
+    0.5,
+    0.5699,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.4772,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.4,
+    41.6
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 776,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    63.1,
+    90.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6454,
+    0.5,
+    0.3736,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.1989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.5,
+    41.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 777,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    60.2,
+    83.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5745,
+    0.5,
+    0.5638,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.0119,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    41.2,
+    66.9
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 778,
+   "cam": "S21 blade clash",
+   "lens": 30.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    62.6,
+    89.2
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6862,
+    0.5,
+    0.3967,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.2243,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    42.6,
+    41.6
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 779,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    61.6,
+    95.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.272,
+    0.5,
+    0.544,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.7807,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    44.5,
+    42.2
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 780,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.4,
+    112.0
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2809,
+    0.5,
+    0.5618,
+    1.0
+   ],
+   "gap_tip_titan_steel": 1.1026,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.9,
+    42.2
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 781,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.3,
+    100.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2888,
+    0.5,
+    0.5776,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.9203,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    49.2,
+    42.2
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 782,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.3,
+    81.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2931,
+    0.5,
+    0.5861,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.7077,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    51.3,
+    42.3
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 783,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    49.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.2981,
+    0.5,
+    0.5962,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.5626,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    52.7,
+    74.6
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 784,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    43.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3062,
+    0.5,
+    0.6124,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.514,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.5,
+    74.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 785,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    48.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3143,
+    0.5,
+    0.6286,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.5611,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.8,
+    42.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 786,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    48.9
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.322,
+    0.5,
+    0.6439,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.6025,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.8,
+    42.8
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 787,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    48.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3294,
+    0.5,
+    0.6587,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.6497,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    53.4,
+    42.8
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 788,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    48.4
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.336,
+    0.5,
+    0.672,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.6453,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    52.4,
+    42.8
+   ],
+   "hero_min_z": 0.0059,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 789,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.3,
+    49.2
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3374,
+    0.5,
+    0.6749,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.5909,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    50.9,
+    42.7
+   ],
+   "hero_min_z": 0.0046,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 790,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.3,
+    50.6
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.3435,
+    0.5,
+    0.6869,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.501,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    48.8,
+    42.7
+   ],
+   "hero_min_z": 0.005,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 791,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.3,
+    50.3
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.4529,
+    0.5,
+    0.4936,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.4237,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.4,
+    42.6
+   ],
+   "hero_min_z": 0.0052,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 792,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    57.2,
+    51.7
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.538,
+    0.5,
+    0.349,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.3521,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    44.1,
+    74.7
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 793,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    61.5,
+    70.5
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5703,
+    0.5,
+    0.318,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.2989,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    42.3,
+    42.4
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 794,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    62.4,
+    54.5
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.5991,
+    0.5,
+    0.3394,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.1178,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    41.0,
+    74.5
+   ],
+   "hero_min_z": 0.0061,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 795,
+   "cam": "S22 counter close",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": null,
+   "titan_arm_deg": [
+    60.2,
+    82.8
+   ],
+   "glow": 0.0,
+   "hero_box": [
+    0.6399,
+    0.5,
+    0.3807,
+    1.0
+   ],
+   "gap_tip_titan_steel": 0.0119,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    40.4,
+    74.5
+   ],
+   "hero_min_z": 0.006,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 796,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.3937,
+    0.5,
+    0.433,
+    1.0
+   ],
+   "titan_arm_deg": [
+    61.9,
+    46.4
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 797,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4186,
+    0.5,
+    0.4242,
+    1.0
+   ],
+   "titan_arm_deg": [
+    59.6,
+    48.2
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 798,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4465,
+    0.5,
+    0.4309,
+    1.0
+   ],
+   "titan_arm_deg": [
+    53.9,
+    68.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 799,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4761,
+    0.5,
+    0.4398,
+    1.0
+   ],
+   "titan_arm_deg": [
+    52.8,
+    63.3
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 800,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5038,
+    0.5,
+    0.4592,
+    1.0
+   ],
+   "titan_arm_deg": [
+    51.8,
+    65.5
+   ],
+   "glow": 0.9,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 801,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5273,
+    0.5,
+    0.4948,
+    1.0
+   ],
+   "titan_arm_deg": [
+    51.0,
+    75.8
+   ],
+   "glow": 1.8,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 802,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5547,
+    0.5,
+    0.5253,
+    1.0
+   ],
+   "titan_arm_deg": [
+    50.4,
+    77.6
+   ],
+   "glow": 1.8,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 803,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5877,
+    0.5,
+    0.543,
+    1.0
+   ],
+   "titan_arm_deg": [
+    50.1,
+    69.0
+   ],
+   "glow": 1.8,
+   "titan_min_z": 0.074
+  },
+  {
+   "f": 804,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6257,
+    0.5,
+    0.5508,
+    1.0
+   ],
+   "titan_arm_deg": [
+    50.2,
+    79.5
+   ],
+   "glow": 1.8,
+   "titan_min_z": 0.0722
+  },
+  {
+   "f": 805,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6591,
+    0.5,
+    0.5656,
+    1.0
+   ],
+   "titan_arm_deg": [
+    50.7,
+    71.5
+   ],
+   "glow": 1.8,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 806,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6267,
+    0.5,
+    0.5795,
+    1.0
+   ],
+   "titan_arm_deg": [
+    51.5,
+    80.2
+   ],
+   "glow": 1.02,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 807,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5912,
+    0.5,
+    0.5951,
+    1.0
+   ],
+   "titan_arm_deg": [
+    52.4,
+    95.4
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 808,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.558,
+    0.5,
+    0.6044,
+    1.0
+   ],
+   "titan_arm_deg": [
+    53.4,
+    113.6
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 809,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.526,
+    0.5118,
+    0.6066,
+    0.9764
+   ],
+   "titan_arm_deg": [
+    54.4,
+    128.3
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 810,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4941,
+    0.5153,
+    0.6112,
+    0.9694
+   ],
+   "titan_arm_deg": [
+    55.3,
+    134.1
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 811,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.463,
+    0.5198,
+    0.6174,
+    0.9604
+   ],
+   "titan_arm_deg": [
+    56.0,
+    133.1
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 812,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4347,
+    0.5279,
+    0.6208,
+    0.9443
+   ],
+   "titan_arm_deg": [
+    56.5,
+    131.7
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 813,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4101,
+    0.5322,
+    0.6184,
+    0.9355
+   ],
+   "titan_arm_deg": [
+    56.9,
+    130.8
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 814,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.3889,
+    0.5262,
+    0.6136,
+    0.9476
+   ],
+   "titan_arm_deg": [
+    57.2,
+    130.6
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 815,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4276,
+    0.5073,
+    0.5998,
+    0.9853
+   ],
+   "titan_arm_deg": [
+    57.3,
+    122.1
+   ],
+   "glow": 1.12,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 816,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4744,
+    0.5,
+    0.5764,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    101.3
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 817,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5263,
+    0.5,
+    0.5505,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    79.3
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 818,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5681,
+    0.5,
+    0.5559,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    65.5
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 819,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6074,
+    0.5,
+    0.5713,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    61.4
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 820,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6445,
+    0.5,
+    0.5906,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    61.2
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 821,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6775,
+    0.5,
+    0.6124,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    60.7
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 822,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6952,
+    0.5,
+    0.6096,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    54.2
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 823,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.7046,
+    0.5,
+    0.5908,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    59.7
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 824,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.689,
+    0.5,
+    0.622,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    51.7
+   ],
+   "glow": 2.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 825,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6621,
+    0.5,
+    0.633,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.2,
+    50.6
+   ],
+   "glow": 1.12,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 826,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.6204,
+    0.5,
+    0.6415,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    49.6
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 827,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.5706,
+    0.5,
+    0.6724,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    49.1
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 828,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.52,
+    0.5,
+    0.712,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.4,
+    49.5
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 829,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4736,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.4,
+    50.5
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 830,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4398,
+    0.5,
+    0.769,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    66.0
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 831,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.4135,
+    0.5,
+    0.7759,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.3,
+    63.9
+   ],
+   "glow": 0.24,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 832,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.3902,
+    0.5,
+    0.7803,
+    1.0
+   ],
+   "titan_arm_deg": [
+    57.1,
+    60.1
+   ],
+   "glow": 1.32,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 833,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.3797,
+    0.5,
+    0.7594,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.9,
+    56.2
+   ],
+   "glow": 2.4,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 834,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.369,
+    0.5,
+    0.738,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.7,
+    53.5
+   ],
+   "glow": 2.4,
+   "titan_min_z": 0.0609
+  },
+  {
+   "f": 835,
+   "cam": "S23 Titan recoil",
+   "lens": 26.0,
+   "own": 0,
+   "titan_box": [
+    0.3573,
+    0.5,
+    0.7145,
+    1.0
+   ],
+   "titan_arm_deg": [
+    56.5,
+    52.4
+   ],
+   "glow": 2.4,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 836,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6014,
+    0.5159,
+    0.7971,
+    0.9681
+   ],
+   "titan_arm_deg": [
+    56.2,
+    143.8
+   ],
+   "glow": 0.6,
+   "hero_box": [
+    0.1617,
+    0.7243,
+    0.3235,
+    0.5514
+   ],
+   "gap_tip_titan_steel": 0.2908,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    44.3
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 837,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6077,
+    0.5,
+    0.7846,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.9,
+    144.0
+   ],
+   "glow": 0.6,
+   "hero_box": [
+    0.1607,
+    0.7243,
+    0.3214,
+    0.5514
+   ],
+   "gap_tip_titan_steel": 0.291,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    44.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 838,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.5973,
+    0.5,
+    0.8054,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.7,
+    147.9
+   ],
+   "glow": 0.6,
+   "hero_box": [
+    0.1581,
+    0.7242,
+    0.3163,
+    0.5515
+   ],
+   "gap_tip_titan_steel": 0.3027,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    44.6
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.0723
+  },
+  {
+   "f": 839,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6166,
+    0.5,
+    0.7668,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.6,
+    121.9
+   ],
+   "glow": 0.6,
+   "hero_box": [
+    0.1548,
+    0.7231,
+    0.3095,
+    0.5538
+   ],
+   "gap_tip_titan_steel": 0.3039,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    44.9
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.1486
+  },
+  {
+   "f": 840,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6128,
+    0.5,
+    0.7743,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.5,
+    125.0
+   ],
+   "glow": 1.7,
+   "hero_box": [
+    0.1514,
+    0.7197,
+    0.3028,
+    0.5606
+   ],
+   "gap_tip_titan_steel": 0.8454,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    45.1
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.1269
+  },
+  {
+   "f": 841,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6319,
+    0.5,
+    0.7361,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.4,
+    114.6
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1489,
+    0.7143,
+    0.2978,
+    0.5715
+   ],
+   "gap_tip_titan_steel": 0.5352,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    45.3
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.0609
+  },
+  {
+   "f": 842,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6353,
+    0.5,
+    0.7293,
+    1.0
+   ],
+   "titan_arm_deg": [
+    55.5,
+    83.9
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1481,
+    0.7067,
+    0.2961,
+    0.5866
+   ],
+   "gap_tip_titan_steel": 0.7185,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    45.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 843,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6233,
+    0.5664,
+    0.7533,
+    0.8673
+   ],
+   "titan_arm_deg": [
+    55.6,
+    42.2
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1703,
+    0.7059,
+    0.3406,
+    0.5882
+   ],
+   "gap_tip_titan_steel": 0.1121,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    43.7
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 844,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6319,
+    0.5626,
+    0.7362,
+    0.8749
+   ],
+   "titan_arm_deg": [
+    55.8,
+    42.1
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1741,
+    0.7098,
+    0.3483,
+    0.5805
+   ],
+   "gap_tip_titan_steel": 0.171,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    43.3
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 845,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6307,
+    0.5592,
+    0.7386,
+    0.8816
+   ],
+   "titan_arm_deg": [
+    56.0,
+    42.0
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1813,
+    0.7177,
+    0.3627,
+    0.5646
+   ],
+   "gap_tip_titan_steel": 0.2971,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.7
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 846,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6282,
+    0.5592,
+    0.7436,
+    0.8816
+   ],
+   "titan_arm_deg": [
+    56.3,
+    41.9
+   ],
+   "glow": 2.8,
+   "hero_box": [
+    0.1846,
+    0.7221,
+    0.3691,
+    0.5557
+   ],
+   "gap_tip_titan_steel": 0.3693,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 847,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6274,
+    0.5559,
+    0.7451,
+    0.8882
+   ],
+   "titan_arm_deg": [
+    56.5,
+    41.4
+   ],
+   "glow": 1.8,
+   "hero_box": [
+    0.1847,
+    0.7238,
+    0.3694,
+    0.5523
+   ],
+   "gap_tip_titan_steel": 0.3692,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 848,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6253,
+    0.5523,
+    0.7494,
+    0.8954
+   ],
+   "titan_arm_deg": [
+    56.8,
+    40.4
+   ],
+   "glow": 0.8,
+   "hero_box": [
+    0.1847,
+    0.7242,
+    0.3694,
+    0.5515
+   ],
+   "gap_tip_titan_steel": 0.3692,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 849,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6207,
+    0.546,
+    0.7585,
+    0.908
+   ],
+   "titan_arm_deg": [
+    57.0,
+    39.3
+   ],
+   "glow": 0.8,
+   "hero_box": [
+    0.1847,
+    0.7243,
+    0.3694,
+    0.5514
+   ],
+   "gap_tip_titan_steel": 0.3691,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 850,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6165,
+    0.539,
+    0.7671,
+    0.9221
+   ],
+   "titan_arm_deg": [
+    57.2,
+    38.2
+   ],
+   "glow": 0.8,
+   "hero_box": [
+    0.1847,
+    0.7243,
+    0.3694,
+    0.5514
+   ],
+   "gap_tip_titan_steel": 0.369,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 851,
+   "cam": "S24 impact insert",
+   "lens": 24.0,
+   "own": 0,
+   "titan_box": [
+    0.6137,
+    0.5342,
+    0.7726,
+    0.9315
+   ],
+   "titan_arm_deg": [
+    57.3,
+    37.2
+   ],
+   "glow": 0.8,
+   "hero_box": [
+    0.1847,
+    0.7243,
+    0.3694,
+    0.5514
+   ],
+   "gap_tip_titan_steel": 0.369,
+   "hero_vs_titan": 0,
+   "hero_sword_vs_titan_body": 0,
+   "hero_body_vs_titan_sword": 0,
+   "sword_vs_sword": 0,
+   "hero_arm_deg": [
+    46.0,
+    42.4
+   ],
+   "hero_min_z": 0.007,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 852,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7184,
+    0.4879,
+    0.3621,
+    0.9757
+   ],
+   "titan_arm_deg": [
+    43.4,
+    72.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.6571
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7652,
+    0.2892,
+    0.1494,
+    0.269
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 853,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7196,
+    0.4879,
+    0.3622,
+    0.9758
+   ],
+   "titan_arm_deg": [
+    43.3,
+    72.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.657
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7665,
+    0.2925,
+    0.1503,
+    0.2691
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 854,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7207,
+    0.4879,
+    0.3631,
+    0.9758
+   ],
+   "titan_arm_deg": [
+    43.3,
+    72.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.657
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7679,
+    0.295,
+    0.1514,
+    0.269
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 855,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7218,
+    0.4879,
+    0.3645,
+    0.9758
+   ],
+   "titan_arm_deg": [
+    43.4,
+    72.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.657
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7693,
+    0.2968,
+    0.1526,
+    0.2686
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 856,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.728,
+    0.4879,
+    0.3563,
+    0.9759
+   ],
+   "titan_arm_deg": [
+    43.6,
+    69.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.657
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7707,
+    0.2978,
+    0.1539,
+    0.268
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 857,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7295,
+    0.4879,
+    0.3578,
+    0.9759
+   ],
+   "titan_arm_deg": [
+    43.9,
+    70.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.657
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.772,
+    0.2983,
+    0.1552,
+    0.2673
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 858,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7307,
+    0.488,
+    0.3595,
+    0.9759
+   ],
+   "titan_arm_deg": [
+    44.2,
+    70.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.6571
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7732,
+    0.2984,
+    0.1565,
+    0.2665
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 859,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7321,
+    0.488,
+    0.3608,
+    0.9759
+   ],
+   "titan_arm_deg": [
+    44.6,
+    70.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6715,
+    0.1228,
+    0.6571
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7744,
+    0.2982,
+    0.1576,
+    0.2658
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 860,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7335,
+    0.488,
+    0.3621,
+    0.976
+   ],
+   "titan_arm_deg": [
+    44.9,
+    70.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6714,
+    0.1228,
+    0.6571
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7754,
+    0.2982,
+    0.1586,
+    0.2653
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 861,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7344,
+    0.488,
+    0.3636,
+    0.976
+   ],
+   "titan_arm_deg": [
+    45.2,
+    70.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6714,
+    0.1228,
+    0.6572
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7764,
+    0.2984,
+    0.1594,
+    0.2651
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 862,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7353,
+    0.488,
+    0.365,
+    0.976
+   ],
+   "titan_arm_deg": [
+    45.4,
+    70.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6714,
+    0.1228,
+    0.6572
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7772,
+    0.2991,
+    0.1599,
+    0.2652
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 863,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7362,
+    0.488,
+    0.3663,
+    0.976
+   ],
+   "titan_arm_deg": [
+    45.5,
+    70.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6714,
+    0.1228,
+    0.6572
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7778,
+    0.3005,
+    0.16,
+    0.2657
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 864,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7363,
+    0.488,
+    0.3682,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    45.6,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6714,
+    0.1228,
+    0.6573
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7783,
+    0.3025,
+    0.1599,
+    0.2668
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 865,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7368,
+    0.488,
+    0.3686,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    45.5,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6713,
+    0.1228,
+    0.6573
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7785,
+    0.3053,
+    0.1593,
+    0.2683
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 866,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7373,
+    0.4881,
+    0.3674,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    45.4,
+    70.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6713,
+    0.1228,
+    0.6574
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7786,
+    0.3087,
+    0.1584,
+    0.2703
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 867,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7363,
+    0.4881,
+    0.366,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    45.0,
+    70.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6713,
+    0.1228,
+    0.6574
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7751,
+    0.3119,
+    0.1598,
+    0.267
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 868,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7328,
+    0.4881,
+    0.3612,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    44.4,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6713,
+    0.1228,
+    0.6574
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7656,
+    0.3141,
+    0.1654,
+    0.2531
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 869,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7235,
+    0.4881,
+    0.3591,
+    0.9761
+   ],
+   "titan_arm_deg": [
+    43.3,
+    46.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6713,
+    0.1228,
+    0.6575
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.7515,
+    0.316,
+    0.1732,
+    0.2302
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 319,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 870,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7153,
+    0.4881,
+    0.3462,
+    0.9762
+   ],
+   "titan_arm_deg": [
+    41.6,
+    46.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6712,
+    0.1228,
+    0.6575
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.734,
+    0.3195,
+    0.1806,
+    0.2022
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0061
+  },
+  {
+   "f": 871,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.707,
+    0.4881,
+    0.335,
+    0.9762
+   ],
+   "titan_arm_deg": [
+    39.3,
+    46.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6712,
+    0.1228,
+    0.6576
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.714,
+    0.3277,
+    0.1853,
+    0.1764
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 872,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6959,
+    0.4881,
+    0.3344,
+    0.9763
+   ],
+   "titan_arm_deg": [
+    36.6,
+    47.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6712,
+    0.1228,
+    0.6576
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.6921,
+    0.3297,
+    0.1859,
+    0.1772
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 873,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.684,
+    0.4881,
+    0.3159,
+    0.9762
+   ],
+   "titan_arm_deg": [
+    34.2,
+    47.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6711,
+    0.1228,
+    0.6577
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.6689,
+    0.3302,
+    0.1823,
+    0.194
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 874,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6794,
+    0.4893,
+    0.2988,
+    0.9786
+   ],
+   "titan_arm_deg": [
+    32.6,
+    47.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6711,
+    0.1228,
+    0.6578
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.6453,
+    0.3337,
+    0.1754,
+    0.2121
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 875,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6733,
+    0.4898,
+    0.3067,
+    0.9776
+   ],
+   "titan_arm_deg": [
+    32.4,
+    47.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6711,
+    0.1228,
+    0.6579
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.6221,
+    0.3383,
+    0.167,
+    0.2285
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 317,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 876,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6703,
+    0.5014,
+    0.3064,
+    0.958
+   ],
+   "titan_arm_deg": [
+    33.6,
+    47.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.671,
+    0.1228,
+    0.6579
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.063,
+   "paper_box": [
+    0.6004,
+    0.3424,
+    0.1591,
+    0.2405
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 316,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 877,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6676,
+    0.5147,
+    0.3079,
+    0.9479
+   ],
+   "titan_arm_deg": [
+    35.7,
+    47.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.671,
+    0.1232,
+    0.658
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.071,
+   "paper_box": [
+    0.5816,
+    0.3454,
+    0.1526,
+    0.2488
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 316,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 878,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6605,
+    0.5227,
+    0.3196,
+    0.9355
+   ],
+   "titan_arm_deg": [
+    38.0,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2044,
+    0.6709,
+    0.1245,
+    0.6581
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.096,
+   "paper_box": [
+    0.5668,
+    0.3472,
+    0.1481,
+    0.2541
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 879,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.657,
+    0.5273,
+    0.3248,
+    0.9262
+   ],
+   "titan_arm_deg": [
+    39.8,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2041,
+    0.6709,
+    0.1263,
+    0.6582
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.136,
+   "paper_box": [
+    0.5569,
+    0.3476,
+    0.1456,
+    0.2569
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 880,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.655,
+    0.5293,
+    0.3272,
+    0.922
+   ],
+   "titan_arm_deg": [
+    40.5,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2038,
+    0.6708,
+    0.1289,
+    0.6585
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.187,
+   "paper_box": [
+    0.553,
+    0.3462,
+    0.1447,
+    0.2578
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 881,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6543,
+    0.5296,
+    0.3267,
+    0.9215
+   ],
+   "titan_arm_deg": [
+    40.5,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2037,
+    0.6707,
+    0.1311,
+    0.6586
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.249,
+   "paper_box": [
+    0.5524,
+    0.344,
+    0.1446,
+    0.2577
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 882,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6534,
+    0.5299,
+    0.3266,
+    0.9209
+   ],
+   "titan_arm_deg": [
+    40.5,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2036,
+    0.6705,
+    0.1336,
+    0.659
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.318,
+   "paper_box": [
+    0.5517,
+    0.3421,
+    0.1446,
+    0.2572
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 883,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6528,
+    0.5303,
+    0.3258,
+    0.9201
+   ],
+   "titan_arm_deg": [
+    40.4,
+    53.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2039,
+    0.6704,
+    0.1362,
+    0.6592
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.392,
+   "paper_box": [
+    0.5508,
+    0.3407,
+    0.1447,
+    0.2562
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 884,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6551,
+    0.5311,
+    0.3201,
+    0.9185
+   ],
+   "titan_arm_deg": [
+    40.4,
+    46.7
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2046,
+    0.6702,
+    0.1375,
+    0.6595
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.467,
+   "paper_box": [
+    0.5498,
+    0.3399,
+    0.1449,
+    0.2546
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 885,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6554,
+    0.5316,
+    0.3191,
+    0.9175
+   ],
+   "titan_arm_deg": [
+    40.4,
+    42.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2052,
+    0.6701,
+    0.1373,
+    0.6598
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.543,
+   "paper_box": [
+    0.5485,
+    0.3397,
+    0.1452,
+    0.2523
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 886,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6553,
+    0.5318,
+    0.3187,
+    0.9171
+   ],
+   "titan_arm_deg": [
+    40.3,
+    42.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2057,
+    0.6699,
+    0.1371,
+    0.6602
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.615,
+   "paper_box": [
+    0.5471,
+    0.3403,
+    0.1457,
+    0.2493
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 887,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6557,
+    0.5325,
+    0.3179,
+    0.9158
+   ],
+   "titan_arm_deg": [
+    40.2,
+    42.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2069,
+    0.6698,
+    0.1355,
+    0.6605
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.681,
+   "paper_box": [
+    0.5455,
+    0.3416,
+    0.1462,
+    0.2455
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 888,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6563,
+    0.5326,
+    0.3169,
+    0.9155
+   ],
+   "titan_arm_deg": [
+    40.1,
+    42.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2075,
+    0.6696,
+    0.1338,
+    0.6607
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.741,
+   "paper_box": [
+    0.5438,
+    0.3434,
+    0.1469,
+    0.2409
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 889,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6567,
+    0.5331,
+    0.3152,
+    0.9145
+   ],
+   "titan_arm_deg": [
+    40.1,
+    42.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2089,
+    0.6695,
+    0.1328,
+    0.661
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.792,
+   "paper_box": [
+    0.5419,
+    0.3457,
+    0.1476,
+    0.2357
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 890,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6574,
+    0.5331,
+    0.3135,
+    0.9146
+   ],
+   "titan_arm_deg": [
+    40.1,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2104,
+    0.6694,
+    0.1313,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.834,
+   "paper_box": [
+    0.54,
+    0.3483,
+    0.1485,
+    0.2298
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 891,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6577,
+    0.5329,
+    0.312,
+    0.915
+   ],
+   "titan_arm_deg": [
+    40.1,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.212,
+    0.6693,
+    0.1294,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.867,
+   "paper_box": [
+    0.538,
+    0.3508,
+    0.1495,
+    0.2235
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 892,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6585,
+    0.5329,
+    0.3105,
+    0.9158
+   ],
+   "titan_arm_deg": [
+    40.2,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2133,
+    0.6692,
+    0.1277,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.892,
+   "paper_box": [
+    0.536,
+    0.3533,
+    0.1507,
+    0.2168
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 893,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6591,
+    0.5332,
+    0.3091,
+    0.9154
+   ],
+   "titan_arm_deg": [
+    40.4,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2143,
+    0.6691,
+    0.1262,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.91,
+   "paper_box": [
+    0.5341,
+    0.3554,
+    0.1521,
+    0.2102
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 894,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6592,
+    0.5332,
+    0.3089,
+    0.9172
+   ],
+   "titan_arm_deg": [
+    40.6,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2149,
+    0.6691,
+    0.1255,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.922,
+   "paper_box": [
+    0.5325,
+    0.357,
+    0.1534,
+    0.2038
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 895,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.659,
+    0.5329,
+    0.3093,
+    0.9179
+   ],
+   "titan_arm_deg": [
+    40.8,
+    42.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2149,
+    0.6691,
+    0.1256,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.928,
+   "paper_box": [
+    0.5312,
+    0.3582,
+    0.1545,
+    0.1982
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 896,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6593,
+    0.5329,
+    0.3086,
+    0.918
+   ],
+   "titan_arm_deg": [
+    41.2,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5302,
+    0.3587,
+    0.1555,
+    0.1936
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 897,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6614,
+    0.5327,
+    0.3052,
+    0.9183
+   ],
+   "titan_arm_deg": [
+    41.5,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5295,
+    0.3583,
+    0.1562,
+    0.1899
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 898,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6614,
+    0.5325,
+    0.3054,
+    0.9189
+   ],
+   "titan_arm_deg": [
+    41.9,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5291,
+    0.3573,
+    0.1568,
+    0.1874
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 899,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6614,
+    0.5324,
+    0.3059,
+    0.9191
+   ],
+   "titan_arm_deg": [
+    42.3,
+    42.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5289,
+    0.3555,
+    0.1573,
+    0.186
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 900,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6616,
+    0.5324,
+    0.3063,
+    0.9193
+   ],
+   "titan_arm_deg": [
+    42.8,
+    42.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5288,
+    0.3532,
+    0.1577,
+    0.1859
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 901,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6615,
+    0.5324,
+    0.3064,
+    0.9194
+   ],
+   "titan_arm_deg": [
+    43.3,
+    42.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6691,
+    0.1258,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5288,
+    0.3507,
+    0.1581,
+    0.1868
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 902,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6616,
+    0.5319,
+    0.3068,
+    0.9203
+   ],
+   "titan_arm_deg": [
+    43.7,
+    42.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.529,
+    0.3481,
+    0.1582,
+    0.1886
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 903,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6618,
+    0.5316,
+    0.3071,
+    0.9211
+   ],
+   "titan_arm_deg": [
+    44.2,
+    42.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5292,
+    0.3457,
+    0.1583,
+    0.1907
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 904,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.662,
+    0.5315,
+    0.3078,
+    0.9214
+   ],
+   "titan_arm_deg": [
+    44.7,
+    16.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5294,
+    0.3438,
+    0.1583,
+    0.1931
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 905,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6622,
+    0.5315,
+    0.3084,
+    0.9213
+   ],
+   "titan_arm_deg": [
+    45.3,
+    16.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5297,
+    0.3424,
+    0.1583,
+    0.1953
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 906,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6609,
+    0.5314,
+    0.3144,
+    0.9215
+   ],
+   "titan_arm_deg": [
+    45.8,
+    41.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5299,
+    0.3418,
+    0.1583,
+    0.1973
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 907,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6618,
+    0.532,
+    0.3154,
+    0.9203
+   ],
+   "titan_arm_deg": [
+    46.3,
+    41.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6692,
+    0.1258,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.53,
+    0.3419,
+    0.1583,
+    0.1989
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 908,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6625,
+    0.5323,
+    0.3153,
+    0.9197
+   ],
+   "titan_arm_deg": [
+    46.8,
+    41.9
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5301,
+    0.3427,
+    0.1583,
+    0.1999
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 909,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6633,
+    0.5322,
+    0.3152,
+    0.9199
+   ],
+   "titan_arm_deg": [
+    47.3,
+    41.8
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5301,
+    0.3442,
+    0.1583,
+    0.2005
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 910,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6638,
+    0.5315,
+    0.316,
+    0.9214
+   ],
+   "titan_arm_deg": [
+    47.8,
+    41.8
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5301,
+    0.3462,
+    0.1582,
+    0.2006
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 911,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6652,
+    0.5306,
+    0.3168,
+    0.9232
+   ],
+   "titan_arm_deg": [
+    48.4,
+    41.7
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5301,
+    0.3485,
+    0.1583,
+    0.2003
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 308,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 912,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6661,
+    0.5298,
+    0.3172,
+    0.925
+   ],
+   "titan_arm_deg": [
+    48.9,
+    41.7
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5302,
+    0.3507,
+    0.1583,
+    0.1998
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 913,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6671,
+    0.5285,
+    0.3184,
+    0.9275
+   ],
+   "titan_arm_deg": [
+    49.4,
+    41.7
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5303,
+    0.3527,
+    0.1584,
+    0.1994
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 914,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6681,
+    0.5274,
+    0.3195,
+    0.9294
+   ],
+   "titan_arm_deg": [
+    49.8,
+    41.6
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5306,
+    0.3544,
+    0.1585,
+    0.1993
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 915,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6693,
+    0.5264,
+    0.3207,
+    0.9308
+   ],
+   "titan_arm_deg": [
+    50.2,
+    41.6
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.531,
+    0.3555,
+    0.1587,
+    0.1996
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 916,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6702,
+    0.5256,
+    0.3221,
+    0.9324
+   ],
+   "titan_arm_deg": [
+    50.6,
+    41.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6693,
+    0.1258,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5316,
+    0.3559,
+    0.1589,
+    0.2006
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 917,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6709,
+    0.5249,
+    0.3236,
+    0.9334
+   ],
+   "titan_arm_deg": [
+    50.9,
+    41.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5324,
+    0.3556,
+    0.1591,
+    0.2023
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 918,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6657,
+    0.5254,
+    0.3366,
+    0.9333
+   ],
+   "titan_arm_deg": [
+    51.1,
+    45.7
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5333,
+    0.3545,
+    0.1594,
+    0.2047
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 919,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6662,
+    0.5254,
+    0.3384,
+    0.9331
+   ],
+   "titan_arm_deg": [
+    51.3,
+    45.6
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5344,
+    0.3527,
+    0.1596,
+    0.2074
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 920,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6665,
+    0.5256,
+    0.3401,
+    0.9328
+   ],
+   "titan_arm_deg": [
+    51.5,
+    45.6
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5355,
+    0.3504,
+    0.1598,
+    0.2105
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 921,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6673,
+    0.5254,
+    0.3406,
+    0.9328
+   ],
+   "titan_arm_deg": [
+    51.6,
+    45.6
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5366,
+    0.3479,
+    0.1598,
+    0.2139
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 922,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6681,
+    0.5253,
+    0.3408,
+    0.933
+   ],
+   "titan_arm_deg": [
+    51.7,
+    45.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6611
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5376,
+    0.3454,
+    0.1597,
+    0.2176
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 923,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6684,
+    0.5253,
+    0.3415,
+    0.9332
+   ],
+   "titan_arm_deg": [
+    51.7,
+    45.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6611
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5386,
+    0.3432,
+    0.1594,
+    0.2211
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 924,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6685,
+    0.5253,
+    0.3421,
+    0.9333
+   ],
+   "titan_arm_deg": [
+    51.7,
+    45.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6611
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5393,
+    0.3412,
+    0.159,
+    0.2242
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 925,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6612,
+    0.5247,
+    0.3575,
+    0.9348
+   ],
+   "titan_arm_deg": [
+    51.7,
+    51.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6611
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5398,
+    0.3399,
+    0.1585,
+    0.2268
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 926,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6611,
+    0.5249,
+    0.358,
+    0.9343
+   ],
+   "titan_arm_deg": [
+    51.6,
+    51.5
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6611
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5401,
+    0.3392,
+    0.1578,
+    0.2288
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 927,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.661,
+    0.5251,
+    0.3581,
+    0.9339
+   ],
+   "titan_arm_deg": [
+    51.5,
+    51.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5401,
+    0.3392,
+    0.1571,
+    0.2302
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 312,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 928,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6609,
+    0.5254,
+    0.3576,
+    0.9334
+   ],
+   "titan_arm_deg": [
+    51.2,
+    51.4
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5399,
+    0.34,
+    0.1562,
+    0.231
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 929,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6607,
+    0.5256,
+    0.3566,
+    0.9331
+   ],
+   "titan_arm_deg": [
+    51.0,
+    51.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2147,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5395,
+    0.3415,
+    0.1553,
+    0.2312
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 930,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.661,
+    0.5258,
+    0.3562,
+    0.9326
+   ],
+   "titan_arm_deg": [
+    50.6,
+    51.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5388,
+    0.3436,
+    0.1543,
+    0.2309
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 931,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6611,
+    0.5261,
+    0.355,
+    0.932
+   ],
+   "titan_arm_deg": [
+    50.2,
+    51.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6694,
+    0.1258,
+    0.6612
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.538,
+    0.3461,
+    0.1533,
+    0.2301
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 932,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6607,
+    0.5264,
+    0.3531,
+    0.9314
+   ],
+   "titan_arm_deg": [
+    49.8,
+    51.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6694,
+    0.1258,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.537,
+    0.3488,
+    0.1521,
+    0.229
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 933,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6602,
+    0.5268,
+    0.3503,
+    0.9308
+   ],
+   "titan_arm_deg": [
+    49.3,
+    51.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6613
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5359,
+    0.3516,
+    0.151,
+    0.2277
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 934,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6595,
+    0.527,
+    0.3477,
+    0.9303
+   ],
+   "titan_arm_deg": [
+    48.7,
+    51.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5348,
+    0.3541,
+    0.1498,
+    0.2264
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 935,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6589,
+    0.5276,
+    0.344,
+    0.9293
+   ],
+   "titan_arm_deg": [
+    48.2,
+    51.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5336,
+    0.3563,
+    0.1487,
+    0.2251
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 936,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6576,
+    0.5281,
+    0.342,
+    0.9284
+   ],
+   "titan_arm_deg": [
+    47.6,
+    51.1
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5322,
+    0.3578,
+    0.148,
+    0.224
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 937,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6607,
+    0.529,
+    0.3308,
+    0.9266
+   ],
+   "titan_arm_deg": [
+    47.0,
+    45.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6614
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5309,
+    0.3587,
+    0.1473,
+    0.2232
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 938,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6592,
+    0.5296,
+    0.3295,
+    0.9254
+   ],
+   "titan_arm_deg": [
+    46.4,
+    45.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5297,
+    0.3588,
+    0.1465,
+    0.2227
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 939,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.659,
+    0.5281,
+    0.3262,
+    0.9285
+   ],
+   "titan_arm_deg": [
+    44.9,
+    45.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6693,
+    0.1257,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5324,
+    0.357,
+    0.1462,
+    0.2227
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 940,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6603,
+    0.5241,
+    0.3208,
+    0.9366
+   ],
+   "titan_arm_deg": [
+    42.1,
+    45.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5416,
+    0.3522,
+    0.1467,
+    0.2227
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 310,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 941,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.659,
+    0.5173,
+    0.3217,
+    0.9502
+   ],
+   "titan_arm_deg": [
+    38.7,
+    51.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6615
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.556,
+    0.3451,
+    0.1484,
+    0.2209
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 942,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.66,
+    0.507,
+    0.318,
+    0.9646
+   ],
+   "titan_arm_deg": [
+    35.5,
+    51.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.5741,
+    0.336,
+    0.1515,
+    0.2164
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 943,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6612,
+    0.4977,
+    0.3137,
+    0.9797
+   ],
+   "titan_arm_deg": [
+    33.4,
+    51.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.595,
+    0.3255,
+    0.1561,
+    0.2083
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 319,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 944,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6648,
+    0.4924,
+    0.3129,
+    0.9849
+   ],
+   "titan_arm_deg": [
+    32.8,
+    51.0
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6616
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.6174,
+    0.3148,
+    0.1614,
+    0.1972
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 316,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 945,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6721,
+    0.4892,
+    0.3041,
+    0.9785
+   ],
+   "titan_arm_deg": [
+    33.9,
+    45.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6692,
+    0.1257,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.64,
+    0.3046,
+    0.1667,
+    0.183
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 946,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6774,
+    0.4876,
+    0.3103,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    36.2,
+    45.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.6616,
+    0.298,
+    0.1704,
+    0.1701
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 947,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6869,
+    0.4876,
+    0.3235,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    39.0,
+    45.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6617
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.6813,
+    0.2875,
+    0.1714,
+    0.1776
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 314,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 948,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6933,
+    0.4876,
+    0.3278,
+    0.9751
+   ],
+   "titan_arm_deg": [
+    41.5,
+    45.2
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.6981,
+    0.2765,
+    0.1696,
+    0.2029
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 316,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 949,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.6985,
+    0.4876,
+    0.3332,
+    0.9751
+   ],
+   "titan_arm_deg": [
+    43.4,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7117,
+    0.271,
+    0.1653,
+    0.2303
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 317,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 950,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7042,
+    0.4876,
+    0.3388,
+    0.9751
+   ],
+   "titan_arm_deg": [
+    44.5,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7218,
+    0.2693,
+    0.16,
+    0.2542
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 951,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7065,
+    0.4876,
+    0.3413,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    44.9,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6618
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7277,
+    0.2695,
+    0.1554,
+    0.27
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 952,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7069,
+    0.4876,
+    0.341,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    44.8,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.6691,
+    0.1257,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7285,
+    0.2709,
+    0.1531,
+    0.2765
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 953,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.706,
+    0.4876,
+    0.3382,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    44.4,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.669,
+    0.1257,
+    0.6619
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7264,
+    0.273,
+    0.1524,
+    0.278
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 318,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 954,
+   "cam": "S25 exchange",
+   "lens": 32.0,
+   "own": 0,
+   "titan_box": [
+    0.7052,
+    0.4876,
+    0.3355,
+    0.9752
+   ],
+   "titan_arm_deg": [
+    44.1,
+    45.3
+   ],
+   "glow": 0.0,
+   "drac_box": [
+    0.2148,
+    0.669,
+    0.1257,
+    0.662
+   ],
+   "drac_vs_titan": 0,
+   "drac_vs_titan_sword": 0,
+   "drac_arm_deg": [
+    21.4,
+    21.4
+   ],
+   "drac_face_dot_cam": 0.93,
+   "paper_box": [
+    0.7247,
+    0.2754,
+    0.1516,
+    0.2794
+   ],
+   "paper_hand_dist": 0.0644,
+   "paper_vs_titan_body_pairs": 316,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 955,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4692,
+    0.7067,
+    0.2749,
+    0.5866
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 956,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4688,
+    0.7047,
+    0.2752,
+    0.5821
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 957,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4683,
+    0.7047,
+    0.276,
+    0.5826
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 958,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.468,
+    0.7065,
+    0.2772,
+    0.587
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 959,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4679,
+    0.7064,
+    0.2788,
+    0.5873
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 960,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.468,
+    0.7062,
+    0.2807,
+    0.5877
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 961,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4682,
+    0.7057,
+    0.2827,
+    0.5886
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 962,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4683,
+    0.705,
+    0.2849,
+    0.59
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 963,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4684,
+    0.7042,
+    0.2872,
+    0.5915
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 964,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4682,
+    0.7037,
+    0.2895,
+    0.5926
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 965,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4677,
+    0.7036,
+    0.2917,
+    0.5928
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.0059
+  },
+  {
+   "f": 966,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4671,
+    0.7038,
+    0.2938,
+    0.5923
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 967,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4664,
+    0.7041,
+    0.2956,
+    0.5918
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 968,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4657,
+    0.7042,
+    0.2971,
+    0.5917
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 969,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4652,
+    0.7041,
+    0.298,
+    0.5919
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 970,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.465,
+    0.704,
+    0.2983,
+    0.592
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 971,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.465,
+    0.7039,
+    0.2993,
+    0.5921
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 972,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.465,
+    0.7037,
+    0.3021,
+    0.5926
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 973,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4649,
+    0.703,
+    0.3064,
+    0.5939
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 974,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4646,
+    0.702,
+    0.3119,
+    0.5961
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 975,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.464,
+    0.7006,
+    0.3185,
+    0.5989
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 976,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4631,
+    0.6994,
+    0.3258,
+    0.6012
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 977,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4625,
+    0.6982,
+    0.3303,
+    0.6036
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 978,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4628,
+    0.6973,
+    0.3297,
+    0.6054
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 979,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4636,
+    0.6981,
+    0.3253,
+    0.6038
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 980,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4652,
+    0.7018,
+    0.319,
+    0.5963
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 981,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4678,
+    0.7096,
+    0.3124,
+    0.5808
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 982,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4715,
+    0.7218,
+    0.307,
+    0.5564
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 983,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4758,
+    0.737,
+    0.3054,
+    0.5261
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 984,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4797,
+    0.7518,
+    0.3087,
+    0.4964
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.006
+  },
+  {
+   "f": 985,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4823,
+    0.7627,
+    0.3163,
+    0.4746
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.0159
+  },
+  {
+   "f": 986,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4834,
+    0.7679,
+    0.3282,
+    0.4643
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.0867
+  },
+  {
+   "f": 987,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4833,
+    0.7671,
+    0.3448,
+    0.4658
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.1048
+  },
+  {
+   "f": 988,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.482,
+    0.7591,
+    0.3669,
+    0.4819
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.1146
+  },
+  {
+   "f": 989,
+   "cam": "B00",
+   "lens": 28.0,
+   "own": 0,
+   "titan_box": [
+    0.4794,
+    0.7446,
+    0.3955,
+    0.5109
+   ],
+   "titan_arm_deg": [
+    36.6,
+    42.8
+   ],
+   "glow": 0.0,
+   "titan_min_z": 0.1189
+  }
+ ]
+}

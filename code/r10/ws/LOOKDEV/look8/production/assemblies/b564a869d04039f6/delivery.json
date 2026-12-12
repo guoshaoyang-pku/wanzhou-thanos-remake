@@ -1,0 +1,777 @@
+{
+ "bytes": 257021209,
+ "changed_chunks": 63,
+ "passes": {
+  "SEG3-3536-3599-a2848afa50b7c1b7": "f268b10bc2a4840eb2cd9c77ac250e9cd8d6d11fe821de475d96634c88210b5f",
+  "SEG3-3556-3685-b37472f402162885": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+  "SEG3-3619-3621-b99f74360bc7c82a": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+  "SEG5-5072-5369-1d0b74f718ad952d": "0a13aa407ca3ffe0980458ae4e37848c4215afa2b1f1be03c02a45fbbda6d627",
+  "SEG5-5103-5113-0e28d0304b6311a4": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+  "SEG5-5210-5215-c6d8959a013a90fc": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+  "SEG5-5370-5597-6d62478443bff506": "6964313700f01c88c3bc0e0460b1f3f3b058849d0078a3f9a217968295a6379e",
+  "SEG5-5598-5775-0d19484b3c9f3c22": "b3d7c68b25cb469f87bdea2a0198b5a44ebabc0e8a6cb0175151f3a3237daff9",
+  "SEG6-6060-6179-5e88ee06b304c483": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+  "SEG6-6488-6763-ce693e6365fa8d2e": "4178d993506aecdce89d2c7bd93b2ad2e07193e7835c15d507778b96451e594d"
+ },
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-full-look8-4K60-HEVC.mp4",
+ "qa": {
+  "adjacent_preview_packets": {
+   "SEG5_5340_5371": {
+    "sha256": "0af8d7bb935b32d362a53e4de32cd103d37ddfc48e650376537acc5088d9c718",
+    "sources": [
+     {
+      "first": 5340,
+      "last": 5369,
+      "preview_chunk": "9697ea5cb2586d074d4e266d66e08d7dded3fd0d49dd61a7ddddc32e38f1d71a",
+      "recipe": "0a13aa407ca3ffe0980458ae4e37848c4215afa2b1f1be03c02a45fbbda6d627"
+     },
+     {
+      "first": 5370,
+      "last": 5371,
+      "preview_chunk": "eec1dd21781a42ca863ac175d4d6176cf04875853f19fef29a3e079838fae216",
+      "recipe": "6964313700f01c88c3bc0e0460b1f3f3b058849d0078a3f9a217968295a6379e"
+     }
+    ]
+   },
+   "SEG5_5596_5627": {
+    "sha256": "02f4b5ffe569347b1c2ba2497e8536b359959a26ef04d2fce896b4cc491efebd",
+    "sources": [
+     {
+      "first": 5596,
+      "last": 5597,
+      "preview_chunk": "3b251bb0789324d46a4c50e07eb72c84a7680bc115f2c261cca59ca30a2819f4",
+      "recipe": "6964313700f01c88c3bc0e0460b1f3f3b058849d0078a3f9a217968295a6379e"
+     },
+     {
+      "first": 5598,
+      "last": 5627,
+      "preview_chunk": "6ab98a32311c3e118ea164bfb7eadec69f6b2636e0be1327aaafe7edfc1e2885",
+      "recipe": "b3d7c68b25cb469f87bdea2a0198b5a44ebabc0e8a6cb0175151f3a3237daff9"
+     }
+    ]
+   }
+  },
+  "audio": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "baseline_source_frames_in_recoded_tails": 16,
+  "different_video_packets": 1264,
+  "highlights": {
+   "frames": 1306,
+   "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-look8-highlights-4K60.mp4",
+   "sha256": "007174efd3ce849c1aef1b70ff83c577e9ea4fc312fed8f7c5d21d67d0c666a2",
+   "source_ranges_60fps": [
+    [
+     3536,
+     3696
+    ],
+    [
+     5052,
+     5788
+    ],
+    [
+     6054,
+     6186
+    ],
+    [
+     6486,
+     6764
+    ]
+   ]
+  },
+  "look7_render_packets_preserved": 419,
+  "native_rendered_frames": 1250,
+  "outgoing_cut_holds": [
+   {
+    "camera": "S2 2536 whip sword lock",
+    "tag": "SEG5",
+    "tick": 5209
+   },
+   {
+    "camera": "S3 2605 reverse lock",
+    "tag": "SEG5",
+    "tick": 5369
+   },
+   {
+    "camera": "S4 2685 diagonal lunge",
+    "tag": "SEG5",
+    "tick": 5597
+   },
+   {
+    "camera": "S5 2799 slippers teaser",
+    "tag": "SEG5",
+    "tick": 5775
+   },
+   {
+    "camera": "S2 3030 father MCU",
+    "tag": "SEG6",
+    "tick": 6179
+   },
+   {
+    "camera": "S5 3244 father snap",
+    "tag": "SEG6",
+    "tick": 6763
+   }
+  ],
+  "packet_identical_outside_chunks": 5618,
+  "pickup": {
+   "all_other_packets_bit_identical": 6824,
+   "changed_video_packets": [
+    3619,
+    3620,
+    3621,
+    3622,
+    3623,
+    3624,
+    3625,
+    3626,
+    3627,
+    3628,
+    3629,
+    3630,
+    3631,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110,
+    5111,
+    5112,
+    5113,
+    5114,
+    5115,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215,
+    5216,
+    5217,
+    5218,
+    5219,
+    5220,
+    5221,
+    5222,
+    5223,
+    5224,
+    5225,
+    5226,
+    5227,
+    5228,
+    5229,
+    5230,
+    5231,
+    5232,
+    5233,
+    5234,
+    5235,
+    5236,
+    5237,
+    5238,
+    5239,
+    5240,
+    5241,
+    5242,
+    5243
+   ],
+   "luma": {
+    "3619": {
+     "new": {
+      "above_32": 0.5322,
+      "mean": 39.6,
+      "p10": 23,
+      "p90": 64
+     },
+     "old": {
+      "above_32": 0.5521,
+      "mean": 39.91,
+      "p10": 23,
+      "p90": 64
+     }
+    },
+    "3620": {
+     "new": {
+      "above_32": 0.5324,
+      "mean": 39.65,
+      "p10": 23,
+      "p90": 64
+     },
+     "old": {
+      "above_32": 0.532,
+      "mean": 39.64,
+      "p10": 23,
+      "p90": 64
+     }
+    },
+    "3621": {
+     "new": {
+      "above_32": 0.5341,
+      "mean": 39.71,
+      "p10": 23,
+      "p90": 65
+     },
+     "old": {
+      "above_32": 0.6242,
+      "mean": 40.65,
+      "p10": 25,
+      "p90": 63
+     }
+    },
+    "5103": {
+     "new": {
+      "above_32": 0.9402,
+      "mean": 86.59,
+      "p10": 39,
+      "p90": 151
+     },
+     "old": {
+      "above_32": 0.9389,
+      "mean": 86.15,
+      "p10": 39,
+      "p90": 149
+     }
+    },
+    "5104": {
+     "new": {
+      "above_32": 0.9622,
+      "mean": 89.22,
+      "p10": 43,
+      "p90": 144
+     },
+     "old": {
+      "above_32": 0.9601,
+      "mean": 88.49,
+      "p10": 42,
+      "p90": 138
+     }
+    },
+    "5105": {
+     "new": {
+      "above_32": 0.9624,
+      "mean": 92.75,
+      "p10": 43,
+      "p90": 147
+     },
+     "old": {
+      "above_32": 0.9518,
+      "mean": 90.62,
+      "p10": 43,
+      "p90": 140
+     }
+    },
+    "5106": {
+     "new": {
+      "above_32": 0.9572,
+      "mean": 94.05,
+      "p10": 44,
+      "p90": 148
+     },
+     "old": {
+      "above_32": 0.0,
+      "mean": 3.8,
+      "p10": 2,
+      "p90": 8
+     }
+    },
+    "5107": {
+     "new": {
+      "above_32": 0.9578,
+      "mean": 93.95,
+      "p10": 44,
+      "p90": 146
+     },
+     "old": {
+      "above_32": 0.0,
+      "mean": 5.48,
+      "p10": 2,
+      "p90": 8
+     }
+    },
+    "5108": {
+     "new": {
+      "above_32": 0.957,
+      "mean": 93.62,
+      "p10": 45,
+      "p90": 146
+     },
+     "old": {
+      "above_32": 0.974,
+      "mean": 92.62,
+      "p10": 46,
+      "p90": 137
+     }
+    },
+    "5109": {
+     "new": {
+      "above_32": 0.9574,
+      "mean": 93.07,
+      "p10": 44,
+      "p90": 144
+     },
+     "old": {
+      "above_32": 0.9728,
+      "mean": 92.31,
+      "p10": 45,
+      "p90": 137
+     }
+    },
+    "5110": {
+     "new": {
+      "above_32": 0.9578,
+      "mean": 92.48,
+      "p10": 44,
+      "p90": 144
+     },
+     "old": {
+      "above_32": 0.9688,
+      "mean": 91.96,
+      "p10": 44,
+      "p90": 137
+     }
+    },
+    "5111": {
+     "new": {
+      "above_32": 0.9554,
+      "mean": 91.7,
+      "p10": 43,
+      "p90": 141
+     },
+     "old": {
+      "above_32": 0.9632,
+      "mean": 91.24,
+      "p10": 44,
+      "p90": 137
+     }
+    },
+    "5112": {
+     "new": {
+      "above_32": 0.9543,
+      "mean": 90.83,
+      "p10": 43,
+      "p90": 140
+     },
+     "old": {
+      "above_32": 0.9576,
+      "mean": 90.5,
+      "p10": 43,
+      "p90": 137
+     }
+    },
+    "5113": {
+     "new": {
+      "above_32": 0.9541,
+      "mean": 90.28,
+      "p10": 43,
+      "p90": 137
+     },
+     "old": {
+      "above_32": 0.9556,
+      "mean": 90.07,
+      "p10": 43,
+      "p90": 136
+     }
+    },
+    "5210": {
+     "new": {
+      "above_32": 0.9923,
+      "mean": 92.71,
+      "p10": 63,
+      "p90": 135
+     },
+     "old": {
+      "above_32": 0.0,
+      "mean": 2.44,
+      "p10": 2,
+      "p90": 3
+     }
+    },
+    "5211": {
+     "new": {
+      "above_32": 0.9952,
+      "mean": 97.01,
+      "p10": 58,
+      "p90": 150
+     },
+     "old": {
+      "above_32": 0.0,
+      "mean": 6.93,
+      "p10": 3,
+      "p90": 8
+     }
+    },
+    "5212": {
+     "new": {
+      "above_32": 0.9867,
+      "mean": 98.81,
+      "p10": 49,
+      "p90": 171
+     },
+     "old": {
+      "above_32": 0.9774,
+      "mean": 97.78,
+      "p10": 47,
+      "p90": 179
+     }
+    },
+    "5213": {
+     "new": {
+      "above_32": 0.9657,
+      "mean": 97.03,
+      "p10": 42,
+      "p90": 189
+     },
+     "old": {
+      "above_32": 0.9635,
+      "mean": 96.04,
+      "p10": 41,
+      "p90": 201
+     }
+    },
+    "5214": {
+     "new": {
+      "above_32": 0.9531,
+      "mean": 93.87,
+      "p10": 38,
+      "p90": 213
+     },
+     "old": {
+      "above_32": 0.9539,
+      "mean": 93.76,
+      "p10": 38,
+      "p90": 215
+     }
+    },
+    "5215": {
+     "new": {
+      "above_32": 0.9518,
+      "mean": 93.82,
+      "p10": 38,
+      "p90": 220
+     },
+     "old": {
+      "above_32": 0.9547,
+      "mean": 93.76,
+      "p10": 38,
+      "p90": 216
+     }
+    }
+   },
+   "rendered_ticks": [
+    3619,
+    3620,
+    3621,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110,
+    5111,
+    5112,
+    5113,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215
+   ],
+   "source": "62536ced3eae32e458f4b0ed36605da56b6b0aeb4c47ef9189d8eabda23842c2",
+   "unchanged_tail_psnr": {
+    "SEG3_3600_3631": {
+     "first": 3622,
+     "last": 3631,
+     "maximum_db": 51.26,
+     "minimum_db": 50.21
+    },
+    "SEG5_5084_5115": {
+     "first": 5114,
+     "last": 5115,
+     "maximum_db": 52.79,
+     "minimum_db": 52.68
+    },
+    "SEG5_5212_5243": {
+     "first": 5216,
+     "last": 5243,
+     "maximum_db": 55.02,
+     "minimum_db": 51.16
+    }
+   }
+  },
+  "remote_decode": {
+   "frames": 6884,
+   "seeks": {
+    "0": "59e335b7686d23aab899b9695fcca55b",
+    "112.733334": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "114.7": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "29": "e94ad096f8ead3e1a8587a6290c8956a",
+    "47": "917499b70366d4eed330339b3a8bb53e",
+    "77": "f2b458c3bbd5d064c7710a6fb5d0c8df"
+   },
+   "white_cbcr": 512,
+   "white_frames": 120,
+   "white_y": 940
+  },
+  "render_devices": [
+   [
+    "5090dv22",
+    0
+   ],
+   [
+    "5090dv22",
+    1
+   ],
+   [
+    "5090dv22",
+    2
+   ],
+   [
+    "5090dv22",
+    3
+   ],
+   [
+    "5090dv22",
+    4
+   ],
+   [
+    "5090dv22",
+    5
+   ],
+   [
+    "5090dv22",
+    6
+   ],
+   [
+    "5090dv22",
+    7
+   ],
+   [
+    "5090dv23",
+    1
+   ],
+   [
+    "5090dv23",
+    2
+   ],
+   [
+    "5090dv23",
+    3
+   ],
+   [
+    "5090dv23",
+    4
+   ],
+   [
+    "5090dv23",
+    5
+   ],
+   [
+    "5090dv23",
+    6
+   ],
+   [
+    "5090dv23",
+    7
+   ],
+   [
+    "5090dv24",
+    0
+   ],
+   [
+    "5090dv24",
+    1
+   ],
+   [
+    "5090dv24",
+    2
+   ],
+   [
+    "5090dv24",
+    3
+   ],
+   [
+    "5090dv24",
+    4
+   ],
+   [
+    "5090dv24",
+    5
+   ],
+   [
+    "5090dv24",
+    6
+   ],
+   [
+    "5090dv24",
+    7
+   ],
+   [
+    "5090dv25",
+    0
+   ],
+   [
+    "5090dv25",
+    1
+   ],
+   [
+    "5090dv25",
+    2
+   ],
+   [
+    "5090dv25",
+    3
+   ],
+   [
+    "5090dv25",
+    4
+   ],
+   [
+    "5090dv25",
+    5
+   ],
+   [
+    "5090dv25",
+    6
+   ],
+   [
+    "5090dv25",
+    7
+   ],
+   [
+    "5090dv26",
+    1
+   ],
+   [
+    "5090dv26",
+    3
+   ],
+   [
+    "5090dv26",
+    7
+   ],
+   [
+    "5090dv27",
+    0
+   ],
+   [
+    "5090dv27",
+    1
+   ],
+   [
+    "5090dv27",
+    2
+   ],
+   [
+    "5090dv27",
+    3
+   ],
+   [
+    "5090dv27",
+    4
+   ],
+   [
+    "5090dv27",
+    5
+   ],
+   [
+    "5090dv27",
+    6
+   ],
+   [
+    "5090dv27",
+    7
+   ]
+  ],
+  "render_node_delivery": {
+   "host": "5090dv22",
+   "path": "/data/r10render/look3/look8-4k60/delivery/R10-full-look8-4K60-HEVC.mp4"
+  },
+  "unchanged_tail_psnr": {
+   "SEG3_3664_3695": {
+    "first": 3686,
+    "last": 3695,
+    "maximum_db": 53.95,
+    "minimum_db": 51.33
+   },
+   "SEG6_6174_6185": {
+    "first": 6180,
+    "last": 6185,
+    "maximum_db": 53.89,
+    "minimum_db": 51.6
+   }
+  },
+  "video": {
+   "avg_frame_rate": "60/1",
+   "bit_rate": "17651946",
+   "chroma_location": "left",
+   "closed_captions": 0,
+   "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+   "codec_name": "hevc",
+   "codec_tag": "0x31637668",
+   "codec_tag_string": "hvc1",
+   "codec_type": "video",
+   "coded_height": 2160,
+   "coded_width": 3840,
+   "color_primaries": "bt709",
+   "color_range": "tv",
+   "color_space": "bt709",
+   "color_transfer": "iec61966-2-1",
+   "display_aspect_ratio": "16:9",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "multilayer": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "114.733333",
+   "duration_ts": 1762304,
+   "extradata_size": 2409,
+   "field_order": "progressive",
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 2160,
+   "id": "0x1",
+   "index": 0,
+   "level": 153,
+   "nb_frames": "6884",
+   "pix_fmt": "yuv420p10le",
+   "profile": "Main 10",
+   "r_frame_rate": "60/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "encoder": "Lavc61.3.100 libx265",
+    "handler_name": "VideoHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/15360",
+   "view_ids_available": "",
+   "view_pos_available": "",
+   "width": 3840
+  }
+ },
+ "recipe": "366871c06352126e47414265d07908470f7817e94ab0f342cd1f71d5a291d91d",
+ "sha256": "90716338ae63d232f7d30c5f1cd41d3c3c2dc7c431730d82c4d042d16f46e012"
+}

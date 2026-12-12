@@ -1,0 +1,492 @@
+{
+ "cuts": [
+  0,
+  212,
+  308,
+  458,
+  664,
+  726,
+  810,
+  974,
+  1126,
+  1176,
+  1404,
+  1414,
+  1460,
+  1522,
+  1558,
+  1592,
+  1672,
+  1704,
+  1910,
+  1980,
+  1998,
+  2026,
+  2030,
+  2178,
+  2202,
+  2232,
+  2308,
+  2332,
+  2370,
+  2444,
+  2472,
+  2524,
+  2580,
+  2672,
+  2768,
+  2866,
+  2914,
+  3168,
+  3192,
+  3234,
+  3766,
+  3846,
+  3858,
+  3922,
+  4008,
+  4082,
+  4084,
+  4210,
+  4252,
+  4318,
+  4462,
+  4538,
+  4604,
+  4806,
+  4896,
+  4920,
+  4984,
+  5072,
+  5210,
+  5370,
+  5598,
+  5776,
+  5838,
+  5960,
+  6060,
+  6180,
+  6246,
+  6488,
+  6764
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "end": 212,
+   "tag": "A1",
+   "camera": "Camera"
+  },
+  {
+   "start": 212,
+   "end": 308,
+   "tag": "A2",
+   "camera": "28mm ground observer"
+  },
+  {
+   "start": 308,
+   "end": 458,
+   "tag": "A3",
+   "camera": "75-frame lateral dolly"
+  },
+  {
+   "start": 458,
+   "end": 664,
+   "tag": "A4",
+   "camera": "Camera"
+  },
+  {
+   "start": 664,
+   "end": 726,
+   "tag": "SEG1",
+   "camera": "S1A high approach"
+  },
+  {
+   "start": 726,
+   "end": 810,
+   "tag": "SEG1",
+   "camera": "S1B low tracking"
+  },
+  {
+   "start": 810,
+   "end": 974,
+   "tag": "SEG1",
+   "camera": "S1C tilt / orbit / whip"
+  },
+  {
+   "start": 974,
+   "end": 1126,
+   "tag": "CLASH",
+   "camera": "A low heroic"
+  },
+  {
+   "start": 1126,
+   "end": 1176,
+   "tag": "CLASH",
+   "camera": "B close start"
+  },
+  {
+   "start": 1176,
+   "end": 1404,
+   "tag": "CLASH",
+   "camera": "C low wide follow"
+  },
+  {
+   "start": 1404,
+   "end": 1414,
+   "tag": "CLASH",
+   "camera": "D f702 hit close"
+  },
+  {
+   "start": 1414,
+   "end": 1460,
+   "tag": "CLASH",
+   "camera": "E f707 stagger medium"
+  },
+  {
+   "start": 1460,
+   "end": 1522,
+   "tag": "SEG2",
+   "camera": "S20 approach"
+  },
+  {
+   "start": 1522,
+   "end": 1558,
+   "tag": "SEG2",
+   "camera": "S21 blade clash"
+  },
+  {
+   "start": 1558,
+   "end": 1592,
+   "tag": "SEG2",
+   "camera": "S22 counter close"
+  },
+  {
+   "start": 1592,
+   "end": 1672,
+   "tag": "SEG2",
+   "camera": "S23 Titan recoil"
+  },
+  {
+   "start": 1672,
+   "end": 1704,
+   "tag": "SEG2",
+   "camera": "S24 impact insert"
+  },
+  {
+   "start": 1704,
+   "end": 1910,
+   "tag": "SEG2",
+   "camera": "S25 exchange"
+  },
+  {
+   "start": 1910,
+   "end": 1980,
+   "tag": "SEG2",
+   "camera": "B00"
+  },
+  {
+   "start": 1980,
+   "end": 1998,
+   "tag": "SHIELD",
+   "camera": "B00"
+  },
+  {
+   "start": 1998,
+   "end": 2026,
+   "tag": "SHIELD",
+   "camera": "B01"
+  },
+  {
+   "start": 2026,
+   "end": 2030,
+   "tag": "SHIELD",
+   "camera": "B02"
+  },
+  {
+   "start": 2030,
+   "end": 2178,
+   "tag": "SHIELD",
+   "camera": "B03"
+  },
+  {
+   "start": 2178,
+   "end": 2202,
+   "tag": "SHIELD",
+   "camera": "B04"
+  },
+  {
+   "start": 2202,
+   "end": 2232,
+   "tag": "SHIELD",
+   "camera": "B05"
+  },
+  {
+   "start": 2232,
+   "end": 2308,
+   "tag": "SHIELD",
+   "camera": "B06"
+  },
+  {
+   "start": 2308,
+   "end": 2332,
+   "tag": "SHIELD",
+   "camera": "B07"
+  },
+  {
+   "start": 2332,
+   "end": 2370,
+   "tag": "SHIELD",
+   "camera": "B08"
+  },
+  {
+   "start": 2370,
+   "end": 2444,
+   "tag": "SHIELD",
+   "camera": "B09"
+  },
+  {
+   "start": 2444,
+   "end": 2472,
+   "tag": "SHIELD",
+   "camera": "B10"
+  },
+  {
+   "start": 2472,
+   "end": 2524,
+   "tag": "SHIELD",
+   "camera": "B11"
+  },
+  {
+   "start": 2524,
+   "end": 2580,
+   "tag": "SHIELD",
+   "camera": "B12"
+  },
+  {
+   "start": 2580,
+   "end": 2672,
+   "tag": "SHIELD",
+   "camera": "B13"
+  },
+  {
+   "start": 2672,
+   "end": 2768,
+   "tag": "SHIELD",
+   "camera": "B14"
+  },
+  {
+   "start": 2768,
+   "end": 2866,
+   "tag": "SEG3",
+   "camera": "SEG3 C0"
+  },
+  {
+   "start": 2866,
+   "end": 2914,
+   "tag": "SEG3",
+   "camera": "SEG3 C1"
+  },
+  {
+   "start": 2914,
+   "end": 3168,
+   "tag": "SEG3",
+   "camera": "SEG3 C2"
+  },
+  {
+   "start": 3168,
+   "end": 3192,
+   "tag": "SEG3",
+   "camera": "SEG3 C3"
+  },
+  {
+   "start": 3192,
+   "end": 3234,
+   "tag": "SEG3",
+   "camera": "SEG3 C4"
+  },
+  {
+   "start": 3234,
+   "end": 3766,
+   "tag": "SEG3",
+   "camera": "SEG3 C5"
+  },
+  {
+   "start": 3766,
+   "end": 3846,
+   "tag": "SEG4",
+   "camera": "SEG4_C00"
+  },
+  {
+   "start": 3846,
+   "end": 3858,
+   "tag": "SEG4",
+   "camera": "SEG4_C01"
+  },
+  {
+   "start": 3858,
+   "end": 3922,
+   "tag": "SEG4",
+   "camera": "SEG4_C02"
+  },
+  {
+   "start": 3922,
+   "end": 4008,
+   "tag": "SEG4",
+   "camera": "SEG4_C03"
+  },
+  {
+   "start": 4008,
+   "end": 4082,
+   "tag": "SEG4",
+   "camera": "SEG4_C04"
+  },
+  {
+   "start": 4082,
+   "end": 4084,
+   "tag": "SEG4",
+   "camera": "SEG4_BLACK"
+  },
+  {
+   "start": 4084,
+   "end": 4210,
+   "tag": "SEG4",
+   "camera": "SEG4_C05"
+  },
+  {
+   "start": 4210,
+   "end": 4252,
+   "tag": "SEG4",
+   "camera": "SEG4_C06"
+  },
+  {
+   "start": 4252,
+   "end": 4318,
+   "tag": "SEG4",
+   "camera": "SEG4_C07"
+  },
+  {
+   "start": 4318,
+   "end": 4462,
+   "tag": "SEG4",
+   "camera": "SEG4_C08"
+  },
+  {
+   "start": 4462,
+   "end": 4538,
+   "tag": "SEG4",
+   "camera": "SEG4_C09"
+  },
+  {
+   "start": 4538,
+   "end": 4604,
+   "tag": "SEG4",
+   "camera": "SEG4_C10"
+  },
+  {
+   "start": 4604,
+   "end": 4806,
+   "tag": "SEG4",
+   "camera": "SEG4_C11"
+  },
+  {
+   "start": 4806,
+   "end": 4896,
+   "tag": "SEG4",
+   "camera": "SEG4_C12"
+  },
+  {
+   "start": 4896,
+   "end": 4920,
+   "tag": "SEG4",
+   "camera": "SEG4_C13"
+  },
+  {
+   "start": 4920,
+   "end": 4984,
+   "tag": "SEG4",
+   "camera": "SEG4_C14"
+  },
+  {
+   "start": 4984,
+   "end": 5072,
+   "tag": "SEG5",
+   "camera": "S1 2492 determined face"
+  },
+  {
+   "start": 5072,
+   "end": 5210,
+   "tag": "SEG5",
+   "camera": "S2 2536 whip sword lock"
+  },
+  {
+   "start": 5210,
+   "end": 5370,
+   "tag": "SEG5",
+   "camera": "S3 2605 reverse lock"
+  },
+  {
+   "start": 5370,
+   "end": 5598,
+   "tag": "SEG5",
+   "camera": "S4 2685 diagonal lunge"
+  },
+  {
+   "start": 5598,
+   "end": 5776,
+   "tag": "SEG5",
+   "camera": "S5 2799 slippers teaser"
+  },
+  {
+   "start": 5776,
+   "end": 5838,
+   "tag": "SEG5",
+   "camera": "S6 2888 Lindverne reaction"
+  },
+  {
+   "start": 5838,
+   "end": 5960,
+   "tag": "SEG5",
+   "camera": "S7 2919 red collar reaction"
+  },
+  {
+   "start": 5960,
+   "end": 6060,
+   "tag": "SEG6",
+   "camera": "S1 2980 Dracaene CU"
+  },
+  {
+   "start": 6060,
+   "end": 6180,
+   "tag": "SEG6",
+   "camera": "S2 3030 father MCU"
+  },
+  {
+   "start": 6180,
+   "end": 6246,
+   "tag": "SEG6",
+   "camera": "S3 3090 Eldreda side CU"
+  },
+  {
+   "start": 6246,
+   "end": 6488,
+   "tag": "SEG6",
+   "camera": "S4 3123 group wide"
+  },
+  {
+   "start": 6488,
+   "end": 6764,
+   "tag": "SEG6",
+   "camera": "S5 3244 father snap"
+  },
+  {
+   "start": 6764,
+   "end": 6884,
+   "tag": "TAIL",
+   "camera": "white"
+  }
+ ],
+ "frames": 6884,
+ "fps": 60,
+ "sha256": "de4d259360cf53a26ad68d6d4204d550902f98dfd3cd714f2c1ec9ac305ebc7a"
+}

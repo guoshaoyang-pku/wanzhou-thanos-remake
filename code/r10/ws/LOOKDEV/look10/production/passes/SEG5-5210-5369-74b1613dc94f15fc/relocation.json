@@ -1,0 +1,39 @@
+{
+ "jobs": {
+  "SEG5_5212_5243-t5212-5219": {
+   "actual": "5090dv22",
+   "previous": "5090dv25"
+  },
+  "SEG5_5212_5243-t5220-5227": {
+   "actual": "5090dv22",
+   "previous": "5090dv24"
+  },
+  "SEG5_5212_5243-t5228-5235": {
+   "actual": "5090dv22",
+   "previous": "5090dv26"
+  },
+  "SEG5_5276_5307-t5292-5299": {
+   "actual": "5090dv22",
+   "previous": "5090dv26"
+  },
+  "SEG5_5276_5307-t5300-5307": {
+   "actual": "5090dv22",
+   "previous": "5090dv24"
+  },
+  "SEG5_5308_5339-t5324-5331": {
+   "actual": "5090dv22",
+   "previous": "5090dv26"
+  },
+  "SEG5_5340_5371-t5340-5346": {
+   "actual": "5090dv22",
+   "previous": "5090dv24"
+  },
+  "SEG5_5340_5371-t5362-5369": {
+   "actual": "5090dv22",
+   "previous": "5090dv24"
+  }
+ },
+ "pass_id": "SEG5-5210-5369-74b1613dc94f15fc",
+ "reason": "assigned cards released by the DLSS pass; original workers checked before native rendering",
+ "recipe": "54cee6408a1445082ac0c14a7859e11abae2e1ebf0dd312974a24e9ac163e1c1"
+}

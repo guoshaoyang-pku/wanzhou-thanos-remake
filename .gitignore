@@ -1,0 +1,42 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# 大文件与工作目录：不进 git（6 台 5090 的渲染帧、打包件、中间体）
+r10/ws/*/runs/
+r10/ws/*/out/
+r10/ws/LOOKDEV/*/production/encoded/
+r10/ws/LOOKDEV/*/production/assemblies/
+r10/ws/LOOKDEV/*/production/passes/
+r10/ws/LOOKDEV/*/production/donors/
+r10/cloud/pack/
+r10/cloud/out/
+r10/review/
+r10/merge/
+r10/blend/
+r10/audio/
+receipts/
+
+# 二进制
+*.blend
+*.blend1
+*.blend2
+*.npy
+*.npz
+*.exr
+*.png
+*.mp4
+*.mov
+*.wav
+*.ogg
+*.mp3
+*.zip
+*.tar
+*.zst
+
+# 展示页里的网页版成片与剧照要保留
+!/media/*.mp4
+!/media/*.jpg
+!/media/stills/*.jpg
+!/index.html

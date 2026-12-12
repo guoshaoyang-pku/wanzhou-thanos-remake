@@ -1,0 +1,34 @@
+[
+  {
+    "frames": [
+      1882,
+      1883
+    ],
+    "source_RGB_MAE": 74.36505126953125,
+    "native_RGB_MAE": 45.555721282958984,
+    "paths": [
+      "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG3/frames/f1882.png",
+      "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG4/frames/f_1883.png"
+    ],
+    "sha256": [
+      "4cf87f0aaee0fb48a167bfdcc910384520f8bf3c458a3fb1de0ddfee70b9e37b",
+      "42a3bb6060d46f0d05e8da92a719b0c50eedb77f491876b7253a12895a6f72f5"
+    ]
+  },
+  {
+    "frames": [
+      2491,
+      2492
+    ],
+    "source_RGB_MAE": 80.48193359375,
+    "native_RGB_MAE": 53.427268981933594,
+    "paths": [
+      "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG4/frames/f_2491.png",
+      "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/frames/f2492.png"
+    ],
+    "sha256": [
+      "ceaea44c8ceafcbf2a26b2f6ea6dd643b34a0865ca97de591dd0411050e1fcc7",
+      "466ad702b916ec22e5589116c26205c0408df217d5bce7009be607e2b77ef8e4"
+    ]
+  }
+]

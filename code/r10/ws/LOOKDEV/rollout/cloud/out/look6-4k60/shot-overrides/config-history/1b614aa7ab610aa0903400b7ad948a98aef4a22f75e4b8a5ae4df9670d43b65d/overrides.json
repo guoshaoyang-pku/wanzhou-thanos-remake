@@ -1,0 +1,897 @@
+{
+  "base": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+  "scenes": {
+    "A1": {
+      "native_range": [
+        1,
+        106
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A1-c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e.blend",
+      "sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e"
+    },
+    "A2": {
+      "native_range": [
+        1,
+        48
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A2-402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23.blend",
+      "sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23"
+    },
+    "A3": {
+      "native_range": [
+        1,
+        75
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A3-809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca.blend",
+      "sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca"
+    },
+    "A4": {
+      "native_range": [
+        1,
+        103
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A4-da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45.blend",
+      "sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45"
+    },
+    "CLASH": {
+      "native_range": [
+        487,
+        729
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/CLASH-e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb.blend",
+      "sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb"
+    },
+    "SEG1": {
+      "native_range": [
+        332,
+        486
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG1-c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217.blend",
+      "sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217"
+    },
+    "SEG2": {
+      "native_range": [
+        730,
+        989
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend",
+      "sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c"
+    },
+    "SEG3": {
+      "native_range": [
+        1384,
+        1882
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG3-09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5.blend",
+      "sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5"
+    },
+    "SEG4": {
+      "native_range": [
+        1883,
+        2491
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG4-faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc.blend",
+      "sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc"
+    },
+    "SEG5": {
+      "native_range": [
+        2492,
+        2979
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+      "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+    },
+    "SEG6": {
+      "native_range": [
+        2980,
+        3381
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG6-450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0.blend",
+      "sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0"
+    },
+    "SHIELD": {
+      "native_range": [
+        990,
+        1383
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SHIELD-dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7.blend",
+      "sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7"
+    }
+  },
+  "solar": "4ac0f9fe0d60e643967539ad19e38ac48af4609409ffaf5b0638b96b64242fa9",
+  "files": {
+    "cut_guard.py": "cd23d2e2219eead9e0cd360927cd81b018db7a56446855db705bafd7a6f75848",
+    "overlay_worker.py": "d1ebf7ea3e07b261801d123294976ec8cb65c468dcc6f3dc517a984a9ce56ac3",
+    "overlay_render.py": "e3fac1c206116278b46868ffb499c48b541b37b7ac736f44590a65ba2a607dfa",
+    "overlay_encode.py": "9c768c165ff2cb85a4cec7872fb6ca454dfa8456ddc6514c0566d7423024d1aa"
+  },
+  "sword": {
+    "native_range": [
+      955,
+      989
+    ],
+    "source": "frozen performance scene; bypass signed sun module",
+    "expected_integers": 35,
+    "expected_halves": 35
+  },
+  "cut_ticks": {
+    "A1": [],
+    "A2": [],
+    "A3": [],
+    "A4": [],
+    "CLASH": [
+      1125,
+      1175,
+      1403
+    ],
+    "SEG1": [
+      725
+    ],
+    "SEG2": [
+      1557,
+      1591,
+      1671,
+      1703,
+      1909
+    ],
+    "SEG3": [
+      2865,
+      2913
+    ],
+    "SEG4": [
+      3845,
+      3921,
+      4007,
+      4209,
+      4317,
+      4461,
+      4603,
+      4805,
+      4895,
+      4919
+    ],
+    "SEG5": [
+      5071,
+      5369,
+      5597,
+      5775,
+      5837
+    ],
+    "SEG6": [
+      6245,
+      6487
+    ],
+    "SHIELD": [
+      1997,
+      2025,
+      2029,
+      2177,
+      2201,
+      2231,
+      2307,
+      2523
+    ]
+  },
+  "chunks": {
+    "SHIELD_1980_2011": {
+      "tag": "SHIELD",
+      "first": 1980,
+      "last": 2011,
+      "ticks": {
+        "1997": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SHIELD_2012_2043": {
+      "tag": "SHIELD",
+      "first": 2012,
+      "last": 2043,
+      "ticks": {
+        "2025": {
+          "lighting": "look6",
+          "cut": true
+        },
+        "2029": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG1_696_727": {
+      "tag": "SEG1",
+      "first": 696,
+      "last": 727,
+      "ticks": {
+        "725": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_3838_3861": {
+      "tag": "SEG4",
+      "first": 3838,
+      "last": 3861,
+      "ticks": {
+        "3845": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG3_2864_2895": {
+      "tag": "SEG3",
+      "first": 2864,
+      "last": 2895,
+      "ticks": {
+        "2865": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG5_5052_5083": {
+      "tag": "SEG5",
+      "first": 5052,
+      "last": 5083,
+      "ticks": {
+        "5071": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1556_1587": {
+      "tag": "SEG2",
+      "first": 1556,
+      "last": 1587,
+      "ticks": {
+        "1557": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG3_2896_2927": {
+      "tag": "SEG3",
+      "first": 2896,
+      "last": 2927,
+      "ticks": {
+        "2913": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "CLASH_1102_1133": {
+      "tag": "CLASH",
+      "first": 1102,
+      "last": 1133,
+      "ticks": {
+        "1125": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1588_1619": {
+      "tag": "SEG2",
+      "first": 1588,
+      "last": 1619,
+      "ticks": {
+        "1591": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_3910_3933": {
+      "tag": "SEG4",
+      "first": 3910,
+      "last": 3933,
+      "ticks": {
+        "3921": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SHIELD_2172_2203": {
+      "tag": "SHIELD",
+      "first": 2172,
+      "last": 2203,
+      "ticks": {
+        "2177": {
+          "lighting": "look6",
+          "cut": true
+        },
+        "2201": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "CLASH_1166_1197": {
+      "tag": "CLASH",
+      "first": 1166,
+      "last": 1197,
+      "ticks": {
+        "1175": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1652_1683": {
+      "tag": "SEG2",
+      "first": 1652,
+      "last": 1683,
+      "ticks": {
+        "1671": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SHIELD_2204_2235": {
+      "tag": "SHIELD",
+      "first": 2204,
+      "last": 2235,
+      "ticks": {
+        "2231": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1684_1715": {
+      "tag": "SEG2",
+      "first": 1684,
+      "last": 1715,
+      "ticks": {
+        "1703": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4006_4029": {
+      "tag": "SEG4",
+      "first": 4006,
+      "last": 4029,
+      "ticks": {
+        "4007": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SHIELD_2300_2331": {
+      "tag": "SHIELD",
+      "first": 2300,
+      "last": 2331,
+      "ticks": {
+        "2307": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG5_5340_5371": {
+      "tag": "SEG5",
+      "first": 5340,
+      "last": 5371,
+      "ticks": {
+        "5369": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "CLASH_1390_1421": {
+      "tag": "CLASH",
+      "first": 1390,
+      "last": 1421,
+      "ticks": {
+        "1403": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1882_1913": {
+      "tag": "SEG2",
+      "first": 1882,
+      "last": 1913,
+      "ticks": {
+        "1909": {
+          "lighting": "look6",
+          "cut": true
+        },
+        "1910": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1911": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1912": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1913": {
+          "lighting": "original",
+          "cut": false
+        }
+      },
+      "kind": "sword"
+    },
+    "SEG2_1914_1945": {
+      "tag": "SEG2",
+      "first": 1914,
+      "last": 1945,
+      "ticks": {
+        "1914": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1915": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1916": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1917": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1918": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1919": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1920": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1921": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1922": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1923": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1924": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1925": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1926": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1927": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1928": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1929": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1930": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1931": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1932": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1933": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1934": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1935": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1936": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1937": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1938": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1939": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1940": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1941": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1942": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1943": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1944": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1945": {
+          "lighting": "original",
+          "cut": false
+        }
+      },
+      "kind": "sword"
+    },
+    "SHIELD_2492_2523": {
+      "tag": "SHIELD",
+      "first": 2492,
+      "last": 2523,
+      "ticks": {
+        "2523": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG2_1946_1977": {
+      "tag": "SEG2",
+      "first": 1946,
+      "last": 1977,
+      "ticks": {
+        "1946": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1947": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1948": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1949": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1950": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1951": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1952": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1953": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1954": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1955": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1956": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1957": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1958": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1959": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1960": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1961": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1962": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1963": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1964": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1965": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1966": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1967": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1968": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1969": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1970": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1971": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1972": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1973": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1974": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1975": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1976": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1977": {
+          "lighting": "original",
+          "cut": false
+        }
+      },
+      "kind": "sword"
+    },
+    "SEG2_1978_1979": {
+      "tag": "SEG2",
+      "first": 1978,
+      "last": 1979,
+      "ticks": {
+        "1978": {
+          "lighting": "original",
+          "cut": false
+        },
+        "1979": {
+          "lighting": "original",
+          "cut": false
+        }
+      },
+      "kind": "sword"
+    },
+    "SEG4_4198_4221": {
+      "tag": "SEG4",
+      "first": 4198,
+      "last": 4221,
+      "ticks": {
+        "4209": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG5_5596_5627": {
+      "tag": "SEG5",
+      "first": 5596,
+      "last": 5627,
+      "ticks": {
+        "5597": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4294_4317": {
+      "tag": "SEG4",
+      "first": 4294,
+      "last": 4317,
+      "ticks": {
+        "4317": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG6_6486_6497": {
+      "tag": "SEG6",
+      "first": 6486,
+      "last": 6497,
+      "ticks": {
+        "6487": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG5_5756_5787": {
+      "tag": "SEG5",
+      "first": 5756,
+      "last": 5787,
+      "ticks": {
+        "5775": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG5_5820_5851": {
+      "tag": "SEG5",
+      "first": 5820,
+      "last": 5851,
+      "ticks": {
+        "5837": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4438_4461": {
+      "tag": "SEG4",
+      "first": 4438,
+      "last": 4461,
+      "ticks": {
+        "4461": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4582_4605": {
+      "tag": "SEG4",
+      "first": 4582,
+      "last": 4605,
+      "ticks": {
+        "4603": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4798_4821": {
+      "tag": "SEG4",
+      "first": 4798,
+      "last": 4821,
+      "ticks": {
+        "4805": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG6_6234_6245": {
+      "tag": "SEG6",
+      "first": 6234,
+      "last": 6245,
+      "ticks": {
+        "6245": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4894_4917": {
+      "tag": "SEG4",
+      "first": 4894,
+      "last": 4917,
+      "ticks": {
+        "4895": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    },
+    "SEG4_4918_4941": {
+      "tag": "SEG4",
+      "first": 4918,
+      "last": 4941,
+      "ticks": {
+        "4919": {
+          "lighting": "look6",
+          "cut": true
+        }
+      },
+      "kind": "cut"
+    }
+  }
+}

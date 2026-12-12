@@ -1,0 +1,53 @@
+{
+ "tag": "A2",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/round2/A2_round2.blend",
+ "range": [
+  1,
+  48
+ ],
+ "shots": [
+  {
+   "start": 1,
+   "end": 48,
+   "calib": 24
+  }
+ ],
+ "npr": {
+  "objects": [
+   "林德薇恩_mesh",
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "1": 1.5156
+  }
+ },
+ "light": [
+  {
+   "start": 1,
+   "end": 48,
+   "calib": 24,
+   "camera": "28mm ground observer",
+   "face_frac": 0.002,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_德蕾琪娜_mesh",
+   "dist": 2.067,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 1,
+   "calib": 24,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 193.3
+}

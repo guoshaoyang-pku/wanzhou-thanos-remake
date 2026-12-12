@@ -1,0 +1,109 @@
+{
+ "seg": "CLASH",
+ "shots": {
+  "0": {
+   "k": 1.0,
+   "gain": 0.506,
+   "pw": 0.8,
+   "br": 1.12,
+   "sunglow": 0,
+   "grade": {
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "1": {
+   "k": 1.0,
+   "gain": 0.24640000000000004,
+   "pw": 0.7,
+   "br": 1.28,
+   "sunglow": 0,
+   "grade": {
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "2": {
+   "k": 1.0,
+   "gain": 0.33,
+   "pw": 0.7,
+   "br": 0.96,
+   "sunglow": 4.0,
+   "grade": {
+    "ghosts": 0
+   }
+  },
+  "3": {
+   "k": 1.0,
+   "gain": 0.27,
+   "pw": 0.7,
+   "br": 1.6,
+   "sunglow": 0.8,
+   "grade": {
+    "ghosts": 0,
+    "streak": 0.1,
+    "bloom": 0.3
+   },
+   "light": {
+    "titan_key_strength": 10.0
+   }
+  },
+  "4": {
+   "k": 0.8,
+   "gain": 1.74,
+   "pw": 1.0,
+   "br": 1.0,
+   "grade": {
+    "ghosts": 0
+   }
+  },
+  "5": {
+   "k": 0.8,
+   "gain": 0.57,
+   "pw": 0.7,
+   "br": 0.8,
+   "grade": {
+    "ghosts": 0
+   }
+  }
+ },
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "mul": 0.3
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "mul": 0.35
+  }
+ ],
+ "grade_bypass": [
+  [
+   666,
+   681
+  ]
+ ],
+ "lights": [
+  {
+   "name": "thanos_face_s3",
+   "type": "AREA",
+   "shots": [
+    3
+   ],
+   "anchor": "titan",
+   "offset": [
+    0.8,
+    0.6,
+    3.0
+   ],
+   "color": [
+    1.0,
+    0.86,
+    0.72
+   ],
+   "energy": 1000,
+   "size": 2.0,
+   "only": "titan"
+  }
+ ]
+}

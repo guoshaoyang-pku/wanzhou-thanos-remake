@@ -1,0 +1,354 @@
+{
+ "assets": {
+  "reaction_light.py": "47c1b37fd56f4433de6a2a0b3cea82501ba4d65cc5786f16f33fbd18891b1cdb"
+ },
+ "base_master": "ae4445f7a2ec9418952b4bc7c03c085dc59f643bd0d0545ae1d227ef00b925f6",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "end": 5837,
+ "jobs": {
+  "SEG5_5756_5787": {
+   "hi": 5787,
+   "host": "5090dv26",
+   "lo": 5776,
+   "settings": {
+    "5776": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5777": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5778": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5779": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5780": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5781": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5782": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5783": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5784": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5785": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5786": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5787": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG5_5788_5819": {
+   "hi": 5819,
+   "host": "5090dv23",
+   "lo": 5788,
+   "settings": {
+    "5788": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5789": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5790": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5791": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5792": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5793": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5794": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5795": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5796": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5797": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5798": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5799": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5800": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5801": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5802": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5803": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5804": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5805": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5806": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5807": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5808": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5809": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5810": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5811": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5812": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5813": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5814": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5815": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5816": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5817": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5818": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5819": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG5_5820_5851": {
+   "hi": 5837,
+   "host": "5090dv24",
+   "lo": 5820,
+   "settings": {
+    "5820": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5821": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5822": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5823": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5824": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5825": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5826": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5827": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5828": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5829": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5830": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5831": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5832": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5833": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5834": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5835": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5836": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5837": [
+     "look6",
+     true,
+     1.0
+    ]
+   }
+  }
+ },
+ "patch": "reaction_light.py",
+ "renderer": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb",
+ "scene": {
+  "native_range": [
+   2492,
+   2979
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+  "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+ },
+ "start": 5776,
+ "tag": "SEG5",
+ "worker": "4323aabd0aa886c46fe816552e2e31916491c27c195aa803bb2edb055034e6e1"
+}

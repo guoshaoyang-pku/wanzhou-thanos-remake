@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 102400,
+ "audio_packets": 101,
+ "frames": 128,
+ "master": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "original_audio_packet_start": 2288,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look11/production/pivot-4K60.mp4",
+ "sha256": "48ed31b60e7d34d8be46924c5b7d2c981f6d21445de0a61e50cc1630178f96b2",
+ "source_ranges_60fps": [
+  [
+   2928,
+   3056
+  ]
+ ],
+ "verified_video_packets": 128
+}

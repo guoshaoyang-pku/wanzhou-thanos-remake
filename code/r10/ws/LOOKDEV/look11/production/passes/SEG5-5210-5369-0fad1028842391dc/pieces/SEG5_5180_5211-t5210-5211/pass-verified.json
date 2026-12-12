@@ -1,0 +1,30 @@
+{
+ "recipe": "2b759f6f292f1175a389dd3cb30d12bc91942113b9f37fd0388951d28c214e5a",
+ "name": "SEG5_5180_5211-t5210-5211",
+ "frames": {
+  "5210": {
+   "path": "/data/r10render/look3/look11-4k60/passes/SEG5-5210-5369-0fad1028842391dc/pieces/SEG5_5180_5211-t5210-5211/5210-5211/frames/f_05210.png",
+   "sha256": "c43c7901d4c17fe740aab6732c27dd94597e62146f6ddad59935c47a9cae4307",
+   "time": 2605.0,
+   "camera": "S3 2605 reverse lock",
+   "recipe": "2b759f6f292f1175a389dd3cb30d12bc91942113b9f37fd0388951d28c214e5a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 0.88,
+   "gpu": 5,
+   "render_host": "5090dv25"
+  },
+  "5211": {
+   "path": "/data/r10render/look3/look11-4k60/passes/SEG5-5210-5369-0fad1028842391dc/pieces/SEG5_5180_5211-t5210-5211/5210-5211/frames/f_05211.png",
+   "sha256": "fb12a6a3b5cda705c08ec5b9302ba98e5fb8262a518564d3ed32881f3436fde0",
+   "time": 2605.5,
+   "camera": "S3 2605 reverse lock",
+   "recipe": "2b759f6f292f1175a389dd3cb30d12bc91942113b9f37fd0388951d28c214e5a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 0.88,
+   "gpu": 5,
+   "render_host": "5090dv25"
+  }
+ }
+}

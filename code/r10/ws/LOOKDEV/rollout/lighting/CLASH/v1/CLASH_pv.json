@@ -1,0 +1,335 @@
+{
+ "tag": "CLASH",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/CLASH_in.blend",
+ "range": [
+  487,
+  729
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/CLASH.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 487,
+   "end": 536,
+   "calib": 511,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.3867,
+      0.4312,
+      0.5029
+     ],
+     "contrast": 0.92,
+     "sunglow": 0.0,
+     "beams": 0,
+     "ghosts": 0
+    }
+   }
+  },
+  {
+   "idx": 1,
+   "start": 537,
+   "end": 562,
+   "calib": 549,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.1808,
+      0.2156,
+      0.2688
+     ],
+     "contrast": 0.805,
+     "sunglow": 0.0,
+     "beams": 0,
+     "ghosts": 0
+    }
+   }
+  },
+  {
+   "idx": 2,
+   "start": 563,
+   "end": 587,
+   "calib": 575,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.3607,
+      0.3724,
+      0.4021
+     ],
+     "contrast": 0.92,
+     "sunglow": 0.57,
+     "ghosts": 0
+    }
+   }
+  },
+  {
+   "idx": 3,
+   "start": 588,
+   "end": 701,
+   "calib": 644,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.2945,
+      0.3724,
+      0.4925
+     ],
+     "contrast": 0.805,
+     "sunglow": 0.304,
+     "ghosts": 0,
+     "streak": 0.1,
+     "bloom": 0.3
+    }
+   }
+  },
+  {
+   "idx": 4,
+   "start": 702,
+   "end": 706,
+   "calib": 704,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      1.3876,
+      1.7052,
+      2.1915
+     ],
+     "contrast": 1.15,
+     "sunglow": 2.61,
+     "ghosts": 0
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 707,
+   "end": 729,
+   "calib": 718,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.5927,
+      0.5586,
+      0.5506
+     ],
+     "contrast": 0.73,
+     "sunglow": 0.855,
+     "ghosts": 0
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  511,
+  549,
+  575,
+  620,
+  644,
+  671,
+  690,
+  704,
+  718
+ ],
+ "npr": {
+  "objects": [
+   "艾尔妲_mesh",
+   "德蕾琪娜_mesh"
+  ],
+  "lref": {
+   "487": 1.8037,
+   "537": 1.1992,
+   "563": 1.3018,
+   "588": 0.7065,
+   "702": 1.0,
+   "707": 1.0
+  },
+  "lref_mul": {}
+ },
+ "set": [],
+ "scale": [],
+ "light": [
+  {
+   "start": 487,
+   "end": 536,
+   "calib": 511,
+   "camera": "A low heroic",
+   "face_frac": 0.024,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.654,
+   "fstop": 4.63,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0015,
+   "rot_p90": 6.786,
+   "pan_p90": 0.2234,
+   "fast": true
+  },
+  {
+   "start": 537,
+   "end": 562,
+   "calib": 549,
+   "camera": "A low heroic",
+   "face_frac": 0.012,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.824,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.0015,
+   "rot_p90": 7.509,
+   "pan_p90": 0.2904,
+   "fast": true
+  },
+  {
+   "start": 563,
+   "end": 587,
+   "calib": 575,
+   "camera": "B close start",
+   "face_frac": 0.008,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 2.048,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.833,
+    0.721
+   ],
+   "fog": 0.0015,
+   "rot_p90": 2.28,
+   "pan_p90": 0.04,
+   "fast": true
+  },
+  {
+   "start": 588,
+   "end": 701,
+   "calib": 644,
+   "camera": "C low wide follow",
+   "face_frac": 0.006,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.86,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.05,
+    0.84
+   ],
+   "fog": 0.0015,
+   "rot_p90": 1.314,
+   "pan_p90": 0.0659,
+   "fast": true
+  },
+  {
+   "start": 702,
+   "end": 706,
+   "calib": 704,
+   "camera": "D f702 hit close",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.526,
+   "fstop": 4.14,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0015,
+   "rot_p90": 5.045,
+   "pan_p90": 0.1516,
+   "fast": true
+  },
+  {
+   "start": 707,
+   "end": 729,
+   "calib": 718,
+   "camera": "E f707 stagger medium",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 6.365,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.05,
+    0.892
+   ],
+   "fog": 0.0015,
+   "rot_p90": 4.546,
+   "pan_p90": 0.0447,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 487,
+   "calib": 511,
+   "strength": 1.0,
+   "contrast": 0.92
+  },
+  {
+   "start": 537,
+   "calib": 549,
+   "strength": 1.0,
+   "contrast": 0.805
+  },
+  {
+   "start": 563,
+   "calib": 575,
+   "strength": 1.0,
+   "contrast": 0.92
+  },
+  {
+   "start": 588,
+   "calib": 644,
+   "strength": 1.0,
+   "contrast": 0.805
+  },
+  {
+   "start": 702,
+   "calib": 704,
+   "strength": 0.8,
+   "contrast": 1.15
+  },
+  {
+   "start": 707,
+   "calib": 718,
+   "strength": 0.8,
+   "contrast": 0.73
+  }
+ ],
+ "fast_shots": [
+  487,
+  537,
+  563,
+  588,
+  702,
+  707
+ ],
+ "fx_lights_volume_scaled": [
+  "cool weak camera fill",
+  "R10 collision local blue",
+  "R4 D strike lower blue fill",
+  "R4 D lower reflected blue",
+  "ENVC cool overhead sky bounce"
+ ],
+ "extra_lights": null,
+ "build_s": 104.0
+}

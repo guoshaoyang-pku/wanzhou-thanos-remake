@@ -1,0 +1,31 @@
+{
+ "cuts": [
+  [
+   2980,
+   "S1"
+  ],
+  [
+   3030,
+   "S2"
+  ],
+  [
+   3090,
+   "S3"
+  ],
+  [
+   3123,
+   "S4"
+  ],
+  [
+   3244,
+   "S5"
+  ]
+ ],
+ "cams": [
+  "S1 2980 Dracaene CU",
+  "S2 3030 father MCU",
+  "S3 3090 Eldreda side CU",
+  "S4 3123 group wide",
+  "S5 3244 father snap"
+ ]
+}

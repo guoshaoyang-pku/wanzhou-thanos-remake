@@ -1,0 +1,128 @@
+{
+ "shots": {
+  "0": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.4447,
+     0.4959,
+     0.5783
+    ],
+    "contrast": 0.92,
+    "sunglow": 0.0,
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "1": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.2025,
+     0.2415,
+     0.3011
+    ],
+    "contrast": 0.805,
+    "sunglow": 0.0,
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "2": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.3132,
+     0.3234,
+     0.3492
+    ],
+    "contrast": 0.805,
+    "sunglow": 1.32,
+    "ghosts": 0
+   }
+  },
+  "3": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.1985,
+     0.2646,
+     0.3688
+    ],
+    "contrast": 0.805,
+    "sunglow": 0.216,
+    "ghosts": 0,
+    "streak": 0.1,
+    "bloom": 0.3
+   },
+   "light": {
+    "titan_key_strength": 10.0
+   }
+  },
+  "4": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     1.6182,
+     1.7052,
+     1.8792
+    ],
+    "contrast": 1.15,
+    "sunglow": 2.61,
+    "ghosts": 0
+   }
+  },
+  "5": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.5927,
+     0.5586,
+     0.5506
+    ],
+    "contrast": 0.73,
+    "sunglow": 0.855,
+    "ghosts": 0
+   }
+  }
+ },
+ "lights": [
+  {
+   "name": "thanos_face_s3",
+   "type": "AREA",
+   "shots": [
+    3
+   ],
+   "anchor": "titan",
+   "offset": [
+    0.8,
+    0.6,
+    3.0
+   ],
+   "color": [
+    1.0,
+    0.86,
+    0.72
+   ],
+   "energy": 1000,
+   "size": 2.0,
+   "only": "titan"
+  }
+ ],
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "mul": 0.3
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "mul": 0.35
+  }
+ ],
+ "grade_bypass": [
+  [
+   666,
+   681
+  ]
+ ]
+}

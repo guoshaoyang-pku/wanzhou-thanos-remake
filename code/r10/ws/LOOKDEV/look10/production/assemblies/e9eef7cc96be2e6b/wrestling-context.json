@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 153600,
+ "audio_packets": 151,
+ "frames": 192,
+ "master": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+ "original_audio_packet_start": 4047,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look10/production/wrestling-4K60.mp4",
+ "sha256": "6c21e3bef6feda27e5b6104660baa531a101d9bd4bce89b82134f0eb3d8273be",
+ "source_ranges_60fps": [
+  [
+   5180,
+   5372
+  ]
+ ],
+ "verified_video_packets": 192
+}

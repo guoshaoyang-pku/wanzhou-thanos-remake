@@ -1,0 +1,71 @@
+{
+ "local_source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-full-look11-4K60-HEVC.mp4",
+ "remote_source": "/data/r10render/look3/look11-4k60/delivery/R10-full-look11-4K60-HEVC.mp4",
+ "sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "native_delivery_sha256": "38f77010d6b3cc3f75e453a9c5250a881f7289f4da273358f0cf317f469bd71f",
+ "kick": {
+  "pass": "SEG5-5210-5369-a1c5128f91415fcf",
+  "pass_sha256": "ad6703b9b553349199e94543b20c80fd0af9a0db67b0ad4874bee0d1d3504a11",
+  "assets": {
+   "kick.py": "67a50f40c74ddb2102a57b9e4c35185387e4c18f761b117bf04140c6b786e103",
+   "kick.json": "961fa958662ede1ccd676659528a7a5b25b9d07ba0aef07839952e8d79f97f85",
+   "teeth.py": "5b3985952ac7c8401443705deef7e386f59b5d4f4f5764d183175d2ab1fb5031"
+  }
+ },
+ "approved_ranges": [
+  [
+   1486,
+   1522
+  ],
+  [
+   2770,
+   2866
+  ],
+  [
+   2958,
+   3028
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5092
+  ],
+  [
+   5210,
+   5370
+  ],
+  [
+   5370,
+   5598
+  ]
+ ],
+ "native_encoding_ranges": [
+  [
+   1486,
+   1524
+  ],
+  [
+   2770,
+   2896
+  ],
+  [
+   2958,
+   3056
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5103
+  ],
+  [
+   5210,
+   5598
+  ]
+ ]
+}

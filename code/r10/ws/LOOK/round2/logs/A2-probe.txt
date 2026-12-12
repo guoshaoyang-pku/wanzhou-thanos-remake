@@ -1,0 +1,24 @@
+COMPOSITOR True [('Render Layers', 'R_LAYERS'), ('Glare', 'GLARE'), ('Composite', 'COMPOSITE')]
+Render Layers [] []
+Glare [('Image', '<bpy_float[4], NodeSocketColor.default_value>', True), ('Threshold', '1.5499999523162842', False), ('Smoothness', '0.10000000149011612', False), ('Clamp', 'False', False), ('Maximum', '10.0', False), ('Strength', '1.0', False), ('Saturation', '1.0', False), ('Tint', '<bpy_float[4], NodeSocketColor.default_value>', False), ('Size', '0.5', False), ('Streaks', '4', False), ('Streaks Angle', '0.0', False), ('Iterations', '3', False), ('Fade', '0.8999999761581421', False), ('Color Modulation', '0.25', False), ('Diagonal', 'True', False)] [('Render Layers', 'Glare')]
+Composite [('Image', '<bpy_float[4], NodeSocketColor.default_value>', True)] [('Glare', 'Composite')]
+CAM (0.0023829787969589233, 0.017872340977191925, 0.3199999928474426) 28.0 1000.0 camera view [(0.5, 0.28125, -0.7777777910232544), (0.5, -0.28125, -0.7777777910232544), (-0.5, -0.28125, -0.7777777910232544), (-0.5, 0.28125, -0.7777777910232544)]
+RAY 40 40 dir (-0.487, 0.802, 0.345) hit LOOK low moving dust (-0.594, 1.0, 0.742) dist 1.224
+RAY 550 245 dir (0.097, 0.985, 0.14) hit LOOK low moving dust (0.099, 1.0, 0.46) dist 0.997
+RAY 560 260 dir (0.111, 0.987, 0.12) hit LOOK low moving dust (0.113, 1.0, 0.44) dist 0.996
+RAY 560 420 dir (0.109, 0.99, -0.09) hit LOOK low moving dust (0.11, 1.0, 0.231) dist 0.992
+RAY 40 455 dir (-0.493, 0.862, -0.117) hit LOOK low moving dust (-0.559, 1.0, 0.187) dist 1.139
+RAY 350 270 dir (-0.167, 0.98, 0.106) hit LOOK low moving dust (-0.165, 1.0, 0.426) dist 1.002
+RAY 120 480 dir (-0.417, 0.896, -0.15) hit LOOK low moving dust (-0.455, 1.0, 0.155) dist 1.096
+GROUND/SKY Cloud wall 4 (105.0, 0.0, 31.0) (0.0, 0.0, 0.0) False
+GROUND/SKY Cinder ground 17440 (23.760000228881836, 34.97999954223633, 0.3310014605522156) (0.0, 0.0, 0.0) False
+LIGHT Low warm silhouette key (-5.0, 6.0, 5.0) 2500.0 rot (1.0012614727020264, -2.84729750887891e-09, -2.245537281036377)
+LIGHT Quiet blue camera bounce (2.0, -1.0, 3.299999952316284) 48.0 rot (0.858992338180542, -1.1108265596249112e-07, 0.7853981852531433)
+LIGHT Dust and orange fire (0.8999999761581421, 13.199999809265137, 0.6000000238418579) 9.0 rot (1.748164415359497, 1.4270630510626603e-10, 0.23255695402622223)
+LIGHT LOOK small fire (0.6299999952316284, 12.800000190734863, 0.5319949984550476) 8.0 rot (0.0, 0.0, 0.0)
+LIGHT LOOK small fire.001 (-4.599999904632568, 13.600000381469727, 0.5417835116386414) 8.0 rot (0.0, 0.0, 0.0)
+LIGHT LOOK small fire.002 (5.199999809265137, 16.0, 0.5584556460380554) 8.0 rot (0.0, 0.0, 0.0)
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/A2_look.blend"
+
+Blender quit

@@ -1,0 +1,10 @@
+{
+ "recipe": "130ba15f9aa8b972ac614604825cfa9e89fa4834ceb42efc94be4f7a33f561cd",
+ "name": "SEG5_5596_5627",
+ "sha256": "3b251bb0789324d46a4c50e07eb72c84a7680bc115f2c261cca59ca30a2819f4",
+ "frames": 32,
+ "changed_ticks": [
+  5596,
+  5597
+ ]
+}

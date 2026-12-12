@@ -1,0 +1,41 @@
+{
+ "look": {
+  "light": {
+   "fog_density": 0.0008
+  }
+ },
+ "shots": {
+  "0": {
+   "light": {
+    "fog_density": 0.0008,
+    "sun_screen": [
+     0.06,
+     0.95
+    ],
+    "fstop": 8.0
+   },
+   "grade": {
+    "beams": 0.3,
+    "ghosts": 0.3,
+    "streak": 0.2,
+    "bloom": 0.35,
+    "sat": 1.0,
+    "contrast": 1.2,
+    "sunglow": 2.5
+   },
+   "npr": {
+    "lref_mul": 0.65
+   }
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": -0.6
+  },
+  {
+   "path": "bpy.data.objects['LOOK2 luminous midgap'].hide_render",
+   "value": true
+  }
+ ]
+}

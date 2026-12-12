@@ -1,0 +1,70 @@
+[
+  {
+    "file": "page_01.jpg",
+    "frames": [
+      487,
+      499,
+      511,
+      523,
+      535
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  },
+  {
+    "file": "page_02.jpg",
+    "frames": [
+      547,
+      559,
+      571,
+      583,
+      595
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  },
+  {
+    "file": "page_03.jpg",
+    "frames": [
+      607,
+      619,
+      631,
+      643,
+      655
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  },
+  {
+    "file": "page_04.jpg",
+    "frames": [
+      667,
+      679,
+      691,
+      703,
+      715
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  },
+  {
+    "file": "page_05.jpg",
+    "frames": [
+      727
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  },
+  {
+    "file": "page_06.jpg",
+    "frames": [
+      539,
+      563,
+      588,
+      607,
+      729
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round2 render"
+  }
+]

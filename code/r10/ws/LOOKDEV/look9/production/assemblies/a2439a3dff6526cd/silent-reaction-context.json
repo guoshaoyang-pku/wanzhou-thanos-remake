@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 86400,
+ "audio_packets": 85,
+ "frames": 108,
+ "master": "de4d259360cf53a26ad68d6d4204d550902f98dfd3cd714f2c1ec9ac305ebc7a",
+ "original_audio_packet_start": 4740,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look9/production/silent-reaction-4K60.mp4",
+ "sha256": "6a7df689327f9586e049c90cded69de26683d150ad48f32baf8ae0e816343032",
+ "source_ranges_60fps": [
+  [
+   6066,
+   6174
+  ]
+ ],
+ "verified_video_packets": 108
+}

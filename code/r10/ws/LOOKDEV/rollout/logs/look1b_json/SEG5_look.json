@@ -1,0 +1,314 @@
+{
+ "tag": "SEG5",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg5/seg5_env.blend",
+ "range": [
+  2492,
+  2979
+ ],
+ "shots": [
+  {
+   "start": 2492,
+   "end": 2535,
+   "calib": 2513
+  },
+  {
+   "start": 2536,
+   "end": 2547,
+   "calib": 2541
+  },
+  {
+   "start": 2548,
+   "end": 2604,
+   "calib": 2576
+  },
+  {
+   "start": 2605,
+   "end": 2607,
+   "calib": 2606
+  },
+  {
+   "start": 2608,
+   "end": 2610,
+   "calib": 2609
+  },
+  {
+   "start": 2611,
+   "end": 2684,
+   "calib": 2647
+  },
+  {
+   "start": 2685,
+   "end": 2798,
+   "calib": 2741
+  },
+  {
+   "start": 2799,
+   "end": 2887,
+   "calib": 2843
+  },
+  {
+   "start": 2888,
+   "end": 2918,
+   "calib": 2903
+  },
+  {
+   "start": 2919,
+   "end": 2979,
+   "calib": 2949
+  }
+ ],
+ "npr": {
+  "objects": [
+   "林德薇恩_mesh",
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "2492": 1.0479,
+   "2536": 1.54,
+   "2548": 0.9834,
+   "2605": 0.9243,
+   "2608": 1.0,
+   "2611": 1.0942,
+   "2685": 2.2812,
+   "2799": 0.4588,
+   "2888": 1.1309,
+   "2919": 1.2148
+  }
+ },
+ "light": [
+  {
+   "start": 2492,
+   "end": 2535,
+   "calib": 2513,
+   "camera": "S1 2492 determined face",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 50.682,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2536,
+   "end": 2547,
+   "calib": 2541,
+   "camera": "S2 2536 whip sword lock",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.016,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2548,
+   "end": 2604,
+   "calib": 2576,
+   "camera": "S2 2536 whip sword lock",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.071,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2605,
+   "end": 2607,
+   "calib": 2606,
+   "camera": "S3 2605 reverse lock",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.378,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2608,
+   "end": 2610,
+   "calib": 2609,
+   "camera": "S3 2605 reverse lock",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 50.375,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2611,
+   "end": 2684,
+   "calib": 2647,
+   "camera": "S3 2605 reverse lock",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.319,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2685,
+   "end": 2798,
+   "calib": 2741,
+   "camera": "S4 2685 diagonal lunge",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 49.578,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2799,
+   "end": 2887,
+   "calib": 2843,
+   "camera": "S5 2799 slippers teaser",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 51.211,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2888,
+   "end": 2918,
+   "calib": 2903,
+   "camera": "S6 2888 Lindverne reaction",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 26.691,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2919,
+   "end": 2979,
+   "calib": 2949,
+   "camera": "S7 2919 red collar reaction",
+   "face_frac": 0.083,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.357,
+   "fstop": 4.78,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 2492,
+   "calib": 2513,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2536,
+   "calib": 2541,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2548,
+   "calib": 2576,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2605,
+   "calib": 2606,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2608,
+   "calib": 2609,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2611,
+   "calib": 2647,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2685,
+   "calib": 2741,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2799,
+   "calib": 2843,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2888,
+   "calib": 2903,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2919,
+   "calib": 2949,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 606.5
+}

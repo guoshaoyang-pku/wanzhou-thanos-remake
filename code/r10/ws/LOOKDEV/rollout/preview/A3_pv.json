@@ -1,0 +1,101 @@
+{
+ "tag": "A3",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/A3_in.blend",
+ "range": [
+  1,
+  75
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/A3.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 1,
+   "end": 75,
+   "calib": 38,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.82,
+      0.96
+     ]
+    },
+    "grade": {
+     "contrast": 1.05,
+     "sat": 0.95,
+     "bloom": 0.35,
+     "beams": 0.2,
+     "sunglow": 2.5,
+     "cool": 0.6
+    },
+    "npr": {
+     "lref_mul": 0.75
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  10,
+  38,
+  68
+ ],
+ "npr": {
+  "objects": [
+   "艾尔妲_mesh",
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh"
+  ],
+  "lref": {
+   "1": 1.293
+  },
+  "lref_mul": {
+   "1": 0.75
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": -0.2,
+   "shots": {}
+  }
+ ],
+ "scale": [],
+ "light": [
+  {
+   "start": 1,
+   "end": 75,
+   "calib": 38,
+   "camera": "75-frame lateral dolly",
+   "face_frac": 0.041,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.282,
+   "fstop": 7.03,
+   "sun_screen": [
+    0.82,
+    0.96
+   ],
+   "fog": 0.0015,
+   "rot_p90": 0.0,
+   "pan_p90": 0.055,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 1,
+   "calib": 38,
+   "strength": 1.0,
+   "contrast": 1.05
+  }
+ ],
+ "fast_shots": [
+  1
+ ],
+ "fx_lights_volume_scaled": [
+  "Face read"
+ ],
+ "extra_lights": null,
+ "build_s": 70.8
+}

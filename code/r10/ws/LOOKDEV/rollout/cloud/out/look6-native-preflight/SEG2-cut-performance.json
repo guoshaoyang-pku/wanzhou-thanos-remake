@@ -1,0 +1,425 @@
+{
+  "851": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        0.17,
+        0.861,
+        -0.045
+      ],
+      "scale": 1.0
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.08
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        0.17,
+        0.861,
+        -0.045
+      ],
+      "scale": 1.0
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.0
+    }
+  },
+  "851.5": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        -0.865,
+        -0.819,
+        -0.053
+      ],
+      "scale": 1.0
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.08
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -0.865,
+        -0.819,
+        -0.053
+      ],
+      "scale": 1.0
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.0
+    }
+  },
+  "852": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        -1.62,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        -1.556,
+        1.6,
+        0.889
+      ],
+      "scale": 0.95
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.62,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        -1.557,
+        1.599,
+        0.889
+      ],
+      "scale": 0.88
+    }
+  },
+  "852.5": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        -1.62,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        -1.556,
+        1.6,
+        0.889
+      ],
+      "scale": 0.95
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.62,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        -1.556,
+        1.6,
+        0.889
+      ],
+      "scale": 0.88
+    }
+  },
+  "953.5": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        -1.517,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        -1.602,
+        1.618,
+        0.797
+      ],
+      "scale": 0.95
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.517,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        -1.602,
+        1.618,
+        0.797
+      ],
+      "scale": 0.88
+    }
+  },
+  "954": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.514,
+        1.25,
+        -0.035
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": true,
+      "pos": [
+        -1.517,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "武器_mesh.001": {
+      "render": true,
+      "pos": [
+        -1.602,
+        1.618,
+        0.797
+      ],
+      "scale": 0.95
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.517,
+        1.81,
+        -0.005
+      ],
+      "scale": 0.88
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        -1.602,
+        1.618,
+        0.797
+      ],
+      "scale": 0.88
+    }
+  },
+  "954.5": {
+    "德蕾琪娜_mesh": {
+      "render": true,
+      "pos": [
+        -1.532,
+        1.233,
+        -0.034
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": false,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "武器_mesh.001": {
+      "render": false,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.08
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.0
+    }
+  },
+  "955": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.55,
+        1.215,
+        -0.033
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": false,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "武器_mesh.001": {
+      "render": false,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.08
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.0
+    }
+  },
+  "955.5": {
+    "德蕾琪娜_mesh": {
+      "render": false,
+      "pos": [
+        -1.567,
+        1.198,
+        -0.033
+      ],
+      "scale": 1.0
+    },
+    "林德薇恩_mesh": {
+      "render": false,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "武器_mesh.001": {
+      "render": false,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.08
+    },
+    "SB_LINDVERNE": {
+      "render": true,
+      "pos": [
+        -1.9,
+        -2.5,
+        -0.06
+      ],
+      "scale": 1.0
+    },
+    "SEG2 LIND sword right grip driver": {
+      "render": true,
+      "pos": [
+        0.167,
+        1.147,
+        1.0
+      ],
+      "scale": 1.0
+    }
+  }
+}

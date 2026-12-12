@@ -1,0 +1,366 @@
+[
+  {
+    "f": 702,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.12,
+      -18,
+      20
+    ],
+    "own_steel_pairs": 12,
+    "reach_residual": 3.2098083538618706e-07,
+    "min_steel_z": 0.9479988217353821,
+    "cross_initial": 0
+  },
+  {
+    "f": 703,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.12,
+      -18,
+      20
+    ],
+    "own_steel_pairs": 51,
+    "reach_residual": 6.9510363278929e-07,
+    "min_steel_z": 0.8813409805297852,
+    "cross_initial": 0
+  },
+  {
+    "f": 704,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.12,
+      -18,
+      20
+    ],
+    "own_steel_pairs": 30,
+    "reach_residual": 2.6656007498500226e-07,
+    "min_steel_z": 0.7985846996307373,
+    "cross_initial": 0
+  },
+  {
+    "f": 705,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.12,
+      -18,
+      20
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 5.230286352272107e-07,
+    "min_steel_z": 0.7165306806564331,
+    "cross_initial": 0
+  },
+  {
+    "f": 706,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.12,
+      -18,
+      20
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.976544803809897e-07,
+    "min_steel_z": 0.6962609887123108,
+    "cross_initial": 0
+  },
+  {
+    "f": 707,
+    "tilt_shift_roll_elbow": [
+      25,
+      -0.08,
+      -12,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 4.76837158203125e-07,
+    "min_steel_z": 0.49278929829597473,
+    "cross_initial": 0
+  },
+  {
+    "f": 708,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 2.9200193199910854e-07,
+    "min_steel_z": 0.24100837111473083,
+    "cross_initial": 0
+  },
+  {
+    "f": 709,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.419616707723741e-07,
+    "min_steel_z": 0.31932079792022705,
+    "cross_initial": 0
+  },
+  {
+    "f": 710,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 4.915124923727108e-07,
+    "min_steel_z": 0.4108881652355194,
+    "cross_initial": 0
+  },
+  {
+    "f": 711,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 1.1980385328675377e-06,
+    "min_steel_z": 0.524114191532135,
+    "cross_initial": 0
+  },
+  {
+    "f": 712,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.848052318737541e-07,
+    "min_steel_z": 0.6548255681991577,
+    "cross_initial": 0
+  },
+  {
+    "f": 713,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 8.760057959973257e-07,
+    "min_steel_z": 0.7241430282592773,
+    "cross_initial": 0
+  },
+  {
+    "f": 714,
+    "tilt_shift_roll_elbow": [
+      20,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 5.057621821307283e-07,
+    "min_steel_z": 0.5796869993209839,
+    "cross_initial": 0
+  },
+  {
+    "f": 715,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 4.2981520598697533e-07,
+    "min_steel_z": 0.29051798582077026,
+    "cross_initial": 0
+  },
+  {
+    "f": 716,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 9.830249847454215e-07,
+    "min_steel_z": 0.1719636768102646,
+    "cross_initial": 0
+  },
+  {
+    "f": 717,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 7.90744969929552e-07,
+    "min_steel_z": 0.18933527171611786,
+    "cross_initial": 0
+  },
+  {
+    "f": 718,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 4.1295309247228556e-07,
+    "min_steel_z": 0.2421122044324875,
+    "cross_initial": 0
+  },
+  {
+    "f": 719,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 5.960464477539062e-07,
+    "min_steel_z": 0.31097865104675293,
+    "cross_initial": 0
+  },
+  {
+    "f": 720,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 4.915124923727108e-07,
+    "min_steel_z": 0.37613916397094727,
+    "cross_initial": 0
+  },
+  {
+    "f": 721,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 1.6942823414268369e-06,
+    "min_steel_z": 0.37751415371894836,
+    "cross_initial": 0
+  },
+  {
+    "f": 722,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 7.539457464619588e-07,
+    "min_steel_z": 0.3587287664413452,
+    "cross_initial": 0
+  },
+  {
+    "f": 723,
+    "tilt_shift_roll_elbow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 7.539457464619588e-07,
+    "min_steel_z": 0.3537392020225525,
+    "cross_initial": 0
+  },
+  {
+    "f": 724,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 8.920806376395086e-07,
+    "min_steel_z": 0.39812734723091125,
+    "cross_initial": 0
+  },
+  {
+    "f": 725,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 7.839767001846972e-07,
+    "min_steel_z": 0.37029486894607544,
+    "cross_initial": 0
+  },
+  {
+    "f": 726,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 8.19428389362545e-07,
+    "min_steel_z": 0.3351935148239136,
+    "cross_initial": 0
+  },
+  {
+    "f": 727,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.76978629326853e-07,
+    "min_steel_z": 0.303104430437088,
+    "cross_initial": 0
+  },
+  {
+    "f": 728,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.664001874625056e-07,
+    "min_steel_z": 0.2810978591442108,
+    "cross_initial": 0
+  },
+  {
+    "f": 729,
+    "tilt_shift_roll_elbow": [
+      10,
+      -0.08,
+      0,
+      0
+    ],
+    "own_steel_pairs": 0,
+    "reach_residual": 6.419616707723741e-07,
+    "min_steel_z": 0.27305954694747925,
+    "cross_initial": 0
+  }
+]

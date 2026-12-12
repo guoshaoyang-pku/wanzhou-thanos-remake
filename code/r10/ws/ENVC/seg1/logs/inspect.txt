@@ -1,0 +1,22 @@
+RANGE 332 486 S1A high approach SEG1 neutral atmosphere AgX 1
+MARKERS [(332, 'S1A high approach'), (363, 'S1B low tracking'), (405, 'S1C tilt / orbit / whip')]
+COL SUNBRINGER_DRACAENE 1200 False
+COL SUNBRINGER_LINDVERNE 1671 False
+COL SUNBRINGER_ELDREDA 1658 False
+COL SUNBRINGER_ELDREDA_PROP 3 False
+COL SEG1 TITAN library assembly 56 False
+OBJ CAMERA 'S1A high approach' hr False anim True ['Scene Collection'] [-4.9, -2.9, 16.1] [-4.9, -2.9, 16.1]   1
+OBJ CAMERA 'S1B low tracking' hr False anim True ['Scene Collection'] [4.2, -3.6, 0.5] [4.2, -3.6, 0.5]   1
+OBJ CAMERA 'S1C tilt / orbit / whip' hr False anim True ['Scene Collection'] [-0.1, -2.0, 0.8] [-0.1, -2.0, 0.8]   1
+OBJ LIGHT 'SEG1 neutral back rim' hr False anim False ['Scene Collection'] [1.0, 8.0, 10.0] [1.0, 8.0, 10.0] ('AREA', 4000.0)  1
+OBJ MESH 'SEG1 neutral floor' hr False anim False ['Scene Collection'] [-100.0, -100.0, 0.0] [100.0, 100.0, 0.0]  ['SEG1 neutral grey'] 1
+OBJ LIGHT 'SEG1 soft front' hr False anim False ['Scene Collection'] [-4.0, -5.0, 6.0] [-4.0, -5.0, 6.0] ('AREA', 1250.0)  1
+CAM 332 S1A high approach (-4.87, -2.89, 16.08) 22.3 250.0 C (-0.05, 0.19, -0.98) TL (-0.69, 0.31, -0.65) TR (0.46, 0.6, -0.65)
+CAM 347 S1A high approach (-0.61, -0.88, 14.18) 26.5 250.0 C (-0.03, 0.22, -0.98) TL (-0.59, 0.39, -0.7) TR (0.47, 0.53, -0.7)
+CAM 362 S1A high approach (2.72, -0.7, 6.35) 83.8 250.0 C (-0.07, 0.52, -0.85) TL (-0.29, 0.58, -0.76) TR (0.12, 0.64, -0.76)
+CAM 363 S1B low tracking (4.17, -3.63, 0.55) 54.3 250.0 C (-0.36, 0.91, 0.21) TL (-0.61, 0.7, 0.37) TR (-0.04, 0.93, 0.37)
+CAM 384 S1B low tracking (2.44, -7.48, 0.53) 80.2 250.0 C (-0.36, 0.91, 0.21) TL (-0.54, 0.77, 0.32) TR (-0.14, 0.94, 0.32)
+CAM 404 S1B low tracking (1.47, -11.38, 0.64) 65.0 250.0 C (-0.36, 0.91, 0.21) TL (-0.58, 0.74, 0.34) TR (-0.09, 0.93, 0.34)
+CAM 405 S1C tilt / orbit / whip (-0.1, -2.05, 0.79) 55.1 250.0 C (0.02, 1.0, -0.0) TL (-0.29, 0.94, 0.17) TR (0.32, 0.93, 0.17)
+CAM 446 S1C tilt / orbit / whip (-0.45, -1.74, 1.24) 74.5 250.0 C (0.13, 0.99, -0.06) TL (-0.11, 0.99, 0.08) TR (0.36, 0.93, 0.08)
+CAM 486 S1C tilt / orbit / whip (0.67, -1.65, 1.69) 61.0 250.0 C (-0.49, 0.87, -0.02) TL (-0.71, 0.69, 0.14) TR (-0.23, 0.96, 0.14)

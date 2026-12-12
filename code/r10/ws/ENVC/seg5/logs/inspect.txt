@@ -1,0 +1,62 @@
+RANGE 2492 2979 S1 2492 determined face SEG5 neutral sky AgX 1
+MARKERS [(2492, 'S1 2492 determined face'), (2536, 'S2 2536 whip sword lock'), (2605, 'S3 2605 reverse lock'), (2685, 'S4 2685 diagonal lunge'), (2799, 'S5 2799 slippers teaser'), (2888, 'S6 2888 Lindverne reaction'), (2919, 'S7 2919 red collar reaction')]
+COL TITAN live | object overrides 56 False
+COL SUNBRINGER_LINDVERNE 1671 False
+COL SUNBRINGER_DRACAENE.001 1200 False
+COL SUNBRINGER_ELDREDA 1658 False
+COL SUNBRINGER_LINDVERNE_PROP 3 False
+OBJ CAMERA 'S1 2492 determined face' hr False anim True ['Scene Collection'] [0.1, -1.0, 1.4] [0.1, -1.0, 1.4]   1
+OBJ CAMERA 'S2 2536 whip sword lock' hr False anim True ['Scene Collection'] [3.6, -4.0, 2.3] [3.6, -4.0, 2.3]   1
+OBJ CAMERA 'S3 2605 reverse lock' hr False anim True ['Scene Collection'] [-1.3, -1.4, 0.1] [-1.3, -1.4, 0.1]   1
+OBJ CAMERA 'S4 2685 diagonal lunge' hr False anim True ['Scene Collection'] [-0.5, -2.5, 2.0] [-0.5, -2.5, 2.0]   1
+OBJ CAMERA 'S5 2799 slippers teaser' hr False anim True ['Scene Collection'] [0.0, -2.0, 0.2] [0.0, -2.0, 0.2]   1
+OBJ CAMERA 'S6 2888 Lindverne reaction' hr False anim True ['Scene Collection'] [0.1, -1.2, 1.4] [0.1, -1.2, 1.4]   1
+OBJ CAMERA 'S7 2919 red collar reaction' hr False anim True ['Scene Collection'] [0.2, -1.4, 1.6] [0.2, -1.4, 1.6]   1
+OBJ MESH 'SEG5 curved strap 0' hr True anim True ['Scene Collection'] [-0.2, 49.7, 0.1] [0.2, 49.9, 0.3]  ['SEG5 teaser strap'] 1
+OBJ MESH 'SEG5 curved strap 1' hr True anim True ['Scene Collection'] [-0.2, 49.7, 0.1] [0.2, 49.9, 0.3]  ['SEG5 teaser strap'] 1
+OBJ MESH 'SEG5 energy rim' hr True anim True ['Scene Collection'] [-0.9, -1.6, -0.6] [0.7, -0.6, 0.9]  ['SEG5 ring blue-white'] 1
+OBJ MESH 'SEG5 energy rim inner' hr True anim True ['Scene Collection'] [-0.8, -1.5, -0.5] [0.6, -0.7, 0.8]  ['SEG5 ring white'] 1
+OBJ MESH 'SEG5 petal0' hr True anim True ['Scene Collection'] [-0.6, -1.4, -0.0] [0.1, -0.9, 0.6]  ['SEG5 energy dark petal'] 1
+OBJ MESH 'SEG5 petal1' hr True anim True ['Scene Collection'] [-0.3, -1.4, -0.0] [0.4, -0.9, 0.6]  ['SEG5 energy dark petal'] 1
+OBJ MESH 'SEG5 petal2' hr True anim True ['Scene Collection'] [-0.3, -1.2, -0.3] [0.4, -0.8, 0.3]  ['SEG5 energy dark petal'] 1
+OBJ MESH 'SEG5 petal3' hr True anim True ['Scene Collection'] [-0.6, -1.2, -0.3] [0.1, -0.8, 0.3]  ['SEG5 energy dark petal'] 1
+OBJ MESH 'SEG5 rounded foot 0' hr True anim True ['Scene Collection'] [-0.2, 49.6, 0.1] [0.2, 50.2, 0.5]  ['SEG5 teaser sock/skin'] 1
+OBJ MESH 'SEG5 rounded foot 1' hr True anim True ['Scene Collection'] [-0.2, 49.6, 0.1] [0.2, 50.2, 0.5]  ['SEG5 teaser sock/skin'] 1
+OBJ MESH 'SEG5 rounded sole 0' hr True anim True ['Scene Collection'] [-0.2, 49.5, 0.0] [0.2, 50.2, 0.1]  ['SEG5 teaser slipper sole'] 1
+OBJ MESH 'SEG5 rounded sole 1' hr True anim True ['Scene Collection'] [-0.2, 49.5, 0.0] [0.2, 50.2, 0.1]  ['SEG5 teaser slipper sole'] 1
+OBJ CURVE 'SEG5 slipper stitching 0' hr True anim True ['Scene Collection'] [0.0, 50.0, 0.0] [0.0, 50.0, 0.0]   1
+OBJ CURVE 'SEG5 slipper stitching 1' hr True anim True ['Scene Collection'] [0.0, 50.0, 0.0] [0.0, 50.0, 0.0]   1
+OBJ MESH 'SEG5 trousers 0' hr True anim True ['Scene Collection'] [-0.2, 49.9, 0.3] [0.2, 50.3, 1.1]  ['SEG5 teaser dark fabric'] 1
+OBJ MESH 'SEG5 trousers 1' hr True anim True ['Scene Collection'] [-0.2, 49.9, 0.3] [0.2, 50.3, 1.1]  ['SEG5 teaser dark fabric'] 1
+OBJ MESH 'SEG5 vein0' hr True anim True ['Scene Collection'] [-0.5, -1.3, 0.2] [-0.1, -1.0, 0.5]  ['SEG5 energy pink vein'] 1
+OBJ MESH 'SEG5 vein1' hr True anim True ['Scene Collection'] [-0.1, -1.3, 0.2] [0.2, -1.0, 0.5]  ['SEG5 energy pink vein'] 1
+OBJ MESH 'SEG5 vein2' hr True anim True ['Scene Collection'] [-0.1, -1.1, -0.1] [0.3, -0.8, 0.2]  ['SEG5 energy pink vein'] 1
+OBJ MESH 'SEG5 vein3' hr True anim True ['Scene Collection'] [-0.4, -1.1, -0.2] [-0.1, -0.8, 0.2]  ['SEG5 energy pink vein'] 1
+OBJ MESH 'ground' hr False anim False ['Scene Collection'] [-22.0, -22.0, -0.1] [22.0, 22.0, 0.0]  ['dry charcoal soil'] 1
+OBJ LIGHT 'hero key' hr False anim False ['Scene Collection'] [-3.0, -5.0, 4.0] [-3.0, -5.0, 4.0] ('AREA', 500.0)  1
+OBJ LIGHT 'rim' hr False anim False ['Scene Collection'] [-3.0, 4.0, 3.0] [-3.0, 4.0, 3.0] ('AREA', 240.0)  1
+OBJ LIGHT 'warm backlight' hr False anim False ['Scene Collection'] [-7.0, 8.0, 10.0] [-7.0, 8.0, 10.0] ('SUN', 2.0)  1
+COMP Render Layers CompositorNodeRLayers []
+COMP Glare CompositorNodeGlare ['Render Layers']
+COMP Composite CompositorNodeComposite ['Glare']
+CAM 2492 S1 2492 determined face (0.09, -1.04, 1.45) 69.0 200.0 C (-0.09, 0.99, -0.07) TL (-0.33, 0.94, 0.07) TR (0.17, 0.98, 0.07)
+CAM 2514 S1 2492 determined face (0.09, -1.03, 1.45) 69.0 200.0 C (-0.09, 0.99, -0.07) TL (-0.33, 0.94, 0.07) TR (0.17, 0.98, 0.07)
+CAM 2535 S1 2492 determined face (0.09, -0.62, 1.45) 68.0 200.0 C (-0.14, 0.98, -0.11) TL (-0.39, 0.92, 0.03) TR (0.11, 0.99, 0.03)
+CAM 2536 S2 2536 whip sword lock (3.6, -4.0, 2.3) 37.0 200.0 C (-0.68, 0.72, -0.15) TL (-0.91, 0.38, 0.15) TR (-0.29, 0.96, 0.06)
+CAM 2570 S2 2536 whip sword lock (-1.15, -0.92, 0.74) 34.5 200.0 C (0.68, 0.57, 0.47) TL (0.23, 0.8, 0.56) TR (0.72, 0.06, 0.69)
+CAM 2604 S2 2536 whip sword lock (-0.56, -0.87, 0.44) 30.7 200.0 C (0.32, 0.57, 0.75) TL (-0.17, 0.6, 0.78) TR (0.53, 0.01, 0.85)
+CAM 2605 S3 2605 reverse lock (-1.3, -1.36, 0.1) 57.1 200.0 C (0.57, 0.54, 0.62) TL (0.26, 0.67, 0.69) TR (0.64, 0.22, 0.74)
+CAM 2645 S3 2605 reverse lock (1.21, -2.42, 0.79) 45.6 200.0 C (-0.36, 0.9, 0.23) TL (-0.69, 0.7, 0.2) TR (-0.1, 0.81, 0.58)
+CAM 2684 S3 2605 reverse lock (1.73, -2.33, 2.77) 49.9 200.0 C (-0.47, 0.78, -0.43) TL (-0.74, 0.55, -0.38) TR (-0.31, 0.95, -0.09)
+CAM 2685 S4 2685 diagonal lunge (-0.53, -2.53, 2.0) 34.7 200.0 C (0.32, 0.93, -0.15) TL (-0.14, 0.99, 0.0) TR (0.67, 0.7, 0.24)
+CAM 2742 S4 2685 diagonal lunge (0.48, -1.92, 2.12) 24.6 200.0 C (0.04, 0.98, -0.19) TL (-0.46, 0.88, 0.13) TR (0.64, 0.73, 0.21)
+CAM 2798 S4 2685 diagonal lunge (0.37, -2.77, 2.03) 35.8 200.0 C (0.13, 0.98, -0.14) TL (-0.32, 0.95, 0.02) TR (0.51, 0.83, 0.23)
+CAM 2799 S5 2799 slippers teaser (0.0, -2.0, 0.16) 38.0 200.0 C (0.0, 1.0, 0.05) TL (-0.42, 0.87, 0.27) TR (0.42, 0.87, 0.27)
+CAM 2843 S5 2799 slippers teaser (0.05, -1.56, 0.17) 47.7 200.0 C (0.1, 0.99, 0.08) TL (-0.25, 0.93, 0.26) TR (0.44, 0.86, 0.26)
+CAM 2887 S5 2799 slippers teaser (0.04, -1.65, 0.16) 45.0 200.0 C (0.11, 0.99, 0.08) TL (-0.27, 0.92, 0.28) TR (0.46, 0.84, 0.28)
+CAM 2888 S6 2888 Lindverne reaction (0.14, -1.24, 1.44) 55.0 200.0 C (-0.11, 0.99, -0.11) TL (-0.41, 0.91, 0.07) TR (0.2, 0.98, 0.07)
+CAM 2903 S6 2888 Lindverne reaction (0.14, -1.24, 1.45) 55.0 200.0 C (-0.11, 0.99, -0.11) TL (-0.41, 0.91, 0.07) TR (0.2, 0.98, 0.07)
+CAM 2918 S6 2888 Lindverne reaction (0.14, -1.24, 1.45) 55.0 200.0 C (-0.11, 0.99, -0.11) TL (-0.41, 0.91, 0.07) TR (0.2, 0.98, 0.07)
+CAM 2919 S7 2919 red collar reaction (0.16, -1.38, 1.63) 65.0 200.0 C (-0.1, 0.99, -0.1) TL (-0.36, 0.93, 0.06) TR (0.17, 0.98, 0.06)
+CAM 2949 S7 2919 red collar reaction (0.16, -1.38, 1.63) 65.0 200.0 C (-0.1, 0.99, -0.1) TL (-0.36, 0.93, 0.06) TR (0.17, 0.98, 0.06)
+CAM 2979 S7 2919 red collar reaction (0.16, -1.37, 1.64) 65.0 200.0 C (-0.1, 0.99, -0.1) TL (-0.36, 0.93, 0.06) TR (0.17, 0.98, 0.06)

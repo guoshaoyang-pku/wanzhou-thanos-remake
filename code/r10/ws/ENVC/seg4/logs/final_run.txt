@@ -1,0 +1,15 @@
+{"programs":[],"stream_groups":[],"streams":[{"width":960,"height":540,"r_frame_rate":"30/1","nb_read_frames":"609"}],"format":{"duration":"20.300000"}}
+FP_IDENTICAL 792
+seg4/logs/render.log:0
+seg4/logs/build.log:0
+     609
+C00-C01_f1883-1928 {'src_mean': 126.9, 'new_mean': 122.2, 'src_top': 141.6, 'new_top': 152.6, 'src_bottom': 80.1, 'new_bottom': 91.4}
+C02-C04_f1929-2040_violet {'src_mean': 96.3, 'new_mean': 79.6, 'src_top': 101.6, 'new_top': 109.5, 'src_bottom': 66.1, 'new_bottom': 60.7}
+C05-C07_f2042-2158 {'src_mean': 106.0, 'new_mean': 83.6, 'src_top': 127.3, 'new_top': 96.4, 'src_bottom': 82.2, 'new_bottom': 73.8}
+C08-C10_f2159-2301 {'src_mean': 76.9, 'new_mean': 96.9, 'src_top': 100.9, 'new_top': 123.1, 'src_bottom': 56.5, 'new_bottom': 85.8}
+C11-C12_f2302-2447 {'src_mean': 81.0, 'new_mean': 73.9, 'src_top': 123.0, 'new_top': 88.2, 'src_bottom': 40.2, 'new_bottom': 66.2}
+C13-C14_f2448-2491 {'src_mean': 97.9, 'new_mean': 81.7, 'src_top': 142.6, 'new_top': 78.4, 'src_bottom': 55.0, 'new_bottom': 81.4}
+4c6996ef465376b8dc87eab27dc1c2f05ad1ef3b79fba769aa0238937401101b  ../SEG4/round3/SEG4-r3.blend
+f36b9705558257e3b6caa84b9e0a67caf38bb8d13b9677a03379d6166d5f3a98  seg4/seg4_env.blend
+574d7546ff68655acfdfdc74c95a2988ec60b89009a602824c625074abf9af04  seg4/seg4_env_960x540.mp4
+3ddc63eddc94c7d5fbabd2e96ff2b818b52d1fb41cd7760422a6e1bcf90b773d  src/apply_env_seg.py

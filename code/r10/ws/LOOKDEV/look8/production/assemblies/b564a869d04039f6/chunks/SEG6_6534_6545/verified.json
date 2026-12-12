@@ -1,0 +1,21 @@
+{
+ "changed_ticks": [
+  6534,
+  6535,
+  6536,
+  6537,
+  6538,
+  6539,
+  6540,
+  6541,
+  6542,
+  6543,
+  6544,
+  6545
+ ],
+ "content_key": "d13231a34c2162f59ba3a44cdcd72b1181c673e2732ffd7a0dfe469e9c961bde",
+ "frames": 12,
+ "name": "SEG6_6534_6545",
+ "recipe": "e802d5b07ac9b5af091afcd1f01cb09b26419551c1bfde7923abf4c4e1d5573d",
+ "sha256": "635d137ce3136d0ddf37f6022bbf9a42738692bf33e698c9f5970fa22321f89d"
+}

@@ -1,0 +1,20 @@
+# Blender 4.5.17, Commit date: 2026-11-23 15:05, Hash 2f5ec98689b8
+
+# backtrace
+0   Blender                             0x0000000101182e3c _Z33BLI_system_backtrace_with_os_infoP7__sFILEPKv + 56
+1   Blender                             0x000000010087c7a0 _ZL19sig_handle_crash_fni + 264
+2   libsystem_platform.dylib            0x000000018c1db744 _sigtramp + 56
+3   Blender                             0x00000001019900b8 _Z27Collection_all_objects_nextP26CollectionPropertyIterator + 40
+4   Blender                             0x0000000101c40290 _ZL31pyrna_prop_collection_iter_nextP7_object + 52
+5   Blender                             0x0000000105918d28 _PyEval_EvalFrameDefault + 30608
+6   Blender                             0x00000001059113c8 PyEval_EvalCode + 272
+7   Blender                             0x00000001059640cc run_mod + 152
+8   Blender                             0x000000010596420c PyRun_FileExFlags + 168
+9   Blender                             0x0000000101c273cc _ZL18python_script_execP8bContextPKcP4TextP10ReportListb + 476
+10  Blender                             0x000000010087ac14 _ZL26arg_handle_python_file_runiPPKcPv + 256
+11  Blender                             0x000000010118d50c _Z14BLI_args_parseP5bArgsiPFiiPPKcPvES4_ + 180
+12  Blender                             0x00000001008778f4 main + 852
+13  dyld                                0x000000018be13e00 start + 6992
+
+# Python backtrace
+  File "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG2/src/build.py", line 116 in <module>

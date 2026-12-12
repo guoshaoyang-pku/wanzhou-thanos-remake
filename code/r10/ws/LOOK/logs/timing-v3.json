@@ -1,0 +1,1 @@
+{"label": "LOOK-v3", "frames": 332, "cuts_gt0.3_f0_239": [106, 154, 229], "other_gt0.2": [], "E1_pass": true, "A1_locked_frac": 1.0, "A1_mad_median": 0.5, "A3_first_edge": 167, "A3_half": 178, "A3_settle95": 183, "A3_bg_shift_after188_px": 6, "A4_dx_first10": -14, "A4_dx_total": -20, "A4_mad_median": 5.62}

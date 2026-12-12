@@ -1,0 +1,102 @@
+{
+ "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+ "name": "SEG5_5404_5435-t5420-5427",
+ "frames": {
+  "5420": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05420.png",
+   "sha256": "4b702f81ad1aa53004f2936522877ccf0d09b8d8d3f7376f8b3f8af29e079b19",
+   "time": 2710.0,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5421": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05421.png",
+   "sha256": "bdbb913c5a1f835e28243f7afcdb6ba3f982782861dbf3a86a7e99dd0d5206d7",
+   "time": 2710.5,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5422": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05422.png",
+   "sha256": "a847f03aeb4c31066ba9477e77f7381455d43803a1a1d0f84a1240ff9cb15137",
+   "time": 2711.0,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5423": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05423.png",
+   "sha256": "02ac4a325c51a4e2592af9a381862d2101a231854f6965039b674351811bc2be",
+   "time": 2711.5,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5424": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05424.png",
+   "sha256": "f738fff05c7b07b545144b60cbb6a8587329b1b78d6fdf2e61a6a97096fbe410",
+   "time": 2712.0,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5425": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05425.png",
+   "sha256": "c7756b5f98fa617342932b5690470f772fe74118654676e305c80c95ad9015e0",
+   "time": 2712.5,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5426": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05426.png",
+   "sha256": "3071dbb63589cfe85616e957b0fcfb3e8b91ff3aa412fdc858fd69276f390c2e",
+   "time": 2713.0,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  },
+  "5427": {
+   "path": "/data/r10render/look3/look10-4k60/passes/SEG5-5370-5597-8eb5f2b6249dd479/pieces/SEG5_5404_5435-t5420-5427/5420-5427/frames/f_05427.png",
+   "sha256": "94df252d21dcb4ba22d795ad8bed49d9325f959422fda8a57bb8c79bff6963bc",
+   "time": 2713.5,
+   "camera": "S4 2685 diagonal lunge",
+   "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 7,
+   "render_host": "5090dv27"
+  }
+ }
+}

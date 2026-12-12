@@ -1,0 +1,102 @@
+{
+ "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+ "name": "SEG5_5180_5211-t5204-5211",
+ "frames": {
+  "5204": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5204-5208/frames/f_05204.png",
+   "sha256": "ef7b397de3dadc6430be821efd845e10ed181da4e059dd0c01b81af70849f9c1",
+   "time": 2602.0,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5205": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5204-5208/frames/f_05205.png",
+   "sha256": "fe080b3d1b383e1b9de3794306ba0ff2db98bdf90d027b5281ac6110330c3eee",
+   "time": 2602.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5206": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5204-5208/frames/f_05206.png",
+   "sha256": "8a058e91be3d39e504f0d5a1dc180e70642b283407a9c7bbcbf49e35fcbf2622",
+   "time": 2603.0,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5207": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5204-5208/frames/f_05207.png",
+   "sha256": "8445ee35e3096d0209e305c4267a4ee6ac7d56ddd1531099aafa39e177154c85",
+   "time": 2603.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5208": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5204-5208/frames/f_05208.png",
+   "sha256": "15a985bbc1f8eecffa430fb8c74c5348dcca126a47a6b4e68e68cae80c490731",
+   "time": 2604.0,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5209": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5209-5209/frames/f_05209.png",
+   "sha256": "7e24f96e8848f981440f9eda64f607d679bb52412fffff5a8be460b44ab8c433",
+   "time": 2604.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": true,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5210": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5210-5211/frames/f_05210.png",
+   "sha256": "0b605b7dbdae8a200c6de0cb24c65a1037b6146800d918ba8dfa9c0ddee5f956",
+   "time": 2605.0,
+   "camera": "S3 2605 reverse lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  },
+  "5211": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5072-5369-bdfb622f871648b4/pieces/SEG5_5180_5211-t5204-5211/5210-5211/frames/f_05211.png",
+   "sha256": "649c3aa787818a250f4cf672243d6f5c5f299a22b6c8db3fcfa4a48771c752a8",
+   "time": 2605.5,
+   "camera": "S3 2605 reverse lock",
+   "recipe": "2b7e0ebc0edd61de933c4b0567d96fa4b3455ae42bbc67d342447ff0246b9d52",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 2,
+   "render_host": "5090dv27"
+  }
+ }
+}

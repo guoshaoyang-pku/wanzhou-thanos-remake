@@ -1,0 +1,290 @@
+{
+ "bytes": 258588731,
+ "changed_chunks": 14,
+ "passes": {
+  "SEG5-5210-5369-74b1613dc94f15fc": "54cee6408a1445082ac0c14a7859e11abae2e1ebf0dd312974a24e9ac163e1c1",
+  "SEG5-5370-5597-8eb5f2b6249dd479": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9"
+ },
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-full-look10-4K60-HEVC.mp4",
+ "qa": {
+  "adjacent_preview_packets": {
+   "SEG5_5340_5371": {
+    "sha256": "6de2a05149b15b4d4b50f6dfbf7c00b97e92411a7c48bf8576a206f6865ed257",
+    "sources": [
+     {
+      "first": 5340,
+      "last": 5369,
+      "preview_chunk": "1d4f4dc6c098439c078e210662183a55432c4d397d2701547a5793007908f325",
+      "recipe": "54cee6408a1445082ac0c14a7859e11abae2e1ebf0dd312974a24e9ac163e1c1"
+     },
+     {
+      "first": 5370,
+      "last": 5371,
+      "preview_chunk": "518be0e82621c13bf8a43f55effcc25d41679908edc3366362ede4cc849b597b",
+      "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9"
+     }
+    ]
+   }
+  },
+  "audio": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "baseline_source_frames_in_recoded_tails": 0,
+  "different_video_packets": 388,
+  "distribution": {
+   "hosts": [
+    "5090dv22",
+    "5090dv24"
+   ],
+   "path": "/data/r10render/look3/look10-4k60/delivery/R10-full-look10-4K60-HEVC.mp4",
+   "sha256": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243"
+  },
+  "highlights": {
+   "audio_duration_samples": 576000,
+   "audio_packets": 563,
+   "frames": 720,
+   "original_audio_packet_start": 3938,
+   "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-look10-highlights-4K60.mp4",
+   "sha256": "7a7e2ade95fc84e818bacec75d0d4c35540f40ee7d163b2207e9fca200f887d7",
+   "source_ranges_60fps": [
+    [
+     5040,
+     5760
+    ]
+   ],
+   "verified_video_packets": 720
+  },
+  "look9_native_frames_reencoded_from_baseline": 0,
+  "look9_render_packets_preserved": 277,
+  "native_rendered_frames": 388,
+  "outgoing_cut_holds": [
+   {
+    "camera": "S3 2605 reverse lock",
+    "tag": "SEG5",
+    "tick": 5369
+   },
+   {
+    "camera": "S4 2685 diagonal lunge",
+    "tag": "SEG5",
+    "tick": 5597
+   }
+  ],
+  "packet_identical_outside_chunks": 6496,
+  "remote_decode": {
+   "frames": 6884,
+   "seeks": {
+    "0": "59e335b7686d23aab899b9695fcca55b",
+    "112.733334": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "114.7": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "29": "e94ad096f8ead3e1a8587a6290c8956a",
+    "47": "917499b70366d4eed330339b3a8bb53e",
+    "77": "f2b458c3bbd5d064c7710a6fb5d0c8df"
+   },
+   "white_cbcr": 512,
+   "white_frames": 120,
+   "white_y": 940
+  },
+  "render_devices": [
+   [
+    "5090dv22",
+    0
+   ],
+   [
+    "5090dv22",
+    1
+   ],
+   [
+    "5090dv22",
+    2
+   ],
+   [
+    "5090dv22",
+    3
+   ],
+   [
+    "5090dv22",
+    4
+   ],
+   [
+    "5090dv22",
+    5
+   ],
+   [
+    "5090dv22",
+    6
+   ],
+   [
+    "5090dv22",
+    7
+   ],
+   [
+    "5090dv23",
+    1
+   ],
+   [
+    "5090dv23",
+    2
+   ],
+   [
+    "5090dv23",
+    3
+   ],
+   [
+    "5090dv23",
+    4
+   ],
+   [
+    "5090dv24",
+    3
+   ],
+   [
+    "5090dv24",
+    6
+   ],
+   [
+    "5090dv24",
+    7
+   ],
+   [
+    "5090dv25",
+    0
+   ],
+   [
+    "5090dv25",
+    1
+   ],
+   [
+    "5090dv25",
+    2
+   ],
+   [
+    "5090dv25",
+    3
+   ],
+   [
+    "5090dv25",
+    4
+   ],
+   [
+    "5090dv25",
+    5
+   ],
+   [
+    "5090dv25",
+    6
+   ],
+   [
+    "5090dv25",
+    7
+   ],
+   [
+    "5090dv26",
+    1
+   ],
+   [
+    "5090dv26",
+    7
+   ],
+   [
+    "5090dv27",
+    1
+   ],
+   [
+    "5090dv27",
+    2
+   ],
+   [
+    "5090dv27",
+    3
+   ],
+   [
+    "5090dv27",
+    4
+   ],
+   [
+    "5090dv27",
+    5
+   ],
+   [
+    "5090dv27",
+    6
+   ],
+   [
+    "5090dv27",
+    7
+   ]
+  ],
+  "render_node_delivery": {
+   "host": "5090dv24",
+   "path": "/data/r10render/look3/look10-4k60/delivery/R10-full-look10-4K60-HEVC.mp4"
+  },
+  "unchanged_tail_psnr": {},
+  "video": {
+   "avg_frame_rate": "60/1",
+   "bit_rate": "17761244",
+   "chroma_location": "left",
+   "closed_captions": 0,
+   "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+   "codec_name": "hevc",
+   "codec_tag": "0x31637668",
+   "codec_tag_string": "hvc1",
+   "codec_type": "video",
+   "coded_height": 2160,
+   "coded_width": 3840,
+   "color_primaries": "bt709",
+   "color_range": "tv",
+   "color_space": "bt709",
+   "color_transfer": "iec61966-2-1",
+   "display_aspect_ratio": "16:9",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "multilayer": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "114.733333",
+   "duration_ts": 1762304,
+   "extradata_size": 2409,
+   "field_order": "progressive",
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 2160,
+   "id": "0x1",
+   "index": 0,
+   "level": 153,
+   "nb_frames": "6884",
+   "pix_fmt": "yuv420p10le",
+   "profile": "Main 10",
+   "r_frame_rate": "60/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "encoder": "Lavc61.3.100 libx265",
+    "handler_name": "VideoHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/15360",
+   "view_ids_available": "",
+   "view_pos_available": "",
+   "width": 3840
+  }
+ },
+ "recipe": "c3cd0fa70e1071ef741e23d98aadd8adcb896d2de49332b9230abe19aaee56df",
+ "sha256": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243"
+}

@@ -1,0 +1,33 @@
+{
+  "before": {
+    "hip_peak_speed_mps": 4.384181864779821,
+    "depth_at_open_m": 15.039224624633789,
+    "depth_on_last_integer_m": 1.894107699394226,
+    "hip_net_advance_m": 12.834933802485466,
+    "projected_head_to_ankle_percent_at_93_87s": 25.116753578186035,
+    "projected_head_to_ankle_percent_at_95_73s": 69.49360072612762,
+    "plant_ankle_excursion_m": 12.992277558360021,
+    "right_ankle_peak_height_above_stance_m": 1.4901161193847656e-07,
+    "right_ankle_end_height_delta_m": -2.9802322387695312e-08
+  },
+  "after": {
+    "hip_peak_speed_mps": 0.1830452424933261,
+    "depth_at_open_m": 15.039224624633789,
+    "depth_on_last_integer_m": 14.469080924987793,
+    "hip_net_advance_m": 0.08699989318847656,
+    "projected_head_to_ankle_percent_at_93_87s": 20.66974937915802,
+    "projected_head_to_ankle_percent_at_95_73s": 18.945443630218506,
+    "plant_ankle_excursion_m": 0.0001884883992202932,
+    "right_ankle_peak_height_above_stance_m": 0.05497857928276062,
+    "right_ankle_end_height_delta_m": -1.4156103134155273e-05
+  },
+  "isolation": {
+    "checked_ticks": [
+      5595,
+      5778
+    ],
+    "unchanged_neighbors": true,
+    "unchanged_camera_tracks": true,
+    "outgoing_pose_held_on_5775": true
+  }
+}

@@ -1,0 +1,8 @@
+# host       remote-root                      speed (slow = only take chunks while >=3 are pending, to avoid long tails)
+5090dv22     /data/r10render                  fast
+5090dv23     /data/r10render                  fast
+5090dv24     /data/r10render                  fast
+5090dv25     /data/r10render                  fast
+5090dv26     /data/r10render                  fast
+5090dv27     /data/r10render                  fast
+# ophis-gpu (slow upload, not used for look1)    /data1/guoshaoyang/r10render     slow

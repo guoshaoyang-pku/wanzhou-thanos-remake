@@ -1,0 +1,21 @@
+state vector per frame 17298 floats; same camera names outside C: True
+max |R5-R4| outside C (A,B,D,E): 5.960464477539062e-07  inside C: 77.41486358642578
+spear_blade_vs_steel {"max": 0, "frames": []}
+spear_vs_titan_sword {"max": 0, "frames": []}
+spear_vs_titan_body {"max": 0, "frames": []}
+hero_body_vs_titan_sword {"max": 0, "frames": []}
+hero_body_vs_titan_body {"max": 0, "frames": []}
+titan_steel_vs_own_body {"max": 276, "frames": [603.25, 603.5, 603.75, 604.25, 604.5, 604.75, 605.25, 605.5, 605.75, 606.25, 606.5, 606.75, 607.25, 607.5, 607.75]}
+spearhead_vs_hero_body {"max": 0, "frames": []}
+spear_shaft_vs_hero_body_outside_grips {"max": 0, "frames": []}
+contact_f607_gap_m 0.002000135602429509
+bind_max_gap_m 0.002000413602218032
+bind_tip_to_authored_contact_max_m 0.0020003188813972838
+precontact_min_gap_m 0.24406276643276215
+sword_min_z -0.3326442837715149
+cuts [588, 702]
+feet_hero {"L": {"stance_frames": 94, "min_gap_m": 0.001294463872909546, "max_stance_slip_m": 0.02304900593563046}, "R": {"stance_frames": 101, "min_gap_m": 0.0013211369514465332, "max_stance_slip_m": 0.0018226541458734116}}
+feet_titan {"l": {"stance_frames": 86, "min_gap_m": 0.003985983319580555, "max_stance_slip_m": 0.016593911318527683}, "r": {"stance_frames": 85, "min_gap_m": 0.0038336217403411865, "max_stance_slip_m": 0.014583378593275693}}
+rest_pose_min_dev_deg {"hero_armR": 23.378188783559345, "hero_armL": 20.451240988344612, "titan_armR": 35.670440959243564, "titan_armL": 8.278323316517916}
+hero_wrist_chain_max_m {"右": 0.018780027391807463, "左": 1.6858739404357614e-07}
+speeds_m_s {"hero_588_597": 2.100264914520269, "hero_597_606": 6.004951851196365, "titan_588_606": 14.762415665315668, "hero_666_701": 1.147084191600834, "titan_666_701": 0.6428209735420467}

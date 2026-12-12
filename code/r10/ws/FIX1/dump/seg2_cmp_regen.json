@@ -1,0 +1,34 @@
+{
+ "old": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg2/seg2_env.blend",
+ "new": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG2/round3/seg2_env.blend",
+ "frames": [
+  730,
+  989
+ ],
+ "objects_compared": 3080,
+ "camera_diff_frames": 0,
+ "only_old": [],
+ "only_new": [],
+ "diff": {
+  "ENVC camera side soft fill": {
+   "n": 260,
+   "frames": "730-989"
+  },
+  "ENVC cool overhead sky bounce": {
+   "n": 260,
+   "frames": "730-989"
+  },
+  "ENVC rear warm rim": {
+   "n": 260,
+   "frames": "730-989"
+  },
+  "R2 paper": {
+   "n": 260,
+   "frames": "730-989"
+  },
+  "TITAN_RIG": {
+   "n": 103,
+   "frames": "852-954"
+  }
+ }
+}

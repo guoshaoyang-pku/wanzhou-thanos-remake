@@ -1,0 +1,204 @@
+{
+ "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+ "name": "SEG5_5820_5851",
+ "frames": {
+  "5820": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05820.png",
+   "sha256": "bae30f9de82473ba4d1df65e408a6eb77a61de50a8ff5cb360f0a347e0bc8013",
+   "time": 2910.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5821": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05821.png",
+   "sha256": "bb8522acfaee0d88ecbd946c7af363e030dbe3970baf7574b5a8e5382cbb348d",
+   "time": 2910.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5822": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05822.png",
+   "sha256": "d12fd666145353fc61d4df52888207e4e690cc25d86b61cef7d36610b6f4a8ea",
+   "time": 2911.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5823": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05823.png",
+   "sha256": "eac21492f1cb7bd415fdcfc2a1cd076199895b61ed5db2408d87a7c9697d5ce1",
+   "time": 2911.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5824": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05824.png",
+   "sha256": "64080055f82d33a913dface76447bd50f82488308c1c0d0e72c1d928c4d1785c",
+   "time": 2912.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5825": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05825.png",
+   "sha256": "97cf30d92553d947700b10876d5fd7c79ac87f598a4e9d6f355aa35135161c05",
+   "time": 2912.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5826": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05826.png",
+   "sha256": "4585d14c6586802ed25a46f5d22245e78ef8fb484e059769a8a8ff8d1344a3fc",
+   "time": 2913.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5827": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05827.png",
+   "sha256": "842769ad5184b6c49546423aeda0e78425cd0e247f6a19adb8c4d86a4966dc0c",
+   "time": 2913.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5828": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05828.png",
+   "sha256": "18cefbec8fe5bf57631f58d103b00c775c64b82f9870609b1e5e1092cb677549",
+   "time": 2914.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5829": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05829.png",
+   "sha256": "efec39f006ef2e8f0112e04de5a8abb0fe23bb0ab31abff72eccfb72170bde0e",
+   "time": 2914.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5830": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05830.png",
+   "sha256": "3b61f2c025c082f82ba3fd7b74ed9699c83e181c4bb8b68ba5c8eaee98e79fbd",
+   "time": 2915.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5831": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05831.png",
+   "sha256": "4f4b861269d0d31aa6f1f4203ebc943c12deb4e1de9e74656127d926ce364f68",
+   "time": 2915.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5832": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05832.png",
+   "sha256": "d926c00f200fe4504af3a6af04102165165338c8ca06e9973201303ca6e8a19e",
+   "time": 2916.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5833": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05833.png",
+   "sha256": "ea99dcb25e4ab24c369357020dda58e682c808762aef40698d10454ddcaf5a9f",
+   "time": 2916.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5834": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05834.png",
+   "sha256": "93794f8d2e0a388cf58380b27427449250ded2a13d3a480be0cc827502bc62ec",
+   "time": 2917.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5835": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05835.png",
+   "sha256": "b093919a2a1b465ceeb4743234d31da9db8ceca5ab5c13ad415f3e836bb2e6b0",
+   "time": 2917.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5836": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5820-5836/frames/f_05836.png",
+   "sha256": "5e067d7e0102cffa4979eaeb32cce302121db8dfcea68fd38a40dbb15650719c",
+   "time": 2918.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  },
+  "5837": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5820_5851/5837-5837/frames/f_05837.png",
+   "sha256": "dbe823c8d3a6591d6c69f6653d285dbc618757b6b490e9ef2d10fa10c05d93a4",
+   "time": 2918.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": true,
+   "shadow_factor": 1.0,
+   "gpu": 5
+  }
+ }
+}

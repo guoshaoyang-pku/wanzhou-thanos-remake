@@ -1,0 +1,39 @@
+{
+  "994": {
+    "new_sky_rays": 9468,
+    "new_sky_median": 148.0,
+    "new_sky_lt65_pct": 0.010561892691170258,
+    "old_sky_rays": 9468,
+    "old_sky_median": 77.0,
+    "old_sky_lt65_pct": 37.1461765948458
+  },
+  "1006": {
+    "new_sky_rays": 11123,
+    "new_sky_median": 199.0,
+    "new_sky_lt65_pct": 0.008990380293086398,
+    "old_sky_rays": 12050,
+    "old_sky_median": 71.0,
+    "old_sky_lt65_pct": 46.15767634854772
+  },
+  "1052": {
+    "new_sky_rays": 3838,
+    "new_sky_median": 144.0,
+    "new_sky_lt65_pct": 0.0,
+    "old_sky_rays": 6805,
+    "old_sky_median": 82.0,
+    "old_sky_lt65_pct": 31.8295371050698
+  },
+  "1160": {
+    "new_sky_rays": 942,
+    "new_sky_median": 227.0,
+    "new_sky_lt65_pct": 0.0
+  },
+  "1360": {
+    "new_sky_rays": 9946,
+    "new_sky_median": 192.0,
+    "new_sky_lt65_pct": 0.010054293183189221,
+    "old_sky_rays": 11278,
+    "old_sky_median": 60.0,
+    "old_sky_lt65_pct": 53.20092214931725
+  }
+}

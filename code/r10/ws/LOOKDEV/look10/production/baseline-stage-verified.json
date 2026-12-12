@@ -1,0 +1,30 @@
+{
+ "chunks": [
+  {
+   "chunk": "SEG5_5276_5307",
+   "host": "5090dv24",
+   "images": 32,
+   "packet_file_sha": "48a53cfd1d5c7dda9d14c09e5ebe58dfcf35621326d799287cc050e7197a70ab"
+  },
+  {
+   "chunk": "SEG5_5340_5371",
+   "host": "5090dv24",
+   "images": 32,
+   "packet_file_sha": "2730899691d1719e8d2934fa5e77781c602c8fc8de64aac1044b035f80dde524"
+  },
+  {
+   "chunk": "SEG5_5372_5403",
+   "host": "5090dv25",
+   "images": 32,
+   "packet_file_sha": "d6dca3013537e58c13a7b282bc00db89d3c4930d60cffc1116eb8e49200990bd"
+  },
+  {
+   "chunk": "SEG5_5404_5435",
+   "host": "5090dv25",
+   "images": 32,
+   "packet_file_sha": "41fbdf0f2e2d8ad4c98ca62a4053a33d756fddf913bdc2bac4dcf455da00d91a"
+  }
+ ],
+ "images": 128,
+ "source_assembly": "a2439a3dff6526cd"
+}

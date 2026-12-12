@@ -1,0 +1,34 @@
+{
+  "proof-851-before.png": {
+    "sha256": "4621a7182adbe9aa5785285d5f9b42209e72446d8931f44234915e918d09e059",
+    "size": [
+      960,
+      540
+    ],
+    "shadow_pool_warnings": 0
+  },
+  "proof-851-after.png": {
+    "sha256": "6acfa82f28ce6fe88be24c8b046ec7ef9c17e04e65c75c351da60dbc0e4eb714",
+    "size": [
+      960,
+      540
+    ],
+    "shadow_pool_warnings": 0
+  },
+  "proof-954-before.png": {
+    "sha256": "1db8c29790aab90702687934178fbfae4c62af83a0f55600d7d8e282ca652372",
+    "size": [
+      960,
+      540
+    ],
+    "shadow_pool_warnings": 0
+  },
+  "proof-954-after.png": {
+    "sha256": "ef4659a1e9a3037fc5fb70ee4c8cca6e0742c83c56a4f45e176bff9a97cf0cc5",
+    "size": [
+      960,
+      540
+    ],
+    "shadow_pool_warnings": 0
+  }
+}

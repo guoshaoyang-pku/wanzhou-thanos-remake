@@ -1,0 +1,42 @@
+{
+  "input": {
+    "actions": "a91358e10b4de4bfc18735c52130f6d7b176678c0aeedf4101a39c489225ed26",
+    "camera_all_394": "ba48b88a2b0fb389fb0d956cb17ff03a90cc61414f08b09d858abe151c9eb1ae",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ],
+    "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+    "material_count": 51,
+    "materials": "69bb691c649bea68364ff83aba685d20556bf74ec8f90d09cdfbd84ebf44500a",
+    "mesh_data": "4524e3b48fe21a959039a55c44b75f06018317d5ecee35583e929e8d8372bf73",
+    "pose_all_394": "cc161831a980c94c86bc2b91671231f5c42c263e35c974a1d965cc96310a6a2e",
+    "protected_objects": 1317,
+    "sampled_dynamic_objects": 562,
+    "structure": "cc605543aaf6a6908f585d385e83635c80c8983e3fa3fc83c69174b0701c461e"
+  },
+  "output": {
+    "actions": "a91358e10b4de4bfc18735c52130f6d7b176678c0aeedf4101a39c489225ed26",
+    "camera_all_394": "ba48b88a2b0fb389fb0d956cb17ff03a90cc61414f08b09d858abe151c9eb1ae",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ],
+    "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+    "material_count": 51,
+    "materials": "69bb691c649bea68364ff83aba685d20556bf74ec8f90d09cdfbd84ebf44500a",
+    "mesh_data": "4524e3b48fe21a959039a55c44b75f06018317d5ecee35583e929e8d8372bf73",
+    "pose_all_394": "cc161831a980c94c86bc2b91671231f5c42c263e35c974a1d965cc96310a6a2e",
+    "protected_objects": 1317,
+    "sampled_dynamic_objects": 562,
+    "structure": "cc605543aaf6a6908f585d385e83635c80c8983e3fa3fc83c69174b0701c461e"
+  },
+  "equal": true,
+  "differing_fields": []
+}

@@ -1,0 +1,275 @@
+{
+ "tag": "SEG2",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg2/seg2_env.blend",
+ "range": [
+  730,
+  989
+ ],
+ "shots": [
+  {
+   "start": 730,
+   "end": 742,
+   "calib": 736
+  },
+  {
+   "start": 743,
+   "end": 760,
+   "calib": 751
+  },
+  {
+   "start": 761,
+   "end": 771,
+   "calib": 766
+  },
+  {
+   "start": 772,
+   "end": 778,
+   "calib": 775
+  },
+  {
+   "start": 779,
+   "end": 795,
+   "calib": 787
+  },
+  {
+   "start": 796,
+   "end": 835,
+   "calib": 815
+  },
+  {
+   "start": 836,
+   "end": 851,
+   "calib": 843
+  },
+  {
+   "start": 852,
+   "end": 954,
+   "calib": 903
+  },
+  {
+   "start": 955,
+   "end": 989,
+   "calib": 972
+  }
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh"
+  ],
+  "lref": {
+   "730": 0.5308,
+   "743": 0.5728,
+   "761": 0.5962,
+   "772": 0.5859,
+   "779": 0.6958,
+   "796": 1.0,
+   "836": 1.0,
+   "852": 0.6411,
+   "955": 1.0
+  }
+ },
+ "light": [
+  {
+   "start": 730,
+   "end": 742,
+   "calib": 736,
+   "camera": "S20 approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.415,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 743,
+   "end": 760,
+   "calib": 751,
+   "camera": "S20 approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.725,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 761,
+   "end": 771,
+   "calib": 766,
+   "camera": "S21 blade clash",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.05,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 772,
+   "end": 778,
+   "calib": 775,
+   "camera": "S21 blade clash",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.519,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 779,
+   "end": 795,
+   "calib": 787,
+   "camera": "S22 counter close",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.197,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 796,
+   "end": 835,
+   "calib": 815,
+   "camera": "S23 Titan recoil",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.325,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.24,
+    0.85
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 836,
+   "end": 851,
+   "calib": 843,
+   "camera": "S24 impact insert",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 1.906,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.108,
+    0.725
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 852,
+   "end": 954,
+   "calib": 903,
+   "camera": "S25 exchange",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.22,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.2,
+    0.95
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 955,
+   "end": 989,
+   "calib": 972,
+   "camera": "B00",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.425,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.143,
+    0.775
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 730,
+   "calib": 736,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 743,
+   "calib": 751,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 761,
+   "calib": 766,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 772,
+   "calib": 775,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 779,
+   "calib": 787,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 796,
+   "calib": 815,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 836,
+   "calib": 843,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 852,
+   "calib": 903,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 955,
+   "calib": 972,
+   "strength": 0.75,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 293.2
+}

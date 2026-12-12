@@ -1,0 +1,211 @@
+{
+ "segment": "seg3",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG3/round2b/SEG3-r2b.blend",
+ "input_sha256": "fd526e54dbb7946bcce948f5eea4d9e3038afd4525ae919917b035d49d3a2542",
+ "output": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg3/seg3_env.blend",
+ "fingerprint_before": {
+  "protected_objects": 1356,
+  "sampled_dynamic_objects": 595,
+  "material_count": 115,
+  "structure": "8f1a3513c0bdce587917ce9619e6734d80a89a54b871717dac2588db97a65c80",
+  "mesh_data": "02ff9ac32651cbb559f344b224baf9f510925177e16fe155b08923067626a23d",
+  "materials": "9fb48c1c356c747dca2ddf2e668ca827fe1a9fc38618911b1bdf661e1b7f3792",
+  "actions": "e1411c98ccf8be502a576cbb2bed4a1359259efb3dec2fd47a15952a4065a7b8",
+  "pose_all_frames": "ad2c0acc8a7934dd9116df203165c792b348b7a0dbfe8b974dc522596f487bbf",
+  "camera_all_frames": "9d508c4fef79fd8bb6248e4929eb5236bd77c40e4793d31f519e78ba67abb9c3",
+  "markers": "d3c82c32c4235aeebc64b4fe99640df1173df88c295a4af32f01113ea9985f57",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "fingerprint_after": {
+  "protected_objects": 1356,
+  "sampled_dynamic_objects": 595,
+  "material_count": 115,
+  "structure": "8f1a3513c0bdce587917ce9619e6734d80a89a54b871717dac2588db97a65c80",
+  "mesh_data": "02ff9ac32651cbb559f344b224baf9f510925177e16fe155b08923067626a23d",
+  "materials": "9fb48c1c356c747dca2ddf2e668ca827fe1a9fc38618911b1bdf661e1b7f3792",
+  "actions": "e1411c98ccf8be502a576cbb2bed4a1359259efb3dec2fd47a15952a4065a7b8",
+  "pose_all_frames": "ad2c0acc8a7934dd9116df203165c792b348b7a0dbfe8b974dc522596f487bbf",
+  "camera_all_frames": "9d508c4fef79fd8bb6248e4929eb5236bd77c40e4793d31f519e78ba67abb9c3",
+  "markers": "d3c82c32c4235aeebc64b4fe99640df1173df88c295a4af32f01113ea9985f57",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "hidden_old_env": [
+  "warm backlight",
+  "hero key",
+  "rim",
+  "debris scattered outside fighting area",
+  "broken columns",
+  "broken cross beam",
+  "broken cross beam.001",
+  "broken columns.001",
+  "broken cross beam.002",
+  "broken cross beam.003",
+  "broken columns.002",
+  "broken cross beam.004",
+  "broken cross beam.005",
+  "broken columns.003",
+  "broken cross beam.006",
+  "broken cross beam.007",
+  "broken columns.004",
+  "broken cross beam.008",
+  "broken cross beam.009",
+  "broken columns.005",
+  "broken cross beam.010",
+  "broken cross beam.011",
+  "broken columns.006",
+  "broken cross beam.012",
+  "broken cross beam.013",
+  "far ridge",
+  "far ridge.001",
+  "far ridge.002",
+  "far ridge.003",
+  "far ridge.004",
+  "far ridge.005",
+  "far ridge.006",
+  "far ridge.007",
+  "far ridge.008",
+  "far ridge.009",
+  "far ridge.010"
+ ],
+ "rematerialled_old_env": [
+  "ground",
+  "broken columns",
+  "broken cross beam",
+  "broken cross beam.001",
+  "broken columns.001",
+  "broken cross beam.002",
+  "broken cross beam.003",
+  "broken columns.002",
+  "broken cross beam.004",
+  "broken cross beam.005",
+  "broken columns.003",
+  "broken cross beam.006",
+  "broken cross beam.007",
+  "broken columns.004",
+  "broken cross beam.008",
+  "broken cross beam.009",
+  "broken columns.005",
+  "broken cross beam.010",
+  "broken cross beam.011",
+  "broken columns.006",
+  "broken cross beam.012",
+  "broken cross beam.013",
+  "far ridge",
+  "far ridge.001",
+  "far ridge.002",
+  "far ridge.003",
+  "far ridge.004",
+  "far ridge.005",
+  "far ridge.006",
+  "far ridge.007",
+  "far ridge.008",
+  "far ridge.009",
+  "far ridge.010"
+ ],
+ "added_objects": 23,
+ "towers_xy": [
+  [
+   30.84777069091797,
+   37.68016815185547
+  ],
+  [
+   21.834604263305664,
+   37.72420883178711
+  ]
+ ],
+ "fires_xy": [
+  [
+   -15.912830352783203,
+   -10.229795455932617
+  ],
+  [
+   -25.283327102661133,
+   1.1914048194885254
+  ],
+  [
+   -30.65834617614746,
+   -9.41751480102539
+  ],
+  [
+   -9.132018089294434,
+   22.781082153320312
+  ]
+ ],
+ "stones": 650,
+ "keepout_samples": 64157,
+ "sky_dirs": [
+  [
+   0.530398428440094,
+   0.8273146748542786,
+   0.18500781059265137
+  ],
+  [
+   -0.5071958899497986,
+   -0.22413823008537292,
+   0.83217453956604
+  ],
+  [
+   -0.4300678074359894,
+   0.85121089220047,
+   0.30080166459083557
+  ],
+  [
+   -0.4300678074359894,
+   0.85121089220047,
+   0.30080166459083557
+  ],
+  [
+   -0.3487909436225891,
+   0.6133037209510803,
+   0.7086631655693054
+  ],
+  [
+   -0.12833726406097412,
+   0.883820652961731,
+   0.4498783051967621
+  ]
+ ],
+ "lamp_dirs": [
+  [
+   0.516198992729187,
+   0.8051664233207703,
+   0.2919686436653137
+  ],
+  [
+   -0.71022629737854,
+   -0.3138607144355774,
+   0.6301348805427551
+  ],
+  [
+   -0.4300678074359894,
+   0.85121089220047,
+   0.30080166459083557
+  ],
+  [
+   -0.270571768283844,
+   0.5355286598205566,
+   0.800000011920929
+  ],
+  [
+   -0.41679662466049194,
+   0.7328829169273376,
+   0.5377389788627625
+  ],
+  [
+   -0.12833727896213531,
+   0.8838207721710205,
+   0.44987836480140686
+  ]
+ ],
+ "orphan_actions_preserved": []
+}

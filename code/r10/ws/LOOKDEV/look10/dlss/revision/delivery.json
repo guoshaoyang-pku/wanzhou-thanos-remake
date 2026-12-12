@@ -1,0 +1,15 @@
+{
+  "input_sha256": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+  "output_sha256": "710eba839fb233a6e5b5e0f48a4f1556daba88dd1c31f9e2994fddc2bdf9ab1c",
+  "bytes": 278632577,
+  "video_frames": 6884,
+  "all_pts_and_dts_60fps": true,
+  "fps": "60/1",
+  "duration": "114.733333",
+  "width": 3840,
+  "height": 2160,
+  "profile": "Main 10",
+  "audio_packets_identical": 5380,
+  "audio_sha256": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "audio_samples": 5507184
+}

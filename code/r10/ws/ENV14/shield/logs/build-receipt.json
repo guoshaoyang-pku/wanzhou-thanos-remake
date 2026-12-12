@@ -1,0 +1,212 @@
+{
+  "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/shield/input/SHIELD-r3.blend",
+  "output": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/shield/SHIELD_env.blend",
+  "before": {
+    "protected_objects": 1318,
+    "sampled_dynamic_objects": 563,
+    "material_count": 52,
+    "structure": "dfffe50f372dd2bdf6cb2dc818571a728ba5ab0d5e755f79a2185db3b5e7c3fa",
+    "mesh_data": "5f9aa33544d34056c7dbde695653fd761a4fc196abd0e9dacc54630ee9d574e8",
+    "materials": "59c5b715bd84d735d44751fa4404ac97d7200944a95151a8197a63c10111a45a",
+    "actions": "00870ac32b1104a50e66d67ae9aac0595a238d2810ffd07961dcc5a531c017b9",
+    "pose_all_394": "dcfb7fd08b6987e284d14b33b953abae3a326166c37aafec9e7fe89a4acfd4ab",
+    "camera_all_394": "a728adc4282303d06a21cbdecef217376f14aa416d60ca319bbf864857e06e68",
+    "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94"
+      ]
+    ]
+  },
+  "after": {
+    "protected_objects": 1318,
+    "sampled_dynamic_objects": 563,
+    "material_count": 52,
+    "structure": "dfffe50f372dd2bdf6cb2dc818571a728ba5ab0d5e755f79a2185db3b5e7c3fa",
+    "mesh_data": "5f9aa33544d34056c7dbde695653fd761a4fc196abd0e9dacc54630ee9d574e8",
+    "materials": "59c5b715bd84d735d44751fa4404ac97d7200944a95151a8197a63c10111a45a",
+    "actions": "00870ac32b1104a50e66d67ae9aac0595a238d2810ffd07961dcc5a531c017b9",
+    "pose_all_394": "dcfb7fd08b6987e284d14b33b953abae3a326166c37aafec9e7fe89a4acfd4ab",
+    "camera_all_394": "a728adc4282303d06a21cbdecef217376f14aa416d60ca319bbf864857e06e68",
+    "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94"
+      ]
+    ]
+  },
+  "hidden_env": [
+    "warm backlight",
+    "hero key",
+    "rim",
+    "broken columns",
+    "broken cross beam",
+    "broken cross beam.001",
+    "broken columns.001",
+    "broken cross beam.002",
+    "broken cross beam.003",
+    "broken columns.002",
+    "broken cross beam.004",
+    "broken cross beam.005",
+    "broken columns.003",
+    "broken cross beam.006",
+    "broken cross beam.007",
+    "broken columns.004",
+    "broken cross beam.008",
+    "broken cross beam.009",
+    "broken columns.005",
+    "broken cross beam.010",
+    "broken cross beam.011",
+    "broken columns.006",
+    "broken cross beam.012",
+    "broken cross beam.013",
+    "far ridge",
+    "far ridge.001",
+    "far ridge.002",
+    "far ridge.003",
+    "far ridge.004",
+    "far ridge.005",
+    "far ridge.006",
+    "far ridge.007",
+    "far ridge.008",
+    "far ridge.009",
+    "far ridge.010"
+  ],
+  "added_objects": 22,
+  "orphan_actions_preserved": [],
+  "cloud_slit_anchor_world_dirs": [
+    [
+      994,
+      [
+        -0.4050838351249695,
+        0.6707855463027954,
+        0.6212518811225891
+      ]
+    ],
+    [
+      1006,
+      [
+        -0.4189692735671997,
+        0.6750258207321167,
+        0.6072931289672852
+      ]
+    ],
+    [
+      1013,
+      [
+        0.05423769727349281,
+        0.9306401014328003,
+        0.36189404129981995
+      ]
+    ],
+    [
+      1052,
+      [
+        -0.43236473202705383,
+        0.7044240832328796,
+        0.5628920793533325
+      ]
+    ],
+    [
+      1095,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1108,
+      [
+        0.32875093817710876,
+        -0.9260175824165344,
+        0.18551088869571686
+      ]
+    ],
+    [
+      1135,
+      [
+        -0.44055527448654175,
+        0.480472207069397,
+        0.7583255171775818
+      ]
+    ],
+    [
+      1160,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1175,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1203,
+      [
+        -0.6728992462158203,
+        0.3981691598892212,
+        0.6234323382377625
+      ]
+    ],
+    [
+      1229,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1249,
+      [
+        -0.7702488303184509,
+        -0.29371264576911926,
+        0.566082775592804
+      ]
+    ],
+    [
+      1275,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1312,
+      [
+        -0.40312105417251587,
+        0.7968671917915344,
+        0.44999557733535767
+      ]
+    ],
+    [
+      1360,
+      [
+        -0.4642404615879059,
+        0.647311806678772,
+        0.6045396327972412
+      ]
+    ]
+  ],
+  "frame_range": [
+    990,
+    1383
+  ],
+  "resolution": [
+    960,
+    540
+  ],
+  "samples": 12
+}

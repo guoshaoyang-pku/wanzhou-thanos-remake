@@ -1,0 +1,197 @@
+{
+ "tag": "CLASH",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/CLASH/round6/clash_R6_env.blend",
+ "range": [
+  487,
+  729
+ ],
+ "shots": [
+  {
+   "start": 487,
+   "end": 536,
+   "calib": 511
+  },
+  {
+   "start": 537,
+   "end": 562,
+   "calib": 549
+  },
+  {
+   "start": 563,
+   "end": 587,
+   "calib": 575
+  },
+  {
+   "start": 588,
+   "end": 701,
+   "calib": 644
+  },
+  {
+   "start": 702,
+   "end": 706,
+   "calib": 704
+  },
+  {
+   "start": 707,
+   "end": 729,
+   "calib": 718
+  }
+ ],
+ "npr": {
+  "objects": [
+   "艾尔妲_mesh",
+   "德蕾琪娜_mesh"
+  ],
+  "lref": {
+   "487": 1.8027,
+   "537": 1.1992,
+   "563": 1.3008,
+   "588": 0.7065,
+   "702": 1.0,
+   "707": 1.0
+  }
+ },
+ "light": [
+  {
+   "start": 487,
+   "end": 536,
+   "calib": 511,
+   "camera": "A low heroic",
+   "face_frac": 0.014,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 2.255,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 537,
+   "end": 562,
+   "calib": 549,
+   "camera": "A low heroic",
+   "face_frac": 0.003,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 5.35,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 563,
+   "end": 587,
+   "calib": 575,
+   "camera": "B close start",
+   "face_frac": 0.008,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 2.048,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.833,
+    0.721
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 588,
+   "end": 701,
+   "calib": 644,
+   "camera": "C low wide follow",
+   "face_frac": 0.004,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 2.236,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.05,
+    0.84
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 702,
+   "end": 706,
+   "calib": 704,
+   "camera": "D f702 hit close",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.526,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 707,
+   "end": 729,
+   "calib": 718,
+   "camera": "E f707 stagger medium",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 6.365,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.05,
+    0.892
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 487,
+   "calib": 511,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 537,
+   "calib": 549,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 563,
+   "calib": 575,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 588,
+   "calib": 644,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 702,
+   "calib": 704,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 707,
+   "calib": 718,
+   "strength": 0.75,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 242.3
+}

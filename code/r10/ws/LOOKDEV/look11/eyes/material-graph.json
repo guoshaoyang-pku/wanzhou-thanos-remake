@@ -1,0 +1,388 @@
+{
+ "目影.001": {
+  "render_method": "DITHERED",
+  "links": [
+   [
+    "NPR_ctrl",
+    "Gain",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "NPR_base",
+    "Result",
+    "NPR_flat_scale",
+    "Vector"
+   ],
+   [
+    "NPR_lit_scale",
+    "Value",
+    "NPR_flat_scale",
+    "Scale"
+   ],
+   [
+    "NPR_flat_scale",
+    "Vector",
+    "NPR_emit",
+    "Color"
+   ],
+   [
+    "mmd_shader",
+    "Alpha",
+    "NPR_alpha_mix",
+    "Fac"
+   ],
+   [
+    "NPR_transp",
+    "BSDF",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "NPR_emit",
+    "Emission",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "Wanzhou shot lighting",
+    "Output light",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "NPR_alpha_mix",
+    "Shader",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ "目光2.001": {
+  "render_method": "DITHERED",
+  "links": [
+   [
+    "mmd_base_tex",
+    "Color",
+    "mmd_shader",
+    "Base Tex"
+   ],
+   [
+    "mmd_base_tex",
+    "Alpha",
+    "mmd_shader",
+    "Base Alpha"
+   ],
+   [
+    "mmd_tex_uv",
+    "Base UV",
+    "mmd_base_tex",
+    "Vector"
+   ],
+   [
+    "mmd_base_tex",
+    "Color",
+    "NPR_base",
+    "A"
+   ],
+   [
+    "NPR_ctrl",
+    "Gain",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "NPR_lit_scale",
+    "Value",
+    "NPR_eyeglow",
+    "Value"
+   ],
+   [
+    "NPR_ctrl",
+    "EyeGlow",
+    "NPR_eyeglow",
+    "Value"
+   ],
+   [
+    "NPR_base",
+    "Result",
+    "NPR_eyehl_scale",
+    "Vector"
+   ],
+   [
+    "NPR_eyeglow",
+    "Value",
+    "NPR_eyehl_scale",
+    "Scale"
+   ],
+   [
+    "NPR_eyehl_scale",
+    "Vector",
+    "NPR_emit",
+    "Color"
+   ],
+   [
+    "mmd_shader",
+    "Alpha",
+    "NPR_alpha_mix",
+    "Fac"
+   ],
+   [
+    "NPR_transp",
+    "BSDF",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "NPR_emit",
+    "Emission",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "Wanzhou shot lighting",
+    "Output light",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "NPR_alpha_mix",
+    "Shader",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ "目光.001": {
+  "render_method": "DITHERED",
+  "links": [
+   [
+    "mmd_base_tex",
+    "Color",
+    "mmd_shader",
+    "Base Tex"
+   ],
+   [
+    "mmd_base_tex",
+    "Alpha",
+    "mmd_shader",
+    "Base Alpha"
+   ],
+   [
+    "mmd_tex_uv",
+    "Base UV",
+    "mmd_base_tex",
+    "Vector"
+   ],
+   [
+    "mmd_base_tex",
+    "Color",
+    "NPR_base",
+    "A"
+   ],
+   [
+    "NPR_ctrl",
+    "Gain",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "NPR_lit_scale",
+    "Value",
+    "NPR_eyeglow",
+    "Value"
+   ],
+   [
+    "NPR_ctrl",
+    "EyeGlow",
+    "NPR_eyeglow",
+    "Value"
+   ],
+   [
+    "NPR_base",
+    "Result",
+    "NPR_eyehl_scale",
+    "Vector"
+   ],
+   [
+    "NPR_eyeglow",
+    "Value",
+    "NPR_eyehl_scale",
+    "Scale"
+   ],
+   [
+    "NPR_eyehl_scale",
+    "Vector",
+    "NPR_emit",
+    "Color"
+   ],
+   [
+    "mmd_shader",
+    "Alpha",
+    "NPR_alpha_mix",
+    "Fac"
+   ],
+   [
+    "NPR_transp",
+    "BSDF",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "NPR_emit",
+    "Emission",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "Wanzhou shot lighting",
+    "Output light",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "NPR_alpha_mix",
+    "Shader",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ },
+ "目.001": {
+  "render_method": "DITHERED",
+  "links": [
+   [
+    "mmd_base_tex",
+    "Color",
+    "mmd_shader",
+    "Base Tex"
+   ],
+   [
+    "mmd_base_tex",
+    "Alpha",
+    "mmd_shader",
+    "Base Alpha"
+   ],
+   [
+    "mmd_tex_uv",
+    "Base UV",
+    "mmd_base_tex",
+    "Vector"
+   ],
+   [
+    "mmd_base_tex",
+    "Color",
+    "NPR_base",
+    "A"
+   ],
+   [
+    "NPR_ctrl",
+    "Gain",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "NPR_base",
+    "Result",
+    "NPR_flat_scale",
+    "Vector"
+   ],
+   [
+    "NPR_lit_scale",
+    "Value",
+    "NPR_flat_scale",
+    "Scale"
+   ],
+   [
+    "NPR_flat_scale",
+    "Vector",
+    "NPR_eye_lift",
+    "Vector"
+   ],
+   [
+    "NPR_eye_lift",
+    "Vector",
+    "NPR_emit",
+    "Color"
+   ],
+   [
+    "mmd_shader",
+    "Alpha",
+    "NPR_alpha_mix",
+    "Fac"
+   ],
+   [
+    "NPR_transp",
+    "BSDF",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "NPR_emit",
+    "Emission",
+    "NPR_alpha_mix",
+    "Shader"
+   ],
+   [
+    "Wanzhou shot lighting",
+    "Output light",
+    "NPR_lit_scale",
+    "Value"
+   ],
+   [
+    "Transparent BSDF",
+    "BSDF",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "NPR_alpha_mix",
+    "Shader",
+    "Mix Shader",
+    "Shader"
+   ],
+   [
+    "Mix Shader",
+    "Shader",
+    "Material Output",
+    "Surface"
+   ]
+  ]
+ }
+}

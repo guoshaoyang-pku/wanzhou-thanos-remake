@@ -1,0 +1,37 @@
+{
+  "frames": [
+    {
+      "f": 2516,
+      "camera": "S1 2492 determined face",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2516.png"
+    },
+    {
+      "f": 2556,
+      "camera": "S2 2536 whip sword lock",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2556.png"
+    },
+    {
+      "f": 2640,
+      "camera": "S3 2605 reverse lock",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2640.png"
+    },
+    {
+      "f": 2744,
+      "camera": "S4 2685 diagonal lunge",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2744.png"
+    },
+    {
+      "f": 2852,
+      "camera": "S5 2799 slippers teaser",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2852.png"
+    },
+    {
+      "f": 2940,
+      "camera": "S7 2919 red collar reaction",
+      "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/samples/f2940.png"
+    }
+  ],
+  "elapsed": 3.9234980000182986,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "spp": 8
+}

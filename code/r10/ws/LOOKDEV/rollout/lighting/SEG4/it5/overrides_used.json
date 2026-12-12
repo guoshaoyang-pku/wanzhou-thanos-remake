@@ -1,0 +1,310 @@
+{
+ "look": {
+  "grade": {
+   "cool_rgb": [
+    0.93,
+    0.98,
+    1.08
+   ],
+   "lo_tint": [
+    0.92,
+    0.97,
+    1.04
+   ],
+   "hi_tint": [
+    1.05,
+    1.0,
+    0.94
+   ]
+  },
+  "light": {
+   "fx_light_volume": 0.4
+  }
+ },
+ "shots": {
+  "0": {
+   "grade": {
+    "cool_rgb": [
+     0.66,
+     0.73,
+     0.86
+    ],
+    "contrast": 1.2,
+    "strength": 1.0,
+    "beams": 0.4,
+    "ghosts": 0.0,
+    "cool": 1.0
+   }
+  },
+  "1": {
+   "light": {
+    "fog_density": 0.0003
+   },
+   "grade": {
+    "cool_rgb": [
+     0.3,
+     0.39,
+     0.5
+    ],
+    "contrast": 1.35,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "2": {
+   "light": {
+    "sun_screen": [
+     0.1,
+     0.92
+    ],
+    "fog_density": 0.0005
+   },
+   "grade": {
+    "cool_rgb": [
+     0.72,
+     0.77,
+     0.88
+    ],
+    "contrast": 1.4,
+    "sat": 1.05,
+    "strength": 1.0,
+    "sunglow": 2.0,
+    "beams": 0.6,
+    "ghosts": 0.0,
+    "streak": 0.0,
+    "cool": 1.0
+   }
+  },
+  "3": {
+   "light": {
+    "fog_density": 0.0008
+   },
+   "grade": {
+    "cool_rgb": [
+     0.36,
+     0.3,
+     0.44
+    ],
+    "contrast": 1.0,
+    "sat": 0.95,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "4": {
+   "grade": {
+    "cool_rgb": [
+     0.51,
+     0.33,
+     0.64
+    ],
+    "contrast": 1.45,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "6": {
+   "light": {
+    "focus": "hero:林德薇恩_mesh"
+   },
+   "grade": {
+    "cool_rgb": [
+     0.66,
+     0.44,
+     0.84
+    ],
+    "contrast": 1.1,
+    "strength": 1.0,
+    "ghosts": 0.0,
+    "cool": 1.0
+   }
+  },
+  "7": {
+   "light": {
+    "focus": "hero:林德薇恩_mesh"
+   },
+   "grade": {
+    "cool_rgb": [
+     0.54,
+     0.38,
+     0.68
+    ],
+    "contrast": 1.25,
+    "strength": 1.0,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0
+   }
+  },
+  "8": {
+   "grade": {
+    "cool_rgb": [
+     1.4,
+     1.45,
+     1.55
+    ],
+    "contrast": 1.4,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "9": {
+   "light": {
+    "fog_density": 0.0008
+   },
+   "grade": {
+    "cool_rgb": [
+     0.5,
+     0.55,
+     0.62
+    ],
+    "contrast": 0.9,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "10": {
+   "light": {},
+   "grade": {
+    "cool_rgb": [
+     0.17,
+     0.17,
+     0.185
+    ],
+    "contrast": 0.7,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "11": {
+   "grade": {
+    "cool_rgb": [
+     0.745,
+     0.83,
+     0.966
+    ],
+    "contrast": 1.75,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "12": {
+   "grade": {
+    "cool_rgb": [
+     0.56,
+     0.63,
+     0.74
+    ],
+    "contrast": 1.15,
+    "strength": 1.0,
+    "sunglow": 0.5,
+    "beams": 0.2,
+    "ghosts": 0.0,
+    "cool": 1.0
+   }
+  },
+  "13": {
+   "light": {},
+   "grade": {
+    "cool_rgb": [
+     0.29,
+     0.29,
+     0.31
+    ],
+    "contrast": 0.8,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  },
+  "14": {
+   "light": {},
+   "grade": {
+    "cool_rgb": [
+     0.2,
+     0.2,
+     0.215
+    ],
+    "contrast": 0.65,
+    "strength": 1.0,
+    "sunglow": 0.0,
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "bloom": 0.2,
+    "streak": 0.0
+   }
+  },
+  "15": {
+   "light": {
+    "sun_screen": [
+     0.85,
+     0.92
+    ]
+   },
+   "grade": {
+    "cool_rgb": [
+     1.35,
+     1.41,
+     1.49
+    ],
+    "contrast": 1.7,
+    "sunglow": 1.0,
+    "beams": 0.3,
+    "ghosts": 0.0,
+    "cool": 1.0,
+    "strength": 1.0
+   }
+  }
+ },
+ "scale": [
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['FX4 tint fac'].inputs[1].default_value",
+   "mul": 0.25
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['ENVC per-shot grade tint'].inputs[2].default_value",
+   "lerp_to": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "t": 0.6
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg4'].node_tree.nodes['sky tint Red'].outputs[0].default_value",
+   "lerp_to": 1.0,
+   "t": 0.6
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg4'].node_tree.nodes['sky tint Green'].outputs[0].default_value",
+   "lerp_to": 1.0,
+   "t": 0.6
+  }
+ ]
+}

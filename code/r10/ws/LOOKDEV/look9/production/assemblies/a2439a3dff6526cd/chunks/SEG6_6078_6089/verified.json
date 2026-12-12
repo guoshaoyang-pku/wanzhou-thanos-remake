@@ -1,0 +1,21 @@
+{
+ "changed_ticks": [
+  6078,
+  6079,
+  6080,
+  6081,
+  6082,
+  6083,
+  6084,
+  6085,
+  6086,
+  6087,
+  6088,
+  6089
+ ],
+ "content_key": "26a8d386669c8902185bd74e77b1d5d2fc0770fbe7fa400aba4d732b5b696ea8",
+ "frames": 12,
+ "name": "SEG6_6078_6089",
+ "recipe": "d90f33766fb86222c0cc16fc66c3e70354f6aca5a84ea1ef6e1fd3ddadb04c5b",
+ "sha256": "368db016f6c908bd88e13a6f85c780b3f994b59606c19fc59dd174eaf23ad28a"
+}

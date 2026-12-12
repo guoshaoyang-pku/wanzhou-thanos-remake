@@ -1,0 +1,203 @@
+{
+ "shots": {
+  "0": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     1.0857,
+     1.274,
+     1.5634
+    ],
+    "contrast": 1.15,
+    "sunglow": 0.78,
+    "beams": 1.5
+   },
+   "light": {
+    "sun_screen": [
+     0.05,
+     0.85
+    ]
+   }
+  },
+  "1": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.7415,
+     0.9506,
+     1.2745
+    ],
+    "contrast": 1.08,
+    "sunglow": 0.582,
+    "beams": 1.5
+   },
+   "light": {
+    "sun_screen": [
+     0.05,
+     0.85
+    ]
+   }
+  },
+  "2": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.731,
+     0.9114,
+     1.1884
+    ],
+    "contrast": 1.038,
+    "sunglow": 0.558,
+    "beams": 1.5
+   },
+   "light": {
+    "sun_screen": [
+     0.02,
+     0.7
+    ]
+   }
+  },
+  "3": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.8732,
+     1.127,
+     1.5211
+    ],
+    "contrast": 1.57,
+    "sunglow": 0.69
+   },
+   "light": {
+    "sun_screen": [
+     0.02,
+     0.55
+    ]
+   }
+  },
+  "4": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.1494,
+     0.1666,
+     0.1943
+    ],
+    "contrast": 0.8,
+    "sunglow": 0.34,
+    "ghosts": 0
+   },
+   "light": {
+    "sun_screen": [
+     0.4,
+     0.95
+    ],
+    "titan_key_strength": 35.0,
+    "fog_density": 0.0004
+   }
+  },
+  "5": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     1.0545,
+     1.176,
+     1.3716
+    ],
+    "contrast": 0.89,
+    "sunglow": 0.0,
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "6": {
+   "grade": {
+    "cool": 1.0,
+    "cool_rgb": [
+     0.703,
+     0.784,
+     0.9144
+    ],
+    "contrast": 1.15,
+    "sunglow": 0.0,
+    "beams": 0,
+    "ghosts": 0
+   }
+  }
+ },
+ "lights": [
+  {
+   "name": "thanos_face_s4",
+   "type": "AREA",
+   "shots": [
+    4
+   ],
+   "anchor": "titan",
+   "offset": [
+    0.9,
+    0.6,
+    2.5
+   ],
+   "color": [
+    1.0,
+    0.86,
+    0.72
+   ],
+   "energy": 2600,
+   "size": 2.0,
+   "only": "titan"
+  }
+ ],
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "mul": 0.35
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "mul": 0.4
+  }
+ ],
+ "gain_keys": [
+  [
+   370,
+   [
+    1.0,
+    1.0,
+    1.0
+   ]
+  ],
+  [
+   395,
+   [
+    0.9,
+    0.9,
+    0.9
+   ]
+  ],
+  [
+   420,
+   [
+    2.15,
+    2.0,
+    1.85
+   ]
+  ],
+  [
+   442,
+   [
+    1.7,
+    1.6,
+    1.5
+   ]
+  ],
+  [
+   465,
+   [
+    0.55,
+    0.55,
+    0.54
+   ]
+  ]
+ ]
+}

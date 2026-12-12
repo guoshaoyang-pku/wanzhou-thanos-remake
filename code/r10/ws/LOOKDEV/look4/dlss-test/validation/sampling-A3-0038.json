@@ -1,0 +1,63 @@
+{
+ "frame": 38,
+ "units": "Scene-linear RGB and rec.709 linear luminance; 4K box averaged in linear light to 720p",
+ "mean_rgb": {
+  "72-jitter1": [
+   0.5425594866565532,
+   0.3846328303900858,
+   0.2571922547008014
+  ],
+  "72-center1": [
+   0.5426709905846251,
+   0.38469653142719634,
+   0.2572176378096143
+  ],
+  "72-center64-vector": [
+   0.5425150886964467,
+   0.3846218550991681,
+   0.25716336069007717
+  ],
+  "72-center64-combined": [
+   0.5425150886964467,
+   0.3846218550991681,
+   0.25716336069007717
+  ],
+  "216-center64-combined": [
+   0.546543371915367,
+   0.38699797973358574,
+   0.25816626770823203
+  ]
+ },
+ "pair_metrics": {
+  "72-center1_minus_72-jitter1": {
+   "mean_linear_luma_difference": 7.10974054527469e-05,
+   "mean_bounded_luma_abs": 0.0027969093061983585,
+   "p95_bounded_luma_abs": 0.009184553846716872,
+   "max_rgb_abs": 2.226287841796875
+  },
+  "72-center1_minus_72-center64-vector": {
+   "mean_linear_luma_difference": 9.047208732226864e-05,
+   "mean_bounded_luma_abs": 0.003615954890847206,
+   "p95_bounded_luma_abs": 0.015785734355449662,
+   "max_rgb_abs": 1.8505859375
+  },
+  "72-center64-vector_minus_72-center64-combined": {
+   "mean_linear_luma_difference": 0.0,
+   "mean_bounded_luma_abs": 0.0,
+   "p95_bounded_luma_abs": 0.0,
+   "max_rgb_abs": 0.0
+  },
+  "72-center64-combined_minus_216-center64-combined": {
+   "mean_linear_luma_difference": -0.0026282272301614285,
+   "mean_bounded_luma_abs": 0.0014728819951415062,
+   "p95_bounded_luma_abs": 0.005342970788478837,
+   "max_rgb_abs": 1.9631075859069824
+  },
+  "72-jitter1_minus_216-center64-combined": {
+   "mean_linear_luma_difference": -0.002608852693811059,
+   "mean_bounded_luma_abs": 0.0044790273532271385,
+   "p95_bounded_luma_abs": 0.019739547371864306,
+   "max_rgb_abs": 2.4112415313720703
+  }
+ }
+}

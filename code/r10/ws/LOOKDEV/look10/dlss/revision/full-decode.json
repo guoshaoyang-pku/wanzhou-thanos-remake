@@ -1,0 +1,71 @@
+{
+  "decoded_input_frames": 6884,
+  "decoded_dlaa_frames": 6884,
+  "comparison_raster": [
+    160,
+    90
+  ],
+  "mean_luma_mae_8bit": 0.5738362406385177,
+  "p99_frame_luma_mae_8bit": 1.7099260416666675,
+  "worst_frames": [
+    {
+      "tick": 6063,
+      "mean_abs_luma_8bit": 4.3564
+    },
+    {
+      "tick": 919,
+      "mean_abs_luma_8bit": 3.9581
+    },
+    {
+      "tick": 920,
+      "mean_abs_luma_8bit": 3.9159
+    },
+    {
+      "tick": 928,
+      "mean_abs_luma_8bit": 3.9118
+    },
+    {
+      "tick": 918,
+      "mean_abs_luma_8bit": 3.8207
+    },
+    {
+      "tick": 927,
+      "mean_abs_luma_8bit": 3.8019
+    },
+    {
+      "tick": 929,
+      "mean_abs_luma_8bit": 3.7963
+    },
+    {
+      "tick": 926,
+      "mean_abs_luma_8bit": 3.7766
+    },
+    {
+      "tick": 921,
+      "mean_abs_luma_8bit": 3.666
+    },
+    {
+      "tick": 917,
+      "mean_abs_luma_8bit": 3.5722
+    },
+    {
+      "tick": 930,
+      "mean_abs_luma_8bit": 3.5598
+    },
+    {
+      "tick": 925,
+      "mean_abs_luma_8bit": 3.5521
+    }
+  ],
+  "tail_10bit": {
+    "frames": 120,
+    "range_y": [
+      940,
+      940
+    ],
+    "range_chroma": [
+      512,
+      512
+    ]
+  }
+}

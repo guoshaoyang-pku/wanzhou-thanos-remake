@@ -1,0 +1,227 @@
+{
+ "tag": "SEG1",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg1/seg1_env.blend",
+ "range": [
+  332,
+  486
+ ],
+ "shots": [
+  {
+   "start": 332,
+   "end": 346,
+   "calib": 339
+  },
+  {
+   "start": 347,
+   "end": 355,
+   "calib": 351
+  },
+  {
+   "start": 356,
+   "end": 358,
+   "calib": 357
+  },
+  {
+   "start": 359,
+   "end": 362,
+   "calib": 360
+  },
+  {
+   "start": 363,
+   "end": 404,
+   "calib": 383
+  },
+  {
+   "start": 405,
+   "end": 480,
+   "calib": 442
+  },
+  {
+   "start": 481,
+   "end": 486,
+   "calib": 483
+  }
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "332": 1.0,
+   "347": 1.0,
+   "356": 1.0,
+   "359": 1.0,
+   "363": 1.0,
+   "405": 0.8037,
+   "481": 0.7529
+  }
+ },
+ "light": [
+  {
+   "start": 332,
+   "end": 346,
+   "calib": 339,
+   "camera": "S1A high approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 13.838,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 347,
+   "end": 355,
+   "calib": 351,
+   "camera": "S1A high approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 11.436,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 356,
+   "end": 358,
+   "calib": 357,
+   "camera": "S1A high approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 9.077,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 359,
+   "end": 362,
+   "calib": 360,
+   "camera": "S1A high approach",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 6.116,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 363,
+   "end": 404,
+   "calib": 383,
+   "camera": "S1B low tracking",
+   "face_frac": 0.004,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 7.826,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.184,
+    0.944
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 405,
+   "end": 480,
+   "calib": 442,
+   "camera": "S1C tilt / orbit / whip",
+   "face_frac": 0.048,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.611,
+   "fstop": 3.3,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 481,
+   "end": 486,
+   "calib": 483,
+   "camera": "S1C tilt / orbit / whip",
+   "face_frac": 0.042,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.859,
+   "fstop": 2.45,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 332,
+   "calib": 339,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 347,
+   "calib": 351,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 356,
+   "calib": 357,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 359,
+   "calib": 360,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 363,
+   "calib": 383,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 405,
+   "calib": 442,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 481,
+   "calib": 483,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 176.0
+}

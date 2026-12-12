@@ -1,0 +1,102 @@
+{
+ "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+ "name": "SEG3_3664_3695-t3678-3685",
+ "frames": {
+  "3678": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03678.png",
+   "sha256": "98903f0bf1507d13e5372c464114940ef68a422b62dcbea9ed358f114021ee90",
+   "time": 1839.0,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3679": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03679.png",
+   "sha256": "cf21439c0f3639fd15b0c2c46350b0abbdfb6166b45c5bf0ef19ca3b310ce02e",
+   "time": 1839.5,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3680": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03680.png",
+   "sha256": "013bc34f851e3692ce336da1edef47a20acbc22af3a9acf5d16cb15097f09255",
+   "time": 1840.0,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3681": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03681.png",
+   "sha256": "0d15b9d4c87430a5045bc8afda4b2a360127e430281eb94caeaa16511381f239",
+   "time": 1840.5,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3682": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03682.png",
+   "sha256": "e42634ab8ff42ec87976276352f04967a3ba7b2194ac09f0df3fa56c1e4dc091",
+   "time": 1841.0,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3683": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03683.png",
+   "sha256": "e8949b7bac15067911f04d5b7dde505f3517755652675f5c57931e63bd50da1e",
+   "time": 1841.5,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3684": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03684.png",
+   "sha256": "48aa474d3b88b9c01b602f4f9419ef57530de04966d88575dd46d52ca935567f",
+   "time": 1842.0,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  },
+  "3685": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3556-3685-b37472f402162885/pieces/SEG3_3664_3695-t3678-3685/3678-3685/frames/f_03685.png",
+   "sha256": "4552e5347e888966d133b53940494433aadfe6153fbec7d0aa19aa685cf1b8bf",
+   "time": 1842.5,
+   "camera": "SEG3 C5",
+   "recipe": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3,
+   "render_host": "5090dv25"
+  }
+ }
+}

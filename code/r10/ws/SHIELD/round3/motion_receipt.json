@@ -1,0 +1,92 @@
+{
+  "B00": {
+    "source": 131.53752431797184,
+    "candidate": 133.61920139232174,
+    "target": 131.53752431797184,
+    "pass": true
+  },
+  "B01": {
+    "source": 35.15625,
+    "candidate": 26.203921611325665,
+    "target": 35,
+    "pass": true
+  },
+  "B02": {
+    "source": 0.0,
+    "candidate": 281.73785812901497,
+    "target": null,
+    "pass": null
+  },
+  "B03": {
+    "source": 11.71875,
+    "candidate": 11.71875,
+    "target": 11.7,
+    "pass": true
+  },
+  "B04": {
+    "source": 33.14563036811941,
+    "candidate": 33.14563036811941,
+    "target": 33,
+    "pass": true
+  },
+  "B05": {
+    "source": 124.3078370288933,
+    "candidate": 181.52608289112226,
+    "target": 124,
+    "pass": true
+  },
+  "B06": {
+    "source": 42.252554009343626,
+    "candidate": 37.057941330098195,
+    "target": 42,
+    "pass": true
+  },
+  "B07": {
+    "source": 11.71875,
+    "candidate": 11.71875,
+    "target": 11.7,
+    "pass": true
+  },
+  "B08": {
+    "source": 63.022697830577144,
+    "candidate": 49.71844555217912,
+    "target": 63,
+    "pass": true
+  },
+  "B09": {
+    "source": 83.67251888250303,
+    "candidate": 64.69933040992315,
+    "target": 84,
+    "pass": true
+  },
+  "B10": {
+    "source": 227.53696686266719,
+    "candidate": 199.56312147570003,
+    "target": 228,
+    "pass": true
+  },
+  "B11": {
+    "source": 94.47958298787363,
+    "candidate": 75.03661215741619,
+    "target": 95,
+    "pass": true
+  },
+  "B12": {
+    "source": 0.0,
+    "candidate": 0.0,
+    "target": 0,
+    "pass": true
+  },
+  "B13": {
+    "source": 11.71875,
+    "candidate": 11.71875,
+    "target": 11.7,
+    "pass": true
+  },
+  "B14": {
+    "source": 11.71875,
+    "candidate": 11.71875,
+    "target": 11.7,
+    "pass": true
+  }
+}

@@ -1,0 +1,5443 @@
+{
+  "TAIL_6764_6883": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/TAIL_6764_6883",
+    "media_sha256": "3502e1c7132c903ea86f41a6b5385c105d90e348da7d36f05b36ec59a3707a7e"
+  },
+  "SEG6_6762_6763": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6762_6763",
+    "media_sha256": "8c4345f2fc68249ab46a99e2cb400f81d40e27ff691206797327dd2b7ca65c36",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6762,
+    "last": 6763,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG6_6002_6013": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6002_6013",
+    "media_sha256": "12dfbbd75276e691a2977b8e60b1a6f7fc0c9295756136db911f9edb9b871fbf",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6002,
+    "last": 6013,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG3_2768_2799": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2768_2799",
+    "media_sha256": "e878dfbe70ba489f7872da1a226f3ce23807da64dfc18a2b4afa77677a6c7f80",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2768,
+    "last": 2799,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C0"
+    ]
+  },
+  "SEG5_5008_5039": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5008_5039",
+    "media_sha256": "4f402c35a0b6865337c76adf0057d4c3919801906c713984cbb9447f82e019c2",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5008,
+    "last": 5039,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2492 determined face"
+    ]
+  },
+  "SEG3_2800_2831": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2800_2831",
+    "media_sha256": "2030d0c5fdbacbd8811d1d3421296a171a8d0fcfbb36a842ca0bd765db9dee9c",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2800,
+    "last": 2831,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C0"
+    ]
+  },
+  "SEG6_6738_6749": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6738_6749",
+    "media_sha256": "2a3589a8d19b96c806e24a88f6bc2cfb23d3b7792232f72289de786eb4c8cb16",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6738,
+    "last": 6749,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG2_1492_1523": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1492_1523",
+    "media_sha256": "147120e594e7011d10d75ebd2611e06fcbeb7597217515b3c5d92a0459763d9e",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1492,
+    "last": 1523,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S20 approach",
+      "S21 blade clash"
+    ]
+  },
+  "CLASH_1006_1037": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1006_1037",
+    "media_sha256": "f48dc65de684a8b9583750f8091d308ba939692a590867cb5f4bf7633fbc4a7b",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1006,
+    "last": 1037,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "A low heroic"
+    ]
+  },
+  "A3_34_65": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/A3_34_65",
+    "media_sha256": "71b516699080a0043e40c4a9e8e1496128c69611e7077fcd058a6dde723e3dd1",
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 34,
+    "last": 65,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "75-frame lateral dolly"
+    ]
+  },
+  "SEG5_5052_5083": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5052_5083",
+    "media_sha256": "2b19b76e5e115bf485b38adbe5439cc4734e533b1a0ec1e1f77f3019b587bc36",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5052,
+    "last": 5083,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2492 determined face",
+      "S2 2536 whip sword lock"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5052_5083",
+      "sha256": "d781fe0693d05841ac457ac13faef8e4687c40da4ecf47bcc82c8cd9b547c0c0",
+      "base_sha256": "2b19b76e5e115bf485b38adbe5439cc4734e533b1a0ec1e1f77f3019b587bc36",
+      "changed_ticks": [
+        "5071"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5052_5083.json"
+    }
+  },
+  "SEG3_2896_2927": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2896_2927",
+    "media_sha256": "113bf4975a02f89ebac087c8849a710280d08b5e76fc4531b71723e9c046c7fe",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2896,
+    "last": 2927,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C1",
+      "SEG3 C2"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG3_2896_2927",
+      "sha256": "06c53edc6232ae8c2aa7e3ab4a64b66633fb527015b7ac6ac6fa1f8663affd87",
+      "base_sha256": "113bf4975a02f89ebac087c8849a710280d08b5e76fc4531b71723e9c046c7fe",
+      "changed_ticks": [
+        "2913"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG3_2896_2927.json"
+    }
+  },
+  "A4_98_129": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_98_129",
+    "media_sha256": "0c73b01128babd897119ca81c4579bc58c5115c1f4a14591ae8675faba22e4b1",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 98,
+    "last": 129,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG4_3886_3909": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3886_3909",
+    "media_sha256": "159764d7a00690a638c17b2ea0eb7ae94b164a0104de8c80ae4cfe9b874aa137",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3886,
+    "last": 3909,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C02"
+    ]
+  },
+  "SEG2_1914_1945": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1914_1945",
+    "media_sha256": "d9a411a6ff926b99cf601117360f0bed38e694654b2a704662e27912ee1c9f3e",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1914,
+    "last": 1945,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "cameras": [
+      "B00"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1914_1945",
+      "sha256": "d9a411a6ff926b99cf601117360f0bed38e694654b2a704662e27912ee1c9f3e",
+      "base_sha256": "d9a411a6ff926b99cf601117360f0bed38e694654b2a704662e27912ee1c9f3e",
+      "changed_ticks": [
+        "1914",
+        "1915",
+        "1916",
+        "1917",
+        "1918",
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1923",
+        "1924",
+        "1925",
+        "1926",
+        "1927",
+        "1928",
+        "1929",
+        "1930",
+        "1931",
+        "1932",
+        "1933",
+        "1934",
+        "1935",
+        "1936",
+        "1937",
+        "1938",
+        "1939",
+        "1940",
+        "1941",
+        "1942",
+        "1943",
+        "1944",
+        "1945"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1914_1945.json"
+    }
+  },
+  "SEG2_1946_1977": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1946_1977",
+    "media_sha256": "f08620100527153a11fa4fadeeeb50c9a33c782d875a82a8143a00a2ffc4250b",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1946,
+    "last": 1977,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "cameras": [
+      "B00"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1946_1977",
+      "sha256": "f08620100527153a11fa4fadeeeb50c9a33c782d875a82a8143a00a2ffc4250b",
+      "base_sha256": "f08620100527153a11fa4fadeeeb50c9a33c782d875a82a8143a00a2ffc4250b",
+      "changed_ticks": [
+        "1946",
+        "1947",
+        "1948",
+        "1949",
+        "1950",
+        "1951",
+        "1952",
+        "1953",
+        "1954",
+        "1955",
+        "1956",
+        "1957",
+        "1958",
+        "1959",
+        "1960",
+        "1961",
+        "1962",
+        "1963",
+        "1964",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1971",
+        "1972",
+        "1973",
+        "1974",
+        "1975",
+        "1976",
+        "1977"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1946_1977.json"
+    }
+  },
+  "SEG2_1978_1979": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1978_1979",
+    "media_sha256": "c8ee8fc7e36215a885ad72802640e651e7b5a9a44350e3be2f9a761aa0b6f4ab",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1978,
+    "last": 1979,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "cameras": [
+      "B00"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1978_1979",
+      "sha256": "c8ee8fc7e36215a885ad72802640e651e7b5a9a44350e3be2f9a761aa0b6f4ab",
+      "base_sha256": "c8ee8fc7e36215a885ad72802640e651e7b5a9a44350e3be2f9a761aa0b6f4ab",
+      "changed_ticks": [
+        "1978",
+        "1979"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1978_1979.json"
+    }
+  },
+  "A4_162_193": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_162_193",
+    "media_sha256": "24ed585726f25cdb8775de2b8ff45f8540fff25f479df417647d4da040f2eabd",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 162,
+    "last": 193,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG1_824_855": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_824_855",
+    "media_sha256": "2ab9f695d4bb39edf768d2eb48cf050bce82eb1271cf65f026cbd666158c8edf",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 824,
+    "last": 855,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SEG6_6690_6701": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6690_6701",
+    "media_sha256": "8022718836c53c226cddd1faf44e34dc2b54fa82e860510977c8266bffa3e590",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6690,
+    "last": 6701,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG5_5116_5147": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5116_5147",
+    "media_sha256": "d5f7bbd02f5581bf40728a27314b32514e494c2d0ed5deda6965363a1785dbc6",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5116,
+    "last": 5147,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 2536 whip sword lock"
+    ]
+  },
+  "SHIELD_2172_2203": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2172_2203",
+    "media_sha256": "6e5feb48db006edf6dc459a3696ece6776b254b19313ad1493f93dcad43978e1",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2172,
+    "last": 2203,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B03",
+      "B04",
+      "B05"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2172_2203",
+      "sha256": "39404004a1b7c56ed8bc4a17d16170e4371b00dfa0c6f57230c6821a8aa442f7",
+      "base_sha256": "6e5feb48db006edf6dc459a3696ece6776b254b19313ad1493f93dcad43978e1",
+      "changed_ticks": [
+        "2177",
+        "2201"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2172_2203.json"
+    }
+  },
+  "SHIELD_2204_2235": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2204_2235",
+    "media_sha256": "2bd0fbc32a129b04616772e1085092bcf4c1a3e73f379882b3204438ea40efd7",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2204,
+    "last": 2235,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B05",
+      "B06"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2204_2235",
+      "sha256": "121bb63ff957844456443a0055fad4db804ad62f7da899532e088a891aecdcdb",
+      "base_sha256": "2bd0fbc32a129b04616772e1085092bcf4c1a3e73f379882b3204438ea40efd7",
+      "changed_ticks": [
+        "2231"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2204_2235.json"
+    }
+  },
+  "SEG6_6666_6677": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6666_6677",
+    "media_sha256": "6b57f1b89886074232c276cac7b4ca117fd941e4ec33845f36179c8eefc18624",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6666,
+    "last": 6677,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG4_3958_3981": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3958_3981",
+    "media_sha256": "5126e6a91efb8328b7065f62176deb5c7b1320b1abe5813af451c52b71c53068",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3958,
+    "last": 3981,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C03"
+    ]
+  },
+  "SEG2_1882_1913": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1882_1913",
+    "media_sha256": "bb1b5b0b19a2bc44f3c790cfe5ed178e5e626326d117aae4254219b66381ef38",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1882,
+    "last": 1913,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "cameras": [
+      "S25 exchange",
+      "B00"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1882_1913",
+      "sha256": "bb1b5b0b19a2bc44f3c790cfe5ed178e5e626326d117aae4254219b66381ef38",
+      "base_sha256": "bb1b5b0b19a2bc44f3c790cfe5ed178e5e626326d117aae4254219b66381ef38",
+      "changed_ticks": [
+        "1909",
+        "1910",
+        "1911",
+        "1912",
+        "1913"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1882_1913.json"
+    }
+  },
+  "SEG4_4006_4029": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4006_4029",
+    "media_sha256": "4d536df967390053052ec9a535dae5b0a7f6a72fb66e31c07e2ba0e6e0eda237",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4006,
+    "last": 4029,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C03",
+      "SEG4_C04"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4006_4029",
+      "sha256": "e71b6d9ff29ee03c53f1fe48534e11a2aea285ec8ce20e342d96dfa877ffaa1a",
+      "base_sha256": "4d536df967390053052ec9a535dae5b0a7f6a72fb66e31c07e2ba0e6e0eda237",
+      "changed_ticks": [
+        "4007"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4006_4029.json"
+    }
+  },
+  "SEG6_6642_6653": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6642_6653",
+    "media_sha256": "b039d248ba62bb04ee21f29629e9eb1a8f4b361b5c4d5097d73251aa6c9c27d3",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6642,
+    "last": 6653,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "CLASH_1294_1325": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1294_1325",
+    "media_sha256": "5b92e37f2488a627998c67e24cc86dfd1e0c547430ba596a3cc85f3e618fcb58",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1294,
+    "last": 1325,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "CLASH_1454_1459": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1454_1459",
+    "media_sha256": "ac446c7ecffc44b8c31b6992ded97e36e316f6fa5042249d32ce2aba4f806883",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1454,
+    "last": 1459,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "E f707 stagger medium"
+    ]
+  },
+  "SEG5_5276_5307": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5276_5307",
+    "media_sha256": "fb468019522857be7b327e0e00024c59f460b72a9bac44799113d2a98706246e",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5276,
+    "last": 5307,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 2605 reverse lock"
+    ]
+  },
+  "SEG3_3216_3247": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3216_3247",
+    "media_sha256": "e9a48b0f417da42f300f8c6a7b9a8d9f4e22ae8ca8ee1583245d57ca6a12e6e7",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3216,
+    "last": 3247,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C4",
+      "SEG3 C5"
+    ]
+  },
+  "SEG4_4102_4125": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4102_4125",
+    "media_sha256": "4c3f60397a43d919070facd51efcd290971d60edd69218839d990df33d95ec8b",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4102,
+    "last": 4125,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C05"
+    ]
+  },
+  "SEG5_5340_5371": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5340_5371",
+    "media_sha256": "b99f6980d056ca5042b44370ff5eb883cbc76b88ed839c12062ec64f453adba6",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5340,
+    "last": 5371,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 2605 reverse lock",
+      "S4 2685 diagonal lunge"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5340_5371",
+      "sha256": "3b7e8d60114e79f141a5df59d970f81ca8b064a4b58c3cd9cd4ac84228a762ef",
+      "base_sha256": "b99f6980d056ca5042b44370ff5eb883cbc76b88ed839c12062ec64f453adba6",
+      "changed_ticks": [
+        "5369"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5340_5371.json"
+    }
+  },
+  "SHIELD_2428_2459": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2428_2459",
+    "media_sha256": "f9fd509b46f7cbd7d29099d764f81ab2e2edea52dc5dc6bd69ba4a1a8714fdad",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2428,
+    "last": 2459,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B09",
+      "B10"
+    ]
+  },
+  "CLASH_1390_1421": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1390_1421",
+    "media_sha256": "366de3f7f6be6975ab06991aac04c8702960116ffb51221c6fdd0a652a0c34c5",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1390,
+    "last": 1421,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow",
+      "D f702 hit close",
+      "E f707 stagger medium"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1390_1421",
+      "sha256": "6ef828dd073aee591ac8039d90b9b01ecd95b8defc16e2019f310953c27e1e65",
+      "base_sha256": "366de3f7f6be6975ab06991aac04c8702960116ffb51221c6fdd0a652a0c34c5",
+      "changed_ticks": [
+        "1403"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1390_1421.json"
+    }
+  },
+  "SEG4_4198_4221": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4198_4221",
+    "media_sha256": "2f8f3e75dade4c1b1f2ac0988cd9c4fe4bcab14fe5f48b07e83dbdb2549b6ea3",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4198,
+    "last": 4221,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C05",
+      "SEG4_C06"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4198_4221",
+      "sha256": "7f7774bc46f952aba6dad17b59510c4706a65a72e90e92a642226c3a7d4be54e",
+      "base_sha256": "2f8f3e75dade4c1b1f2ac0988cd9c4fe4bcab14fe5f48b07e83dbdb2549b6ea3",
+      "changed_ticks": [
+        "4209"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4198_4221.json"
+    }
+  },
+  "SEG4_4174_4197": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4174_4197",
+    "media_sha256": "2ccffa63fc02ecfc2ee160097107600a414f4512541546a8296f996cd5dbcec9",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4174,
+    "last": 4197,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C05"
+    ]
+  },
+  "SEG6_6546_6557": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6546_6557",
+    "media_sha256": "1925796b634b7fee09c8a71edf57da2b4eeac91c6123146cfd111e8ff5e37ac9",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6546,
+    "last": 6557,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG6_6534_6545": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6534_6545",
+    "media_sha256": "8b262736dbf9ffd615014c91c08a900cabcbedb99ac23d32acf6e1b6d92abc24",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6534,
+    "last": 6545,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_3472_3503": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3472_3503",
+    "media_sha256": "ee4b9c0aad34fab308b64e61e5e211b1eee544e285d543632deab2c3d5cd1a0d",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3472,
+    "last": 3503,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG6_6522_6533": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6522_6533",
+    "media_sha256": "7c6084fec6cfd93201fefffb8533fc605289d119aa45fe38259a9bac8baec8a3",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6522,
+    "last": 6533,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG4_4270_4293": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4270_4293",
+    "media_sha256": "1057c310f114ede1a290635e347c0c2b5749f5e9bfdce04ca4f3fc71f9d44a98",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4270,
+    "last": 4293,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C07"
+    ]
+  },
+  "SEG6_6498_6509": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6498_6509",
+    "media_sha256": "48816fdbe65207e273dad214fb20788139a7baa6b02cf733ba201e0b61da7324",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6498,
+    "last": 6509,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG5_5692_5723": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5692_5723",
+    "media_sha256": "3ee9a1d0f36e5fb0a2f85a9a57b8f0e475079d2eafb276dad786b00d9c2a2832",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5692,
+    "last": 5723,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 2799 slippers teaser"
+    ]
+  },
+  "SEG4_4342_4365": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4342_4365",
+    "media_sha256": "d6258c4178dbc5b34d1d62005176929cf5bbb5356b05a5251c2f44ea0fbc88c5",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4342,
+    "last": 4365,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ]
+  },
+  "SEG6_6438_6449": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6438_6449",
+    "media_sha256": "868f0f2dea983e0fc4259399c20fcabacb599287012c1fddb9129307a93a1cf6",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6438,
+    "last": 6449,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG3_3632_3663": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3632_3663",
+    "media_sha256": "24bc448ab9fc635aeb99e5b9827442d912c14242d6edac5a93760f7d88dfdc05",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3632,
+    "last": 3663,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG5_5724_5755": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5724_5755",
+    "media_sha256": "f799f51bcd09cfe973bb16aa6fd3b25b96d1b805d7aada9789b32f6ba3efd438",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5724,
+    "last": 5755,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 2799 slippers teaser"
+    ]
+  },
+  "SEG6_6414_6425": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6414_6425",
+    "media_sha256": "a7d672c99673f974e27c97f370ab2e480a36a98006545fea792d2eb7f1bc2652",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6414,
+    "last": 6425,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4390_4413": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4390_4413",
+    "media_sha256": "40389c83e3a80bd12465817bb0ad7117834125005fa2d04b2347182537b4e8e0",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4390,
+    "last": 4413,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ]
+  },
+  "SEG6_6366_6377": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6366_6377",
+    "media_sha256": "e020b79adbca75556d8c002ecbbe594ae1cc9f61363c1f8019f156bacccdba47",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6366,
+    "last": 6377,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6354_6365": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6354_6365",
+    "media_sha256": "cebb20c93367b51c02734b2295e70e3d8ad023b63742753aceb9406f09e382e2",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6354,
+    "last": 6365,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6306_6317": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6306_6317",
+    "media_sha256": "3c4ff7a43fc6dfc9a7c2c799c0309963d17fa815431bf81c7e9c0e06abef8df8",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6306,
+    "last": 6317,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4534_4557": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4534_4557",
+    "media_sha256": "eb75d17f1fb408fe84fe4de0d7f72081ed8197a6f1b7cecd7da04bf42a4f5424",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4534,
+    "last": 4557,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C09",
+      "SEG4_C10"
+    ]
+  },
+  "SEG5_5916_5947": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5916_5947",
+    "media_sha256": "27482ee9372c9df7e5780e2946fd4af331e0f7d0eba2258fbca11c226e76ae58",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5916,
+    "last": 5947,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S7 2919 red collar reaction"
+    ]
+  },
+  "SEG6_6258_6269": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6258_6269",
+    "media_sha256": "1cc950892dedd7a8902e1d3721a9ed4c381ee68be0eae19e64fc7158d52a73c0",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6258,
+    "last": 6269,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6210_6221": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6210_6221",
+    "media_sha256": "5b8ace79aa47da31ae1b7dd74d9db9a6e19b6fc66131e4f522106ca48d4f0cf1",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6210,
+    "last": 6221,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 3090 Eldreda side CU"
+    ]
+  },
+  "SEG6_6174_6185": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6174_6185",
+    "media_sha256": "00748d1577a459d3e2be895b57578c59902929721a2ecb8c931d771e79bf8483",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6174,
+    "last": 6185,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU",
+      "S3 3090 Eldreda side CU"
+    ]
+  },
+  "SEG4_4918_4941": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4918_4941",
+    "media_sha256": "e9baf1f7a68c763102afd6e8f0dd962965c396f7c9953ecdd208590537b9ffcc",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4918,
+    "last": 4941,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C13",
+      "SEG4_C14"
+    ],
+    "final_override": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4918_4941",
+      "sha256": "d4325c477d4e3b3cb07bd59be1ab278f0ecff6ef34af8ad7a8442b0390515488",
+      "base_sha256": "e9baf1f7a68c763102afd6e8f0dd962965c396f7c9953ecdd208590537b9ffcc",
+      "changed_ticks": [
+        "4919"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4918_4941.json"
+    }
+  },
+  "SEG6_6162_6173": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6162_6173",
+    "media_sha256": "2f7484a30809d8d5fb56061278ebd5aaf1c424f28712109111204a660c9457a7",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6162,
+    "last": 6173,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG6_6126_6137": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6126_6137",
+    "media_sha256": "a868c13a95e6b1ed0a7fa4885effcad16ceb479bac6ac473c8fc9214f5ee1581",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6126,
+    "last": 6137,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG6_6090_6101": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6090_6101",
+    "media_sha256": "6b1380f748bb0177e97363b0c2f5cd4dc0a06916e1131b1c231c5ad3a5dd3b3a",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6090,
+    "last": 6101,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG6_6114_6125": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6114_6125",
+    "media_sha256": "6d4c8f3e41490145e2a36566ca5e6fe60df91ac19f70039387641cdd84f7ec8f",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6114,
+    "last": 6125,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG4_4726_4749": {
+    "host": "5090dv22",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4726_4749",
+    "media_sha256": "9bc02c7e3a9056c4dc1d74056a7d741a13d84c757355567341fafcbce0ab3f19",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4726,
+    "last": 4749,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG6_6026_6029": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6026_6029",
+    "media_sha256": "a3877d5d4cfc35655067be64f5969a0ad236670b24551d58ab0ff56a431a5523",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6026,
+    "last": 6029,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG5_5040_5051": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5040_5051",
+    "media_sha256": "cd7e01da13f7018961c704ff0fcc631d9379697bb281ea5bdb25d4df595d127f",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5040,
+    "last": 5051,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2492 determined face"
+    ]
+  },
+  "SHIELD_1980_2011": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_1980_2011",
+    "media_sha256": "5383cd28d40bb44be9d2a40eb0adec6fa09e26e78ada440a361a1eb22b75a28f",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 1980,
+    "last": 2011,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B00",
+      "B01"
+    ],
+    "final_override": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_1980_2011",
+      "sha256": "41c28564b6f93e35360564fe59e9e91790463f949ee51950387d084f8418a092",
+      "base_sha256": "5383cd28d40bb44be9d2a40eb0adec6fa09e26e78ada440a361a1eb22b75a28f",
+      "changed_ticks": [
+        "1997"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_1980_2011.json"
+    }
+  },
+  "SEG4_3814_3837": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3814_3837",
+    "media_sha256": "ec53f75c630af54aa73493327593911a353ce946c650949a7f77a7bd958079e8",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3814,
+    "last": 3837,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C00"
+    ]
+  },
+  "CLASH_974_1005": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_974_1005",
+    "media_sha256": "f1a838e64cdf09e37cc97b4b45820eec80ce67d334473853ad3fc00cf28f8dde",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 974,
+    "last": 1005,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "A low heroic"
+    ]
+  },
+  "SHIELD_2012_2043": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2012_2043",
+    "media_sha256": "a1f33d37c2a49795e88473f79bc385fde45f8992b71269d21f6e2d414efe4a24",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2012,
+    "last": 2043,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B01",
+      "B02",
+      "B03"
+    ],
+    "final_override": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2012_2043",
+      "sha256": "ad203f21595cc3bff533e495ea47c150455a58e7aa76915930e09ccc91d0a87c",
+      "base_sha256": "a1f33d37c2a49795e88473f79bc385fde45f8992b71269d21f6e2d414efe4a24",
+      "changed_ticks": [
+        "2025",
+        "2029"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2012_2043.json"
+    }
+  },
+  "A1_66_97": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_66_97",
+    "media_sha256": "015784c4f21fde183f4c5d814443e722dd00ef7e432d9dd535892e03b6c5883d",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 66,
+    "last": 97,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG6_6750_6761": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6750_6761",
+    "media_sha256": "032f73a7d8d2bb62ba8464431f28784d5e596b134c75bca91eb4fa37109a6c5a",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6750,
+    "last": 6761,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG1_664_695": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_664_695",
+    "media_sha256": "d360af494dc3bb339af7693804e12e88395ff7f9a293e12a82aeb119e8bee1c9",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 664,
+    "last": 695,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1A high approach"
+    ]
+  },
+  "A3_130_151": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/A3_130_151",
+    "media_sha256": "edcd1474f2931110ba624b9a1caabef22443a9e94cb363b585e6b4e45156faff",
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 130,
+    "last": 151,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "75-frame lateral dolly"
+    ]
+  },
+  "A4_130_161": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_130_161",
+    "media_sha256": "79723766f2adb1accd5e298cd81047de7818cf1afe73fb6718b6331810ea69b4",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 130,
+    "last": 161,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG3_2928_2959": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2928_2959",
+    "media_sha256": "4cd56f6b04f3a62a4f5b3cb9cb114de7a8a36e31b449c23c43dc2b835358967f",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2928,
+    "last": 2959,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SHIELD_2140_2171": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2140_2171",
+    "media_sha256": "1a4ae005844b6a5011df91bc2dd81810419df47440db6d50fd1f48de10edb90b",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2140,
+    "last": 2171,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B03"
+    ]
+  },
+  "SEG1_792_823": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_792_823",
+    "media_sha256": "e40a75a25e43617f315d9eab382d1942ab5da9dd43bceba4794628eb216aaa08",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 792,
+    "last": 823,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1B low tracking",
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SEG5_5084_5115": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5084_5115",
+    "media_sha256": "ba6f41a2a1f29a9c2bc39482a10c2604e284f434ad978964a2ad2ccf1922d9c9",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5084,
+    "last": 5115,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 2536 whip sword lock"
+    ]
+  },
+  "SEG3_3056_3087": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3056_3087",
+    "media_sha256": "f1a0d4f2723a6885ea8be1ab5721181a69c4d151c9921c7d55ce3e8a1414cc84",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3056,
+    "last": 3087,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SEG3_3088_3119": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3088_3119",
+    "media_sha256": "fa53ef4db94d1b06ff76bd8a23edd69ba1e43d40725e0b190f0382a2254cb60e",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3088,
+    "last": 3119,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SEG4_3982_4005": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3982_4005",
+    "media_sha256": "c86eb5576c48c1fd175f12a2cc3dc654d107a98c6fe3b75385e7ac3974dfabe8",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3982,
+    "last": 4005,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C03"
+    ]
+  },
+  "CLASH_1198_1229": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1198_1229",
+    "media_sha256": "74262eded820bda134fcb9b18fead7cc0650a2b2b95ee20e4ce26160cf648185",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1198,
+    "last": 1229,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "SEG3_3120_3151": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3120_3151",
+    "media_sha256": "b48688e72173fda51363e5219ff557282ccee834d62f7760ddcc3735dbec6046",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3120,
+    "last": 3151,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "CLASH_1262_1293": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1262_1293",
+    "media_sha256": "976fba070cfe0be485470f76a278b90e28c70153a5d08155503e15c455b204cb",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1262,
+    "last": 1293,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "CLASH_1326_1357": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1326_1357",
+    "media_sha256": "b5a24a2584df35c95a344270ca35b8384fc8deba6d9de3efbd7c6a363ab3e7c7",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1326,
+    "last": 1357,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "SEG3_3248_3279": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3248_3279",
+    "media_sha256": "939710122c00764d01181dd9293231fe8cc771d359d5b384e8411e2a2fd257bd",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3248,
+    "last": 3279,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG6_6570_6581": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6570_6581",
+    "media_sha256": "c10b8cdd40a99a6b9527fcd756429bc509544a9b0d68a303ed04a2b485fc9a0f",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6570,
+    "last": 6581,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG5_5372_5403": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5372_5403",
+    "media_sha256": "7c9f9eff2dface94538da0e34e9f0b2b35f36f2172ff2f6329adbe220be0f8f5",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5372,
+    "last": 5403,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "CLASH_1422_1453": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1422_1453",
+    "media_sha256": "f89766f8e4573dda716bd5b401c78382b44416262c80081658b399610a4d7260",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1422,
+    "last": 1453,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "E f707 stagger medium"
+    ]
+  },
+  "SEG5_5404_5435": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5404_5435",
+    "media_sha256": "1ab03108a6b9de7ea5dcbf094756811c4f3b2c37b6b4aea216804a4c26a3aa40",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5404,
+    "last": 5435,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SHIELD_2556_2587": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2556_2587",
+    "media_sha256": "7f781a4652d32b8bd5aa9941af433a123df6be5b2e9609b608374f8e711d041d",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2556,
+    "last": 2587,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B12",
+      "B13"
+    ]
+  },
+  "SEG3_3440_3471": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3440_3471",
+    "media_sha256": "e066892827fc65f0acad176af745d6226cb18bf58c4a1036aee6eb0fccca5f60",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3440,
+    "last": 3471,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG5_5628_5659": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5628_5659",
+    "media_sha256": "30bb527b311bde239aad22b7fab7e039ded7dd7e804de779d16887d0a4dba8bd",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5628,
+    "last": 5659,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 2799 slippers teaser"
+    ]
+  },
+  "SEG6_6462_6473": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6462_6473",
+    "media_sha256": "ad5c2c0515a32b45a25de30e8c548abfe46797b921b174bcd1eeb172aa7a2e63",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6462,
+    "last": 6473,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6450_6461": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6450_6461",
+    "media_sha256": "b75c99e6e47e49adf38c3532ddd50c8a7073b6f86b0bdbb56e4aa2da3c54b4ac",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6450,
+    "last": 6461,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4366_4389": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4366_4389",
+    "media_sha256": "c8e88de0c813105b89c598902363f16f5a380d6e9db5a7c5eb74f41737f8217b",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4366,
+    "last": 4389,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ]
+  },
+  "SEG4_4462_4485": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4462_4485",
+    "media_sha256": "63af63a0073a75669f889bf12568c1b87747c95acc9844b61dbb3bdc36a9accb",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4462,
+    "last": 4485,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C09"
+    ]
+  },
+  "SEG5_5788_5819": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5788_5819",
+    "media_sha256": "5b9663f2690c9129360e7851873d51344375f92989e65e63a9a67c9f822f7115",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5788,
+    "last": 5819,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S6 2888 Lindverne reaction"
+    ]
+  },
+  "SEG5_5852_5883": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5852_5883",
+    "media_sha256": "678cb407ff45267f0955f7eb1c6b3daf9b2e874d0453ccd72fb733af4d1bff34",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5852,
+    "last": 5883,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S7 2919 red collar reaction"
+    ]
+  },
+  "SEG6_6330_6341": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6330_6341",
+    "media_sha256": "1dc83423f45932fab5defd86022487b248ce52e29df394ad0f85051cf114405d",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6330,
+    "last": 6341,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4966_4983": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4966_4983",
+    "media_sha256": "80c3300a6cdf2b1910169d91daa771766bb3ac742a77f8af57191fef2f7a54e5",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4966,
+    "last": 4983,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C14"
+    ]
+  },
+  "SEG6_6030_6041": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6030_6041",
+    "media_sha256": "ebfd06551f973b39aa573468dce55b8bbcb963b4eada21656bf466b3e5782613",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6030,
+    "last": 6041,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG6_6042_6053": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6042_6053",
+    "media_sha256": "737975978860d783051a97fc3fbdec9f3b2b953e8cdb9a08b73bfff5665d648e",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6042,
+    "last": 6053,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG6_6138_6149": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6138_6149",
+    "media_sha256": "76599ff79416144c4aaf44bf60f670e16f15c71a6b4c0ab231c692a467dead54",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6138,
+    "last": 6149,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG4_4654_4677": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4654_4677",
+    "media_sha256": "7ef43862ede341527eb8f28e88ef4cdd4960104ee9e6cb7c21db63d5d068cb95",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4654,
+    "last": 4677,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG4_4798_4821": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4798_4821",
+    "media_sha256": "02ce2030caa1290f54f140cfd29ae5f719028599bb6faab4e34bbf6d7e2d7123",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4798,
+    "last": 4821,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11",
+      "SEG4_C12"
+    ],
+    "final_override": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4798_4821",
+      "sha256": "ee219d5d09c6bc70442b9c76bebec019095a96d6b93ceeefc10c1c87d8246e74",
+      "base_sha256": "02ce2030caa1290f54f140cfd29ae5f719028599bb6faab4e34bbf6d7e2d7123",
+      "changed_ticks": [
+        "4805"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4798_4821.json"
+    }
+  },
+  "SEG4_4774_4797": {
+    "host": "5090dv23",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4774_4797",
+    "media_sha256": "30af2a013d5f4e0a3d23bbc7fbadbeb7465abf9968bc212ab52cc14c03c94e4f",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4774,
+    "last": 4797,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG2_1808_1839": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1808_1839",
+    "media_sha256": "b3ec15d7643cec79fa3de359c9a2f6c878c2c1f4f904f23586ef5654e83cb50b",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1808,
+    "last": 1839,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "A4_34_65": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_34_65",
+    "media_sha256": "da1c7dfad20cd1994ab2f59fcfd09a0245ae9f056ce3193df2d721042264e3f2",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 34,
+    "last": 65,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG3_2832_2863": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2832_2863",
+    "media_sha256": "14687a328006e49efd987c8bdf2d8615591b63433806af3e55fe230fc3929ff5",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2832,
+    "last": 2863,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C0"
+    ]
+  },
+  "A4_66_97": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_66_97",
+    "media_sha256": "1643216b627f86e5f4b5381b61d6ca7ab06c782526a95964efda02fdef4d7317",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 66,
+    "last": 97,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG1_728_759": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_728_759",
+    "media_sha256": "33363596aae7ee8793ec353cb4a9b23c643907654d7c20a6a873c7367a516216",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 728,
+    "last": 759,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1B low tracking"
+    ]
+  },
+  "SEG1_696_727": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_696_727",
+    "media_sha256": "8073ba073f97990e7d22867edcff9a844432020dd49d15f9ccd6d10a53c96e85",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 696,
+    "last": 727,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1A high approach",
+      "S1B low tracking"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG1_696_727",
+      "sha256": "f16374e0987578320d3512c928771a7ac990ce471443261171ffeb67139bf464",
+      "base_sha256": "8073ba073f97990e7d22867edcff9a844432020dd49d15f9ccd6d10a53c96e85",
+      "changed_ticks": [
+        "725"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG1_696_727.json"
+    }
+  },
+  "A2_66_97": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A2_66_97",
+    "media_sha256": "d53cddc98480b956283b630f4ce43dd9ab806071e5ef659770f3b023c008a8e1",
+    "tag": "A2",
+    "source_sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23",
+    "first": 66,
+    "last": 97,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "28mm ground observer"
+    ]
+  },
+  "A3_66_97": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A3_66_97",
+    "media_sha256": "8cb8762657fc9cd8e3c715db8adb19a2ee01e8a21179d220ab7685dc2007eb4b",
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 66,
+    "last": 97,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "75-frame lateral dolly"
+    ]
+  },
+  "A1_98_129": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_98_129",
+    "media_sha256": "2c1236a6c2af9a7943c8797911347c3eb2a4bfe60c9984bb116955c048c3f8f2",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 98,
+    "last": 129,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "A3_98_129": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A3_98_129",
+    "media_sha256": "23e499c9c7d1f130a9779da4a256ea4a140b6acce3fcbbc46dea53b3f530f90b",
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 98,
+    "last": 129,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "75-frame lateral dolly"
+    ]
+  },
+  "A1_162_193": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_162_193",
+    "media_sha256": "18b82c969a0fb150e39986b40bd6be309f37e14e1a57ed9e60fa81872b990e25",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 162,
+    "last": 193,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG4_3910_3933": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3910_3933",
+    "media_sha256": "14bd424d9d188b509afec7ece994af72b95c1173b5a1b77506b0971edb12e9c7",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3910,
+    "last": 3933,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C02",
+      "SEG4_C03"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_3910_3933",
+      "sha256": "4d4c77cb5d127e25f0ef7008162e85e761291dc4dfbd2e2542c4bd870fdbf40b",
+      "base_sha256": "14bd424d9d188b509afec7ece994af72b95c1173b5a1b77506b0971edb12e9c7",
+      "changed_ticks": [
+        "3921"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_3910_3933.json"
+    }
+  },
+  "CLASH_1102_1133": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1102_1133",
+    "media_sha256": "d3d2fb693305e292e4eafde71bd07d1c86696bc16287d6e4489579fb2ce2fdeb",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1102,
+    "last": 1133,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "A low heroic",
+      "B close start"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1102_1133",
+      "sha256": "9aa2b61e127d26db22ed189e2c2236e8a9a614c87cad6056916cecaa38899057",
+      "base_sha256": "d3d2fb693305e292e4eafde71bd07d1c86696bc16287d6e4489579fb2ce2fdeb",
+      "changed_ticks": [
+        "1125"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1102_1133.json"
+    }
+  },
+  "SEG4_3934_3957": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3934_3957",
+    "media_sha256": "564ad5b2ef1656fe7c3a7db1065388b77dd618879d5135232a8d2a511828dd9f",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3934,
+    "last": 3957,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C03"
+    ]
+  },
+  "SEG6_6678_6689": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6678_6689",
+    "media_sha256": "1b1160f405dab277ef47037325aa412cf92cece6bef3986c62f51f4011213e06",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6678,
+    "last": 6689,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG1_856_887": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_856_887",
+    "media_sha256": "bc3c0131a9c63804d3f5b3ac7c87c616757ba6163d71b5e9812ef6ba67f7d41d",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 856,
+    "last": 887,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SEG3_3024_3055": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3024_3055",
+    "media_sha256": "874d5ceba2142e95f9a3904f76dda56f1513dc1e722b7fb6e5eef9be27a0e043",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3024,
+    "last": 3055,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SEG2_1716_1747": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1716_1747",
+    "media_sha256": "9ac64a5841e13b879815c1f4bbe86700ed6d525de09a60372ad21c4aa4084d50",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1716,
+    "last": 1747,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "SEG2_1748_1779": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1748_1779",
+    "media_sha256": "5c3f238e2b58586f396b9a43b3d32c473f3cfa2ce615866a0fbde31e7690344c",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1748,
+    "last": 1779,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "SEG3_3152_3183": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3152_3183",
+    "media_sha256": "72b67b238b1eb43afc44c7c131c6b4947fd25ec71b0a87778cafa6d3de4c52b0",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3152,
+    "last": 3183,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2",
+      "SEG3 C3"
+    ]
+  },
+  "SHIELD_2332_2363": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2332_2363",
+    "media_sha256": "c7a563fdb011012b41af69ce2bacd46ac0afe47348116ab87355abdcb173d7e1",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2332,
+    "last": 2363,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B08"
+    ]
+  },
+  "SEG4_4054_4077": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4054_4077",
+    "media_sha256": "11aee7fe8482670fb9f5141c809244e16f157cad08ad2a5d297cf215c98845b4",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4054,
+    "last": 4077,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C04"
+    ]
+  },
+  "SHIELD_2364_2395": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2364_2395",
+    "media_sha256": "4d762bef6a431c32b63f414cb39c3a5abd774e091bfd7db21f0980f546944d9d",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2364,
+    "last": 2395,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B08",
+      "B09"
+    ]
+  },
+  "SEG3_3280_3311": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3280_3311",
+    "media_sha256": "41f5e0c8df00c5a01908a1ed0ad87cbd78327099041829d173ca7712bcfe0af9",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3280,
+    "last": 3311,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG6_6606_6617": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6606_6617",
+    "media_sha256": "65a459329d28610283f93dff2f61928596bfef4d82fc008a3b18fb7a47dd71dd",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6606,
+    "last": 6617,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_3344_3375": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3344_3375",
+    "media_sha256": "5957abb38880f5d00e00de268bb4db346e07c2077af35b5d307fe84568cec204",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3344,
+    "last": 3375,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG3_3376_3407": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3376_3407",
+    "media_sha256": "67b2bfc5ddbd7953a9d6c21251d348102c9d1f1fb4111f9743f329abb8f55a58",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3376,
+    "last": 3407,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG6_6594_6605": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6594_6605",
+    "media_sha256": "25c0e5a07f04063a7ad18ff2ccf8390ab2764634bde064993a9345f7dccb1108",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6594,
+    "last": 6605,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_3408_3439": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3408_3439",
+    "media_sha256": "d33a8aaef0802148703321c789e38f7871bc012fed271294fcca87a5ae21a7ef",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3408,
+    "last": 3439,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SHIELD_2524_2555": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2524_2555",
+    "media_sha256": "fdb74d109f2dbde6c69dbf9b32d8a47ad7046c15d45efa0d0931c187526fe28d",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2524,
+    "last": 2555,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B12"
+    ]
+  },
+  "SEG6_6486_6497": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6486_6497",
+    "media_sha256": "6f9950b40c6362d8a9d1a8b4e23f355149387fb1d168714fec9213fa7a9af4ed",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6486,
+    "last": 6497,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide",
+      "S5 3244 father snap"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG6_6486_6497",
+      "sha256": "34d0a44aa00b241f20442548da4838a13a530017e7f3faaf77f32dbb794b99a5",
+      "base_sha256": "6f9950b40c6362d8a9d1a8b4e23f355149387fb1d168714fec9213fa7a9af4ed",
+      "changed_ticks": [
+        "6487"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG6_6486_6497.json"
+    }
+  },
+  "SHIELD_2684_2715": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2684_2715",
+    "media_sha256": "5bd898b9b3df2f0abf20fcf965d5d7867df11d758190e142155488ccef12914b",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2684,
+    "last": 2715,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B14"
+    ]
+  },
+  "SEG5_5596_5627": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5596_5627",
+    "media_sha256": "5ab5fe60a608d947ab90ef53adfedc34e625a8ca657d279cd121879aa5299ad6",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5596,
+    "last": 5627,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge",
+      "S5 2799 slippers teaser"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5596_5627",
+      "sha256": "6ae1605b3e9e3434a6362b5eed90483fb76def1550e06d824eec9843f6c2e127",
+      "base_sha256": "5ab5fe60a608d947ab90ef53adfedc34e625a8ca657d279cd121879aa5299ad6",
+      "changed_ticks": [
+        "5597"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5596_5627.json"
+    }
+  },
+  "SEG4_4318_4341": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4318_4341",
+    "media_sha256": "3bb9744508cbcdb6ec3914f4b63265f57f67301288aa51e962c0896fb3bcd203",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4318,
+    "last": 4341,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ]
+  },
+  "SEG3_3536_3567": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3536_3567",
+    "media_sha256": "ae9ca9995cccc6971e591d843d021adb67812c91b30001d24f04f24264999314",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3536,
+    "last": 3567,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG3_3600_3631": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3600_3631",
+    "media_sha256": "e53efc63b76bab9a3fbd50caa9dd68a00938bbeb3836b3f473a2280d0ccb4ec8",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3600,
+    "last": 3631,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SHIELD_2716_2747": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2716_2747",
+    "media_sha256": "116198bc01b35f66c33bb4a5d1c07fd1e91e1c2dcc96b9775a0ca37439144a94",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2716,
+    "last": 2747,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B14"
+    ]
+  },
+  "SEG5_5820_5851": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5820_5851",
+    "media_sha256": "027366bf8d8e219f1a181aca9dbc2bbc5c6090972f13b39833824cef0240ddec",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5820,
+    "last": 5851,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S6 2888 Lindverne reaction",
+      "S7 2919 red collar reaction"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5820_5851",
+      "sha256": "4ca2b7d1e1c83a3333fa101e9e0d50726d5bc004234311cdafe996d66118d565",
+      "base_sha256": "027366bf8d8e219f1a181aca9dbc2bbc5c6090972f13b39833824cef0240ddec",
+      "changed_ticks": [
+        "5837"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5820_5851.json"
+    }
+  },
+  "SEG6_6378_6389": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6378_6389",
+    "media_sha256": "117ca99f09be3f7ae76119795563cc31fc33ba825e093ebfadcf3006947db917",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6378,
+    "last": 6389,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6270_6281": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6270_6281",
+    "media_sha256": "e49be2981fe279fafc548d494224e447f40d092eaddbd023b71b7d66972eb4ab",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6270,
+    "last": 6281,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6294_6305": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6294_6305",
+    "media_sha256": "434e741fc0ac27197183a52e071a47cfab9c9b33f9ce4aed33c1733f0126d48c",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6294,
+    "last": 6305,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4582_4605": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4582_4605",
+    "media_sha256": "bae34214a23e63509b82597eac0ebc532911e9442570eb12c140df1f75b87cbf",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4582,
+    "last": 4605,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C10",
+      "SEG4_C11"
+    ],
+    "final_override": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4582_4605",
+      "sha256": "fe0c1f4f2e79099c1c1ac06e42fa062fc4f0bce6d1d8419666752058fc9457bc",
+      "base_sha256": "bae34214a23e63509b82597eac0ebc532911e9442570eb12c140df1f75b87cbf",
+      "changed_ticks": [
+        "4603"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4582_4605.json"
+    }
+  },
+  "SEG6_5960_5971": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_5960_5971",
+    "media_sha256": "688dd34883e895a45fd38553fc92a88d2ee6cd11eb847fba1372a859957187ec",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 5960,
+    "last": 5971,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG6_6150_6161": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6150_6161",
+    "media_sha256": "259f6300fb2b0d217a7573341cb91a8cd271d6fe4c6ee36345853ff1f9d526e2",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6150,
+    "last": 6161,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG6_6102_6113": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6102_6113",
+    "media_sha256": "f3781f6fe16891283f3582d8bfd5442e6565541a5207e5d5ca46ee172e743cd4",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6102,
+    "last": 6113,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG4_4678_4701": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4678_4701",
+    "media_sha256": "9ee9538bc0dd1346223a51d18ba88c924b143147ea754fb4989c01181a155731",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4678,
+    "last": 4701,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG4_4702_4725": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4702_4725",
+    "media_sha256": "fb3bdbce87055036825a0e2955916b88e5517f2e1eefe65fdc0657eea449961a",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4702,
+    "last": 4725,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG4_4750_4773": {
+    "host": "5090dv24",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4750_4773",
+    "media_sha256": "23885297927bd1e4187720ec9da2147348a29f36679d64064ef3c62db84338de",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4750,
+    "last": 4773,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 0.88,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG6_5990_6001": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_5990_6001",
+    "media_sha256": "c0ae72257fe4deb61a86537d8aa5faf05611411e346fee31959d3fd23cad86f4",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 5990,
+    "last": 6001,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG6_6014_6025": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6014_6025",
+    "media_sha256": "bbd594938e187f29a19a1230c185e18fe1d1af47a3d36a5070eb51f313b342a8",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6014,
+    "last": 6025,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG2_1840_1871": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1840_1871",
+    "media_sha256": "3582a47dc7047c4feabc6a006c5b416da8259f02acac51c6f11ad36fe8b348b7",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1840,
+    "last": 1871,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "SEG3_2864_2895": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2864_2895",
+    "media_sha256": "8083eff7e1c2ba72fe1229f8c476915017eea066e7dbfdec1e06fba44086bf4f",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2864,
+    "last": 2895,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C0",
+      "SEG3 C1"
+    ],
+    "final_override": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG3_2864_2895",
+      "sha256": "e5958d5e104d849ed50709d469ca30a8ec179a0a44395167d893212cef73d140",
+      "base_sha256": "8083eff7e1c2ba72fe1229f8c476915017eea066e7dbfdec1e06fba44086bf4f",
+      "changed_ticks": [
+        "2865"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG3_2864_2895.json"
+    }
+  },
+  "A1_34_65": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_34_65",
+    "media_sha256": "8d095e3bc7203c6354bec2e02d1ecc2424b7b3345a98c974f16d816b64f6de28",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 34,
+    "last": 65,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG4_3838_3861": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3838_3861",
+    "media_sha256": "8a980f229d20eaacfbbb4ac76ec9b887bb85640c8b9d774bd97d241105a4b380",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3838,
+    "last": 3861,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C00",
+      "SEG4_C01",
+      "SEG4_C02"
+    ],
+    "final_override": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_3838_3861",
+      "sha256": "c60f4483e69ec19ccde26b52a24e5ec830d2a57b074451b8d71bc002539dc21b",
+      "base_sha256": "8a980f229d20eaacfbbb4ac76ec9b887bb85640c8b9d774bd97d241105a4b380",
+      "changed_ticks": [
+        "3845"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_3838_3861.json"
+    }
+  },
+  "SHIELD_2044_2075": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2044_2075",
+    "media_sha256": "c7b96bdb158832dd7df3b73ea984309af722948cb361736ea6c77598b5fb924e",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2044,
+    "last": 2075,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B03"
+    ]
+  },
+  "SHIELD_2076_2107": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2076_2107",
+    "media_sha256": "80a33bc702a85f2fe2777b5a75f9372f89511c23299fbf2784e0967cf95aa5f8",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2076,
+    "last": 2107,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B03"
+    ]
+  },
+  "SEG6_6726_6737": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6726_6737",
+    "media_sha256": "5c019c1d036ed714ac4ab002895d6492e241bc171a1b12b804a762e8ffebe1bc",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6726,
+    "last": 6737,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "CLASH_1070_1101": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1070_1101",
+    "media_sha256": "95d7e27a205a36577f6191dbc721c9a76eb6d1c39afd2377e93800047c2ea370",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1070,
+    "last": 1101,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "A low heroic"
+    ]
+  },
+  "A4_194_207": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_194_207",
+    "media_sha256": "70231abe72b30f7d839afd68eee0fca11a96dcbee52914811bb724c46da4df99",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 194,
+    "last": 207,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG4_3862_3885": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3862_3885",
+    "media_sha256": "cfa57b63d9e44857543202bad610660d258ba5399c7322ed65a1cd7802943bbb",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3862,
+    "last": 3885,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C02"
+    ]
+  },
+  "A1_130_161": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_130_161",
+    "media_sha256": "161f3baf174590712f49b3e2a0efe9827805bc130bbaa54b37bafc17b8c11832",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 130,
+    "last": 161,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG1_760_791": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_760_791",
+    "media_sha256": "5b22a3ac155bb969a9581ae7a4da8cc7ae02d575f17a378e162a64376b8e2bd2",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 760,
+    "last": 791,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1B low tracking"
+    ]
+  },
+  "SEG6_6702_6713": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6702_6713",
+    "media_sha256": "0a595e192715544528de14e7516c1a628cec9572be1bae616025d9f04a67856e",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6702,
+    "last": 6713,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_2960_2991": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2960_2991",
+    "media_sha256": "63f5906a79c02fac3c6b35fc5bc1711094f77ecb8b3321be2675b1ad8cf7b829",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2960,
+    "last": 2991,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SEG5_5148_5179": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5148_5179",
+    "media_sha256": "a6180f9adb92e5322e59ebece776042d5c9b51a46ec9895c53b3673938bea0b4",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5148,
+    "last": 5179,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 2536 whip sword lock"
+    ]
+  },
+  "SEG2_1684_1715": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1684_1715",
+    "media_sha256": "5dbe308d8c01dfc9e5c064e2114456cdc4090ec78082f0aca62b440c47c5c4fb",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1684,
+    "last": 1715,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S24 impact insert",
+      "S25 exchange"
+    ],
+    "final_override": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1684_1715",
+      "sha256": "ba786a155d6d96760da197d9fe9f7268fb89782b123e31177fcb177c37ce41f7",
+      "base_sha256": "5dbe308d8c01dfc9e5c064e2114456cdc4090ec78082f0aca62b440c47c5c4fb",
+      "changed_ticks": [
+        "1703"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1684_1715.json"
+    }
+  },
+  "SEG1_920_951": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_920_951",
+    "media_sha256": "feda66bd0c94fe747c979c4f934786a54c56366d8a4f9e05b4a7e2da2da44741",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 920,
+    "last": 951,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SEG6_6654_6665": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6654_6665",
+    "media_sha256": "574f65cad88bd1d2f22fea3eed2fc03a4d5bfe5f065add7a263083cb24305be5",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6654,
+    "last": 6665,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SHIELD_2300_2331": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2300_2331",
+    "media_sha256": "96d784b4d58649b024a81eb94520cda957482abdb725a6c5520c611c8538e9f9",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2300,
+    "last": 2331,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B06",
+      "B07"
+    ],
+    "final_override": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2300_2331",
+      "sha256": "d6e93982eaad3c2cd96d4a9c4d8939b77bc429c83649263131de52c4d2246ab7",
+      "base_sha256": "96d784b4d58649b024a81eb94520cda957482abdb725a6c5520c611c8538e9f9",
+      "changed_ticks": [
+        "2307"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2300_2331.json"
+    }
+  },
+  "SEG5_5212_5243": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5212_5243",
+    "media_sha256": "d091a39a0aa0ae27af94117a0e3207862d57ddcff021ffc5fc608c2e7474c1e6",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5212,
+    "last": 5243,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 2605 reverse lock"
+    ]
+  },
+  "CLASH_1230_1261": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1230_1261",
+    "media_sha256": "dbb59ef7c803260efeb03b291f2c6308fd512b59a7382dbb433c04125a73040d",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1230,
+    "last": 1261,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "SEG6_6630_6641": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6630_6641",
+    "media_sha256": "86ee80142b7c9df2610b66970c54f86ee07d27422462e13596954afd81b03f5c",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6630,
+    "last": 6641,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_3184_3215": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3184_3215",
+    "media_sha256": "11448b06a5720c37f736914b05591435f42cdd3fb19b858107a82a9e3a1288ca",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3184,
+    "last": 3215,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C3",
+      "SEG3 C4"
+    ]
+  },
+  "CLASH_1358_1389": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1358_1389",
+    "media_sha256": "b42349369295d96f9509e9af9f6ac6183aeb35932447e0fde129b292557273c8",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1358,
+    "last": 1389,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "C low wide follow"
+    ]
+  },
+  "SEG4_4222_4245": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4222_4245",
+    "media_sha256": "a0a86b1f2d2f98173679d00991605f349de0357936b47d5561dd35081a9f4ebf",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4222,
+    "last": 4245,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C06"
+    ]
+  },
+  "SEG4_4150_4173": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4150_4173",
+    "media_sha256": "2cd1166b83dde6c53e609cc4749df8c0a5a3b5f35ba46be3a411cbf84e95fe7e",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4150,
+    "last": 4173,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C05"
+    ]
+  },
+  "SEG5_5436_5467": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5436_5467",
+    "media_sha256": "1e843b5e84d14ca585fff98cfa33cbf31014c879fa480b13206e617f366eb1f5",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5436,
+    "last": 5467,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SEG5_5500_5531": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5500_5531",
+    "media_sha256": "0b4253f1dbebfff66fbf94659631609209c94332dd88f8d42c1b278cde1ca8aa",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5500,
+    "last": 5531,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SHIELD_2588_2619": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2588_2619",
+    "media_sha256": "67ffff238dac5c589b731796a2d4ed8dcb58159380033ea84eb533b1b89c7f32",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2588,
+    "last": 2619,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B13"
+    ]
+  },
+  "SEG5_5532_5563": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5532_5563",
+    "media_sha256": "7c4044ef38a110e5ada00bd620c2c2c3a3731d5c3bec0e4d4f8531c2b1c06538",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5532,
+    "last": 5563,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SEG3_3760_3765": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3760_3765",
+    "media_sha256": "7a8c102469c31da4ea3c089da77458721f2b4403a4de9b6a85bfdc42df2c23b6",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3760,
+    "last": 3765,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG5_5564_5595": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5564_5595",
+    "media_sha256": "8332a4a6f899ef086db12eeaada63596f2dc32417a460938034c1d911e7b626f",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5564,
+    "last": 5595,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SEG5_5660_5691": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5660_5691",
+    "media_sha256": "63e3f2db55e73d2d7e5dd112ac1deb5908e321b167dbc061acdbe3d694cf404d",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5660,
+    "last": 5691,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 2799 slippers teaser"
+    ]
+  },
+  "SEG6_6426_6437": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6426_6437",
+    "media_sha256": "c2a4c33adce888c19a2119c39f8cc30a00d5a478d971c8f71aaf64329cc79e6b",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6426,
+    "last": 6437,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG3_3664_3695": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3664_3695",
+    "media_sha256": "e6041d67cc93d7f575bb4f67b15b56cf25153269f57ef55d3a4d77da3552f05d",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3664,
+    "last": 3695,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG4_4414_4437": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4414_4437",
+    "media_sha256": "3280f979680e87d57b02bb0d6b829be9437cf41cfca00cfe3f2f28ca5dea8dbf",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4414,
+    "last": 4437,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ]
+  },
+  "SEG4_4510_4533": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4510_4533",
+    "media_sha256": "dea6f07a271b4aff787f591a4cec9d70f7cc3d84dc4dc2e51be913b6c74a8fe8",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4510,
+    "last": 4533,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C09"
+    ]
+  },
+  "SEG6_6318_6329": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6318_6329",
+    "media_sha256": "bf629dd4b45e887351e295d30122b83309b21923a56fe69398f0ba63152421c2",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6318,
+    "last": 6329,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6342_6353": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6342_6353",
+    "media_sha256": "ecbdc2d807870290c9ad227c3cd734a9f5c9abd666647aa08c3b89c03da39f91",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6342,
+    "last": 6353,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG5_5884_5915": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5884_5915",
+    "media_sha256": "a6ca0c7d5995a4f37fc849eae15117ad4b6116115677efff0dc3869e5c27f7b6",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5884,
+    "last": 5915,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S7 2919 red collar reaction"
+    ]
+  },
+  "SEG4_4558_4581": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4558_4581",
+    "media_sha256": "4e5e8d86a6d6c57246c71068b2726d3c4e4ff2ea647fe0b4868797bb81291c09",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4558,
+    "last": 4581,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C10"
+    ]
+  },
+  "SEG6_6198_6209": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6198_6209",
+    "media_sha256": "731205d70b9d98dd5eb63b68dfa94773098637b8c3952c567bc25343083bcdb1",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6198,
+    "last": 6209,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 3090 Eldreda side CU"
+    ]
+  },
+  "SEG6_6246_6257": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6246_6257",
+    "media_sha256": "109bc6b0e450c98fa0406d697e55c4126011b70c8f2e61423dc81da0e385aa0a",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6246,
+    "last": 6257,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_5984_5989": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_5984_5989",
+    "media_sha256": "12c63a39b2779da84c7c9a3d8137016d94d441b9479e745d2b38d657840704ef",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 5984,
+    "last": 5989,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG4_4870_4893": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4870_4893",
+    "media_sha256": "f50d63adfb74c2fb1208360677d18b696246c1628965c5e5cd1c36ed1c653532",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4870,
+    "last": 4893,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C12"
+    ]
+  },
+  "SEG6_5972_5983": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_5972_5983",
+    "media_sha256": "72d9d5bb9d845fb0fb1e7babf167e3e5438996d40f59533254837e7b5198315c",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 5972,
+    "last": 5983,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU"
+    ]
+  },
+  "SEG6_6054_6065": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6054_6065",
+    "media_sha256": "35adf5eb836dc740e16efa5cbcb7a30d5bfc394d0ba4a12b2d8f87e2b4aabed8",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6054,
+    "last": 6065,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2980 Dracaene CU",
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG6_6078_6089": {
+    "host": "5090dv25",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6078_6089",
+    "media_sha256": "5c72653028fa4658a116a4a6dab894032c554356870dd09f143c00e8d45adb0d",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6078,
+    "last": 6089,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  },
+  "SEG2_1872_1881": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1872_1881",
+    "media_sha256": "6fa45281e4c2f6da9abed85e2903d9f7f361d72cee82539fe42925475105aa9e",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1872,
+    "last": 1881,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "SEG5_4984_5007": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_4984_5007",
+    "media_sha256": "84cc6d321ea1d0cccd0254cb29f48859156e69edfc193b4d560bcfae895f3f7c",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 4984,
+    "last": 5007,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1 2492 determined face"
+    ]
+  },
+  "A2_2_33": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/A2_2_33",
+    "media_sha256": "05d9304c5ecf006fb983a143daf296d6223b8812574da70221ea9881acd11413",
+    "tag": "A2",
+    "source_sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23",
+    "first": 2,
+    "last": 33,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "28mm ground observer"
+    ]
+  },
+  "CLASH_1038_1069": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1038_1069",
+    "media_sha256": "b825fa8a5aa13209004787a4c106087c6858e50e24ce47fe8ce7491532ed151e",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1038,
+    "last": 1069,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "A low heroic"
+    ]
+  },
+  "SHIELD_2108_2139": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2108_2139",
+    "media_sha256": "cc2112009305ecc7005137f9d9bee696a00aed39d33189852f2e43eae76a7e95",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2108,
+    "last": 2139,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B03"
+    ]
+  },
+  "CLASH_1166_1197": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1166_1197",
+    "media_sha256": "6c63e8ac3cea3122f5b63dc7f9b79be48fefcc744475cd216830c9b725f47da5",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1166,
+    "last": 1197,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B close start",
+      "C low wide follow"
+    ],
+    "final_override": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1166_1197",
+      "sha256": "a9fd880363fb9a0f650ba2ecaf9937fd5880ca3bf1d6ac664378372018df5685",
+      "base_sha256": "6c63e8ac3cea3122f5b63dc7f9b79be48fefcc744475cd216830c9b725f47da5",
+      "changed_ticks": [
+        "1175"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1166_1197.json"
+    }
+  },
+  "SEG1_888_919": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_888_919",
+    "media_sha256": "2eee036cfe3e9d43694810799214491d7f052cab431c0d3bbd84d81a70ae9881",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 888,
+    "last": 919,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SHIELD_2268_2299": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2268_2299",
+    "media_sha256": "95100cf357c182d4d479d5c5a0cae82f6d47346a87eea5c60a0b5378328691bf",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2268,
+    "last": 2299,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B06"
+    ]
+  },
+  "SEG4_4078_4101": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4078_4101",
+    "media_sha256": "60aceb80f4ee395d9ceacc4d1fc1df39d42ba9e125c40ef35634a6fdce956923",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4078,
+    "last": 4101,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C04",
+      "SEG4_BLACK",
+      "SEG4_C05"
+    ]
+  },
+  "SHIELD_2492_2523": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2492_2523",
+    "media_sha256": "48d49f834c48461653ee5bc049431f6bcbfb91a467f6af638f51e887f7378ac5",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2492,
+    "last": 2523,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B11"
+    ],
+    "final_override": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2492_2523",
+      "sha256": "75252d3d821d29ab5420a3dc5bc51298e164bd551870c858fc363ccdf210e107",
+      "base_sha256": "48d49f834c48461653ee5bc049431f6bcbfb91a467f6af638f51e887f7378ac5",
+      "changed_ticks": [
+        "2523"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2492_2523.json"
+    }
+  },
+  "SHIELD_2460_2491": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2460_2491",
+    "media_sha256": "908371b54e1a4145f99fda376ba312e7d87a33bc31218e158df6c7504d61a6f9",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2460,
+    "last": 2491,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B10",
+      "B11"
+    ]
+  },
+  "SHIELD_2652_2683": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2652_2683",
+    "media_sha256": "439fc81d12751d37320ffc060f66b2e77813c2309df412c42fa7ad5c9accbfc2",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2652,
+    "last": 2683,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B13",
+      "B14"
+    ]
+  },
+  "SEG3_3568_3599": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3568_3599",
+    "media_sha256": "1cf58da4640ab79e99b9e52a36de1d9c30ed4ebf139f5b0209555237eecc949e",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3568,
+    "last": 3599,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG5_5756_5787": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5756_5787",
+    "media_sha256": "add222a9761779ffeae93e193f59adce18172c9c1da5970269c892ccc110375e",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5756,
+    "last": 5787,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 2799 slippers teaser",
+      "S6 2888 Lindverne reaction"
+    ],
+    "final_override": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5756_5787",
+      "sha256": "4730cf2a4800672204b7c29125ae6cb4e34b65e3c2a1a4984dc60c217d528f56",
+      "base_sha256": "add222a9761779ffeae93e193f59adce18172c9c1da5970269c892ccc110375e",
+      "changed_ticks": [
+        "5775"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5756_5787.json"
+    }
+  },
+  "SEG6_6282_6293": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6282_6293",
+    "media_sha256": "000ffbf8387ccf77a03efcc9ce3f16f1d298e83762914a9a0994846e7116111b",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6282,
+    "last": 6293,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4630_4653": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4630_4653",
+    "media_sha256": "b4f432b8102c3924a36e757ed21ff9cb40417981a77af3a279bae76a40d8b209",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4630,
+    "last": 4653,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG4_4942_4965": {
+    "host": "5090dv26",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4942_4965",
+    "media_sha256": "44ed60a44d224367e74d467aec3726785d7f3b01c6633b6ad9e5cd9cc7289a13",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4942,
+    "last": 4965,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C14"
+    ]
+  },
+  "SEG4_3766_3789": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3766_3789",
+    "media_sha256": "a52639aa90680ee56f06587019ed566c171dd6953e010da7be8e625ca4e41e9c",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3766,
+    "last": 3789,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C00"
+    ]
+  },
+  "A4_2_33": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/A4_2_33",
+    "media_sha256": "c203a2b21e2b5b1e3f3cd3c04e342f007d63dfd68dbfd7658c1a20411bc70a7f",
+    "tag": "A4",
+    "source_sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "first": 2,
+    "last": 33,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG4_3790_3813": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_3790_3813",
+    "media_sha256": "a8bd6ee28a3c18ab839ea35b839cc672c57c424322e6548a64c2deb7f4021090",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 3790,
+    "last": 3813,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C00"
+    ]
+  },
+  "A1_2_33": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_2_33",
+    "media_sha256": "0a43e81da3dac01166dbb1fa17c2e20c1f269330bf3a38391ff76cfd96fba382",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 2,
+    "last": 33,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG2_1460_1491": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1460_1491",
+    "media_sha256": "74519a3fbd7c5b83abe3f904c52947664a06c761006a8571ebe9808a64bc3f5a",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1460,
+    "last": 1491,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S20 approach"
+    ]
+  },
+  "A3_2_33": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/A3_2_33",
+    "media_sha256": "e82c958e6cbc39cf229c34c749ccf562f9152e97aca41f6d5a91c6a2c8ac21ba",
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 2,
+    "last": 33,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "75-frame lateral dolly"
+    ]
+  },
+  "SEG2_1524_1555": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1524_1555",
+    "media_sha256": "bdbedf80e402593063412515caeebc31659c0a3c4a54c5b436a0b705743bab9c",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1524,
+    "last": 1555,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S21 blade clash"
+    ]
+  },
+  "A2_34_65": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/A2_34_65",
+    "media_sha256": "272bafe2bd7c31d063445230c4ba5cc613c79594478e69bac2219221f0ec4a97",
+    "tag": "A2",
+    "source_sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23",
+    "first": 34,
+    "last": 65,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "28mm ground observer"
+    ]
+  },
+  "SEG2_1556_1587": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1556_1587",
+    "media_sha256": "8bc70923fd1748d18e9a60d3c67dca9874e6adb8bc42dbbed42e6878e0eba805",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1556,
+    "last": 1587,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S21 blade clash",
+      "S22 counter close"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1556_1587",
+      "sha256": "1cdfa1d7604a54beec229f0dfd912b9d69537b3928ed9b2635ef974e2f7e4062",
+      "base_sha256": "8bc70923fd1748d18e9a60d3c67dca9874e6adb8bc42dbbed42e6878e0eba805",
+      "changed_ticks": [
+        "1557"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1556_1587.json"
+    }
+  },
+  "A1_194_213": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/A1_194_213",
+    "media_sha256": "37f1609adfde2a5d7b62d7b17417c7275d55c7154dcd7e07f3f419f08ded13e1",
+    "tag": "A1",
+    "source_sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "first": 194,
+    "last": 213,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "Camera"
+    ]
+  },
+  "SEG6_6714_6725": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6714_6725",
+    "media_sha256": "f8f654f310ca6747ca5e863a32688d95c58180b336c1ddaa9bff5d268ec8a636",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6714,
+    "last": 6725,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG2_1588_1619": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1588_1619",
+    "media_sha256": "5a7a88daaade497cc8ffe9ce18cfc0775a30f9c59cde30d82323c8fcc8b3ebed",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1588,
+    "last": 1619,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S22 counter close",
+      "S23 Titan recoil"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1588_1619",
+      "sha256": "3ddbfc2f1430d5852a62850eddb92e853f0ffd3c1f377a78e07caa8d6f6c6690",
+      "base_sha256": "5a7a88daaade497cc8ffe9ce18cfc0775a30f9c59cde30d82323c8fcc8b3ebed",
+      "changed_ticks": [
+        "1591"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1588_1619.json"
+    }
+  },
+  "CLASH_1134_1165": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/CLASH_1134_1165",
+    "media_sha256": "aba1dd41c31bca90ed875a00171974ec389ad972bbe3da3832fd260349a727cf",
+    "tag": "CLASH",
+    "source_sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "first": 1134,
+    "last": 1165,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B close start"
+    ]
+  },
+  "SEG2_1620_1651": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1620_1651",
+    "media_sha256": "e78ee747858c9670c0e7031dfdb0257fd6980e8182407e1de297a83f9f10e6a6",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1620,
+    "last": 1651,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S23 Titan recoil"
+    ]
+  },
+  "SEG3_2992_3023": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_2992_3023",
+    "media_sha256": "c56bc2ac04f981aa20f23db9b5512179b4355b79736f8b4167880d72db3f13fc",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 2992,
+    "last": 3023,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C2"
+    ]
+  },
+  "SEG2_1652_1683": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1652_1683",
+    "media_sha256": "c562516c01c438e961258a53a7a90e56281db731c1a267e9ff4e300c44c9e03b",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1652,
+    "last": 1683,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S23 Titan recoil",
+      "S24 impact insert"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1652_1683",
+      "sha256": "d811246f55cf9cbe86cd76d42b69f183fc0e5e03efacb9fff44ad6c7a3582667",
+      "base_sha256": "c562516c01c438e961258a53a7a90e56281db731c1a267e9ff4e300c44c9e03b",
+      "changed_ticks": [
+        "1671"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1652_1683.json"
+    }
+  },
+  "SEG5_5180_5211": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5180_5211",
+    "media_sha256": "c9f411c8511c9a860347c8bdc2ae624dc8b5f6667cfa5573eedecb0d2230a761",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5180,
+    "last": 5211,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 2536 whip sword lock",
+      "S3 2605 reverse lock"
+    ]
+  },
+  "SHIELD_2236_2267": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2236_2267",
+    "media_sha256": "586da33ed02e94f560a2d7bd23aec9d8480ae585e9f324061dfef5ae916e1bab",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2236,
+    "last": 2267,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B06"
+    ]
+  },
+  "SEG1_952_973": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG1_952_973",
+    "media_sha256": "88834a5faeca0a8c472d889d4544fea5d23b8e0586ac40dfec56172a52bcb701",
+    "tag": "SEG1",
+    "source_sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "first": 952,
+    "last": 973,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S1C tilt / orbit / whip"
+    ]
+  },
+  "SEG2_1780_1807": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1780_1807",
+    "media_sha256": "4d145908daacacc802dd72262cfde0d46473562637ead5f38574c9282dd88cae",
+    "tag": "SEG2",
+    "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "first": 1780,
+    "last": 1807,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S25 exchange"
+    ]
+  },
+  "SEG4_4030_4053": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4030_4053",
+    "media_sha256": "354aaf0316132dac926a0acef21f54d70f5c4a4a72f0293cadce5f12dc3ccc3a",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4030,
+    "last": 4053,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C04"
+    ]
+  },
+  "SEG5_5244_5275": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5244_5275",
+    "media_sha256": "d7edb63a678feb77f8fb99bd28ce6416cc0a31c8dd8021d4c7e4f21bb423fba9",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5244,
+    "last": 5275,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 2605 reverse lock"
+    ]
+  },
+  "SEG5_5308_5339": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5308_5339",
+    "media_sha256": "e0f2da97949d306b56657b428dd3bfd1377547538abda82936866f4309894347",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5308,
+    "last": 5339,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 2605 reverse lock"
+    ]
+  },
+  "SHIELD_2396_2427": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2396_2427",
+    "media_sha256": "7b36911ede9d7bf9a05897d8b222ff549c056be1c311f0dbc42da4cefbc21c9c",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2396,
+    "last": 2427,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B09"
+    ]
+  },
+  "SEG6_6618_6629": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6618_6629",
+    "media_sha256": "9063526a7ed4edd1bbb25b1f2ff950692cf66bc1de439859e2bae482992f99fd",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6618,
+    "last": 6629,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG3_3312_3343": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3312_3343",
+    "media_sha256": "8e122727a41a45d9aaf47e44f3d748ea9c487a9b48223daa3323ef80ef9c55eb",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3312,
+    "last": 3343,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG6_6582_6593": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6582_6593",
+    "media_sha256": "b09683dfef633ad1466c92b292ce19d7b8cd04cf946cc1a286c7b40f82b3428c",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6582,
+    "last": 6593,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG4_4126_4149": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4126_4149",
+    "media_sha256": "a1e22d2c3e0c8b0e8ac74685c7898196b1fb1beef8326569759d2d62341a587d",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4126,
+    "last": 4149,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C05"
+    ]
+  },
+  "SEG6_6558_6569": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6558_6569",
+    "media_sha256": "ad43b06e5134639a4032d8f394270eb1b05bfea78a04093b6f9e5a8740befdfa",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6558,
+    "last": 6569,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SEG5_5468_5499": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5468_5499",
+    "media_sha256": "49cd674fb39db5740a1cc3953ec46d7a5c6f5d7d2e38113cdf440da89ff6f96b",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5468,
+    "last": 5499,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 2685 diagonal lunge"
+    ]
+  },
+  "SHIELD_2620_2651": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2620_2651",
+    "media_sha256": "9238af0b06086c5b25d845c8e2a552f1721ecef3483c68b052d8b5792e267188",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2620,
+    "last": 2651,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B13"
+    ]
+  },
+  "SEG4_4246_4269": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4246_4269",
+    "media_sha256": "30de404e1c5e3a46225c267ea78e529fde04020d8a7c3d30d83afde8be8ae901",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4246,
+    "last": 4269,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C06",
+      "SEG4_C07"
+    ]
+  },
+  "SEG6_6474_6485": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6474_6485",
+    "media_sha256": "86c9d1e1c472a24d705303d889e744892919d7d729e35a2bacd7c4b112ce7b6b",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6474,
+    "last": 6485,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6510_6521": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6510_6521",
+    "media_sha256": "f79a1c4ccdc566903a6d184a8382ec081008df48a7a30d225d43c29fb7b83608",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6510,
+    "last": 6521,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S5 3244 father snap"
+    ]
+  },
+  "SHIELD_2748_2767": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SHIELD_2748_2767",
+    "media_sha256": "a3ae6af365184e3e2c04bc4217d241400632061de72fb637aeef832604a4d10b",
+    "tag": "SHIELD",
+    "source_sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "first": 2748,
+    "last": 2767,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "B14"
+    ]
+  },
+  "SEG4_4294_4317": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4294_4317",
+    "media_sha256": "b0d82e2cbd7d38a48b675226a27928df0fb1764615764c9a01285033fb27bcc5",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4294,
+    "last": 4317,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C07"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4294_4317",
+      "sha256": "d5b376f6622e092afdc3422dcb816e3aced74361be7d44590b1e419872d414f8",
+      "base_sha256": "b0d82e2cbd7d38a48b675226a27928df0fb1764615764c9a01285033fb27bcc5",
+      "changed_ticks": [
+        "4317"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4294_4317.json"
+    }
+  },
+  "SEG3_3504_3535": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3504_3535",
+    "media_sha256": "635a10dbea18af7df09d419121b8405f6aeaa9565a84d4e2490df4f040d3e8ed",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3504,
+    "last": 3535,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG3_3696_3727": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3696_3727",
+    "media_sha256": "bfa9c4d4195396ea87b093f8cd0195008dfa07b3dd8a05e949ee1701fcb2a357",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3696,
+    "last": 3727,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG5_5948_5959": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG5_5948_5959",
+    "media_sha256": "ec32a3c08bed31f71639d02f29b4a2b7888443b79487da332f072110c05f784b",
+    "tag": "SEG5",
+    "source_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "first": 5948,
+    "last": 5959,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S7 2919 red collar reaction"
+    ]
+  },
+  "SEG3_3728_3759": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG3_3728_3759",
+    "media_sha256": "1e6951e751398a5c5fff9e9114bb941eba054611c419c19f8afcf0bd4c7e5ce8",
+    "tag": "SEG3",
+    "source_sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "first": 3728,
+    "last": 3759,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG3 C5"
+    ]
+  },
+  "SEG4_4438_4461": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4438_4461",
+    "media_sha256": "2a52d1bee416a5d48d036b35fc9f0bb4626d9179fe3a3414f8adf61628ed15c7",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4438,
+    "last": 4461,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C08"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4438_4461",
+      "sha256": "921a46c20aacfc7bbd729268be405d18a864eb1a6c16034ac2ff0be53d4870f6",
+      "base_sha256": "2a52d1bee416a5d48d036b35fc9f0bb4626d9179fe3a3414f8adf61628ed15c7",
+      "changed_ticks": [
+        "4461"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4438_4461.json"
+    }
+  },
+  "SEG6_6402_6413": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6402_6413",
+    "media_sha256": "81aec05ac19e84f44340457040fc14e6b77e9c97c6be18ba3512c2480c32cac5",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6402,
+    "last": 6413,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG6_6390_6401": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6390_6401",
+    "media_sha256": "deb33ad95c406b6d67d164d4521be4184f1caa8bd77199497c2e68c95c4da48e",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6390,
+    "last": 6401,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S4 3123 group wide"
+    ]
+  },
+  "SEG4_4486_4509": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4486_4509",
+    "media_sha256": "e00f16465488938552f43132b3d534b4631367e27102751471a2e696f48a4c8a",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4486,
+    "last": 4509,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C09"
+    ]
+  },
+  "SEG4_4606_4629": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4606_4629",
+    "media_sha256": "65cc04b1d506b975b4b7227e90f82d824341cda25bf5281ae71a541c568a9b61",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4606,
+    "last": 4629,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C11"
+    ]
+  },
+  "SEG6_6234_6245": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6234_6245",
+    "media_sha256": "b0cdc64f138116c302652dbd680d6f4062ad8991605105d7b224b53baaf5fd78",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6234,
+    "last": 6245,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 3090 Eldreda side CU"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG6_6234_6245",
+      "sha256": "b0cdc64f138116c302652dbd680d6f4062ad8991605105d7b224b53baaf5fd78",
+      "base_sha256": "b0cdc64f138116c302652dbd680d6f4062ad8991605105d7b224b53baaf5fd78",
+      "changed_ticks": [
+        "6245"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG6_6234_6245.json"
+    }
+  },
+  "SEG6_6186_6197": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6186_6197",
+    "media_sha256": "0c6bff30050079d8b42ce709eaf9babc1132b51db83066622f56d30318c6c02e",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6186,
+    "last": 6197,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 3090 Eldreda side CU"
+    ]
+  },
+  "SEG6_6222_6233": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6222_6233",
+    "media_sha256": "7a2c3de2d3c9ef03befa17c2271393e1c91bb2f4ebc67313db4b632eb5e40fb7",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6222,
+    "last": 6233,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S3 3090 Eldreda side CU"
+    ]
+  },
+  "SEG4_4822_4845": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4822_4845",
+    "media_sha256": "d47291ee5d5fbd5e063a44c43909d9547e059e899c64f6d7bbbcc7a65db4ab97",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4822,
+    "last": 4845,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C12"
+    ]
+  },
+  "SEG4_4846_4869": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4846_4869",
+    "media_sha256": "c18fef72d92ec6352f52d79ded2de78cd3eafff8ab5f00cf019e6e146610e361",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4846,
+    "last": 4869,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C12"
+    ]
+  },
+  "SEG4_4894_4917": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG4_4894_4917",
+    "media_sha256": "5bfa69c141124323f06840763a9fcafd6ee9c6d77256e8e34f4bd234eea45e3c",
+    "tag": "SEG4",
+    "source_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "first": 4894,
+    "last": 4917,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "SEG4_C12",
+      "SEG4_C13"
+    ],
+    "final_override": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4894_4917",
+      "sha256": "9304f1f6cfd67be883530fd7bf62c4fde36f265945afd8ba16cdd990d59671a1",
+      "base_sha256": "5bfa69c141124323f06840763a9fcafd6ee9c6d77256e8e34f4bd234eea45e3c",
+      "changed_ticks": [
+        "4895"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4894_4917.json"
+    }
+  },
+  "SEG6_6066_6077": {
+    "host": "5090dv27",
+    "remote": "/data/r10render/look3/look6-4k60/results/SEG6_6066_6077",
+    "media_sha256": "2d762963dcede9867fa59b40d1f38c7203f774afb80caa3fe3005c4aa70a8975",
+    "tag": "SEG6",
+    "source_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "first": 6066,
+    "last": 6077,
+    "source_fps": 30,
+    "scene_samples": 64,
+    "width": 3840,
+    "height": 2160,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "shadow_factor": 1.0,
+    "cameras": [
+      "S2 3030 father MCU"
+    ]
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "tag": "SEG2",
+  "first": 1910,
+  "last": 1979,
+  "lighting": "Authored lighting of low-angle sword shot",
+  "scripts": {
+    "restore_shot.py": "4a73b8248f551e46eee46bc88aefadf18de6d80095067f3b7c7f7ceffeb7b933",
+    "render.sh": "1f4c6ed9807eeba74584438188a5cc0ddb1d9fb930d9744cd365bdc5fa925398",
+    "verify_piece.py": "ecc9e158e4cf745e6d8f6e25ef0b85128975575678ffca52fc5aa1e6cb9b8e57"
+  },
+  "frames": {
+    "1910": {
+      "host": "5090dv22",
+      "time": 955,
+      "camera": "B00",
+      "sha256": "4660cda41b709baea8b658953b8f3a38a1ab87600af306432c3494866e2b9312",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1912": {
+      "host": "5090dv22",
+      "time": 956,
+      "camera": "B00",
+      "sha256": "bdeec6c79af70d4634f64819caf9e32e500862a8138e3a4789b6a352e4cc5296",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1914": {
+      "host": "5090dv22",
+      "time": 957,
+      "camera": "B00",
+      "sha256": "4d79dd0c2e2725d29d42e8e0e20437c309afce3e774c1a9f8c8a8bf34e04c7ad",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1916": {
+      "host": "5090dv22",
+      "time": 958,
+      "camera": "B00",
+      "sha256": "344804ee8d596b06695e7072a6ecd4d572860c919f69bb55c3897aecfc34bdaa",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1918": {
+      "host": "5090dv22",
+      "time": 959,
+      "camera": "B00",
+      "sha256": "1a8be0c610495594aec45efce50a7374d83288b1281fbfaafb3e208d926d7fed",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1920": {
+      "host": "5090dv22",
+      "time": 960,
+      "camera": "B00",
+      "sha256": "a9318f4fd771b007aa0bef61425dfe555ea99d737be436e82cdb1a6daaa45fa2",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1922": {
+      "host": "5090dv22",
+      "time": 961,
+      "camera": "B00",
+      "sha256": "954856b4b9716e63d28faa68d029d33c3ded685d9803c1a7f5b20990ae02223b",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1924": {
+      "host": "5090dv22",
+      "time": 962,
+      "camera": "B00",
+      "sha256": "4c3f2686f2ee91f1d3428603001272e2ed5814372384c34ebdb9da480aac684a",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1926": {
+      "host": "5090dv22",
+      "time": 963,
+      "camera": "B00",
+      "sha256": "5fedfb5628a300d8483de122846d95ab00b6316ed6cf750a7cf228b6cb7dd47d",
+      "source": "native 4K archive",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7"
+    },
+    "1911": {
+      "host": "5090dv22",
+      "time": 955.5,
+      "camera": "B00",
+      "sha256": "fe83f9d0f8c2c84c96773c8fed8b4ee66877dd7892dadb16ecafa437861c00ce",
+      "source": "60 Hz half exposure"
+    },
+    "1913": {
+      "host": "5090dv22",
+      "time": 956.5,
+      "camera": "B00",
+      "sha256": "6746c91ee707e4819537f3548d3b84fb4c4917c32b75ddc138a6a680df2d89be",
+      "source": "60 Hz half exposure"
+    },
+    "1915": {
+      "host": "5090dv22",
+      "time": 957.5,
+      "camera": "B00",
+      "sha256": "6daf698e8f64fee7210fb33abca2e83896bae610acac2c55e20ab7d5ebc98df8",
+      "source": "60 Hz half exposure"
+    },
+    "1917": {
+      "host": "5090dv22",
+      "time": 958.5,
+      "camera": "B00",
+      "sha256": "f09045a92a96ad4b2c777890601b55ef8669d86d104d130c46017f438350bc0e",
+      "source": "60 Hz half exposure"
+    },
+    "1919": {
+      "host": "5090dv22",
+      "time": 959.5,
+      "camera": "B00",
+      "sha256": "159d90c44a6fea2f675fab5509618fc206033f99447e3478f6e9ba02fd9e0746",
+      "source": "60 Hz half exposure"
+    },
+    "1921": {
+      "host": "5090dv22",
+      "time": 960.5,
+      "camera": "B00",
+      "sha256": "e4592c9d05bee83badbecf9816544f64f3428b23230138bfdf2415c8f9ff47b4",
+      "source": "60 Hz half exposure"
+    },
+    "1923": {
+      "host": "5090dv22",
+      "time": 961.5,
+      "camera": "B00",
+      "sha256": "f00bcb97587a1b60a8b163e3c898e2ea067f6fac62a439f72c2fdaa46fabe708",
+      "source": "60 Hz half exposure"
+    },
+    "1925": {
+      "host": "5090dv22",
+      "time": 962.5,
+      "camera": "B00",
+      "sha256": "2cdba839789646137e0377bc4bf3f1786fe685a685bfc7c92266fa020e4cf14f",
+      "source": "60 Hz half exposure"
+    },
+    "1927": {
+      "host": "5090dv22",
+      "time": 963.5,
+      "camera": "B00",
+      "sha256": "982194fa5da7db6a592ac26d58f3a561693b1f92130f8ba67d685a9533fb3160",
+      "source": "60 Hz half exposure"
+    },
+    "1928": {
+      "host": "5090dv26",
+      "time": 964,
+      "camera": "B00",
+      "sha256": "aaae3048760eb3d1d6759207aa1d1719491978b4958d222b099b60b35dc5219b",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1930": {
+      "host": "5090dv26",
+      "time": 965,
+      "camera": "B00",
+      "sha256": "db94de427e3303c845bcc234984dde057ca8bb141e93b9bfdb15ddad0582fe36",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1932": {
+      "host": "5090dv26",
+      "time": 966,
+      "camera": "B00",
+      "sha256": "f09758b6d4104ec4c7043fa14dbe68d09fd8bc5b5c7adb754348c0bf30d793c1",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1934": {
+      "host": "5090dv26",
+      "time": 967,
+      "camera": "B00",
+      "sha256": "32f3e8b29752e5c4247cc1bfd6e1a21f2f7fd72311b36b8e3f1de856cdef48f5",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1936": {
+      "host": "5090dv26",
+      "time": 968,
+      "camera": "B00",
+      "sha256": "33d8fbbc54ac27ed9cab10e0adf5c857a516bffaa2d8f6e170968138bb68c668",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1938": {
+      "host": "5090dv26",
+      "time": 969,
+      "camera": "B00",
+      "sha256": "0ff872c60af2f7b72efdc223133d807aa7c3f5eab702a70e31c9acd29fd06b33",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1940": {
+      "host": "5090dv26",
+      "time": 970,
+      "camera": "B00",
+      "sha256": "29e69c598ee3303a501335a4e1f44671a2148608e60d9274b9171a4958903fab",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1942": {
+      "host": "5090dv26",
+      "time": 971,
+      "camera": "B00",
+      "sha256": "db482cdf5eab19f55c5e0d6202f393d1041ab6b39468d3d19521f1074ce6b715",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1944": {
+      "host": "5090dv26",
+      "time": 972,
+      "camera": "B00",
+      "sha256": "ce8ee5477659de62a82d590c24e17210ee9f34ebf50ed1d056033864cb17517b",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1946": {
+      "host": "5090dv26",
+      "time": 973,
+      "camera": "B00",
+      "sha256": "00e97f0a8ad07fe97d52aa84ef4cb0f93b328f04705809a5fa7f837cbb70c3dd",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1948": {
+      "host": "5090dv26",
+      "time": 974,
+      "camera": "B00",
+      "sha256": "79d70e710e7aeb3f4f2003e491e6d29691293eddffd0effa43056e036783008e",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1950": {
+      "host": "5090dv26",
+      "time": 975,
+      "camera": "B00",
+      "sha256": "4cecbae0f42c6dd953ac6be73c51c8eaf4f09a8b639de0b0473a3a6fccdeba52",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1952": {
+      "host": "5090dv26",
+      "time": 976,
+      "camera": "B00",
+      "sha256": "9f20d5cbab48cc7e9b65d107688fb06620ac707e7b71fe59babef1c48d0e81bd",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1954": {
+      "host": "5090dv26",
+      "time": 977,
+      "camera": "B00",
+      "sha256": "b9bf0195e76a4eb8e99903ccd80364008b69919af9064f7be900928928d40ff3",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1956": {
+      "host": "5090dv26",
+      "time": 978,
+      "camera": "B00",
+      "sha256": "3dcbd7dd7b267e0f60271ddd2f39444f5b6f20f63fb3777559770f8c2f0fa580",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1958": {
+      "host": "5090dv26",
+      "time": 979,
+      "camera": "B00",
+      "sha256": "2fce8f72f0a6efb8c01159be7c5167cb4b27a27bf1a3a125d4a891f64c1d2dc7",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1960": {
+      "host": "5090dv26",
+      "time": 980,
+      "camera": "B00",
+      "sha256": "5a5e7721a6f5933557e5092a6f774105df97e2344d88483633a1373a15002fed",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1962": {
+      "host": "5090dv26",
+      "time": 981,
+      "camera": "B00",
+      "sha256": "2edd65ba9ac843226ab9cbb5260a951758877c06ec77edd06b70680277e1052c",
+      "source": "native 4K archive",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363"
+    },
+    "1947": {
+      "host": "5090dv26",
+      "time": 973.5,
+      "camera": "B00",
+      "sha256": "9676e8d3545f6ea5c718cfb6338ad838f32fbc12a75bc187dc4990b98a78e801",
+      "source": "60 Hz half exposure"
+    },
+    "1949": {
+      "host": "5090dv26",
+      "time": 974.5,
+      "camera": "B00",
+      "sha256": "2d884b50e8380dfb4010c98a5e9bd4563ecc340732c7bd376b8a24a6ea972d66",
+      "source": "60 Hz half exposure"
+    },
+    "1951": {
+      "host": "5090dv26",
+      "time": 975.5,
+      "camera": "B00",
+      "sha256": "26bd21425fb6ba20fe741c902e7c6f8d0f63524e3bfe944d8d1e1d68e2d48b5f",
+      "source": "60 Hz half exposure"
+    },
+    "1953": {
+      "host": "5090dv26",
+      "time": 976.5,
+      "camera": "B00",
+      "sha256": "8baac960681b53558a0798a627d09cdcf0b9ec00387ee90be0979a4aa04ad2f4",
+      "source": "60 Hz half exposure"
+    },
+    "1955": {
+      "host": "5090dv26",
+      "time": 977.5,
+      "camera": "B00",
+      "sha256": "0558c99e7a25fbc45b55f0f3ddcf3f48dedd0cabbe2ba472e0e7a527ac9f9a26",
+      "source": "60 Hz half exposure"
+    },
+    "1957": {
+      "host": "5090dv26",
+      "time": 978.5,
+      "camera": "B00",
+      "sha256": "5ce4941253fd91b024e4beb6ff369385aa49cd6d8cd90e27d658e73dae9bc66c",
+      "source": "60 Hz half exposure"
+    },
+    "1959": {
+      "host": "5090dv26",
+      "time": 979.5,
+      "camera": "B00",
+      "sha256": "1966165041862164c7851a43ec539e2c6b977948e77e55ab59f751a45d23e124",
+      "source": "60 Hz half exposure"
+    },
+    "1961": {
+      "host": "5090dv26",
+      "time": 980.5,
+      "camera": "B00",
+      "sha256": "f09185e4d81cf0e7ae5a7cbd58d6b735026c9f7e928420467e87e2f5b5ad022b",
+      "source": "60 Hz half exposure"
+    },
+    "1963": {
+      "host": "5090dv26",
+      "time": 981.5,
+      "camera": "B00",
+      "sha256": "a1541f26ff5c11a3d9d64481ba232724f83b2a9b4c26b949e1b4171d156bbbf3",
+      "source": "60 Hz half exposure"
+    },
+    "1929": {
+      "host": "5090dv26",
+      "time": 964.5,
+      "camera": "B00",
+      "sha256": "5c68505a3364a88e89db0442accd036d44bda427c790140a7da113339eb12b4d",
+      "source": "60 Hz half exposure"
+    },
+    "1931": {
+      "host": "5090dv26",
+      "time": 965.5,
+      "camera": "B00",
+      "sha256": "b3169bc371a5c8dc487e7909ea0e77b6a0965b4b5f463795424dfdc3f0ba4f5b",
+      "source": "60 Hz half exposure"
+    },
+    "1933": {
+      "host": "5090dv26",
+      "time": 966.5,
+      "camera": "B00",
+      "sha256": "2f22101380e2710bbb6dd8b3ec2ce0206493dc4afeacd722d3c5fc703e3ec997",
+      "source": "60 Hz half exposure"
+    },
+    "1935": {
+      "host": "5090dv26",
+      "time": 967.5,
+      "camera": "B00",
+      "sha256": "c48011df3c70a8a4334e21dbef67ec7fc51750e44e41da9df40f92ad1d9f2bd7",
+      "source": "60 Hz half exposure"
+    },
+    "1937": {
+      "host": "5090dv26",
+      "time": 968.5,
+      "camera": "B00",
+      "sha256": "8d468e7f66ab0801f7f472ad8536626809fec7060a680294e83a1fe9f6224756",
+      "source": "60 Hz half exposure"
+    },
+    "1939": {
+      "host": "5090dv26",
+      "time": 969.5,
+      "camera": "B00",
+      "sha256": "c1c8434a520ab3b91edcf6cffa5ea5eaeb11577d11c19f01d50a020911da77c0",
+      "source": "60 Hz half exposure"
+    },
+    "1941": {
+      "host": "5090dv26",
+      "time": 970.5,
+      "camera": "B00",
+      "sha256": "9b17275ff3ba02eb75abd838f420468316332a1b485db7ba82c765f31382d247",
+      "source": "60 Hz half exposure"
+    },
+    "1943": {
+      "host": "5090dv26",
+      "time": 971.5,
+      "camera": "B00",
+      "sha256": "bbd916d87da3aa0ff1a7eab6d58c711c6e19e6500368df97bac2ebbc44c48b5b",
+      "source": "60 Hz half exposure"
+    },
+    "1945": {
+      "host": "5090dv26",
+      "time": 972.5,
+      "camera": "B00",
+      "sha256": "5add9678a32982eb8b9148b8dffa25f009f84475a2e388289c585e1618a2824b",
+      "source": "60 Hz half exposure"
+    },
+    "1964": {
+      "host": "5090dv27",
+      "time": 982,
+      "camera": "B00",
+      "sha256": "f6e3211dfd0cb164a9b8d4e34ad16368eb280c0ac3380e63abb582256a2828fb",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1966": {
+      "host": "5090dv27",
+      "time": 983,
+      "camera": "B00",
+      "sha256": "0cbc401983ebe00456fbea4775cda58d85bdaa29e9913feb5f8835c2ded08c1d",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1968": {
+      "host": "5090dv27",
+      "time": 984,
+      "camera": "B00",
+      "sha256": "295464b92b4b7b22c1a37831f4f28aaba241ce52ab7bf7e7a985be8cffd64fbc",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1970": {
+      "host": "5090dv27",
+      "time": 985,
+      "camera": "B00",
+      "sha256": "afda98c82e6ba94ca1058d39e01e8cc53d815132a8ba5ddbb3c06482c9ad3365",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1972": {
+      "host": "5090dv27",
+      "time": 986,
+      "camera": "B00",
+      "sha256": "f9f1f6ebb9eca2bcbf440ae8181dc67abffb41d8602374ba6e6bf5aab3db8057",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1974": {
+      "host": "5090dv27",
+      "time": 987,
+      "camera": "B00",
+      "sha256": "5f07b72d1de97a7a4f049c63e835eb399d93a45aff4c176a9724b75c62fdd670",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1976": {
+      "host": "5090dv27",
+      "time": 988,
+      "camera": "B00",
+      "sha256": "b5bc7cff2d03d6f2414c11622d2b9db24f241f1e17afe912e2fcef4cd86aaa14",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1978": {
+      "host": "5090dv27",
+      "time": 989,
+      "camera": "B00",
+      "sha256": "3b378651a250a90a3b45db2ef108662fea188d20840edbf53d607eb3feca5d73",
+      "source": "native 4K archive",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3"
+    },
+    "1965": {
+      "host": "5090dv27",
+      "time": 982.5,
+      "camera": "B00",
+      "sha256": "24ec186f6b3b393597bd284f3fedd678c529921daad4b48a6edd56a4048ee639",
+      "source": "60 Hz half exposure"
+    },
+    "1967": {
+      "host": "5090dv27",
+      "time": 983.5,
+      "camera": "B00",
+      "sha256": "0470686b23736d8ccff5b06dc4576ea948e012ef42a28b7574dcebf122895f56",
+      "source": "60 Hz half exposure"
+    },
+    "1969": {
+      "host": "5090dv27",
+      "time": 984.5,
+      "camera": "B00",
+      "sha256": "6967b4b340089b11e25b33bfea7095db35449d75c9d0561e2899e960e7bd76dd",
+      "source": "60 Hz half exposure"
+    },
+    "1971": {
+      "host": "5090dv27",
+      "time": 985.5,
+      "camera": "B00",
+      "sha256": "621cf946d6606e7fb87632d91a41836abcdfa3c0931b24f2d4cc3312f465bb24",
+      "source": "60 Hz half exposure"
+    },
+    "1973": {
+      "host": "5090dv27",
+      "time": 986.5,
+      "camera": "B00",
+      "sha256": "8b1206e544ad5e7b045ea1ddf920bfa2197f42e44c68faae54b0dbba6f744953",
+      "source": "60 Hz half exposure"
+    },
+    "1975": {
+      "host": "5090dv27",
+      "time": 987.5,
+      "camera": "B00",
+      "sha256": "a6e8e42243a998ecf0296fe68b98ca81aa16a3d328ec1a536200bb1b7e9cf735",
+      "source": "60 Hz half exposure"
+    },
+    "1977": {
+      "host": "5090dv27",
+      "time": 988.5,
+      "camera": "B00",
+      "sha256": "ef5795234b82ef3663cc1c8321b3cddd056f03ccd3e595d4d13b4bf027636f9e",
+      "source": "60 Hz half exposure"
+    },
+    "1979": {
+      "host": "5090dv27",
+      "time": 989.5,
+      "camera": "B00",
+      "sha256": "3806477a36d639b1347fba4ac2f5944095cc7db532408fdfcc4018ae88fceee0",
+      "source": "60 Hz half exposure"
+    }
+  },
+  "source_evidence": [
+    {
+      "tag": "SEG2",
+      "first": 946,
+      "last": 963,
+      "timeline_first": 946,
+      "timeline_last": 963,
+      "host": "5090dv22",
+      "gpu_attempt_utc_epoch": 1797000748.413492,
+      "local_hevc": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look4-4k/chunks/SEG2_946_963.mp4",
+      "chunk_sha256": "e21a794d63bc34e2c4c31d75e6237bda2d3b9985cd45f740f16cdd87de2aa0e7",
+      "local_png": null,
+      "remote_png": "/data/r10render/look3/look4-4k/results/SEG2_946_963/frames/f_%04d.png",
+      "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+      "source_evidence": "signed_stage_unchanged_through_first_png",
+      "source_local": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG2-perf.blend",
+      "staged_current": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+      "source_catalog": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend"
+    },
+    {
+      "tag": "SEG2",
+      "first": 964,
+      "last": 981,
+      "timeline_first": 964,
+      "timeline_last": 981,
+      "host": "5090dv26",
+      "gpu_attempt_utc_epoch": 1797000770.920913,
+      "local_hevc": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look4-4k/chunks/SEG2_964_981.mp4",
+      "chunk_sha256": "e6aead714dbdd53e787b3110270952efa8ff833f80ceaa05486b6d31c4092363",
+      "local_png": null,
+      "remote_png": "/data/r10render/look3/look4-4k/results/SEG2_964_981/frames/f_%04d.png",
+      "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+      "source_evidence": "signed_stage_unchanged_through_first_png",
+      "source_local": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG2-perf.blend",
+      "staged_current": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+      "source_catalog": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend"
+    },
+    {
+      "tag": "SEG2",
+      "first": 982,
+      "last": 989,
+      "timeline_first": 982,
+      "timeline_last": 989,
+      "host": "5090dv27",
+      "gpu_attempt_utc_epoch": 1797000780.445976,
+      "local_hevc": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look4-4k/chunks/SEG2_982_989.mp4",
+      "chunk_sha256": "002daf707d16e15c371a3d9a605cf456c79519c2ab61856534c8c633cbd215e3",
+      "local_png": null,
+      "remote_png": "/data/r10render/look3/look4-4k/results/SEG2_982_989/frames/f_%04d.png",
+      "source_sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+      "source_evidence": "signed_stage_unchanged_through_first_png",
+      "source_local": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG2-perf.blend",
+      "staged_current": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+      "source_catalog": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend"
+    }
+  ]
+}

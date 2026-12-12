@@ -1,0 +1,115 @@
+{
+ "segment": "seg1",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG1/SEG1-R10-r3.blend",
+ "input_sha256": "66fee0556f9059d2ff11a565e6216237688046f33c607b6dc169d36c6c492b1a",
+ "output": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg1/seg1_env.blend",
+ "fingerprint_before": {
+  "protected_objects": 4591,
+  "sampled_dynamic_objects": 1944,
+  "material_count": 125,
+  "structure": "811fa67d8d67a9a3b79fa4d6d9e1b65a14f47aec1bf437549f4a50406311fb52",
+  "mesh_data": "2d74b9685d63cb09c4eeb414f749ddd8b43663aecc2721398cfa37dfd3ee1667",
+  "materials": "37f638792bb5858e36a5f0d65c591e9a7e1d609c7bb321cd637f39ab8dd89611",
+  "actions": "775fb30fb5ef42bbe0787beb47cb119afb23710c551d96f6c30c4c1d0f0bd14b",
+  "pose_all_frames": "ace6cb100e351cf736b3e5281b35522d2577dd068c2a04b1890b18d051721e2d",
+  "camera_all_frames": "b0b6d1452e59bbb8204f7698cd0f598b25247f12cd31cc0fa7ce3c495abffd77",
+  "markers": "db3d675db7b11bd52b2b0a210c691f041f15f517290b0c3644417dcb20c5a215",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "fingerprint_after": {
+  "protected_objects": 4591,
+  "sampled_dynamic_objects": 1944,
+  "material_count": 125,
+  "structure": "811fa67d8d67a9a3b79fa4d6d9e1b65a14f47aec1bf437549f4a50406311fb52",
+  "mesh_data": "2d74b9685d63cb09c4eeb414f749ddd8b43663aecc2721398cfa37dfd3ee1667",
+  "materials": "37f638792bb5858e36a5f0d65c591e9a7e1d609c7bb321cd637f39ab8dd89611",
+  "actions": "775fb30fb5ef42bbe0787beb47cb119afb23710c551d96f6c30c4c1d0f0bd14b",
+  "pose_all_frames": "ace6cb100e351cf736b3e5281b35522d2577dd068c2a04b1890b18d051721e2d",
+  "camera_all_frames": "b0b6d1452e59bbb8204f7698cd0f598b25247f12cd31cc0fa7ce3c495abffd77",
+  "markers": "db3d675db7b11bd52b2b0a210c691f041f15f517290b0c3644417dcb20c5a215",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "hidden_old_env": [
+  "SEG1 neutral back rim",
+  "SEG1 soft front"
+ ],
+ "rematerialled_old_env": [
+  "SEG1 neutral floor"
+ ],
+ "added_objects": 26,
+ "towers_xy": [
+  [
+   13.24535846710205,
+   42.1718864440918
+  ]
+ ],
+ "fires_xy": [
+  [
+   -10.090249061584473,
+   6.897060871124268
+  ],
+  [
+   0.21584129333496094,
+   17.48169708251953
+  ],
+  [
+   -10.925880432128906,
+   21.641271591186523
+  ],
+  [
+   9.792222023010254,
+   21.125377655029297
+  ],
+  [
+   2.101303815841675,
+   30.19675064086914
+  ]
+ ],
+ "stones": 650,
+ "keepout_samples": 26208,
+ "sky_dirs": [
+  [
+   -0.479762464761734,
+   0.8190774917602539,
+   0.31454741954803467
+  ],
+  [
+   -0.479762464761734,
+   0.8190774917602539,
+   0.31454741954803467
+  ],
+  [
+   -0.013446217402815819,
+   0.992756724357605,
+   0.11938738077878952
+  ]
+ ],
+ "lamp_dirs": [
+  [
+   -0.479762464761734,
+   0.8190774917602539,
+   0.31454741954803467
+  ],
+  [
+   -0.479762464761734,
+   0.8190774917602539,
+   0.31454741954803467
+  ],
+  [
+   -0.01296418160200119,
+   0.9571672081947327,
+   0.28924527764320374
+  ]
+ ],
+ "orphan_actions_preserved": []
+}

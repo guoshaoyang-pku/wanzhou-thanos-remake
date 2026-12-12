@@ -1,0 +1,114 @@
+[
+  {
+    "shot": "S20",
+    "range": [
+      730,
+      760
+    ],
+    "lens": 30,
+    "height_m": 0.48,
+    "source_huv_prior": [
+      0.9,
+      0.42,
+      0.5
+    ],
+    "action": "Lindverne enters from left, low fast track; f743 blue collision cue; re-aim",
+    "confidence": "source role high, exact contact provisional"
+  },
+  {
+    "shot": "S21",
+    "range": [
+      761,
+      778
+    ],
+    "lens": 30,
+    "height_m": 0.62,
+    "source_huv_prior": [
+      1,
+      0.5,
+      0.5
+    ],
+    "action": "weak cut candidate; close bind, f765–768 blue, f776–778 flash",
+    "confidence": "weak cut needs visual confirmation"
+  },
+  {
+    "shot": "S22",
+    "range": [
+      779,
+      795
+    ],
+    "lens": 46,
+    "height_m": 0.73,
+    "source_huv_prior": [
+      1,
+      0.47,
+      0.5
+    ],
+    "action": "Lindverne close counter-swing, residual blue then f792–795 bright hit",
+    "confidence": "hero identity and blade contact provisional"
+  },
+  {
+    "shot": "S23",
+    "range": [
+      796,
+      835
+    ],
+    "lens": 48,
+    "height_m": 0.83,
+    "source_huv_prior": [
+      0.88,
+      0.54,
+      0.54
+    ],
+    "action": "Titan face/upper body staggers, defensive sword; pink impact f834–835",
+    "confidence": "purple face evidence high, exact arm choreography estimated"
+  },
+  {
+    "shot": "S24",
+    "range": [
+      836,
+      851
+    ],
+    "lens": 34,
+    "height_m": 0.58,
+    "source_huv_prior": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "action": "weak cut candidate, stationary aftermath background f836–839 and f849–851; f840–846 effect",
+    "confidence": "static frames measured, shot semantics provisional"
+  },
+  {
+    "shot": "S25",
+    "range": [
+      852,
+      954
+    ],
+    "lens": 43,
+    "height_m": 1.0,
+    "source_huv_prior": [
+      0.91,
+      0.73,
+      0.55
+    ],
+    "action": "blue tint f852–854, Titan right foreground with small pale ally at left, settle and exchange attention",
+    "confidence": "two face landmarks/colors, ally identity provisional"
+  },
+  {
+    "shot": "B00",
+    "range": [
+      955,
+      989
+    ],
+    "lens": 28,
+    "height_m": 0.38,
+    "source_huv_prior": [
+      0.73,
+      0.52,
+      0.53
+    ],
+    "action": "front run toward lens, late surge into f990 existing B00",
+    "confidence": "source landmarks and SHIELD continuous endpoint"
+  }
+]

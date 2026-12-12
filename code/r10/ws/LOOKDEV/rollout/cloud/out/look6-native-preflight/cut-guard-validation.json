@@ -1,0 +1,4249 @@
+{
+ "guard_sha256": "cd23d2e2219eead9e0cd360927cd81b018db7a56446855db705bafd7a6f75848",
+ "scenes": {
+  "A1": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+  "A2": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23",
+  "A3": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+  "A4": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+  "CLASH": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+  "SEG1": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+  "SEG2": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+  "SEG3": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+  "SEG4": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+  "SEG5": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+  "SEG6": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+  "SHIELD": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7"
+ },
+ "tolerance": 2e-05,
+ "validated_exposures": 68,
+ "guarded_exposures": 36,
+ "comparison": "Each actual marker and last native+0.5. Pose/world matrix components and hide_render of performing geometry. Camera and dust/fog/smoke positions and visibility were compared at the true subframe. Attached character lights follow the corrected performer.",
+ "source_frame_audit": {
+  "A1": {
+   "106": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "A2": {
+   "48": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "A3": {
+   "75": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "A4": {
+   "103": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "CLASH": {
+   "562": {
+    "held": {
+     "CLASH/primary_right_grip_driver": 2,
+     "艾尔妲_arm": 5
+    },
+    "extended": {},
+    "changed": {
+     "CLASH/primary_right_grip_driver": 0.882309,
+     "CLASH/hand_socket_R": 0.975431,
+     "CLASH/hand_socket_L": 0.933351,
+     "艾尔妲_arm": 1.547512,
+     "SB_ELDREDA_PROP": 1.294086,
+     "武器_arm": 1.294086,
+     "武器_mesh": 1.294086
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 34,
+    "half_motion_fx": 4,
+    "trans": {
+     "CLASH/primary_right_grip_driver": [
+      0.0478,
+      0.0
+     ],
+     "CLASH/hand_socket_R": [
+      0.0317,
+      0.0
+     ],
+     "CLASH/hand_socket_L": [
+      0.252,
+      0.0
+     ],
+     "SB_ELDREDA_PROP": [
+      1.7402,
+      0.0
+     ],
+     "武器_arm": [
+      1.7402,
+      0.0
+     ],
+     "武器_mesh": [
+      1.7402,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "587": {
+    "held": {
+     "CLASH/primary_right_grip_driver": 2,
+     "SB_ELDREDA": 1,
+     "艾尔妲_arm": 40,
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 13
+    },
+    "extended": {},
+    "changed": {
+     "CLASH/primary_right_grip_driver": 0.272454,
+     "CLASH/hand_socket_R": 0.223774,
+     "CLASH/hand_socket_L": 0.267578,
+     "EPIC_eye_TITAN": 3.315732,
+     "EPIC_eye_艾尔妲_mesh": 0.118236,
+     "EPIC_body_艾尔妲_mesh": 0.118024,
+     "SB_ELDREDA": 0.114705,
+     "艾尔妲_arm": 1.543572,
+     "艾尔妲_mesh": 0.114705,
+     "NPR_headc_艾尔妲_mesh": 0.121137,
+     "SB_ELDREDA_PROP": 0.246242,
+     "武器_arm": 0.246242,
+     "武器_mesh": 0.246242,
+     "TITAN_ROOT": 3.30046,
+     "TITAN_RIG": 58.441303,
+     "Object_10_10_correction": 3.30046,
+     "Object_10_10": 3.30046,
+     "Object_11_11_correction": 3.30046,
+     "Object_11_11": 3.30046,
+     "Object_7_7_correction": 3.30046,
+     "Object_7_7": 3.30046,
+     "Object_8_8_correction": 3.30046,
+     "Object_8_8": 3.30046,
+     "Object_9_9_correction": 3.30046,
+     "Object_9_9": 3.30046,
+     "TITAN.body": 3.30046,
+     "TITAN.cuff.L": 3.30046,
+     "TITAN.cuff.R": 3.30046,
+     "TITAN.face": 3.30046,
+     "TITAN.helmet": 3.30046,
+     "TITAN.left_bare_forearm": 3.30046,
+     "TITAN.shell.Abdomen": 3.30046,
+     "TITAN.shell.Chest": 3.30046,
+     "TITAN.shell.L": 3.30046,
+     "TITAN.shell.R": 3.30046,
+     "TITAN_SWORD_GRIP": 3.123027
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 10,
+    "half_motion_fx": 5,
+    "trans": {
+     "CLASH/primary_right_grip_driver": [
+      0.2342,
+      0.0
+     ],
+     "CLASH/hand_socket_R": [
+      0.2334,
+      0.0
+     ],
+     "CLASH/hand_socket_L": [
+      0.1982,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      3.1905,
+      0.1426
+     ],
+     "EPIC_eye_艾尔妲_mesh": [
+      0.1268,
+      0.0079
+     ],
+     "EPIC_body_艾尔妲_mesh": [
+      0.1188,
+      0.0
+     ],
+     "SB_ELDREDA": [
+      0.1148,
+      0.0
+     ],
+     "艾尔妲_arm": [
+      0.1148,
+      0.0
+     ],
+     "艾尔妲_mesh": [
+      0.1148,
+      0.0
+     ],
+     "NPR_headc_艾尔妲_mesh": [
+      0.1287,
+      0.0085
+     ],
+     "SB_ELDREDA_PROP": [
+      0.2885,
+      0.0
+     ],
+     "武器_arm": [
+      0.2885,
+      0.0
+     ],
+     "武器_mesh": [
+      0.2885,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      3.3008,
+      0.0
+     ],
+     "TITAN_RIG": [
+      3.3008,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      3.3008,
+      0.0
+     ],
+     "Object_10_10": [
+      3.3008,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      3.3008,
+      0.0
+     ],
+     "Object_11_11": [
+      3.3008,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      3.3008,
+      0.0
+     ],
+     "Object_7_7": [
+      3.3008,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      3.3008,
+      0.0
+     ],
+     "Object_8_8": [
+      3.3008,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      3.3008,
+      0.0
+     ],
+     "Object_9_9": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.body": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.face": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.helmet": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      3.3008,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      3.3008,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      3.26,
+      0.1211
+     ]
+    },
+    "hide": {}
+   },
+   "701": {
+    "held": {
+     "CLASH/primary_right_grip_driver": 2,
+     "SB_ELDREDA": 1,
+     "艾尔妲_arm": 42,
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 8
+    },
+    "extended": {},
+    "changed": {
+     "CLASH/primary_right_grip_driver": 0.148367,
+     "CLASH/hand_socket_R": 0.148069,
+     "CLASH/hand_socket_L": 0.134512,
+     "EPIC_eye_TITAN": 0.05,
+     "EPIC_eye_艾尔妲_mesh": 0.08602,
+     "EPIC_body_艾尔妲_mesh": 0.184261,
+     "SB_ELDREDA": 0.081674,
+     "艾尔妲_arm": 1.778347,
+     "艾尔妲_mesh": 0.081674,
+     "NPR_headc_艾尔妲_mesh": 0.085933,
+     "SB_ELDREDA_PROP": 0.181896,
+     "武器_arm": 0.181896,
+     "武器_mesh": 0.181896,
+     "TITAN_ROOT": 0.05,
+     "TITAN_RIG": 29.2005,
+     "Object_10_10_correction": 0.05,
+     "Object_10_10": 0.05,
+     "Object_11_11_correction": 0.05,
+     "Object_11_11": 0.05,
+     "Object_7_7_correction": 0.05,
+     "Object_7_7": 0.05,
+     "Object_8_8_correction": 0.05,
+     "Object_8_8": 0.05,
+     "Object_9_9_correction": 0.05,
+     "Object_9_9": 0.05,
+     "TITAN.body": 0.05,
+     "TITAN.cuff.L": 0.05,
+     "TITAN.cuff.R": 0.05,
+     "TITAN.face": 0.05,
+     "TITAN.helmet": 0.05,
+     "TITAN.left_bare_forearm": 0.05,
+     "TITAN.shell.Abdomen": 0.05,
+     "TITAN.shell.Chest": 0.05,
+     "TITAN.shell.L": 0.05,
+     "TITAN.shell.R": 0.05,
+     "TITAN_SWORD_GRIP": 2.035236
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 9,
+    "half_motion_fx": 5,
+    "trans": {
+     "CLASH/primary_right_grip_driver": [
+      0.1924,
+      0.0
+     ],
+     "CLASH/hand_socket_R": [
+      0.1918,
+      0.0
+     ],
+     "CLASH/hand_socket_L": [
+      0.187,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      0.2348,
+      0.1955
+     ],
+     "EPIC_eye_艾尔妲_mesh": [
+      0.1094,
+      0.0
+     ],
+     "EPIC_body_艾尔妲_mesh": [
+      0.0869,
+      0.0
+     ],
+     "SB_ELDREDA": [
+      0.0822,
+      0.0
+     ],
+     "艾尔妲_arm": [
+      0.0822,
+      0.0
+     ],
+     "艾尔妲_mesh": [
+      0.0822,
+      0.0
+     ],
+     "NPR_headc_艾尔妲_mesh": [
+      0.1087,
+      0.0
+     ],
+     "SB_ELDREDA_PROP": [
+      0.1899,
+      0.0
+     ],
+     "武器_arm": [
+      0.1899,
+      0.0
+     ],
+     "武器_mesh": [
+      0.1899,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      0.0527,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.0527,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.0527,
+      0.0
+     ],
+     "Object_10_10": [
+      0.0527,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.0527,
+      0.0
+     ],
+     "Object_11_11": [
+      0.0527,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.0527,
+      0.0
+     ],
+     "Object_7_7": [
+      0.0527,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.0527,
+      0.0
+     ],
+     "Object_8_8": [
+      0.0527,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.0527,
+      0.0
+     ],
+     "Object_9_9": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.body": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.face": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.0527,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.0527,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.6118,
+      0.1444
+     ]
+    },
+    "hide": {}
+   },
+   "706": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 40,
+    "half_motion_fx": 5,
+    "trans": {},
+    "hide": {}
+   },
+   "729": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG1": {
+   "362": {
+    "held": {
+     "TITAN_RIG": 2
+    },
+    "extended": {},
+    "changed": {
+     "TITAN_RIG": 9.714703
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "404": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "486": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 14,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG2": {
+   "760": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 36,
+    "half_motion_fx": 3,
+    "trans": {},
+    "hide": {}
+   },
+   "778": {
+    "held": {
+     "SEG2 LIND sword right grip driver": 1,
+     "林德薇恩_arm": 1
+    },
+    "extended": {},
+    "changed": {
+     "SEG2 LIND sword right grip driver": 0.050039,
+     "SEG2 LIND right wrist socket": 0.050039,
+     "林德薇恩_arm": 0.26143,
+     "SB_LINDVERNE_PROP": 0.050039,
+     "武器_arm.001": 0.050039,
+     "武器_mesh.001": 0.050039
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 36,
+    "half_motion_fx": 3,
+    "trans": {
+     "SEG2 LIND sword right grip driver": [
+      0.0644,
+      0.0
+     ],
+     "SEG2 LIND right wrist socket": [
+      0.0639,
+      0.0013
+     ],
+     "SB_LINDVERNE_PROP": [
+      0.0644,
+      0.0
+     ],
+     "武器_arm.001": [
+      0.0644,
+      0.0
+     ],
+     "武器_mesh.001": [
+      0.0644,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "795": {
+    "held": {
+     "TITAN_RIG": 3
+    },
+    "extended": {},
+    "changed": {
+     "TITAN_RIG": 133.865913,
+     "TITAN_SWORD_GRIP": 0.884308
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {
+     "R2 sword glow": 0.884308
+    },
+    "half_motion_actors": 36,
+    "half_motion_fx": 3,
+    "trans": {
+     "TITAN_SWORD_GRIP": [
+      0.4857,
+      0.1024
+     ]
+    },
+    "hide": {}
+   },
+   "835": {
+    "held": {
+     "SEG2 LIND sword right grip driver": 1,
+     "TITAN_RIG": 4,
+     "SB_LINDVERNE": 1,
+     "林德薇恩_arm": 5
+    },
+    "extended": {},
+    "changed": {
+     "SEG2 LIND sword right grip driver": 1.300556,
+     "SEG2 LIND right wrist socket": 1.300556,
+     "EPIC_eye_林德薇恩_mesh": 1.230555,
+     "EPIC_body_林德薇恩_mesh": 1.230556,
+     "TITAN_RIG": 71.787819,
+     "TITAN_SWORD_GRIP": 1.228333,
+     "SB_LINDVERNE": 1.230556,
+     "林德薇恩_arm": 1.230556,
+     "林德薇恩_mesh": 1.230556,
+     "NPR_headc_林德薇恩_mesh": 1.230555,
+     "SB_LINDVERNE_PROP": 1.300556,
+     "武器_arm.001": 1.300556,
+     "武器_mesh.001": 1.300556
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {
+     "R2 sword glow": 1.228333
+    },
+    "half_motion_actors": 11,
+    "half_motion_fx": 2,
+    "trans": {
+     "SEG2 LIND sword right grip driver": [
+      1.3882,
+      0.0
+     ],
+     "SEG2 LIND right wrist socket": [
+      1.3899,
+      0.0018
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      1.319,
+      0.0
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      1.319,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.3035,
+      0.0048
+     ],
+     "SB_LINDVERNE": [
+      1.319,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      1.319,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      1.319,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      1.319,
+      0.0
+     ],
+     "SB_LINDVERNE_PROP": [
+      1.3882,
+      0.0
+     ],
+     "武器_arm.001": [
+      1.3882,
+      0.0
+     ],
+     "武器_mesh.001": [
+      1.3882,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "851": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 29,
+     "SB_LINDVERNE": 1
+    },
+    "extended": {},
+    "changed": {
+     "R2 paper": 0.841607,
+     "EPIC_eye_TITAN": 0.346257,
+     "EPIC_eye_林德薇恩_mesh": 1.680556,
+     "EPIC_body_林德薇恩_mesh": 1.680556,
+     "TITAN_ROOT": 0.530556,
+     "TITAN_RIG": 42.952192,
+     "Object_10_10_correction": 0.530556,
+     "Object_10_10": 0.530556,
+     "Object_11_11_correction": 0.530556,
+     "Object_11_11": 0.530556,
+     "Object_7_7_correction": 0.530556,
+     "Object_7_7": 0.530556,
+     "Object_8_8_correction": 0.530556,
+     "Object_8_8": 0.530556,
+     "Object_9_9_correction": 0.530556,
+     "Object_9_9": 0.530556,
+     "TITAN.body": 0.530556,
+     "TITAN.cuff.L": 0.530556,
+     "TITAN.cuff.R": 0.530556,
+     "TITAN.face": 0.530556,
+     "TITAN.helmet": 0.530556,
+     "TITAN.left_bare_forearm": 0.530556,
+     "TITAN.shell.Abdomen": 0.530556,
+     "TITAN.shell.Chest": 0.530556,
+     "TITAN.shell.L": 0.530556,
+     "TITAN.shell.R": 0.530556,
+     "TITAN_SWORD_GRIP": 0.844655,
+     "SB_LINDVERNE": 1.680556,
+     "林德薇恩_arm": 1.680556,
+     "林德薇恩_mesh": 1.680556,
+     "NPR_headc_林德薇恩_mesh": 1.680556
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {
+     "R2 sword glow": 0.844655
+    },
+    "half_motion_actors": 4,
+    "half_motion_fx": 2,
+    "trans": {
+     "R2 paper": [
+      0.94,
+      0.102
+     ],
+     "EPIC_eye_TITAN": [
+      0.6026,
+      0.1569
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      1.9737,
+      0.0
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      1.9737,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      0.5962,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.5962,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.5962,
+      0.0
+     ],
+     "Object_10_10": [
+      0.5962,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.5962,
+      0.0
+     ],
+     "Object_11_11": [
+      0.5962,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.5962,
+      0.0
+     ],
+     "Object_7_7": [
+      0.5962,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.5962,
+      0.0
+     ],
+     "Object_8_8": [
+      0.5962,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.5962,
+      0.0
+     ],
+     "Object_9_9": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.body": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.face": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.5962,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.5962,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.5413,
+      0.1504
+     ],
+     "SB_LINDVERNE": [
+      1.9737,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      1.9737,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      1.9737,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      1.9737,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "954": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 29
+    },
+    "extended": {
+     "SEG2 LIND sword right grip driver": [
+      "S25 Lindverne reads"
+     ],
+     "德蕾琪娜_mesh": [
+      "S25 Lindverne reads"
+     ],
+     "SB_LINDVERNE": [
+      "S25 Lindverne reads"
+     ],
+     "林德薇恩_arm": [
+      "S25 Lindverne reads",
+      "S25 Lindverne reads.001"
+     ],
+     "林德薇恩_mesh": [
+      "S25 Lindverne reads"
+     ],
+     "武器_mesh.001": [
+      "S25 Lindverne reads"
+     ]
+    },
+    "changed": {
+     "SEG2 LIND sword right grip driver": 1.768531,
+     "SEG2 LIND right wrist socket": 1.768456,
+     "R2 paper": 2.738245,
+     "EPIC_eye_TITAN": 2.385651,
+     "EPIC_eye_林德薇恩_mesh": 4.213918,
+     "EPIC_body_林德薇恩_mesh": 4.270742,
+     "德蕾琪娜_mesh": 1.0,
+     "TITAN_ROOT": 2.675,
+     "TITAN_RIG": 118.317568,
+     "Object_10_10_correction": 2.675,
+     "Object_10_10": 2.675,
+     "Object_11_11_correction": 2.675,
+     "Object_11_11": 2.675,
+     "Object_7_7_correction": 2.675,
+     "Object_7_7": 2.675,
+     "Object_8_8_correction": 2.675,
+     "Object_8_8": 2.675,
+     "Object_9_9_correction": 2.675,
+     "Object_9_9": 2.675,
+     "TITAN.body": 2.675,
+     "TITAN.cuff.L": 2.675,
+     "TITAN.cuff.R": 2.675,
+     "TITAN.face": 2.675,
+     "TITAN.helmet": 2.675,
+     "TITAN.left_bare_forearm": 2.675,
+     "TITAN.shell.Abdomen": 2.675,
+     "TITAN.shell.Chest": 2.675,
+     "TITAN.shell.L": 2.675,
+     "TITAN.shell.R": 2.675,
+     "TITAN_SWORD_GRIP": 1.839178,
+     "SB_LINDVERNE": 4.31,
+     "林德薇恩_arm": 4.31,
+     "林德薇恩_mesh": 4.31,
+     "NPR_headc_林德薇恩_mesh": 4.31489,
+     "SB_LINDVERNE_PROP": 1.768731,
+     "武器_arm.001": 1.768731,
+     "武器_mesh.001": 1.768731
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {
+     "R2 sword glow": 1.800673
+    },
+    "half_motion_actors": 10,
+    "half_motion_fx": 2,
+    "trans": {
+     "SEG2 LIND sword right grip driver": [
+      1.8413,
+      0.0
+     ],
+     "SEG2 LIND right wrist socket": [
+      1.8396,
+      0.0
+     ],
+     "R2 paper": [
+      2.7487,
+      0.0308
+     ],
+     "EPIC_eye_TITAN": [
+      2.3412,
+      0.0829
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      4.2421,
+      0.0
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      4.2981,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      2.6765,
+      0.0
+     ],
+     "TITAN_RIG": [
+      2.6765,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      2.6765,
+      0.0
+     ],
+     "Object_10_10": [
+      2.6765,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      2.6765,
+      0.0
+     ],
+     "Object_11_11": [
+      2.6765,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      2.6765,
+      0.0
+     ],
+     "Object_7_7": [
+      2.6765,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      2.6765,
+      0.0
+     ],
+     "Object_8_8": [
+      2.6765,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      2.6765,
+      0.0
+     ],
+     "Object_9_9": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.body": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.face": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.helmet": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      2.6765,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      2.6765,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      1.9528,
+      0.101
+     ],
+     "SB_LINDVERNE": [
+      4.3273,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      4.3273,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      4.3273,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      4.3419,
+      0.0
+     ],
+     "SB_LINDVERNE_PROP": [
+      1.8415,
+      0.0
+     ],
+     "武器_arm.001": [
+      1.8415,
+      0.0
+     ],
+     "武器_mesh.001": [
+      1.8415,
+      0.0
+     ]
+    },
+    "hide": {
+     "德蕾琪娜_mesh": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "林德薇恩_mesh": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "武器_mesh.001": [
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "989": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 31,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG3": {
+   "1432": {
+    "held": {
+     "SEG3 L weapon driver": 2,
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 10,
+     "SEG3_L_SB_LINDVERNE": 2,
+     "SEG3_L_林德薇恩_arm": 2
+    },
+    "extended": {},
+    "changed": {
+     "SEG3 L weapon driver": 1.977125,
+     "EPIC_eye_TITAN": 0.263975,
+     "EPIC_eye_SEG3_L_林德薇恩_mesh": 1.952037,
+     "EPIC_body_SEG3_L_林德薇恩_mesh": 1.944606,
+     "TITAN_ROOT": 0.036723,
+     "TITAN_RIG": 54.74247,
+     "Object_10_10_correction": 0.003672,
+     "Object_10_10": 0.003672,
+     "Object_11_11_correction": 0.003672,
+     "Object_11_11": 0.003672,
+     "Object_7_7_correction": 0.003672,
+     "Object_7_7": 0.003672,
+     "Object_8_8_correction": 0.003672,
+     "Object_8_8": 0.003672,
+     "Object_9_9_correction": 0.003672,
+     "Object_9_9": 0.003672,
+     "TITAN.body": 0.003672,
+     "TITAN.cuff.L": 0.003672,
+     "TITAN.cuff.R": 0.003672,
+     "TITAN.face": 0.003672,
+     "TITAN.helmet": 0.003672,
+     "TITAN.left_bare_forearm": 0.003672,
+     "TITAN.shell.Abdomen": 0.003672,
+     "TITAN.shell.Chest": 0.003672,
+     "TITAN.shell.L": 0.003672,
+     "TITAN.shell.R": 0.003672,
+     "TITAN_SWORD_GRIP": 0.263371,
+     "SEG3_L_SB_LINDVERNE": 1.940116,
+     "SEG3_L_林德薇恩_arm": 1.940116,
+     "SEG3_L_林德薇恩_mesh": 1.940116,
+     "NPR_headc_SEG3_L_林德薇恩_mesh": 1.944743,
+     "SEG3_Lprop_SB_LINDVERNE_PROP": 1.977125,
+     "SEG3_Lprop_武器_arm.001": 1.977125,
+     "SEG3_Lprop_武器_mesh.001": 1.977125
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 12,
+    "half_motion_fx": 2,
+    "trans": {
+     "SEG3 L weapon driver": [
+      1.9813,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      0.1566,
+      0.0
+     ],
+     "EPIC_eye_SEG3_L_林德薇恩_mesh": [
+      1.9575,
+      0.0
+     ],
+     "EPIC_body_SEG3_L_林德薇恩_mesh": [
+      1.9503,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.2732,
+      0.0
+     ],
+     "SEG3_L_SB_LINDVERNE": [
+      1.946,
+      0.0
+     ],
+     "SEG3_L_林德薇恩_arm": [
+      1.946,
+      0.0
+     ],
+     "SEG3_L_林德薇恩_mesh": [
+      1.946,
+      0.0
+     ],
+     "NPR_headc_SEG3_L_林德薇恩_mesh": [
+      1.9504,
+      0.0
+     ],
+     "SEG3_Lprop_SB_LINDVERNE_PROP": [
+      1.9813,
+      0.0
+     ],
+     "SEG3_Lprop_武器_arm.001": [
+      1.9813,
+      0.0
+     ],
+     "SEG3_Lprop_武器_mesh.001": [
+      1.9813,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "1456": {
+    "held": {
+     "SEG3 L weapon driver": 2,
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 6,
+     "TITAN_SWORD_GRIP": 1,
+     "SEG3_L_SB_LINDVERNE": 2,
+     "SEG3_L_林德薇恩_arm": 2
+    },
+    "extended": {},
+    "changed": {
+     "SEG3 L weapon driver": 1.827906,
+     "EPIC_eye_TITAN": 1.340349,
+     "EPIC_eye_SEG3_L_林德薇恩_mesh": 1.841968,
+     "EPIC_body_SEG3_L_林德薇恩_mesh": 1.847243,
+     "TITAN_ROOT": 1.39,
+     "TITAN_RIG": 47.475391,
+     "Object_10_10_correction": 1.39,
+     "Object_10_10": 1.39,
+     "Object_11_11_correction": 1.39,
+     "Object_11_11": 1.39,
+     "Object_7_7_correction": 1.39,
+     "Object_7_7": 1.39,
+     "Object_8_8_correction": 1.39,
+     "Object_8_8": 1.39,
+     "Object_9_9_correction": 1.39,
+     "Object_9_9": 1.39,
+     "TITAN.body": 1.39,
+     "TITAN.cuff.L": 1.39,
+     "TITAN.cuff.R": 1.39,
+     "TITAN.face": 1.39,
+     "TITAN.helmet": 1.39,
+     "TITAN.left_bare_forearm": 1.39,
+     "TITAN.shell.Abdomen": 1.39,
+     "TITAN.shell.Chest": 1.39,
+     "TITAN.shell.L": 1.39,
+     "TITAN.shell.R": 1.39,
+     "TITAN_SWORD_GRIP": 1.460462,
+     "SEG3_L_SB_LINDVERNE": 1.850413,
+     "SEG3_L_林德薇恩_arm": 1.850413,
+     "SEG3_L_林德薇恩_mesh": 1.850413,
+     "NPR_headc_SEG3_L_林德薇恩_mesh": 1.847146,
+     "SEG3_Lprop_SB_LINDVERNE_PROP": 1.827906,
+     "SEG3_Lprop_武器_arm.001": 1.827906,
+     "SEG3_Lprop_武器_mesh.001": 1.827906
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 13,
+    "half_motion_fx": 2,
+    "trans": {
+     "SEG3 L weapon driver": [
+      1.85,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      1.3451,
+      0.0
+     ],
+     "EPIC_eye_SEG3_L_林德薇恩_mesh": [
+      1.8717,
+      0.0
+     ],
+     "EPIC_body_SEG3_L_林德薇恩_mesh": [
+      1.8789,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      1.39,
+      0.0
+     ],
+     "TITAN_RIG": [
+      1.39,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      1.39,
+      0.0
+     ],
+     "Object_10_10": [
+      1.39,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      1.39,
+      0.0
+     ],
+     "Object_11_11": [
+      1.39,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      1.39,
+      0.0
+     ],
+     "Object_7_7": [
+      1.39,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      1.39,
+      0.0
+     ],
+     "Object_8_8": [
+      1.39,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      1.39,
+      0.0
+     ],
+     "Object_9_9": [
+      1.39,
+      0.0
+     ],
+     "TITAN.body": [
+      1.39,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      1.39,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      1.39,
+      0.0
+     ],
+     "TITAN.face": [
+      1.39,
+      0.0
+     ],
+     "TITAN.helmet": [
+      1.39,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      1.39,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      1.39,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      1.39,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      1.39,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      1.39,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      1.482,
+      0.0743
+     ],
+     "SEG3_L_SB_LINDVERNE": [
+      1.8833,
+      0.0
+     ],
+     "SEG3_L_林德薇恩_arm": [
+      1.8833,
+      0.0
+     ],
+     "SEG3_L_林德薇恩_mesh": [
+      1.8833,
+      0.0
+     ],
+     "NPR_headc_SEG3_L_林德薇恩_mesh": [
+      1.8788,
+      0.0
+     ],
+     "SEG3_Lprop_SB_LINDVERNE_PROP": [
+      1.85,
+      0.0
+     ],
+     "SEG3_Lprop_武器_arm.001": [
+      1.85,
+      0.0
+     ],
+     "SEG3_Lprop_武器_mesh.001": [
+      1.85,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "1583": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 11,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1595": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 11,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1616": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 11,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1882": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG4": {
+   "1922": {
+    "held": {
+     "TITAN_RIG": 4
+    },
+    "extended": {},
+    "changed": {
+     "TITAN_RIG": 17.197052,
+     "TITAN_SWORD_GRIP": 0.243433
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 1,
+    "trans": {
+     "TITAN_SWORD_GRIP": [
+      0.3537,
+      0.1243
+     ]
+    },
+    "hide": {}
+   },
+   "1928": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1960": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 14
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.642788,
+     "TITAN_ROOT": 1.142,
+     "TITAN_RIG": 68.493073,
+     "Object_10_10_correction": 1.142,
+     "Object_10_10": 1.142,
+     "Object_11_11_correction": 1.142,
+     "Object_11_11": 1.142,
+     "Object_7_7_correction": 1.142,
+     "Object_7_7": 1.142,
+     "Object_8_8_correction": 1.142,
+     "Object_8_8": 1.142,
+     "Object_9_9_correction": 1.142,
+     "Object_9_9": 1.142,
+     "TITAN.body": 1.142,
+     "TITAN.cuff.L": 1.142,
+     "TITAN.cuff.R": 1.142,
+     "TITAN.face": 1.142,
+     "TITAN.helmet": 1.142,
+     "TITAN.left_bare_forearm": 1.142,
+     "TITAN.shell.Abdomen": 1.142,
+     "TITAN.shell.Chest": 1.142,
+     "TITAN.shell.L": 1.142,
+     "TITAN.shell.R": 1.142,
+     "TITAN_SWORD_GRIP": 1.277065
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 3,
+    "half_motion_fx": 1,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.9226,
+      0.0342
+     ],
+     "TITAN_ROOT": [
+      1.1826,
+      0.0
+     ],
+     "TITAN_RIG": [
+      1.1826,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      1.1826,
+      0.0
+     ],
+     "Object_10_10": [
+      1.1826,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      1.1826,
+      0.0
+     ],
+     "Object_11_11": [
+      1.1826,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      1.1826,
+      0.0
+     ],
+     "Object_7_7": [
+      1.1826,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      1.1826,
+      0.0
+     ],
+     "Object_8_8": [
+      1.1826,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      1.1826,
+      0.0
+     ],
+     "Object_9_9": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.body": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.face": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.helmet": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      1.1826,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      1.1826,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      1.4058,
+      0.0692
+     ]
+    },
+    "hide": {}
+   },
+   "2003": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 16
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.493792,
+     "TITAN_ROOT": 0.316338,
+     "TITAN_RIG": 45.281799,
+     "Object_10_10_correction": 0.316338,
+     "Object_10_10": 0.316338,
+     "Object_11_11_correction": 0.316338,
+     "Object_11_11": 0.316338,
+     "Object_7_7_correction": 0.316338,
+     "Object_7_7": 0.316338,
+     "Object_8_8_correction": 0.316338,
+     "Object_8_8": 0.316338,
+     "Object_9_9_correction": 0.316338,
+     "Object_9_9": 0.316338,
+     "TITAN.body": 0.316338,
+     "TITAN.cuff.L": 0.316338,
+     "TITAN.cuff.R": 0.316338,
+     "TITAN.face": 0.316338,
+     "TITAN.helmet": 0.316338,
+     "TITAN.left_bare_forearm": 0.316338,
+     "TITAN.shell.Abdomen": 0.316338,
+     "TITAN.shell.Chest": 0.316338,
+     "TITAN.shell.L": 0.316338,
+     "TITAN.shell.R": 0.316338,
+     "TITAN_SWORD_GRIP": 0.534281
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 2,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.5349,
+      0.0049
+     ],
+     "TITAN_ROOT": [
+      0.4218,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.4218,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.4218,
+      0.0
+     ],
+     "Object_10_10": [
+      0.4218,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.4218,
+      0.0
+     ],
+     "Object_11_11": [
+      0.4218,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.4218,
+      0.0
+     ],
+     "Object_7_7": [
+      0.4218,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.4218,
+      0.0
+     ],
+     "Object_8_8": [
+      0.4218,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.4218,
+      0.0
+     ],
+     "Object_9_9": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.body": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.face": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.4218,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.4218,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.5458,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2040": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "2041": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "2104": {
+    "held": {
+     "SB_ELDREDA": 1,
+     "艾尔妲_arm": 4,
+     "SB_ELDREDA_PROP": 2
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_艾尔妲_mesh": 0.62932,
+     "SB_ELDREDA": 0.62932,
+     "艾尔妲_arm": 0.62932,
+     "艾尔妲_mesh": 0.62932,
+     "NPR_headc_艾尔妲_mesh": 0.569238,
+     "SB_ELDREDA_PROP": 0.69281,
+     "武器_arm.001": 0.69281,
+     "武器_mesh.001": 0.69281
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 32,
+    "half_motion_fx": 1,
+    "trans": {
+     "EPIC_eye_艾尔妲_mesh": [
+      0.1002,
+      0.0086
+     ],
+     "NPR_headc_艾尔妲_mesh": [
+      0.0678,
+      0.0084
+     ],
+     "SB_ELDREDA_PROP": [
+      1.0808,
+      0.0812
+     ],
+     "武器_arm.001": [
+      1.0808,
+      0.0812
+     ],
+     "武器_mesh.001": [
+      1.0808,
+      0.0812
+     ]
+    },
+    "hide": {}
+   },
+   "2125": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 24,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "2158": {
+    "held": {
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 8,
+     "SB_LINDVERNE": 2,
+     "林德薇恩_arm": 16,
+     "SB_LINDVERNE_PROP": 2,
+     "SEG4 blue sword trail 0": 3,
+     "SEG4 blue sword trail 1": 3,
+     "SEG4 blue sword trail 2": 3
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 1.415338,
+     "EPIC_eye_林德薇恩_mesh": 2.478246,
+     "EPIC_body_林德薇恩_mesh": 2.432893,
+     "TITAN_ROOT": 1.5,
+     "TITAN_RIG": 128.504662,
+     "Object_10_10_correction": 1.5,
+     "Object_10_10": 1.5,
+     "Object_11_11_correction": 1.5,
+     "Object_11_11": 1.5,
+     "Object_7_7_correction": 1.5,
+     "Object_7_7": 1.5,
+     "Object_8_8_correction": 1.5,
+     "Object_8_8": 1.5,
+     "Object_9_9_correction": 1.5,
+     "Object_9_9": 1.5,
+     "TITAN.body": 1.5,
+     "TITAN.cuff.L": 1.5,
+     "TITAN.cuff.R": 1.5,
+     "TITAN.face": 1.5,
+     "TITAN.helmet": 1.5,
+     "TITAN.left_bare_forearm": 1.5,
+     "TITAN.shell.Abdomen": 1.5,
+     "TITAN.shell.Chest": 1.5,
+     "TITAN.shell.L": 1.5,
+     "TITAN.shell.R": 1.5,
+     "TITAN_SWORD_GRIP": 1.514155,
+     "SB_LINDVERNE": 2.425,
+     "林德薇恩_arm": 2.425,
+     "林德薇恩_mesh": 2.425,
+     "NPR_headc_林德薇恩_mesh": 2.479237,
+     "SB_LINDVERNE_PROP": 2.594499,
+     "武器_arm.002": 2.594499,
+     "武器_mesh.002": 2.594499,
+     "FX4 L blade skin": 2.594499,
+     "FX4 L blade rim": 2.594499
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 6,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      1.9169,
+      0.0161
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      2.4779,
+      0.0025
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      2.4344,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      1.9915,
+      0.0
+     ],
+     "TITAN_RIG": [
+      1.9915,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      1.9915,
+      0.0
+     ],
+     "Object_10_10": [
+      1.9915,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      1.9915,
+      0.0
+     ],
+     "Object_11_11": [
+      1.9915,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      1.9915,
+      0.0
+     ],
+     "Object_7_7": [
+      1.9915,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      1.9915,
+      0.0
+     ],
+     "Object_8_8": [
+      1.9915,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      1.9915,
+      0.0
+     ],
+     "Object_9_9": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.body": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.face": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.helmet": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      1.9915,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      1.9915,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      2.0216,
+      0.0046
+     ],
+     "SB_LINDVERNE": [
+      2.4269,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      2.4269,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      2.4269,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      2.4786,
+      0.0017
+     ],
+     "SB_LINDVERNE_PROP": [
+      2.5991,
+      0.0
+     ],
+     "武器_arm.002": [
+      2.5991,
+      0.0
+     ],
+     "武器_mesh.002": [
+      2.5991,
+      0.0
+     ],
+     "FX4 L blade skin": [
+      2.5991,
+      0.0
+     ],
+     "FX4 L blade rim": [
+      2.5991,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2230": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 15,
+     "SB_LINDVERNE": 2,
+     "林德薇恩_arm": 4,
+     "SB_LINDVERNE_PROP": 2,
+     "SEG4 blue sword trail 0": 3,
+     "SEG4 blue sword trail 1": 3,
+     "SEG4 blue sword trail 2": 3
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.346248,
+     "EPIC_eye_林德薇恩_mesh": 0.226115,
+     "EPIC_body_林德薇恩_mesh": 0.242633,
+     "TITAN_ROOT": 0.452359,
+     "TITAN_RIG": 83.791931,
+     "Object_10_10_correction": 0.452359,
+     "Object_10_10": 0.452359,
+     "Object_11_11_correction": 0.452359,
+     "Object_11_11": 0.452359,
+     "Object_7_7_correction": 0.452359,
+     "Object_7_7": 0.452359,
+     "Object_8_8_correction": 0.452359,
+     "Object_8_8": 0.452359,
+     "Object_9_9_correction": 0.452359,
+     "Object_9_9": 0.452359,
+     "TITAN.body": 0.452359,
+     "TITAN.cuff.L": 0.452359,
+     "TITAN.cuff.R": 0.452359,
+     "TITAN.face": 0.452359,
+     "TITAN.helmet": 0.452359,
+     "TITAN.left_bare_forearm": 0.452359,
+     "TITAN.shell.Abdomen": 0.452359,
+     "TITAN.shell.Chest": 0.452359,
+     "TITAN.shell.L": 0.452359,
+     "TITAN.shell.R": 0.452359,
+     "TITAN_SWORD_GRIP": 0.485525,
+     "SB_LINDVERNE": 0.25,
+     "林德薇恩_arm": 0.421915,
+     "林德薇恩_mesh": 0.25,
+     "NPR_headc_林德薇恩_mesh": 0.236731,
+     "SB_LINDVERNE_PROP": 0.9342,
+     "武器_arm.002": 0.9342,
+     "武器_mesh.002": 0.9342,
+     "FX4 L blade skin": 0.9342,
+     "FX4 L blade rim": 0.9342
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 12,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.3652,
+      0.0164
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      0.247,
+      0.0038
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      0.2628,
+      0.0004
+     ],
+     "TITAN_ROOT": [
+      0.4708,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.4708,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.4708,
+      0.0
+     ],
+     "Object_10_10": [
+      0.4708,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.4708,
+      0.0
+     ],
+     "Object_11_11": [
+      0.4708,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.4708,
+      0.0
+     ],
+     "Object_7_7": [
+      0.4708,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.4708,
+      0.0
+     ],
+     "Object_8_8": [
+      0.4708,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.4708,
+      0.0
+     ],
+     "Object_9_9": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.body": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.face": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.4708,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.4708,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.4867,
+      0.0094
+     ],
+     "SB_LINDVERNE": [
+      0.2695,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      0.2695,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      0.2695,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      0.2563,
+      0.0038
+     ],
+     "SB_LINDVERNE_PROP": [
+      0.2617,
+      0.0027
+     ],
+     "武器_arm.002": [
+      0.2617,
+      0.0027
+     ],
+     "武器_mesh.002": [
+      0.2617,
+      0.0027
+     ],
+     "FX4 L blade skin": [
+      0.2617,
+      0.0027
+     ],
+     "FX4 L blade rim": [
+      0.2617,
+      0.0027
+     ]
+    },
+    "hide": {}
+   },
+   "2268": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 35,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "2301": {
+    "held": {
+     "SB_DRACAENE": 2,
+     "德蕾琪娜_arm": 5,
+     "SB_DRACAENE_PROP": 2
+    },
+    "extended": {},
+    "changed": {
+     "shield rear grip (blocking)": 3.050255,
+     "R2 grip bar 左": 3.132882,
+     "R2_GRIP_TARGET_左": 3.119093,
+     "R2 grip bar 右": 2.881112,
+     "R2_GRIP_TARGET_右": 2.867323,
+     "EPIC_eye_德蕾琪娜_mesh": 3.299974,
+     "EPIC_body_德蕾琪娜_mesh": 3.295851,
+     "SB_DRACAENE": 3.295369,
+     "德蕾琪娜_arm": 3.295369,
+     "德蕾琪娜_mesh": 3.295369,
+     "NPR_headc_德蕾琪娜_mesh": 3.299278,
+     "SB_DRACAENE_PROP": 3.352009,
+     "武器_arm": 3.352009,
+     "武器_mesh": 3.352009,
+     "FX4 shield rim": 3.352009
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 48,
+    "half_motion_fx": 1,
+    "trans": {
+     "shield rear grip (blocking)": [
+      3.9602,
+      0.0054
+     ],
+     "R2 grip bar 左": [
+      4.0664,
+      0.0036
+     ],
+     "R2_GRIP_TARGET_左": [
+      4.0302,
+      0.0029
+     ],
+     "R2 grip bar 右": [
+      3.6907,
+      0.0036
+     ],
+     "R2_GRIP_TARGET_右": [
+      3.655,
+      0.0029
+     ],
+     "EPIC_eye_德蕾琪娜_mesh": [
+      3.8468,
+      0.0053
+     ],
+     "EPIC_body_德蕾琪娜_mesh": [
+      3.8682,
+      0.0004
+     ],
+     "SB_DRACAENE": [
+      3.8737,
+      0.0
+     ],
+     "德蕾琪娜_arm": [
+      3.8737,
+      0.0
+     ],
+     "德蕾琪娜_mesh": [
+      3.8737,
+      0.0
+     ],
+     "NPR_headc_德蕾琪娜_mesh": [
+      3.855,
+      0.0052
+     ],
+     "SB_DRACAENE_PROP": [
+      3.7743,
+      0.0153
+     ],
+     "武器_arm": [
+      3.7743,
+      0.0153
+     ],
+     "武器_mesh": [
+      3.7743,
+      0.0153
+     ],
+     "FX4 shield rim": [
+      3.7743,
+      0.0153
+     ]
+    },
+    "hide": {}
+   },
+   "2402": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 8
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 9.012879,
+     "TITAN_ROOT": 4.614782,
+     "TITAN_RIG": 101.957424,
+     "Object_10_10_correction": 4.614782,
+     "Object_10_10": 4.614782,
+     "Object_11_11_correction": 4.614782,
+     "Object_11_11": 4.614782,
+     "Object_7_7_correction": 4.614782,
+     "Object_7_7": 4.614782,
+     "Object_8_8_correction": 4.614782,
+     "Object_8_8": 4.614782,
+     "Object_9_9_correction": 4.614782,
+     "Object_9_9": 4.614782,
+     "TITAN.body": 4.614782,
+     "TITAN.cuff.L": 4.614782,
+     "TITAN.cuff.R": 4.614782,
+     "TITAN.face": 4.614782,
+     "TITAN.helmet": 4.614782,
+     "TITAN.left_bare_forearm": 4.614782,
+     "TITAN.shell.Abdomen": 4.614782,
+     "TITAN.shell.Chest": 4.614782,
+     "TITAN.shell.L": 4.614782,
+     "TITAN.shell.R": 4.614782,
+     "TITAN_SWORD_GRIP": 8.97625
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 14,
+    "half_motion_fx": 1,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      10.2634,
+      0.0237
+     ],
+     "TITAN_ROOT": [
+      5.6181,
+      0.0
+     ],
+     "TITAN_RIG": [
+      5.6181,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      5.6181,
+      0.0
+     ],
+     "Object_10_10": [
+      5.6181,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      5.6181,
+      0.0
+     ],
+     "Object_11_11": [
+      5.6181,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      5.6181,
+      0.0
+     ],
+     "Object_7_7": [
+      5.6181,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      5.6181,
+      0.0
+     ],
+     "Object_8_8": [
+      5.6181,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      5.6181,
+      0.0
+     ],
+     "Object_9_9": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.body": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.face": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.helmet": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      5.6181,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      5.6181,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      10.2486,
+      0.0351
+     ]
+    },
+    "hide": {}
+   },
+   "2447": {
+    "held": {
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 7
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.194962,
+     "TITAN_ROOT": 0.194962,
+     "TITAN_RIG": 78.201996,
+     "Object_10_10_correction": 0.194962,
+     "Object_10_10": 0.194962,
+     "Object_11_11_correction": 0.194962,
+     "Object_11_11": 0.194962,
+     "Object_7_7_correction": 0.194962,
+     "Object_7_7": 0.194962,
+     "Object_8_8_correction": 0.194962,
+     "Object_8_8": 0.194962,
+     "Object_9_9_correction": 0.194962,
+     "Object_9_9": 0.194962,
+     "TITAN.body": 0.194962,
+     "TITAN.cuff.L": 0.194962,
+     "TITAN.cuff.R": 0.194962,
+     "TITAN.face": 0.194962,
+     "TITAN.helmet": 0.194962,
+     "TITAN.left_bare_forearm": 0.194962,
+     "TITAN.shell.Abdomen": 0.194962,
+     "TITAN.shell.Chest": 0.194962,
+     "TITAN.shell.L": 0.194962,
+     "TITAN.shell.R": 0.194962,
+     "TITAN_SWORD_GRIP": 1.307086
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 12,
+    "half_motion_fx": 1,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.195,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      0.195,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.195,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.195,
+      0.0
+     ],
+     "Object_10_10": [
+      0.195,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.195,
+      0.0
+     ],
+     "Object_11_11": [
+      0.195,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.195,
+      0.0
+     ],
+     "Object_7_7": [
+      0.195,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.195,
+      0.0
+     ],
+     "Object_8_8": [
+      0.195,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.195,
+      0.0
+     ],
+     "Object_9_9": [
+      0.195,
+      0.0
+     ],
+     "TITAN.body": [
+      0.195,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.195,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.195,
+      0.0
+     ],
+     "TITAN.face": [
+      0.195,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.195,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.195,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.195,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.195,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.195,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.195,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.9538,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2459": {
+    "held": {
+     "TITAN_ROOT": 1,
+     "SEG4 blue sword trail 0": 3
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.95,
+     "TITAN_ROOT": 0.95,
+     "TITAN_RIG": 0.95,
+     "Object_10_10_correction": 0.95,
+     "Object_10_10": 0.95,
+     "Object_11_11_correction": 0.95,
+     "Object_11_11": 0.95,
+     "Object_7_7_correction": 0.95,
+     "Object_7_7": 0.95,
+     "Object_8_8_correction": 0.95,
+     "Object_8_8": 0.95,
+     "Object_9_9_correction": 0.95,
+     "Object_9_9": 0.95,
+     "TITAN.body": 0.95,
+     "TITAN.cuff.L": 0.95,
+     "TITAN.cuff.R": 0.95,
+     "TITAN.face": 0.95,
+     "TITAN.helmet": 0.95,
+     "TITAN.left_bare_forearm": 0.95,
+     "TITAN.shell.Abdomen": 0.95,
+     "TITAN.shell.Chest": 0.95,
+     "TITAN.shell.L": 0.95,
+     "TITAN.shell.R": 0.95,
+     "TITAN_SWORD_GRIP": 0.95
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 14,
+    "half_motion_fx": 1,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.9618,
+      0.0007
+     ],
+     "TITAN_ROOT": [
+      0.9618,
+      0.0
+     ],
+     "TITAN_RIG": [
+      0.9618,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      0.9618,
+      0.0
+     ],
+     "Object_10_10": [
+      0.9618,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      0.9618,
+      0.0
+     ],
+     "Object_11_11": [
+      0.9618,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      0.9618,
+      0.0
+     ],
+     "Object_7_7": [
+      0.9618,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      0.9618,
+      0.0
+     ],
+     "Object_8_8": [
+      0.9618,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      0.9618,
+      0.0
+     ],
+     "Object_9_9": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.body": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.face": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.helmet": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      0.9618,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      0.9618,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.9618,
+      0.0002
+     ]
+    },
+    "hide": {}
+   },
+   "2491": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG5": {
+   "2535": {
+    "held": {
+     "TITAN_ROOT": 1,
+     "SB_LINDVERNE": 2,
+     "林德薇恩_arm": 5
+    },
+    "extended": {},
+    "changed": {
+     "SEG5/L wrist socket": 1.112682,
+     "SEG5 spinning ring / sword-local": 1.112682,
+     "EPIC_eye_TITAN": 39.999996,
+     "EPIC_eye_林德薇恩_mesh": 0.725241,
+     "EPIC_body_林德薇恩_mesh": 0.752086,
+     "TITAN_ROOT": 40.0,
+     "TITAN_RIG": 40.0,
+     "Object_10_10_correction": 40.0,
+     "Object_10_10": 40.0,
+     "Object_11_11_correction": 40.0,
+     "Object_11_11": 40.0,
+     "Object_7_7_correction": 40.0,
+     "Object_7_7": 40.0,
+     "Object_8_8_correction": 40.0,
+     "Object_8_8": 40.0,
+     "Object_9_9_correction": 40.0,
+     "Object_9_9": 40.0,
+     "TITAN.body": 40.0,
+     "TITAN.cuff.L": 40.0,
+     "TITAN.cuff.R": 40.0,
+     "TITAN.face": 40.0,
+     "TITAN.helmet": 40.0,
+     "TITAN.left_bare_forearm": 40.0,
+     "TITAN.shell.Abdomen": 40.0,
+     "TITAN.shell.Chest": 40.0,
+     "TITAN.shell.L": 40.0,
+     "TITAN.shell.R": 40.0,
+     "TITAN_SWORD_GRIP": 40.0,
+     "SB_LINDVERNE": 0.775,
+     "林德薇恩_arm": 0.775,
+     "林德薇恩_mesh": 0.775,
+     "NPR_headc_林德薇恩_mesh": 0.763815,
+     "SB_LINDVERNE_PROP": 1.112682,
+     "武器_arm": 1.112682,
+     "武器_mesh": 1.112682
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 34,
+    "half_motion_fx": 1,
+    "trans": {
+     "SEG5/L wrist socket": [
+      0.6654,
+      0.0
+     ],
+     "SEG5 spinning ring / sword-local": [
+      0.9105,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      56.2607,
+      0.0099
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      0.7253,
+      0.0021
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      0.7521,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      56.2618,
+      0.0
+     ],
+     "TITAN_RIG": [
+      56.2618,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      56.2618,
+      0.0
+     ],
+     "Object_10_10": [
+      56.2618,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      56.2618,
+      0.0
+     ],
+     "Object_11_11": [
+      56.2618,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      56.2618,
+      0.0
+     ],
+     "Object_7_7": [
+      56.2618,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      56.2618,
+      0.0
+     ],
+     "Object_8_8": [
+      56.2618,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      56.2618,
+      0.0
+     ],
+     "Object_9_9": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.body": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.face": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.helmet": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      56.2618,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      56.2618,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      56.2593,
+      0.0162
+     ],
+     "SB_LINDVERNE": [
+      0.775,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      0.775,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      0.775,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      0.7643,
+      0.0014
+     ],
+     "SB_LINDVERNE_PROP": [
+      0.6654,
+      0.0
+     ],
+     "武器_arm": [
+      0.6654,
+      0.0
+     ],
+     "武器_mesh": [
+      0.6654,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2604": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 43,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "2684": {
+    "held": {
+     "SEG5/L wrist socket": 1,
+     "SB_LINDVERNE": 2,
+     "林德薇恩_arm": 3
+    },
+    "extended": {},
+    "changed": {
+     "SEG5/L wrist socket": 1.651966,
+     "SEG5 spinning ring / sword-local": 1.878972,
+     "EPIC_eye_林德薇恩_mesh": 0.246143,
+     "EPIC_focus_S2 2536 whip sword lock": 0.194083,
+     "EPIC_body_林德薇恩_mesh": 0.243872,
+     "SB_LINDVERNE": 0.402018,
+     "林德薇恩_arm": 0.402018,
+     "林德薇恩_mesh": 0.402018,
+     "NPR_headc_林德薇恩_mesh": 0.245347,
+     "SB_LINDVERNE_PROP": 1.651966,
+     "武器_arm": 1.651966,
+     "武器_mesh": 1.651966
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 33,
+    "half_motion_fx": 1,
+    "trans": {
+     "SEG5/L wrist socket": [
+      0.238,
+      0.0
+     ],
+     "SEG5 spinning ring / sword-local": [
+      2.2517,
+      0.0
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      0.2746,
+      0.0
+     ],
+     "EPIC_focus_S2 2536 whip sword lock": [
+      0.2746,
+      0.0
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      0.2812,
+      0.0
+     ],
+     "SB_LINDVERNE": [
+      0.4338,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      0.4338,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      0.4338,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      0.2893,
+      0.0
+     ],
+     "SB_LINDVERNE_PROP": [
+      0.238,
+      0.0
+     ],
+     "武器_arm": [
+      0.238,
+      0.0
+     ],
+     "武器_mesh": [
+      0.238,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2798": {
+    "held": {
+     "SEG5 teaser foot 0": 1,
+     "SEG5 teaser foot 1": 1,
+     "TITAN_ROOT": 1,
+     "SB_LINDVERNE": 2,
+     "林德薇恩_arm": 6
+    },
+    "extended": {},
+    "changed": {
+     "SEG5/L wrist socket": 6.465944,
+     "SEG5 spinning ring / sword-local": 5.211948,
+     "SEG5 teaser foot 0": 3.7,
+     "SEG5 teaser foot 1": 3.65,
+     "EPIC_eye_TITAN": 6.5,
+     "EPIC_eye_林德薇恩_mesh": 6.638244,
+     "EPIC_focus_S2 2536 whip sword lock": 6.638244,
+     "EPIC_body_林德薇恩_mesh": 6.638244,
+     "TITAN_ROOT": 6.5,
+     "TITAN_RIG": 6.5,
+     "Object_10_10_correction": 6.5,
+     "Object_10_10": 6.5,
+     "Object_11_11_correction": 6.5,
+     "Object_11_11": 6.5,
+     "Object_7_7_correction": 6.5,
+     "Object_7_7": 6.5,
+     "Object_8_8_correction": 6.5,
+     "Object_8_8": 6.5,
+     "Object_9_9_correction": 6.5,
+     "Object_9_9": 6.5,
+     "TITAN.body": 6.5,
+     "TITAN.cuff.L": 6.5,
+     "TITAN.cuff.R": 6.5,
+     "TITAN.face": 6.5,
+     "TITAN.helmet": 6.5,
+     "TITAN.left_bare_forearm": 6.5,
+     "TITAN.shell.Abdomen": 6.5,
+     "TITAN.shell.Chest": 6.5,
+     "TITAN.shell.L": 6.5,
+     "TITAN.shell.R": 6.5,
+     "TITAN_SWORD_GRIP": 6.5,
+     "SB_LINDVERNE": 6.638244,
+     "林德薇恩_arm": 6.638244,
+     "林德薇恩_mesh": 6.638244,
+     "NPR_headc_林德薇恩_mesh": 6.638244,
+     "SB_LINDVERNE_PROP": 6.465944,
+     "武器_arm": 6.465944,
+     "武器_mesh": 6.465944
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 8,
+    "half_motion_fx": 1,
+    "trans": {
+     "SEG5/L wrist socket": [
+      6.4662,
+      0.0
+     ],
+     "SEG5 spinning ring / sword-local": [
+      5.4681,
+      0.0
+     ],
+     "SEG5 teaser foot 0": [
+      3.7014,
+      0.0
+     ],
+     "SEG5 teaser foot 1": [
+      3.6514,
+      0.0
+     ],
+     "EPIC_eye_TITAN": [
+      6.5078,
+      0.0603
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      6.6459,
+      0.0
+     ],
+     "EPIC_focus_S2 2536 whip sword lock": [
+      6.6459,
+      0.0
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      6.6402,
+      0.0
+     ],
+     "TITAN_ROOT": [
+      6.5052,
+      0.0
+     ],
+     "TITAN_RIG": [
+      6.5052,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      6.5052,
+      0.0
+     ],
+     "Object_10_10": [
+      6.5052,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      6.5052,
+      0.0
+     ],
+     "Object_11_11": [
+      6.5052,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      6.5052,
+      0.0
+     ],
+     "Object_7_7": [
+      6.5052,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      6.5052,
+      0.0
+     ],
+     "Object_8_8": [
+      6.5052,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      6.5052,
+      0.0
+     ],
+     "Object_9_9": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.body": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.face": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.helmet": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      6.5052,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      6.5052,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      6.5062,
+      0.046
+     ],
+     "SB_LINDVERNE": [
+      6.6558,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      6.6558,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      6.6558,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      6.6465,
+      0.0
+     ],
+     "SB_LINDVERNE_PROP": [
+      6.4662,
+      0.0
+     ],
+     "武器_arm": [
+      6.4662,
+      0.0
+     ],
+     "武器_mesh": [
+      6.4662,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2887": {
+    "held": {
+     "SEG5 teaser foot 0": 1,
+     "SEG5 teaser foot 1": 1
+    },
+    "extended": {},
+    "changed": {
+     "SEG5 teaser foot 0": 25.01,
+     "SEG5 teaser foot 1": 25.01
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 41,
+    "half_motion_fx": 1,
+    "trans": {
+     "SEG5 teaser foot 0": [
+      25.5227,
+      0.0
+     ],
+     "SEG5 teaser foot 1": [
+      25.5685,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2918": {
+    "held": {
+     "SB_LINDVERNE": 1,
+     "SB_DRACAENE": 1
+    },
+    "extended": {},
+    "changed": {
+     "SEG5/L wrist socket": 40.000002,
+     "SEG5 spinning ring / sword-local": 40.000001,
+     "EPIC_eye_林德薇恩_mesh": 40.000003,
+     "EPIC_eye_德蕾琪娜_mesh": 24.999998,
+     "EPIC_focus_S2 2536 whip sword lock": 40.000003,
+     "EPIC_body_林德薇恩_mesh": 40.000002,
+     "SB_LINDVERNE": 40.0,
+     "林德薇恩_arm": 40.0,
+     "林德薇恩_mesh": 40.0,
+     "NPR_headc_林德薇恩_mesh": 39.999999,
+     "SB_DRACAENE": 25.0,
+     "德蕾琪娜_arm": 25.0,
+     "德蕾琪娜_mesh": 25.0,
+     "NPR_headc_德蕾琪娜_mesh": 24.999999,
+     "SB_LINDVERNE_PROP": 40.000002,
+     "武器_arm": 40.000002,
+     "武器_mesh": 40.000002
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 12,
+    "half_motion_fx": 1,
+    "trans": {
+     "SEG5/L wrist socket": [
+      56.5685,
+      0.0
+     ],
+     "SEG5 spinning ring / sword-local": [
+      56.5685,
+      0.0
+     ],
+     "EPIC_eye_林德薇恩_mesh": [
+      56.5682,
+      0.0007
+     ],
+     "EPIC_eye_德蕾琪娜_mesh": [
+      25.0004,
+      0.0007
+     ],
+     "EPIC_focus_S2 2536 whip sword lock": [
+      56.5682,
+      0.0007
+     ],
+     "EPIC_body_林德薇恩_mesh": [
+      56.5685,
+      0.0
+     ],
+     "SB_LINDVERNE": [
+      56.5685,
+      0.0
+     ],
+     "林德薇恩_arm": [
+      56.5685,
+      0.0
+     ],
+     "林德薇恩_mesh": [
+      56.5685,
+      0.0
+     ],
+     "NPR_headc_林德薇恩_mesh": [
+      56.5682,
+      0.0005
+     ],
+     "SB_DRACAENE": [
+      25.0,
+      0.0
+     ],
+     "德蕾琪娜_arm": [
+      25.0,
+      0.0
+     ],
+     "德蕾琪娜_mesh": [
+      25.0,
+      0.0
+     ],
+     "NPR_headc_德蕾琪娜_mesh": [
+      25.0004,
+      0.0004
+     ],
+     "SB_LINDVERNE_PROP": [
+      56.5685,
+      0.0
+     ],
+     "武器_arm": [
+      56.5685,
+      0.0
+     ],
+     "武器_mesh": [
+      56.5685,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "2979": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SEG6": {
+   "3029": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "3089": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "3122": {
+    "held": {
+     "SB_DRACAENE_PROP": 2
+    },
+    "extended": {},
+    "changed": {
+     "SB_DRACAENE_PROP": 0.754206,
+     "武器_arm": 0.754206,
+     "武器_mesh": 0.754206
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 1,
+    "trans": {
+     "SB_DRACAENE_PROP": [
+      0.3177,
+      0.0
+     ],
+     "武器_arm": [
+      0.3177,
+      0.0
+     ],
+     "武器_mesh": [
+      0.3177,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "3243": {
+    "held": {
+     "SB_DRACAENE_PROP": 2,
+     "SB_ELDREDA_PROP": 2
+    },
+    "extended": {},
+    "changed": {
+     "SB_DRACAENE_PROP": 0.833636,
+     "武器_arm": 0.833636,
+     "武器_mesh": 0.833636,
+     "SB_ELDREDA_PROP": 1.397027,
+     "武器_arm.001": 1.397027,
+     "武器_mesh.001": 1.397027
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 1,
+    "trans": {
+     "SB_DRACAENE_PROP": [
+      0.3177,
+      0.0
+     ],
+     "武器_arm": [
+      0.3177,
+      0.0
+     ],
+     "武器_mesh": [
+      0.3177,
+      0.0
+     ],
+     "SB_ELDREDA_PROP": [
+      0.714,
+      0.0
+     ],
+     "武器_arm.001": [
+      0.714,
+      0.0
+     ],
+     "武器_mesh.001": [
+      0.714,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "3381": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  },
+  "SHIELD": {
+   "998": {
+    "held": {
+     "TITAN_ROOT": 2,
+     "TITAN_RIG": 18
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 2.74987,
+     "TITAN_ROOT": 2.845,
+     "TITAN_RIG": 79.892041,
+     "Object_10_10_correction": 2.845,
+     "Object_10_10": 2.845,
+     "Object_11_11_correction": 2.845,
+     "Object_11_11": 2.845,
+     "Object_7_7_correction": 2.845,
+     "Object_7_7": 2.845,
+     "Object_8_8_correction": 2.845,
+     "Object_8_8": 2.845,
+     "Object_9_9_correction": 2.845,
+     "Object_9_9": 2.845,
+     "TITAN.body": 2.845,
+     "TITAN.cuff.L": 2.845,
+     "TITAN.cuff.R": 2.845,
+     "TITAN.face": 2.845,
+     "TITAN.helmet": 2.845,
+     "TITAN.left_bare_forearm": 2.845,
+     "TITAN.shell.Abdomen": 2.845,
+     "TITAN.shell.Chest": 2.845,
+     "TITAN.shell.L": 2.845,
+     "TITAN.shell.R": 2.845,
+     "TITAN_SWORD_GRIP": 2.740416
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 17,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      3.0395,
+      0.0702
+     ],
+     "TITAN_ROOT": [
+      3.1288,
+      0.0
+     ],
+     "TITAN_RIG": [
+      3.1288,
+      0.0
+     ],
+     "Object_10_10_correction": [
+      3.1288,
+      0.0
+     ],
+     "Object_10_10": [
+      3.1288,
+      0.0
+     ],
+     "Object_11_11_correction": [
+      3.1288,
+      0.0
+     ],
+     "Object_11_11": [
+      3.1288,
+      0.0
+     ],
+     "Object_7_7_correction": [
+      3.1288,
+      0.0
+     ],
+     "Object_7_7": [
+      3.1288,
+      0.0
+     ],
+     "Object_8_8_correction": [
+      3.1288,
+      0.0
+     ],
+     "Object_8_8": [
+      3.1288,
+      0.0
+     ],
+     "Object_9_9_correction": [
+      3.1288,
+      0.0
+     ],
+     "Object_9_9": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.body": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.cuff.L": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.cuff.R": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.face": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.helmet": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.left_bare_forearm": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.shell.Abdomen": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.shell.Chest": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.shell.L": [
+      3.1288,
+      0.0
+     ],
+     "TITAN.shell.R": [
+      3.1288,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      2.957,
+      0.0789
+     ]
+    },
+    "hide": {}
+   },
+   "1012": {
+    "held": {
+     "R2_GRIP_TARGET_左": 2,
+     "R2_GRIP_TARGET_右": 2,
+     "SB_DRACAENE": 2,
+     "德蕾琪娜_arm": 32,
+     "SB_DRACAENE_PROP": 1,
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 7
+    },
+    "extended": {},
+    "changed": {
+     "shield rear grip (blocking)": 0.654225,
+     "R2 grip bar 左": 0.654225,
+     "R2_GRIP_TARGET_左": 0.639587,
+     "R2 grip bar 右": 0.654225,
+     "R2_GRIP_TARGET_右": 0.639587,
+     "EPIC_eye_TITAN": 0.403312,
+     "EPIC_eye_德蕾琪娜_mesh": 0.63133,
+     "EPIC_body_德蕾琪娜_mesh": 0.633115,
+     "SB_DRACAENE": 0.655,
+     "德蕾琪娜_arm": 1.070364,
+     "德蕾琪娜_mesh": 0.655,
+     "NPR_headc_德蕾琪娜_mesh": 0.635624,
+     "SB_DRACAENE_PROP": 0.654225,
+     "武器_arm": 0.654225,
+     "武器_mesh": 0.654225,
+     "TITAN_ROOT": 0.063974,
+     "TITAN_RIG": 17.17601,
+     "Object_10_10_correction": 0.006397,
+     "Object_10_10": 0.006397,
+     "Object_11_11_correction": 0.006397,
+     "Object_11_11": 0.006397,
+     "Object_7_7_correction": 0.006397,
+     "Object_7_7": 0.006397,
+     "Object_8_8_correction": 0.006397,
+     "Object_8_8": 0.006397,
+     "Object_9_9_correction": 0.006397,
+     "Object_9_9": 0.006397,
+     "TITAN.body": 0.006397,
+     "TITAN.cuff.L": 0.006397,
+     "TITAN.cuff.R": 0.006397,
+     "TITAN.face": 0.006397,
+     "TITAN.helmet": 0.006397,
+     "TITAN.left_bare_forearm": 0.006397,
+     "TITAN.shell.Abdomen": 0.006397,
+     "TITAN.shell.Chest": 0.006397,
+     "TITAN.shell.L": 0.006397,
+     "TITAN.shell.R": 0.006397,
+     "TITAN_SWORD_GRIP": 0.365451
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 36,
+    "half_motion_fx": 2,
+    "trans": {
+     "shield rear grip (blocking)": [
+      0.6579,
+      0.0831
+     ],
+     "R2 grip bar 左": [
+      0.656,
+      0.0831
+     ],
+     "R2_GRIP_TARGET_左": [
+      0.6641,
+      0.0842
+     ],
+     "R2 grip bar 右": [
+      0.6742,
+      0.0831
+     ],
+     "R2_GRIP_TARGET_右": [
+      0.6821,
+      0.0842
+     ],
+     "EPIC_eye_TITAN": [
+      0.4008,
+      0.0551
+     ],
+     "EPIC_eye_德蕾琪娜_mesh": [
+      0.6351,
+      0.0003
+     ],
+     "EPIC_body_德蕾琪娜_mesh": [
+      0.6362,
+      0.0
+     ],
+     "SB_DRACAENE": [
+      0.6575,
+      0.0
+     ],
+     "德蕾琪娜_arm": [
+      0.6575,
+      0.0
+     ],
+     "德蕾琪娜_mesh": [
+      0.6575,
+      0.0
+     ],
+     "NPR_headc_德蕾琪娜_mesh": [
+      0.64,
+      0.0003
+     ],
+     "SB_DRACAENE_PROP": [
+      0.6666,
+      0.0
+     ],
+     "武器_arm": [
+      0.6666,
+      0.0
+     ],
+     "武器_mesh": [
+      0.6666,
+      0.0
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.478,
+      0.1808
+     ]
+    },
+    "hide": {}
+   },
+   "1014": {
+    "held": {
+     "SB_DRACAENE_PROP": 1
+    },
+    "extended": {},
+    "changed": {
+     "shield rear grip (blocking)": 0.063732,
+     "R2 grip bar 左": 0.063732,
+     "R2_GRIP_TARGET_左": 0.063732,
+     "R2 grip bar 右": 0.063732,
+     "R2_GRIP_TARGET_右": 0.063732,
+     "德蕾琪娜_arm": 0.064522,
+     "SB_DRACAENE_PROP": 0.063732,
+     "武器_arm": 0.063732,
+     "武器_mesh": 0.063732
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "shield rear grip (blocking)": [
+      0.1517,
+      0.1164
+     ],
+     "R2 grip bar 左": [
+      0.1433,
+      0.1187
+     ],
+     "R2_GRIP_TARGET_左": [
+      0.1429,
+      0.1201
+     ],
+     "R2 grip bar 右": [
+      0.1603,
+      0.1167
+     ],
+     "R2_GRIP_TARGET_右": [
+      0.159,
+      0.1169
+     ],
+     "SB_DRACAENE_PROP": [
+      0.0688,
+      0.0
+     ],
+     "武器_arm": [
+      0.0688,
+      0.0
+     ],
+     "武器_mesh": [
+      0.0688,
+      0.0
+     ]
+    },
+    "hide": {}
+   },
+   "1088": {
+    "held": {
+     "德蕾琪娜_arm": 1,
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 15
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.528188,
+     "EPIC_eye_德蕾琪娜_mesh": 0.821585,
+     "德蕾琪娜_arm": 0.895219,
+     "NPR_headc_德蕾琪娜_mesh": 0.874561,
+     "TITAN_ROOT": 0.017078,
+     "TITAN_RIG": 40.595036,
+     "Object_10_10_correction": 0.001708,
+     "Object_10_10": 0.001708,
+     "Object_11_11_correction": 0.001708,
+     "Object_11_11": 0.001708,
+     "Object_7_7_correction": 0.001708,
+     "Object_7_7": 0.001708,
+     "Object_8_8_correction": 0.001708,
+     "Object_8_8": 0.001708,
+     "Object_9_9_correction": 0.001708,
+     "Object_9_9": 0.001708,
+     "TITAN.body": 0.001708,
+     "TITAN.cuff.L": 0.001708,
+     "TITAN.cuff.R": 0.001708,
+     "TITAN.face": 0.001708,
+     "TITAN.helmet": 0.001708,
+     "TITAN.left_bare_forearm": 0.001708,
+     "TITAN.shell.Abdomen": 0.001708,
+     "TITAN.shell.Chest": 0.001708,
+     "TITAN.shell.L": 0.001708,
+     "TITAN.shell.R": 0.001708,
+     "TITAN_SWORD_GRIP": 0.545853
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.5718,
+      0.0117
+     ],
+     "EPIC_eye_德蕾琪娜_mesh": [
+      0.0676,
+      0.0008
+     ],
+     "NPR_headc_德蕾琪娜_mesh": [
+      0.0298,
+      0.0008
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.5692,
+      0.0117
+     ]
+    },
+    "hide": {}
+   },
+   "1100": {
+    "held": {
+     "TITAN_RIG": 15
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.474663,
+     "TITAN_RIG": 50.772964,
+     "TITAN_SWORD_GRIP": 0.58912
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.6451,
+      0.3079
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.7573,
+      0.3645
+     ]
+    },
+    "hide": {}
+   },
+   "1115": {
+    "held": {
+     "TITAN_ROOT": 1,
+     "TITAN_RIG": 16
+    },
+    "extended": {},
+    "changed": {
+     "EPIC_eye_TITAN": 0.134042,
+     "TITAN_ROOT": 0.020181,
+     "TITAN_RIG": 9.217957,
+     "Object_10_10_correction": 0.002018,
+     "Object_10_10": 0.002018,
+     "Object_11_11_correction": 0.002018,
+     "Object_11_11": 0.002018,
+     "Object_7_7_correction": 0.002018,
+     "Object_7_7": 0.002018,
+     "Object_8_8_correction": 0.002018,
+     "Object_8_8": 0.002018,
+     "Object_9_9_correction": 0.002018,
+     "Object_9_9": 0.002018,
+     "TITAN.body": 0.002018,
+     "TITAN.cuff.L": 0.002018,
+     "TITAN.cuff.R": 0.002018,
+     "TITAN.face": 0.002018,
+     "TITAN.helmet": 0.002018,
+     "TITAN.left_bare_forearm": 0.002018,
+     "TITAN.shell.Abdomen": 0.002018,
+     "TITAN.shell.Chest": 0.002018,
+     "TITAN.shell.L": 0.002018,
+     "TITAN.shell.R": 0.002018,
+     "TITAN_SWORD_GRIP": 0.279023
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "EPIC_eye_TITAN": [
+      0.043,
+      0.0001
+     ],
+     "TITAN_SWORD_GRIP": [
+      0.0185,
+      0.0001
+     ]
+    },
+    "hide": {}
+   },
+   "1153": {
+    "held": {
+     "TITAN_RIG": 9,
+     "TITAN_SWORD_GRIP": 1
+    },
+    "extended": {},
+    "changed": {
+     "TITAN_RIG": 14.746347,
+     "TITAN_SWORD_GRIP": 0.024262
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "TITAN_SWORD_GRIP": [
+      0.02,
+      0.0089
+     ]
+    },
+    "hide": {}
+   },
+   "1165": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1184": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1221": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1235": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {},
+    "hide": {}
+   },
+   "1261": {
+    "held": {
+     "TITAN_RIG": 8
+    },
+    "extended": {},
+    "changed": {
+     "TITAN_RIG": 4.935234,
+     "TITAN_SWORD_GRIP": 0.06366
+    },
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 38,
+    "half_motion_fx": 2,
+    "trans": {
+     "TITAN_SWORD_GRIP": [
+      0.0754,
+      0.0058
+     ]
+    },
+    "hide": {}
+   },
+   "1289": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 8,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "1335": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 4,
+    "half_motion_fx": 1,
+    "trans": {},
+    "hide": {}
+   },
+   "1383": {
+    "held": {},
+    "extended": {},
+    "changed": {},
+    "integer_before": {},
+    "integer_after": {},
+    "camera_atmosphere_changes": {},
+    "moving_character_lights": {},
+    "half_motion_actors": 0,
+    "half_motion_fx": 0,
+    "trans": {},
+    "hide": {}
+   }
+  }
+ }
+}

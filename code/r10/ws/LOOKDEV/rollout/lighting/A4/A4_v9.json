@@ -1,0 +1,78 @@
+{
+ "look": {
+  "light": {
+   "fog_density": 0.0004
+  }
+ },
+ "shots": {
+  "0": {
+   "light": {
+    "fog_density": 0.0004,
+    "sun_screen": [
+     0.12,
+     0.95
+    ],
+    "sun_strength": 2.0,
+    "titan_key_strength": 2.5,
+    "titan_key_side": 30,
+    "titan_key_up": 30
+   },
+   "grade": {
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "streak": 0.1,
+    "bloom": 0.25,
+    "sat": 1.0,
+    "contrast": 1.3,
+    "sunglow": 3.0,
+    "warm_size": 0.45,
+    "cool": 0.4
+   }
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": 1.0
+  },
+  {
+   "path": "bpy.data.objects['ENV14 large gold rim'].data.color",
+   "value": [
+    1.0,
+    0.86,
+    0.7
+   ]
+  },
+  {
+   "path": "bpy.data.objects['ENV14 warm light bank'].hide_render",
+   "value": true
+  },
+  {
+   "path": "bpy.data.objects['ENV14 distant feathered dust air'].hide_render",
+   "value": true
+  }
+ ],
+ "lights": [
+  {
+   "name": "titan_fill",
+   "type": "AREA",
+   "shots": [
+    0
+   ],
+   "anchor": "titan",
+   "offset": [
+    2.0,
+    1.5,
+    4.0
+   ],
+   "color": [
+    1.0,
+    0.9,
+    0.78
+   ],
+   "energy": 400,
+   "size": 3.0,
+   "only": "titan"
+  }
+ ]
+}

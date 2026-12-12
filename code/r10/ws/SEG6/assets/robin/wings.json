@@ -1,0 +1,14 @@
+{
+ "pmx": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG6/assets/robin_src/base/知更鸟/知更鸟_翅膀.pmx",
+ "root": "SB_ROBIN_WINGS",
+ "collection": "CHAR_ROBIN_WINGS",
+ "bones": 170,
+ "top_z": 1.6292059421539307,
+ "meshes": [
+  [
+   "知更鸟_翅膀_mesh",
+   8476
+  ]
+ ],
+ "blender": "4.5.17 LTS"
+}

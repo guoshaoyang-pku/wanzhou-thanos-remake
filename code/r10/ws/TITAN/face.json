@@ -1,0 +1,63 @@
+{
+  "base": {
+    "lip_anchor_gap": 0.034334377919825805,
+    "left_lid_anchor_gap": 0.010300079885521321,
+    "right_lid_anchor_gap": 0.010228458513124707
+  },
+  "jaw": {
+    "lip_anchor_gap": 0.05652727280360042,
+    "left_lid_anchor_gap": 0.010304509440322032,
+    "right_lid_anchor_gap": 0.010232460369158265,
+    "max_vertex_move_m": 0.0370470077247271,
+    "vertices_moved_gt_1mm": 703
+  },
+  "blink": {
+    "lip_anchor_gap": 0.034334377919825805,
+    "left_lid_anchor_gap": 0.003476633062194497,
+    "right_lid_anchor_gap": 0.003816267498762468,
+    "max_vertex_move_m": 0.0074881668702211105,
+    "vertices_moved_gt_1mm": 216
+  },
+  "smirk": {
+    "lip_anchor_gap": 0.03448518330527873,
+    "left_lid_anchor_gap": 0.010299579147419604,
+    "right_lid_anchor_gap": 0.010226817490011164,
+    "max_vertex_move_m": 0.005074328565312677,
+    "vertices_moved_gt_1mm": 270
+  },
+  "source_armature_bones": 127,
+  "packed_images": [
+    "Cobertor_baseColor.png",
+    "Cobertor_metallicRoughness.png",
+    "Cobertor_normal.png",
+    "Empunadura_baseColor.png",
+    "Empunadura_metallicRoughness.png",
+    "Empunadura_normal.png",
+    "MangoLateral_baseColor.png",
+    "MangoLateral_metallicRoughness.png",
+    "MangoLateral_normal.png",
+    "MangoMedio_baseColor.png",
+    "MangoMedio_metallicRoughness.png",
+    "MangoMedio_normal.png",
+    "MangoSuperior_baseColor.png",
+    "MangoSuperior_metallicRoughness.png",
+    "MangoSuperior_normal.png",
+    "Material.001_baseColor.png",
+    "Material.001_metallicRoughness.png",
+    "Material.001_specularf0.png",
+    "Material.002_baseColor.png",
+    "Material.002_metallicRoughness.png",
+    "Material.002_normal.png",
+    "Material.003_baseColor.png",
+    "Material.003_metallicRoughness.png",
+    "Material.004_baseColor.png",
+    "Material.004_emissive.png",
+    "Material.004_metallicRoughness.png",
+    "Material.004_specularf0.png",
+    "Sable_baseColor.png",
+    "Sable_metallicRoughness.png",
+    "Sable_normal.png"
+  ],
+  "unpacked_file_images": [],
+  "helmet_hidden": true
+}

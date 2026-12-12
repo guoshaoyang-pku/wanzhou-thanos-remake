@@ -1,0 +1,10 @@
+# NAME  blend (relative to r10/)   -- render_all.sh list; CLASH updated to round6 (2026-12-09)
+SEG1    ws/ENVC/seg1/seg1_env.blend
+CLASH   ws/CLASH/round6/clash_R6_env.blend
+CLASHR5 ws/CLASH/round5/clash_R5_env.blend
+SEG2    ws/ENVC/seg2/seg2_env.blend
+SHIELD  ws/ENV14/shield/round2/SHIELD_env.blend
+SEG3    merge/seg3_envfx/seg3_envfx.blend
+SEG4    merge/seg4_envfx/seg4_envfx.blend
+SEG5    ws/ENVC/seg5/seg5_env.blend
+SEG6    ws/ENVC/seg6/seg6_env.blend

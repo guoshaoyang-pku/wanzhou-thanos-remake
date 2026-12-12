@@ -1,0 +1,201 @@
+{
+ "tag": "SEG6",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg6/seg6_env.blend",
+ "range": [
+  2980,
+  3381
+ ],
+ "shots": [
+  {
+   "start": 2980,
+   "end": 3027,
+   "calib": 3003
+  },
+  {
+   "start": 3028,
+   "end": 3029,
+   "calib": 3028
+  },
+  {
+   "start": 3030,
+   "end": 3089,
+   "calib": 3059
+  },
+  {
+   "start": 3090,
+   "end": 3122,
+   "calib": 3106
+  },
+  {
+   "start": 3123,
+   "end": 3243,
+   "calib": 3183
+  },
+  {
+   "start": 3244,
+   "end": 3381,
+   "calib": 3312
+  }
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh",
+   "林德薇恩_mesh",
+   "知更鸟_mesh",
+   "知更鸟皮肤_mesh",
+   "知更鸟_mesh.001"
+  ],
+  "lref": {
+   "2980": 1.002,
+   "3028": 1.002,
+   "3030": 1.0,
+   "3090": 0.9409,
+   "3123": 0.6792,
+   "3244": 1.0
+  }
+ },
+ "light": [
+  {
+   "start": 2980,
+   "end": 3027,
+   "calib": 3003,
+   "camera": "S1 2980 Dracaene CU",
+   "face_frac": 0.041,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.275,
+   "fstop": 3.2,
+   "sun_screen": [
+    0.807,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 3028,
+   "end": 3029,
+   "calib": 3028,
+   "camera": "S1 2980 Dracaene CU",
+   "face_frac": 0.043,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.272,
+   "fstop": 3.22,
+   "sun_screen": [
+    0.466,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 3030,
+   "end": 3089,
+   "calib": 3059,
+   "camera": "S2 3030 father MCU",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 203.418,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.499,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 3090,
+   "end": 3122,
+   "calib": 3106,
+   "camera": "S3 3090 Eldreda side CU",
+   "face_frac": 0.036,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.493,
+   "fstop": 2.83,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 3123,
+   "end": 3243,
+   "calib": 3183,
+   "camera": "S4 3123 group wide",
+   "face_frac": 0.006,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.923,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.82,
+    0.9
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 3244,
+   "end": 3381,
+   "calib": 3312,
+   "camera": "S5 3244 father snap",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 203.5,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.5,
+    0.97
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 2980,
+   "calib": 3003,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 3028,
+   "calib": 3028,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 3030,
+   "calib": 3059,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 3090,
+   "calib": 3106,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 3123,
+   "calib": 3183,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 3244,
+   "calib": 3312,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 1391.7
+}

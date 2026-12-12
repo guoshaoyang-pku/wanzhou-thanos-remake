@@ -1,0 +1,23 @@
+{
+ "frame": 747,
+ "render": "4K 64-spp native puffs-only ablation; eight solid grit meshes retained",
+ "metric": "Absolute delta in bounded scene-linear luminance Y/(1+Y)",
+ "control_p995": 0.0,
+ "noise_floor": 0.0004,
+ "roi_mean": 0.0009909482905641198,
+ "roi_p99": 0.028964102678000953,
+ "positive_pixels": 30385,
+ "bound_quantiles_05_95": [
+  1807,
+  1779,
+  2194,
+  1899
+ ],
+ "crop_xywh": [
+  1649,
+  1680,
+  600,
+  360
+ ],
+ "contrast_mass_within_crop": 0.9898925423622131
+}

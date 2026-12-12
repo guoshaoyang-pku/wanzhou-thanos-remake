@@ -1,0 +1,145 @@
+{
+  "frames": 394,
+  "source_range": [
+    990,
+    1383
+  ],
+  "stream": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "30/1",
+    "nb_read_frames": "394"
+  },
+  "first_sha": "8128f74fafe41c6c84b8a94705cc09b4d7dd6b459db72b4816de0cd357bb3161",
+  "last_sha": "67a38467e51d35507ccbf4567e6ca4151282b03a059c874a77fc7457705852b9",
+  "blend_sha": "74527f613ace54469958bafeb9a0d92e633561a028a72f3991e013a0a212d30b",
+  "mp4_sha": "6f7ce845d2fcb1ae519face0300c4a158b7e50ea794ddf66b9faf5e8c85e70dc",
+  "freeze": {
+    "input": {
+      "actions": "00870ac32b1104a50e66d67ae9aac0595a238d2810ffd07961dcc5a531c017b9",
+      "camera_all_394": "a728adc4282303d06a21cbdecef217376f14aa416d60ca319bbf864857e06e68",
+      "linked_libraries": [
+        [
+          "TITAN_rigged.blend",
+          "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+          "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94"
+        ]
+      ],
+      "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+      "material_count": 52,
+      "materials": "59c5b715bd84d735d44751fa4404ac97d7200944a95151a8197a63c10111a45a",
+      "mesh_data": "5f9aa33544d34056c7dbde695653fd761a4fc196abd0e9dacc54630ee9d574e8",
+      "pose_all_394": "dcfb7fd08b6987e284d14b33b953abae3a326166c37aafec9e7fe89a4acfd4ab",
+      "protected_objects": 1318,
+      "sampled_dynamic_objects": 563,
+      "structure": "dfffe50f372dd2bdf6cb2dc818571a728ba5ab0d5e755f79a2185db3b5e7c3fa"
+    },
+    "output": {
+      "actions": "00870ac32b1104a50e66d67ae9aac0595a238d2810ffd07961dcc5a531c017b9",
+      "camera_all_394": "a728adc4282303d06a21cbdecef217376f14aa416d60ca319bbf864857e06e68",
+      "linked_libraries": [
+        [
+          "TITAN_rigged.blend",
+          "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+          "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94"
+        ]
+      ],
+      "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+      "material_count": 52,
+      "materials": "59c5b715bd84d735d44751fa4404ac97d7200944a95151a8197a63c10111a45a",
+      "mesh_data": "5f9aa33544d34056c7dbde695653fd761a4fc196abd0e9dacc54630ee9d574e8",
+      "pose_all_394": "dcfb7fd08b6987e284d14b33b953abae3a326166c37aafec9e7fe89a4acfd4ab",
+      "protected_objects": 1318,
+      "sampled_dynamic_objects": 563,
+      "structure": "dfffe50f372dd2bdf6cb2dc818571a728ba5ab0d5e755f79a2185db3b5e7c3fa"
+    },
+    "equal": true,
+    "differing_fields": []
+  },
+  "all_input_sha_unchanged": true,
+  "camera_shots": 15,
+  "new_env_shot_readback": true,
+  "native_decoded_gray_mean_range": [
+    42.606944444444444,
+    131.68305555555557
+  ],
+  "all_frame_gray_lt5": 0,
+  "reference_keys": [
+    {
+      "shot": "B00",
+      "frame": 994,
+      "pts": 33.133313
+    },
+    {
+      "shot": "B01",
+      "frame": 1006,
+      "pts": 33.533313
+    },
+    {
+      "shot": "B02",
+      "frame": 1013,
+      "pts": 33.766688
+    },
+    {
+      "shot": "B03",
+      "frame": 1052,
+      "pts": 35.066688
+    },
+    {
+      "shot": "B04",
+      "frame": 1095,
+      "pts": 36.5
+    },
+    {
+      "shot": "B05",
+      "frame": 1108,
+      "pts": 36.933312
+    },
+    {
+      "shot": "B06",
+      "frame": 1135,
+      "pts": 37.833312
+    },
+    {
+      "shot": "B07",
+      "frame": 1160,
+      "pts": 38.666688
+    },
+    {
+      "shot": "B08",
+      "frame": 1175,
+      "pts": 39.166688
+    },
+    {
+      "shot": "B09",
+      "frame": 1203,
+      "pts": 40.1
+    },
+    {
+      "shot": "B10",
+      "frame": 1229,
+      "pts": 40.966687
+    },
+    {
+      "shot": "B11",
+      "frame": 1249,
+      "pts": 41.633313
+    },
+    {
+      "shot": "B12",
+      "frame": 1275,
+      "pts": 42.5
+    },
+    {
+      "shot": "B13",
+      "frame": 1312,
+      "pts": 43.733313
+    },
+    {
+      "shot": "B14",
+      "frame": 1360,
+      "pts": 45.333312
+    }
+  ]
+}

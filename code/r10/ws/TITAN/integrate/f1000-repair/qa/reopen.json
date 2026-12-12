@@ -1,0 +1,178 @@
+{
+  "baseline": {
+    "grip": {
+      "r": {
+        "palm": {
+          "n": 151,
+          "min_mm": 2.705393359065056,
+          "negative_max_mm": 0.0,
+          "negative_gt3mm": 0
+        },
+        "index": {
+          "n": 111,
+          "min_mm": 0.01309065191890113,
+          "negative_max_mm": 1.609775777978939,
+          "negative_gt3mm": 0
+        },
+        "middle": {
+          "n": 106,
+          "min_mm": 1.9293340155854821,
+          "negative_max_mm": 7.396099143079482,
+          "negative_gt3mm": 2
+        },
+        "ring": {
+          "n": 106,
+          "min_mm": 0.16231698100455105,
+          "negative_max_mm": 3.3059621637221426,
+          "negative_gt3mm": 1
+        },
+        "pinky": {
+          "n": 110,
+          "min_mm": 0.0033149306091218023,
+          "negative_max_mm": 10.814950830535963,
+          "negative_gt3mm": 4
+        },
+        "thumb": {
+          "n": 120,
+          "min_mm": 0.10598590597510338,
+          "negative_max_mm": 5.8409878256497905,
+          "negative_gt3mm": 2
+        }
+      },
+      "l": {
+        "palm": {
+          "n": 151,
+          "min_mm": 7.346775848418474,
+          "negative_max_mm": 0.0,
+          "negative_gt3mm": 0
+        },
+        "index": {
+          "n": 111,
+          "min_mm": 0.0009378265986015322,
+          "negative_max_mm": 6.616652142838575,
+          "negative_gt3mm": 2
+        },
+        "middle": {
+          "n": 106,
+          "min_mm": 0.3877065610140562,
+          "negative_max_mm": 4.431842149642762,
+          "negative_gt3mm": 1
+        },
+        "ring": {
+          "n": 106,
+          "min_mm": 0.0015290218016161816,
+          "negative_max_mm": 4.188502905890346,
+          "negative_gt3mm": 2
+        },
+        "pinky": {
+          "n": 110,
+          "min_mm": 0.0626073160674423,
+          "negative_max_mm": 0.6480053853010759,
+          "negative_gt3mm": 0
+        },
+        "thumb": {
+          "n": 120,
+          "min_mm": 0.06746537837898359,
+          "negative_max_mm": 17.836358601925895,
+          "negative_gt3mm": 6
+        }
+      }
+    },
+    "bones": 133
+  },
+  "f1000_candidate": {
+    "grip": {
+      "r": {
+        "palm": {
+          "n": 151,
+          "min_mm": 3.363713389262557,
+          "negative_max_mm": 2.443668014166178,
+          "negative_gt3mm": 0
+        },
+        "index": {
+          "n": 111,
+          "min_mm": 0.01309065191890113,
+          "negative_max_mm": 1.609775777978939,
+          "negative_gt3mm": 0
+        },
+        "middle": {
+          "n": 106,
+          "min_mm": 1.9293340155854821,
+          "negative_max_mm": 7.396099143079482,
+          "negative_gt3mm": 2
+        },
+        "ring": {
+          "n": 106,
+          "min_mm": 0.16231698100455105,
+          "negative_max_mm": 3.3059621637221426,
+          "negative_gt3mm": 1
+        },
+        "pinky": {
+          "n": 110,
+          "min_mm": 0.0033149306091218023,
+          "negative_max_mm": 10.814950830535963,
+          "negative_gt3mm": 4
+        },
+        "thumb": {
+          "n": 120,
+          "min_mm": 0.010954218851111364,
+          "negative_max_mm": 1.6619229572825134,
+          "negative_gt3mm": 0
+        }
+      },
+      "l": {
+        "palm": {
+          "n": 151,
+          "min_mm": 7.346775848418474,
+          "negative_max_mm": 0.0,
+          "negative_gt3mm": 0
+        },
+        "index": {
+          "n": 111,
+          "min_mm": 0.0009378265986015322,
+          "negative_max_mm": 6.616652142838575,
+          "negative_gt3mm": 2
+        },
+        "middle": {
+          "n": 106,
+          "min_mm": 0.3877065610140562,
+          "negative_max_mm": 4.431842149642762,
+          "negative_gt3mm": 1
+        },
+        "ring": {
+          "n": 106,
+          "min_mm": 0.0015290218016161816,
+          "negative_max_mm": 4.188502905890346,
+          "negative_gt3mm": 2
+        },
+        "pinky": {
+          "n": 110,
+          "min_mm": 0.0626073160674423,
+          "negative_max_mm": 0.6480053853010759,
+          "negative_gt3mm": 0
+        },
+        "thumb": {
+          "n": 120,
+          "min_mm": 0.4921980435028672,
+          "negative_max_mm": 0.7179945678217337,
+          "negative_gt3mm": 0
+        }
+      }
+    },
+    "bones": 133,
+    "corrective_driver_toggle": [
+      {
+        "TITAN.body": 1.0,
+        "TITAN.left_bare_forearm": 1.0
+      },
+      {
+        "TITAN.body": 0.0,
+        "TITAN.left_bare_forearm": 0.0
+      },
+      {
+        "TITAN.body": 1.0,
+        "TITAN.left_bare_forearm": 1.0
+      }
+    ]
+  }
+}

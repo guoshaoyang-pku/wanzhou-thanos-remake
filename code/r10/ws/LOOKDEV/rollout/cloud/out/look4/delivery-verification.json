@@ -1,0 +1,12 @@
+{
+  "file": "wanzhou-thanos-remake/r10/review/R10-full-look4-1080p.mp4",
+  "size": 167136865,
+  "sha256": "b93586dcae91ee2f9c8a16052529fe6583cca20feeb6f652ff7f0bc984353ad4",
+  "duration": "114.733333",
+  "decoded": true,
+  "frames": 3442,
+  "matching_video_and_audio_packet_timing": true,
+  "audio_sha256": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "matching_white_tail_frames": 60,
+  "white_tail_frame_md5": "331a482dfbcb4185538a0405271db8db"
+}

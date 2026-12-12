@@ -1,0 +1,70 @@
+{
+  "scene_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+  "master": "/data/r10render/look3/look8-4k60/assemblies/b564a869d04039f6/delivery/R10-look8-check.mp4",
+  "rows": [
+    {
+      "frame": 35,
+      "tick": 376,
+      "best_edge_match_tick": 376,
+      "edge_correlation": 0.9933826336792357,
+      "mean_abs_rgb_8bit": 5.135137557983398,
+      "median_luma_delta": -0.9145999550819397
+    },
+    {
+      "frame": 36,
+      "tick": 378,
+      "best_edge_match_tick": 378,
+      "edge_correlation": 0.9933297827813881,
+      "mean_abs_rgb_8bit": 5.144584655761719,
+      "median_luma_delta": -0.923799991607666
+    },
+    {
+      "frame": 37,
+      "tick": 380,
+      "best_edge_match_tick": 380,
+      "edge_correlation": 0.9934761279702647,
+      "mean_abs_rgb_8bit": 5.140564918518066,
+      "median_luma_delta": -0.864799976348877
+    },
+    {
+      "frame": 38,
+      "tick": 382,
+      "best_edge_match_tick": 382,
+      "edge_correlation": 0.9936583987070269,
+      "mean_abs_rgb_8bit": 5.145788192749023,
+      "median_luma_delta": -0.8675999641418457
+    },
+    {
+      "frame": 39,
+      "tick": 384,
+      "best_edge_match_tick": 384,
+      "edge_correlation": 0.993703819762037,
+      "mean_abs_rgb_8bit": 5.14333963394165,
+      "median_luma_delta": -0.8700001239776611
+    },
+    {
+      "frame": 40,
+      "tick": 386,
+      "best_edge_match_tick": 386,
+      "edge_correlation": 0.9937565357412722,
+      "mean_abs_rgb_8bit": 5.136251449584961,
+      "median_luma_delta": -0.8616000413894653
+    },
+    {
+      "frame": 41,
+      "tick": 388,
+      "best_edge_match_tick": 388,
+      "edge_correlation": 0.9937829687256755,
+      "mean_abs_rgb_8bit": 5.138683795928955,
+      "median_luma_delta": -0.8596000075340271
+    },
+    {
+      "frame": 42,
+      "tick": 390,
+      "best_edge_match_tick": 390,
+      "edge_correlation": 0.9938201527521543,
+      "mean_abs_rgb_8bit": 5.137208938598633,
+      "median_luma_delta": -0.8596000075340271
+    }
+  ]
+}

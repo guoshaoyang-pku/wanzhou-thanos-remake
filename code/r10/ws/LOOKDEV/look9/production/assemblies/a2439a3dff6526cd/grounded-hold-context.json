@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 153600,
+ "audio_packets": 151,
+ "frames": 192,
+ "master": "de4d259360cf53a26ad68d6d4204d550902f98dfd3cd714f2c1ec9ac305ebc7a",
+ "original_audio_packet_start": 4372,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look9/production/grounded-hold-4K60.mp4",
+ "sha256": "ad0e7b019d2b245af7c8dc9d459fb3c0461d9245c8cdf2140a3ecfc3b1a60899",
+ "source_ranges_60fps": [
+  [
+   5596,
+   5788
+  ]
+ ],
+ "verified_video_packets": 192
+}

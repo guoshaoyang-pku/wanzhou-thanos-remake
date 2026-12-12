@@ -1,0 +1,117 @@
+{
+  "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/clash/input/clash_R4_final.blend",
+  "output": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/clash/CLASH_env.blend",
+  "before": {
+    "protected_objects": 3328,
+    "sampled_dynamic_objects": 2276,
+    "material_count": 102,
+    "structure": "cc5e3e041bef292f4150e823f6849494999ac3f3fcec6ac44d3f472f32935a03",
+    "mesh_data": "41d42f82d220c3c967c8eb984612c5153dc783553c934b96834a87e0ea4e0fc4",
+    "materials": "fdf6cfd20cb9953f6705c2cff67741d4272b824346fdb53801ffd347a047576e",
+    "actions": "ec98f1311e34065187c36c52592ccdb9e0a4e416824679c5055b354572e70ee2",
+    "pose_all_243": "ee01094cf4c727f6699c8cde93989289e7a2cdaa697f07f9d957df70832a90c8",
+    "camera_all_243": "851335f0d9169426662f85d31a87cfbb71fe06d5b95bf90912510630b6a2b528",
+    "markers": "98c91b3556d9aaf3de9065d58f8a346b1f0fa083c9e89443d99ecc0c0107775b",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ]
+  },
+  "after": {
+    "protected_objects": 3328,
+    "sampled_dynamic_objects": 2276,
+    "material_count": 102,
+    "structure": "cc5e3e041bef292f4150e823f6849494999ac3f3fcec6ac44d3f472f32935a03",
+    "mesh_data": "41d42f82d220c3c967c8eb984612c5153dc783553c934b96834a87e0ea4e0fc4",
+    "materials": "fdf6cfd20cb9953f6705c2cff67741d4272b824346fdb53801ffd347a047576e",
+    "actions": "ec98f1311e34065187c36c52592ccdb9e0a4e416824679c5055b354572e70ee2",
+    "pose_all_243": "ee01094cf4c727f6699c8cde93989289e7a2cdaa697f07f9d957df70832a90c8",
+    "camera_all_243": "851335f0d9169426662f85d31a87cfbb71fe06d5b95bf90912510630b6a2b528",
+    "markers": "98c91b3556d9aaf3de9065d58f8a346b1f0fa083c9e89443d99ecc0c0107775b",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ]
+  },
+  "hidden_env": [
+    "warm rear key",
+    "cool weak camera fill",
+    "edge sky",
+    "R2 world cloud dome",
+    "R2 terrain ring 0",
+    "R2 terrain ring 1",
+    "R2 terrain ring 2",
+    "R2 low moving dust north",
+    "R2 low moving dust south",
+    "R2 warm rear sunset",
+    "R2 face soft fill",
+    "R2 north sun edge",
+    "R3 distant broken ridge",
+    "R3 middle serrated ridge",
+    "R3 foreground eroded earth",
+    "R3 distant smoky air east",
+    "R3 low warm dust east",
+    "R3 mid dusty horizon north",
+    "R3 mid dusty horizon south",
+    "R3 warm sun through ruins"
+  ],
+  "added_objects": 21,
+  "orphan_actions_preserved": [],
+  "cloud_slit_anchor_world_dirs": [
+    [
+      505,
+      [
+        -0.8269530534744263,
+        -0.5168152451515198,
+        0.22147352993488312
+      ]
+    ],
+    [
+      575,
+      [
+        0.29992416501045227,
+        0.8733077645301819,
+        0.38389986753463745
+      ]
+    ],
+    [
+      607,
+      [
+        0.5179728865623474,
+        0.7541130781173706,
+        0.4037543833255768
+      ]
+    ],
+    [
+      704,
+      [
+        0.9249342083930969,
+        0.369290828704834,
+        0.0901162400841713
+      ]
+    ],
+    [
+      718,
+      [
+        0.5259225964546204,
+        0.7711522579193115,
+        0.3587889075279236
+      ]
+    ]
+  ],
+  "frame_range": [
+    487,
+    729
+  ],
+  "resolution": [
+    960,
+    540
+  ],
+  "samples": 12
+}

@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 230400,
+ "audio_packets": 226,
+ "frames": 288,
+ "master": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+ "original_audio_packet_start": 4172,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look10/production/fall-4K60.mp4",
+ "sha256": "d3a9c5bce14a8b3dd7b79dac817519441d278000628a292ec38ddd9125679a8f",
+ "source_ranges_60fps": [
+  [
+   5340,
+   5628
+  ]
+ ],
+ "verified_video_packets": 288
+}

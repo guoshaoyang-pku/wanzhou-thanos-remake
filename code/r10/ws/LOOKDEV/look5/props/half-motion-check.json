@@ -1,0 +1,417 @@
+{
+  "sequence": "A3 native camera frames at 37,37.5,38,38.5,39,39.5",
+  "raster": [
+    960,
+    540
+  ],
+  "method": "OpenCV Shi-Tomasi corners at least 6 pixels apart (quality 0.004) and 21px-window pyramidal Lucas-Kanade. Solve original to midpoint and original to next original independently. Keep <=0.25 px forward/backward mismatch in both tracks; report progress only where original-to-original motion >=0.65 px. Fraction is dot(mid-start,end-start)/squared_distance(start,end).",
+  "endpoint_warp_vs_unwarped_dissolve": {
+    "37.0": {
+      "tracks": 408,
+      "mean_absolute_8bit_luma_error_at_edges": {
+        "motion_compensated": 2.35386,
+        "unwarped_dissolve": 13.72499,
+        "first_endpoint": 24.03927,
+        "last_endpoint": 23.66782
+      }
+    },
+    "38.0": {
+      "tracks": 72,
+      "mean_absolute_8bit_luma_error_at_edges": {
+        "motion_compensated": 2.02282,
+        "unwarped_dissolve": 4.03079,
+        "first_endpoint": 12.3236,
+        "last_endpoint": 12.53189
+      }
+    }
+  },
+  "endpoint_control_method": "At foreground corners with original-to-original displacement >=1.5px, use original endpoints alone to predict the midpoint, using local constant-flow warps. Compare with an unwarped 50/50 endpoint dissolve and either endpoint. Error evaluated at midpoint edge pixels (|dx|+|dy|>10 of 255).",
+  "opencv_version": "4.13.0",
+  "rois_xyxy": {
+    "wanzhou_foreground": [
+      6,
+      35,
+      318,
+      533
+    ],
+    "other_characters": [
+      508,
+      166,
+      720,
+      531
+    ],
+    "ruins_centre": [
+      324,
+      72,
+      503,
+      509
+    ],
+    "rocks_right": [
+      718,
+      365,
+      953,
+      535
+    ]
+  },
+  "triplets": {
+    "37,37.5,38": {
+      "wanzhou_foreground": {
+        "tracked": 429,
+        "full_shift_median_all_px": 3.55499,
+        "measurable": 426,
+        "full_shift_median_px": 3.56144,
+        "first_half_median_px": 1.80281,
+        "second_half_median_px": 1.75103,
+        "halfway_fraction_median": 0.51057,
+        "halfway_fraction_p10_p90": [
+          0.4988,
+          0.5288
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.05294,
+        "median_perpendicular_error_px": 0.02078,
+        "distance_from_first_endpoint_median_px": 1.80281,
+        "distance_from_second_endpoint_median_px": 1.75103
+      },
+      "other_characters": {
+        "tracked": 363,
+        "full_shift_median_all_px": 0.21487,
+        "measurable": 30,
+        "full_shift_median_px": 0.78181,
+        "first_half_median_px": 0.40672,
+        "second_half_median_px": 0.38374,
+        "halfway_fraction_median": 0.5164,
+        "halfway_fraction_p10_p90": [
+          0.457,
+          0.5515
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.03298,
+        "median_perpendicular_error_px": 0.01651,
+        "distance_from_first_endpoint_median_px": 0.40672,
+        "distance_from_second_endpoint_median_px": 0.38374
+      },
+      "ruins_centre": {
+        "tracked": 48,
+        "full_shift_median_all_px": 0.03772,
+        "measurable": 2,
+        "full_shift_median_px": 3.45515,
+        "first_half_median_px": 1.64662,
+        "second_half_median_px": 1.81789,
+        "halfway_fraction_median": 0.47515,
+        "halfway_fraction_p10_p90": [
+          0.4747,
+          0.4756
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.15341,
+        "median_perpendicular_error_px": 0.12711,
+        "distance_from_first_endpoint_median_px": 1.64662,
+        "distance_from_second_endpoint_median_px": 1.81789
+      },
+      "rocks_right": {
+        "tracked": 59,
+        "full_shift_median_all_px": 0.02495,
+        "measurable": 0
+      },
+      "all_regions": {
+        "tracked": 899,
+        "full_shift_median_all_px": 0.72865,
+        "measurable": 458,
+        "full_shift_median_px": 3.49847,
+        "first_half_median_px": 1.78054,
+        "second_half_median_px": 1.71979,
+        "halfway_fraction_median": 0.51064,
+        "halfway_fraction_p10_p90": [
+          0.4953,
+          0.5305
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.05164,
+        "median_perpendicular_error_px": 0.02013,
+        "distance_from_first_endpoint_median_px": 1.78054,
+        "distance_from_second_endpoint_median_px": 1.71979
+      }
+    },
+    "38,38.5,39": {
+      "wanzhou_foreground": {
+        "tracked": 472,
+        "full_shift_median_all_px": 1.04341,
+        "measurable": 394,
+        "full_shift_median_px": 1.12582,
+        "first_half_median_px": 0.566,
+        "second_half_median_px": 0.56563,
+        "halfway_fraction_median": 0.49888,
+        "halfway_fraction_p10_p90": [
+          0.4678,
+          0.5347
+        ],
+        "within_25_75_fraction": 0.9975,
+        "midpoint_coordinate_error_px": 0.02887,
+        "median_perpendicular_error_px": 0.01578,
+        "distance_from_first_endpoint_median_px": 0.566,
+        "distance_from_second_endpoint_median_px": 0.56563
+      },
+      "other_characters": {
+        "tracked": 362,
+        "full_shift_median_all_px": 0.16586,
+        "measurable": 35,
+        "full_shift_median_px": 1.08865,
+        "first_half_median_px": 0.57137,
+        "second_half_median_px": 0.58563,
+        "halfway_fraction_median": 0.50307,
+        "halfway_fraction_p10_p90": [
+          0.4437,
+          0.5487
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.04366,
+        "median_perpendicular_error_px": 0.02444,
+        "distance_from_first_endpoint_median_px": 0.57137,
+        "distance_from_second_endpoint_median_px": 0.58563
+      },
+      "ruins_centre": {
+        "tracked": 52,
+        "full_shift_median_all_px": 0.01042,
+        "measurable": 6,
+        "full_shift_median_px": 1.44517,
+        "first_half_median_px": 0.75029,
+        "second_half_median_px": 0.69496,
+        "halfway_fraction_median": 0.51074,
+        "halfway_fraction_p10_p90": [
+          0.4829,
+          0.5893
+        ],
+        "within_25_75_fraction": 1.0,
+        "midpoint_coordinate_error_px": 0.03065,
+        "median_perpendicular_error_px": 0.02051,
+        "distance_from_first_endpoint_median_px": 0.75029,
+        "distance_from_second_endpoint_median_px": 0.69496
+      },
+      "rocks_right": {
+        "tracked": 63,
+        "full_shift_median_all_px": 0.00633,
+        "measurable": 0
+      },
+      "all_regions": {
+        "tracked": 949,
+        "full_shift_median_all_px": 0.52951,
+        "measurable": 435,
+        "full_shift_median_px": 1.12591,
+        "first_half_median_px": 0.57137,
+        "second_half_median_px": 0.56912,
+        "halfway_fraction_median": 0.49901,
+        "halfway_fraction_p10_p90": [
+          0.4653,
+          0.5364
+        ],
+        "within_25_75_fraction": 0.9977,
+        "midpoint_coordinate_error_px": 0.03016,
+        "median_perpendicular_error_px": 0.01703,
+        "distance_from_first_endpoint_median_px": 0.57137,
+        "distance_from_second_endpoint_median_px": 0.56912
+      }
+    }
+  },
+  "successive_half_steps": [
+    {
+      "from": 37.0,
+      "to": 37.5,
+      "regions": {
+        "wanzhou_foreground": {
+          "tracked": 457,
+          "median_displacement_px": 1.79817,
+          "median_xy_px": [
+            1.72752,
+            -0.12029
+          ]
+        },
+        "other_characters": {
+          "tracked": 363,
+          "median_displacement_px": 0.10991,
+          "median_xy_px": [
+            0.00269,
+            -0.02197
+          ]
+        },
+        "ruins_centre": {
+          "tracked": 49,
+          "median_displacement_px": 0.03455,
+          "median_xy_px": [
+            -0.02838,
+            0.00143
+          ]
+        },
+        "rocks_right": {
+          "tracked": 59,
+          "median_displacement_px": 0.0221,
+          "median_xy_px": [
+            -0.01984,
+            0.00067
+          ]
+        }
+      }
+    },
+    {
+      "from": 37.5,
+      "to": 38.0,
+      "regions": {
+        "wanzhou_foreground": {
+          "tracked": 448,
+          "median_displacement_px": 1.71966,
+          "median_xy_px": [
+            1.64387,
+            -0.12786
+          ]
+        },
+        "other_characters": {
+          "tracked": 371,
+          "median_displacement_px": 0.11029,
+          "median_xy_px": [
+            0.00275,
+            -0.01752
+          ]
+        },
+        "ruins_centre": {
+          "tracked": 47,
+          "median_displacement_px": 0.00926,
+          "median_xy_px": [
+            -0.00253,
+            0.00021
+          ]
+        },
+        "rocks_right": {
+          "tracked": 60,
+          "median_displacement_px": 0.00593,
+          "median_xy_px": [
+            -0.00113,
+            -0.0016
+          ]
+        }
+      }
+    },
+    {
+      "from": 38.0,
+      "to": 38.5,
+      "regions": {
+        "wanzhou_foreground": {
+          "tracked": 472,
+          "median_displacement_px": 0.52496,
+          "median_xy_px": [
+            0.40002,
+            -0.05585
+          ]
+        },
+        "other_characters": {
+          "tracked": 363,
+          "median_displacement_px": 0.08959,
+          "median_xy_px": [
+            0.008,
+            -0.02469
+          ]
+        },
+        "ruins_centre": {
+          "tracked": 52,
+          "median_displacement_px": 0.00661,
+          "median_xy_px": [
+            -0.00085,
+            -0.00056
+          ]
+        },
+        "rocks_right": {
+          "tracked": 63,
+          "median_displacement_px": 0.0051,
+          "median_xy_px": [
+            0.00354,
+            0.00104
+          ]
+        }
+      }
+    },
+    {
+      "from": 38.5,
+      "to": 39.0,
+      "regions": {
+        "wanzhou_foreground": {
+          "tracked": 456,
+          "median_displacement_px": 0.52678,
+          "median_xy_px": [
+            0.34861,
+            -0.01352
+          ]
+        },
+        "other_characters": {
+          "tracked": 368,
+          "median_displacement_px": 0.08518,
+          "median_xy_px": [
+            0.00864,
+            -0.01321
+          ]
+        },
+        "ruins_centre": {
+          "tracked": 51,
+          "median_displacement_px": 0.00671,
+          "median_xy_px": [
+            0.00064,
+            0.00082
+          ]
+        },
+        "rocks_right": {
+          "tracked": 62,
+          "median_displacement_px": 0.00461,
+          "median_xy_px": [
+            0.00085,
+            -0.00095
+          ]
+        }
+      }
+    },
+    {
+      "from": 39.0,
+      "to": 39.5,
+      "regions": {
+        "wanzhou_foreground": {
+          "tracked": 453,
+          "median_displacement_px": 0.81422,
+          "median_xy_px": [
+            -0.74486,
+            0.04486
+          ]
+        },
+        "other_characters": {
+          "tracked": 364,
+          "median_displacement_px": 0.06969,
+          "median_xy_px": [
+            0.01736,
+            -0.01997
+          ]
+        },
+        "ruins_centre": {
+          "tracked": 42,
+          "median_displacement_px": 0.00764,
+          "median_xy_px": [
+            -0.00385,
+            -9e-05
+          ]
+        },
+        "rocks_right": {
+          "tracked": 59,
+          "median_displacement_px": 0.00318,
+          "median_xy_px": [
+            0.00012,
+            0.00131
+          ]
+        }
+      }
+    }
+  ],
+  "unbracketed_tail": "39.5 is measured against 39 only; frame 40 was not provided.",
+  "inputs_sha256": {
+    "p_00074.png": "e6f68344601ac45991d9fd030c183916b10db13aea15679024febe742fee5c8b",
+    "p_00075.png": "83c4b82ef054250edde1880068186069120487fc45b230abfa869061fdfe0b62",
+    "p_00076.png": "7843413209b28c7f23d1eca5b603c315e5ac7c0b82f4aaab078bf77a26fff9a6",
+    "p_00077.png": "87c10a2b4fa94ac6a87b3845d4500b841fe6bcff00bcd854b0a7da2c8a65aa43",
+    "p_00078.png": "0bc3600ff4010477b239a1f0c35e11508cb61a575617f5d93390c2380bc42a6c",
+    "p_00079.png": "1fae22c91d78ac46036522119b0655e7f3dacebc4776ad2fd19011df1544eff8"
+  }
+}

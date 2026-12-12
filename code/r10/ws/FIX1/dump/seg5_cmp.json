@@ -1,0 +1,58 @@
+{
+ "old": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg5/seg5_env.blend",
+ "new": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/round5/seg5_env.blend",
+ "frames": [
+  2492,
+  2979
+ ],
+ "objects_compared": 4657,
+ "camera_diff_frames": 0,
+ "only_old": [],
+ "only_new": [],
+ "diff": {
+  "SEG5 energy rim": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 energy rim inner": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 petal0": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 petal1": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 petal2": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 petal3": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 spinning ring / sword-local": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 vein0": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 vein1": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 vein2": {
+   "n": 488,
+   "frames": "2492-2979"
+  },
+  "SEG5 vein3": {
+   "n": 488,
+   "frames": "2492-2979"
+  }
+ }
+}

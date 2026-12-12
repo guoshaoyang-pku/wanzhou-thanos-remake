@@ -1,0 +1,62 @@
+[
+  {
+    "t": 1.5,
+    "native": 1.5,
+    "camera": "28mm ground observer",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 24.5,
+    "native": 24.5,
+    "camera": "28mm ground observer",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 47.5,
+    "native": 47.5,
+    "camera": "28mm ground observer",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "A1_001_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.5359620000235736
+  },
+  "A1_060_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.1346803749911487
+  },
+  "A1_061_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.13653362495824695
+  },
+  "A1_062_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.12345599988475442
+  },
+  "A1_001_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.9239795841276646
+  },
+  "A1_060_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.704056041315198
+  },
+  "A1_061_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.7172489580698311
+  },
+  "A1_062_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.8849816247820854
+  },
+  "A4_020_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.28418995765969157
+  },
+  "A4_050_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.12338087474927306
+  },
+  "A4_103_before": {
+    "settings": {
+      "spp": 12,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.12700249999761581
+  },
+  "A4_020_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.7816475839354098
+  },
+  "A4_050_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.7411207919940352
+  },
+  "A4_103_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.8904927079565823
+  },
+  "rig_001_before": {
+    "settings": {
+      "spp": 16,
+      "shadow_rays": 1,
+      "steps": 6
+    },
+    "wall_s": 0.24996162485331297
+  },
+  "rig_001_after": {
+    "settings": {
+      "spp": 96,
+      "shadow_rays": 4,
+      "steps": 6
+    },
+    "wall_s": 0.5510745421051979
+  }
+}

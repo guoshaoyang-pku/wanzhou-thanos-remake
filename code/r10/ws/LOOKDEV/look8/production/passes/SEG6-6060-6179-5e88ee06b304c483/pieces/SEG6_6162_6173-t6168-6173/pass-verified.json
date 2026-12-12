@@ -1,0 +1,78 @@
+{
+ "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+ "name": "SEG6_6162_6173-t6168-6173",
+ "frames": {
+  "6168": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06168.png",
+   "sha256": "594902f61b3e15909ddc082e6a8bfd70f426dad09cb1523b03fa2a0fef22bcb0",
+   "time": 3084.0,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  },
+  "6169": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06169.png",
+   "sha256": "d7001ab77030c3ff8ee76de6da16a5b0f994eee995881b3e65d75b3007cc3bcd",
+   "time": 3084.5,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  },
+  "6170": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06170.png",
+   "sha256": "7d91576661c088b3d656b8d566dc0e45a70616e8629a2022e0b243011fa39669",
+   "time": 3085.0,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  },
+  "6171": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06171.png",
+   "sha256": "762100785aa321a5aac2b0bb9d81cf9179af77f06423d459ca5da26edad27dbd",
+   "time": 3085.5,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  },
+  "6172": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06172.png",
+   "sha256": "1af48f39d7cb4fa187019de9a59f1dc4b4d9cb625534bf88e038446020381c55",
+   "time": 3086.0,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  },
+  "6173": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG6-6060-6179-5e88ee06b304c483/pieces/SEG6_6162_6173-t6168-6173/6168-6173/frames/f_06173.png",
+   "sha256": "087f9aaa4fabcbb9d8daee940dade41ca9d4adfe25bc5fea9736782b9b8bf70f",
+   "time": 3086.5,
+   "camera": "S2 3030 father MCU",
+   "recipe": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv26"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Attribution — R10 TITAN (local)
+This work is based on "Thanos : The Endgame" (https://sketchfab.com/3d-models/thanos-the-endgame-b466a8b8bfc64d7aa4dc5d4a919cfed9) by DEV STUDIOS 3D (https://sketchfab.com/devraj.nunnu) licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+This work is based on "Thanos Infinity Sword" (https://sketchfab.com/3d-models/thanos-infinity-sword-08c61f599f494e5e9f4a604562ccee27) by SAN71AG0_LC (https://sketchfab.com/SAN71AG0_LC) licensed under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: local import, rig/pose and material adaptation, accessory visibility, test rendering. Original license.txt files retained. License declarations from downloaded packages; underlying third-party character rights not independently established. No distribution.
+
+Provenance warning: b466a8b8_source.zip/source/thanos.zip contains its own license.txt for "Thanos" by TheSitthikorn (https://sketchfab.com/3d-models/thanos-7dca464eb47a4048bdba16a9f942cc48), CC-BY-NC-ND-4.0. Its vertex counts, rig and UV material names closely match the outer glTF. It is not used in the build. The outer glTF license cannot establish chain of rights; review with original creator before any sharing/commercial use. Local private evaluation only.

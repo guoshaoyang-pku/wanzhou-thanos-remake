@@ -1,0 +1,23 @@
+{
+ "jobs": {
+  "SEG5_5436_5467-t5444-5451": {
+   "actual": "5090dv23",
+   "previous": "5090dv24"
+  },
+  "SEG5_5436_5467-t5452-5459": {
+   "actual": "5090dv23",
+   "previous": "5090dv26"
+  },
+  "SEG5_5468_5499-t5484-5491": {
+   "actual": "5090dv23",
+   "previous": "5090dv26"
+  },
+  "SEG5_5564_5595-t5572-5579": {
+   "actual": "5090dv23",
+   "previous": "5090dv26"
+  }
+ },
+ "pass_id": "SEG5-5370-5597-8eb5f2b6249dd479",
+ "reason": "assigned cards released by the DLSS pass; original workers checked before native rendering",
+ "recipe": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9"
+}

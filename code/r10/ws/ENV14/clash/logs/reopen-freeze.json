@@ -1,0 +1,42 @@
+{
+  "input": {
+    "actions": "ec98f1311e34065187c36c52592ccdb9e0a4e416824679c5055b354572e70ee2",
+    "camera_all_243": "851335f0d9169426662f85d31a87cfbb71fe06d5b95bf90912510630b6a2b528",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ],
+    "markers": "98c91b3556d9aaf3de9065d58f8a346b1f0fa083c9e89443d99ecc0c0107775b",
+    "material_count": 102,
+    "materials": "fdf6cfd20cb9953f6705c2cff67741d4272b824346fdb53801ffd347a047576e",
+    "mesh_data": "41d42f82d220c3c967c8eb984612c5153dc783553c934b96834a87e0ea4e0fc4",
+    "pose_all_243": "ee01094cf4c727f6699c8cde93989289e7a2cdaa697f07f9d957df70832a90c8",
+    "protected_objects": 3328,
+    "sampled_dynamic_objects": 2276,
+    "structure": "cc5e3e041bef292f4150e823f6849494999ac3f3fcec6ac44d3f472f32935a03"
+  },
+  "output": {
+    "actions": "ec98f1311e34065187c36c52592ccdb9e0a4e416824679c5055b354572e70ee2",
+    "camera_all_243": "851335f0d9169426662f85d31a87cfbb71fe06d5b95bf90912510630b6a2b528",
+    "linked_libraries": [
+      [
+        "TITAN_rigged.blend",
+        "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+        "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+      ]
+    ],
+    "markers": "98c91b3556d9aaf3de9065d58f8a346b1f0fa083c9e89443d99ecc0c0107775b",
+    "material_count": 102,
+    "materials": "fdf6cfd20cb9953f6705c2cff67741d4272b824346fdb53801ffd347a047576e",
+    "mesh_data": "41d42f82d220c3c967c8eb984612c5153dc783553c934b96834a87e0ea4e0fc4",
+    "pose_all_243": "ee01094cf4c727f6699c8cde93989289e7a2cdaa697f07f9d957df70832a90c8",
+    "protected_objects": 3328,
+    "sampled_dynamic_objects": 2276,
+    "structure": "cc5e3e041bef292f4150e823f6849494999ac3f3fcec6ac44d3f472f32935a03"
+  },
+  "equal": true,
+  "differing_fields": []
+}

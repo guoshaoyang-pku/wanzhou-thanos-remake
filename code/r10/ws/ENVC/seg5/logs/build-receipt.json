@@ -1,0 +1,164 @@
+{
+ "segment": "seg5",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG5/SEG5-r4.blend",
+ "input_sha256": "569c25e003d5df64db4330a991b1f860d2451620a1fad773df35614b7ae22754",
+ "output": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg5/seg5_env.blend",
+ "fingerprint_before": {
+  "protected_objects": 4619,
+  "sampled_dynamic_objects": 1972,
+  "material_count": 132,
+  "structure": "e97d48f90c7f830358c7cf85cf07af9282367ef01bcabce939c80344889b5219",
+  "mesh_data": "b1b69374ceda2fd9941523c6930e1fe7bb6734742ca023f5bb8f34db769caf53",
+  "materials": "60d7c44cbce74e64561f1717c24c09f4707fab965e9e93aa6ac0c553c9e67d9b",
+  "actions": "d549ab6e74acf9d085440038c25af1260d0813d1c3f607c59940de046edc5b38",
+  "pose_all_frames": "2efed4e8e22e182d38b29ca2485fc131bb8a879f22e4ae8ec8f014b835c13f2c",
+  "camera_all_frames": "983684099f7cbedd3708ab791369b5e63f1298d54770b4fcd554343ece234918",
+  "markers": "5c0538a570faaa27ee8b7ed621ce770585295994d678f2785cccff1e64b323ea",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "fingerprint_after": {
+  "protected_objects": 4619,
+  "sampled_dynamic_objects": 1972,
+  "material_count": 132,
+  "structure": "e97d48f90c7f830358c7cf85cf07af9282367ef01bcabce939c80344889b5219",
+  "mesh_data": "b1b69374ceda2fd9941523c6930e1fe7bb6734742ca023f5bb8f34db769caf53",
+  "materials": "60d7c44cbce74e64561f1717c24c09f4707fab965e9e93aa6ac0c553c9e67d9b",
+  "actions": "d549ab6e74acf9d085440038c25af1260d0813d1c3f607c59940de046edc5b38",
+  "pose_all_frames": "2efed4e8e22e182d38b29ca2485fc131bb8a879f22e4ae8ec8f014b835c13f2c",
+  "camera_all_frames": "983684099f7cbedd3708ab791369b5e63f1298d54770b4fcd554343ece234918",
+  "markers": "5c0538a570faaa27ee8b7ed621ce770585295994d678f2785cccff1e64b323ea",
+  "linked_libraries": [
+   [
+    "TITAN_rigged.blend",
+    "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+   ]
+  ]
+ },
+ "hidden_old_env": [
+  "warm backlight",
+  "hero key",
+  "rim"
+ ],
+ "rematerialled_old_env": [
+  "ground"
+ ],
+ "added_objects": 33,
+ "towers_xy": [
+  [
+   22.014127731323242,
+   48.865272521972656
+  ]
+ ],
+ "fires_xy": [
+  [
+   -7.750794410705566,
+   16.3562068939209
+  ],
+  [
+   8.558843612670898,
+   15.495834350585938
+  ],
+  [
+   21.843536376953125,
+   9.033101081848145
+  ],
+  [
+   22.295547485351562,
+   20.9173641204834
+  ],
+  [
+   -11.327188491821289,
+   11.949721336364746
+  ],
+  [
+   -12.167797088623047,
+   26.693645477294922
+  ],
+  [
+   8.678186416625977,
+   21.760072708129883
+  ]
+ ],
+ "stones": 650,
+ "keepout_samples": 82564,
+ "sky_dirs": [
+  [
+   0.09195576608181,
+   0.9886023998260498,
+   0.1192033439874649
+  ],
+  [
+   -0.4882182478904724,
+   0.8645358681678772,
+   0.11925030499696732
+  ],
+  [
+   -0.6145760416984558,
+   0.7545839548110962,
+   0.22999852895736694
+  ],
+  [
+   0.030480245128273964,
+   0.9863436818122864,
+   0.16185572743415833
+  ],
+  [
+   0.3141065537929535,
+   0.9193179607391357,
+   0.2370479702949524
+  ],
+  [
+   -0.32686224579811096,
+   0.9375210404396057,
+   0.11922787129878998
+  ],
+  [
+   0.08976565301418304,
+   0.9888056516647339,
+   0.11918656527996063
+  ]
+ ],
+ "lamp_dirs": [
+  [
+   0.0886574238538742,
+   0.9531424641609192,
+   0.28923937678337097
+  ],
+  [
+   -0.4707089066505432,
+   0.8335303664207458,
+   0.28924089670181274
+  ],
+  [
+   -0.6034832000732422,
+   0.7409639954566956,
+   0.29458513855934143
+  ],
+  [
+   0.029552066698670387,
+   0.9563077688217163,
+   0.2908644676208496
+  ],
+  [
+   0.3089277744293213,
+   0.9041609168052673,
+   0.2950538098812103
+  ],
+  [
+   -0.31513896584510803,
+   0.9038958549499512,
+   0.28924018144607544
+  ],
+  [
+   0.08654570579528809,
+   0.9533366560935974,
+   0.289238840341568
+  ]
+ ],
+ "orphan_actions_preserved": []
+}

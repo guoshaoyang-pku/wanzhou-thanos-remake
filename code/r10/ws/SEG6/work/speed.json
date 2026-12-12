@@ -1,0 +1,27 @@
+{
+ "S1": {
+  "ref_median_pctW_s": 1.08,
+  "seg6_median_pctW_s": 0.88,
+  "pass_50pct": true
+ },
+ "S2": {
+  "ref_median_pctW_s": 1.44,
+  "seg6_median_pctW_s": 1.8,
+  "pass_50pct": true
+ },
+ "S3": {
+  "ref_median_pctW_s": 19.9,
+  "seg6_median_pctW_s": 13.27,
+  "pass_50pct": true
+ },
+ "S4": {
+  "ref_median_pctW_s": 1.76,
+  "seg6_median_pctW_s": 0.92,
+  "pass_50pct": true
+ },
+ "S5": {
+  "ref_median_pctW_s": 0.29,
+  "seg6_median_pctW_s": 0.24,
+  "pass_50pct": true
+ }
+}

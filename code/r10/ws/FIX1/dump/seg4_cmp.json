@@ -1,0 +1,138 @@
+{
+ "old": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/merge/seg4_envfx/seg4_envfx.blend",
+ "new": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG4/round4/seg4_envfx.blend",
+ "frames": [
+  1883,
+  2491
+ ],
+ "objects_compared": 5136,
+ "camera_diff_frames": 0,
+ "only_old": [],
+ "only_new": [],
+ "diff": {
+  "Box004_Cobertor_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box006_MangoMedio_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box008_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box009_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box013_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box014_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box017_MangoMedio_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box019_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box020_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box024_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box025_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box026_MangoMedio_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box027_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box028_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box029_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box030_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box031_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box032_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box033_MangoMedio_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box034_MangoSuperior_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box035_MangoLateral_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Box036_Cobertor_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Cylinder001_Empunadura_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "FX4 Line001_Sable_0 purple rim": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "FX4 Line001_Sable_0 purple skin": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "FX4 Line003_Sable_0 purple rim": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "FX4 Line003_Sable_0 purple skin": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Line001_Sable_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "Line003_Sable_0": {
+   "n": 28,
+   "frames": "1895-1922"
+  },
+  "TITAN_RIG": {
+   "n": 29,
+   "frames": "1894-1922"
+  },
+  "TITAN_SWORD_GRIP": {
+   "n": 28,
+   "frames": "1895-1922"
+  }
+ }
+}

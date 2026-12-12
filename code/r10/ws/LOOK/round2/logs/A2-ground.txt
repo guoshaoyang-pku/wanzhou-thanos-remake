@@ -1,0 +1,17 @@
+550 245 False (0.0, 0.0, 0.0)
+560 260 False (0.0, 0.0, 0.0)
+560 420 True (0.357, 3.249, 0.027)
+40 455 True (-1.353, 2.388, -0.001)
+120 480 True (-0.835, 1.817, 0.019)
+350 500 True (-0.261, 1.613, 0.012)
+600 500 True (0.281, 1.752, -0.016)
+Charcoal scree [('Principled BSDF', 'BSDF_PRINCIPLED'), ('Material Output', 'OUTPUT_MATERIAL'), ('Texture Coordinate', 'TEX_COORD'), ('Noise Texture', 'TEX_NOISE'), ('Color Ramp', 'VALTORGB'), ('Bump', 'BUMP'), ('Geometry', 'NEW_GEOMETRY'), ('Voronoi Texture', 'TEX_VORONOI'), ('Noise Texture.001', 'TEX_NOISE'), ('Math', 'MATH'), ('Math.001', 'MATH'), ('Separate XYZ', 'SEPXYZ'), ('Math.002', 'MATH'), ('Math.003', 'MATH'), ('Math.004', 'MATH'), ('Math.005', 'MATH'), ('Math.006', 'MATH'), ('Math.007', 'MATH')]
+LOOK warm cloudscape [('Texture Coordinate', 'TEX_COORD'), ('Separate XYZ', 'SEPXYZ'), ('Geometry', 'NEW_GEOMETRY'), ('Separate XYZ.001', 'SEPXYZ'), ('Math', 'MATH'), ('Math.001', 'MATH'), ('Math.002', 'MATH'), ('Math.003', 'MATH'), ('Math.004', 'MATH'), ('Math.005', 'MATH'), ('Math.006', 'MATH'), ('Math.007', 'MATH'), ('Math.008', 'MATH'), ('Vector Math', 'VECT_MATH'), ('Noise Texture', 'TEX_NOISE'), ('Color Ramp', 'VALTORGB'), ('Color Ramp.001', 'VALTORGB'), ('Mix (Legacy)', 'MIX_RGB'), ('Math.009', 'MATH'), ('Math.010', 'MATH'), ('Mix (Legacy).001', 'MIX_RGB'), ('Emission', 'EMISSION'), ('Material Output', 'OUTPUT_MATERIAL')]
+PMX 林德薇恩_mesh (-0.7744854092597961, 1.9893616437911987, 0.04337432235479355) (0.5639599561691284, 0.7145698070526123, 1.8085697889328003)
+PMX 德蕾琪娜_mesh (-0.2641311287879944, 1.9542553424835205, 0.045739661902189255) (0.44255343079566956, 0.3692389726638794, 1.5306828022003174)
+PMX 艾尔妲_mesh (0.7104992866516113, 1.4474468231201172, -0.019736245274543762) (0.5707679390907288, 0.9225469827651978, 2.1385679244995117)
+glare [('Glare', 'FOG_GLOW')]
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/A2_look.blend"
+
+Blender quit

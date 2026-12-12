@@ -1,0 +1,118 @@
+{
+ "look": {
+  "light": {
+   "fog_density": 0.0004,
+   "titan_key_color": [
+    1.0,
+    0.92,
+    0.8
+   ]
+  }
+ },
+ "shots": {
+  "0": {
+   "light": {
+    "fog_density": 0.0004,
+    "sun_screen": [
+     0.12,
+     0.95
+    ],
+    "sun_strength": 2.0,
+    "titan_key_strength": 3.5,
+    "titan_key_side": 30,
+    "titan_key_up": 30
+   },
+   "grade": {
+    "beams": 0.0,
+    "ghosts": 0.0,
+    "streak": 0.1,
+    "bloom": 0.25,
+    "sat": 0.95,
+    "contrast": 1.25,
+    "sunglow": 1.0,
+    "warm_size": 0.35,
+    "cool": 0.8
+   }
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": 0.65
+  },
+  {
+   "path": "bpy.data.objects['ENV14 large gold rim'].data.color",
+   "value": [
+    1.0,
+    0.86,
+    0.7
+   ]
+  },
+  {
+   "path": "bpy.data.objects['ENV14 warm light bank'].hide_render",
+   "value": true
+  },
+  {
+   "path": "bpy.data.objects['ENV14 distant feathered dust air'].hide_render",
+   "value": true
+  },
+  {
+   "path": "bpy.data.materials['TITAN brushed bronze'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.72,
+    0.75,
+    0.7,
+    1.0
+   ]
+  },
+  {
+   "path": "bpy.data.materials['TITAN Skin • warmer purple'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.82,
+    0.36,
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "path": "bpy.data.materials['TITAN dark violet skin'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.82,
+    0.36,
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "path": "bpy.data.materials['TITAN Skin • warmer purple'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Value'].default_value",
+   "value": 0.45
+  },
+  {
+   "path": "bpy.data.materials['TITAN dark violet skin'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Value'].default_value",
+   "value": 0.45
+  }
+ ],
+ "lights": [
+  {
+   "name": "titan_fill",
+   "type": "AREA",
+   "shots": [
+    0
+   ],
+   "anchor": "titan",
+   "offset": [
+    2.0,
+    1.5,
+    4.0
+   ],
+   "color": [
+    1.0,
+    0.95,
+    0.88
+   ],
+   "energy": 350,
+   "size": 3.0,
+   "only": "titan"
+  }
+ ]
+}

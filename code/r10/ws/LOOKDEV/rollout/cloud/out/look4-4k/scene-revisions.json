@@ -1,0 +1,124 @@
+{
+  "SEG2-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG2-perf.blend",
+    "sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797000681.155723,
+    "supersedes": "20261211-225117-SEG2",
+    "ranges": [
+      [
+        852,
+        954
+      ]
+    ]
+  },
+  "SEG3-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG3-look5-UHD.blend",
+    "sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797000975.272537,
+    "supersedes": "20261211-225606-SEG3",
+    "ranges": [
+      [
+        1617,
+        1646
+      ]
+    ]
+  },
+  "CLASH-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/CLASH-look5-UHD.blend",
+    "sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797000900.2692218,
+    "supersedes": "20261211-225454-CLASH",
+    "ranges": [
+      [
+        588,
+        701
+      ]
+    ]
+  },
+  "SEG1-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG1-perf.blend",
+    "sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217",
+    "parent_sha256": "d5139ea2877abd027073c98b1b08e4c7192cb31b6d41bef624b62225a94b6741",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797001088.584809,
+    "supersedes": "20261211-225802-SEG1",
+    "ranges": [
+      [
+        332,
+        404
+      ]
+    ]
+  },
+  "SEG5-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG5-look5-UHD.blend",
+    "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797001155.37616,
+    "supersedes": "20261211-225906-SEG5",
+    "ranges": [
+      [
+        2611,
+        2798
+      ]
+    ]
+  },
+  "SEG4-look4.blend": {
+    "source": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look5/scenes/SEG4-look5-UHD-2315-2404.blend",
+    "sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "parent_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "hosts": [
+      "5090dv22",
+      "5090dv23",
+      "5090dv24",
+      "5090dv25",
+      "5090dv26",
+      "5090dv27"
+    ],
+    "timestamp": 1797003950.256045,
+    "supersedes": "20261211-234546-SEG4",
+    "ranges": [
+      [
+        2315,
+        2404
+      ]
+    ]
+  }
+}

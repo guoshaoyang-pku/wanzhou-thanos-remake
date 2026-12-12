@@ -1,0 +1,54 @@
+{
+ "old": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg6/seg6_env.blend",
+ "new": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG6/round4/seg6_env.blend",
+ "frames": [
+  2980,
+  3381
+ ],
+ "objects_compared": 11667,
+ "camera_diff_frames": 0,
+ "only_old": [],
+ "only_new": [],
+ "diff": {
+  "FATHER_RIG": {
+   "n": 186,
+   "frames": "3035-3057,3059-3083,3244-3381"
+  },
+  "SB_DRACAENE_PROP": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "SB_ELDREDA_PROP": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "snap star": {
+   "n": 138,
+   "frames": "3244-3381"
+  },
+  "德蕾琪娜_arm": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "武器_arm": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "武器_arm.001": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "武器_mesh": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "武器_mesh.001": {
+   "n": 121,
+   "frames": "3123-3243"
+  },
+  "艾尔妲_arm": {
+   "n": 121,
+   "frames": "3123-3243"
+  }
+ }
+}

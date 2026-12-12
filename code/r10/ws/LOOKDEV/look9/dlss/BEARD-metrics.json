@@ -1,0 +1,282 @@
+{
+ "tag": "BEARD",
+ "first": 3058,
+ "last": 3063,
+ "summary_start": 3062,
+ "summary": {
+  "1": {
+   "luma_mae_8bit": 1.6986,
+   "psnr_y_db": 40.1127,
+   "edge_mae_8bit": 2.6859,
+   "native_edge_strength_percent": 85.2287,
+   "crop_mae_8bit": 5.6574,
+   "temporal_change_mae_8bit": 1.8376
+  },
+  "2": {
+   "luma_mae_8bit": 2.2733,
+   "psnr_y_db": 37.5375,
+   "edge_mae_8bit": 3.2711,
+   "native_edge_strength_percent": 78.767,
+   "crop_mae_8bit": 7.6,
+   "temporal_change_mae_8bit": 2.4728
+  },
+  "3": {
+   "luma_mae_8bit": 2.7428,
+   "psnr_y_db": 35.7898,
+   "edge_mae_8bit": 4.1977,
+   "native_edge_strength_percent": 72.3987,
+   "crop_mae_8bit": 8.8667,
+   "temporal_change_mae_8bit": 3.1032
+  },
+  "4": {
+   "luma_mae_8bit": 3.1764,
+   "psnr_y_db": 34.4278,
+   "edge_mae_8bit": 5.3548,
+   "native_edge_strength_percent": 64.629,
+   "crop_mae_8bit": 9.6798,
+   "temporal_change_mae_8bit": 3.6531
+  }
+ },
+ "rows": [
+  {
+   "frame": 3058,
+   "stage": 1,
+   "luma_mae_8bit": 1.0604134798049927,
+   "psnr_y_db": 44.087547302246094,
+   "edge_mae_8bit": 1.3740757703781128,
+   "native_edge_strength_percent": 95.32402038574219,
+   "crop_mae_8bit": 2.014610767364502,
+   "temporal_change_mae_8bit": null
+  },
+  {
+   "frame": 3058,
+   "stage": 2,
+   "luma_mae_8bit": 1.4553643465042114,
+   "psnr_y_db": 39.47907638549805,
+   "edge_mae_8bit": 4.080524921417236,
+   "native_edge_strength_percent": 78.48188018798828,
+   "crop_mae_8bit": 8.207332611083984,
+   "temporal_change_mae_8bit": null
+  },
+  {
+   "frame": 3058,
+   "stage": 3,
+   "luma_mae_8bit": 1.7949323654174805,
+   "psnr_y_db": 36.79362869262695,
+   "edge_mae_8bit": 6.003580570220947,
+   "native_edge_strength_percent": 68.50244903564453,
+   "crop_mae_8bit": 11.125890731811523,
+   "temporal_change_mae_8bit": null
+  },
+  {
+   "frame": 3058,
+   "stage": 4,
+   "luma_mae_8bit": 2.2243762016296387,
+   "psnr_y_db": 34.551177978515625,
+   "edge_mae_8bit": 7.929783821105957,
+   "native_edge_strength_percent": 58.35344314575195,
+   "crop_mae_8bit": 13.298629760742188,
+   "temporal_change_mae_8bit": null
+  },
+  {
+   "frame": 3059,
+   "stage": 1,
+   "luma_mae_8bit": 1.5706602334976196,
+   "psnr_y_db": 40.826560974121094,
+   "edge_mae_8bit": 1.6346153020858765,
+   "native_edge_strength_percent": 97.3162841796875,
+   "crop_mae_8bit": 2.7433621883392334,
+   "temporal_change_mae_8bit": 1.3907334804534912
+  },
+  {
+   "frame": 3059,
+   "stage": 2,
+   "luma_mae_8bit": 2.2674169540405273,
+   "psnr_y_db": 37.61426544189453,
+   "edge_mae_8bit": 2.960890769958496,
+   "native_edge_strength_percent": 84.38309478759766,
+   "crop_mae_8bit": 4.113797187805176,
+   "temporal_change_mae_8bit": 2.350571870803833
+  },
+  {
+   "frame": 3059,
+   "stage": 3,
+   "luma_mae_8bit": 2.799450397491455,
+   "psnr_y_db": 35.77349090576172,
+   "edge_mae_8bit": 4.053781986236572,
+   "native_edge_strength_percent": 72.9588851928711,
+   "crop_mae_8bit": 5.386247158050537,
+   "temporal_change_mae_8bit": 3.030731678009033
+  },
+  {
+   "frame": 3059,
+   "stage": 4,
+   "luma_mae_8bit": 3.228677749633789,
+   "psnr_y_db": 34.508705139160156,
+   "edge_mae_8bit": 5.092803955078125,
+   "native_edge_strength_percent": 66.00508117675781,
+   "crop_mae_8bit": 6.635435104370117,
+   "temporal_change_mae_8bit": 3.6202526092529297
+  },
+  {
+   "frame": 3060,
+   "stage": 1,
+   "luma_mae_8bit": 1.8384040594100952,
+   "psnr_y_db": 39.4746208190918,
+   "edge_mae_8bit": 3.083219528198242,
+   "native_edge_strength_percent": 85.06385803222656,
+   "crop_mae_8bit": 3.8294830322265625,
+   "temporal_change_mae_8bit": 1.9034472703933716
+  },
+  {
+   "frame": 3060,
+   "stage": 2,
+   "luma_mae_8bit": 2.4735465049743652,
+   "psnr_y_db": 36.86465835571289,
+   "edge_mae_8bit": 3.778597354888916,
+   "native_edge_strength_percent": 80.08094024658203,
+   "crop_mae_8bit": 4.8827338218688965,
+   "temporal_change_mae_8bit": 2.7060751914978027
+  },
+  {
+   "frame": 3060,
+   "stage": 3,
+   "luma_mae_8bit": 2.895203113555908,
+   "psnr_y_db": 35.43689727783203,
+   "edge_mae_8bit": 4.194786548614502,
+   "native_edge_strength_percent": 76.30854797363281,
+   "crop_mae_8bit": 5.863345623016357,
+   "temporal_change_mae_8bit": 3.2505733966827393
+  },
+  {
+   "frame": 3060,
+   "stage": 4,
+   "luma_mae_8bit": 3.219183921813965,
+   "psnr_y_db": 34.41285705566406,
+   "edge_mae_8bit": 4.661763668060303,
+   "native_edge_strength_percent": 72.03897857666016,
+   "crop_mae_8bit": 7.176182270050049,
+   "temporal_change_mae_8bit": 3.683858633041382
+  },
+  {
+   "frame": 3061,
+   "stage": 1,
+   "luma_mae_8bit": 1.7165682315826416,
+   "psnr_y_db": 39.356597900390625,
+   "edge_mae_8bit": 2.956465482711792,
+   "native_edge_strength_percent": 87.41653442382812,
+   "crop_mae_8bit": 6.478671550750732,
+   "temporal_change_mae_8bit": 1.8541661500930786
+  },
+  {
+   "frame": 3061,
+   "stage": 2,
+   "luma_mae_8bit": 2.158045530319214,
+   "psnr_y_db": 37.71638107299805,
+   "edge_mae_8bit": 2.774527072906494,
+   "native_edge_strength_percent": 81.74105834960938,
+   "crop_mae_8bit": 6.532029151916504,
+   "temporal_change_mae_8bit": 2.431644916534424
+  },
+  {
+   "frame": 3061,
+   "stage": 3,
+   "luma_mae_8bit": 2.7430920600891113,
+   "psnr_y_db": 35.578277587890625,
+   "edge_mae_8bit": 4.687602519989014,
+   "native_edge_strength_percent": 70.01852416992188,
+   "crop_mae_8bit": 8.112842559814453,
+   "temporal_change_mae_8bit": 2.9937098026275635
+  },
+  {
+   "frame": 3061,
+   "stage": 4,
+   "luma_mae_8bit": 3.24414324760437,
+   "psnr_y_db": 33.943885803222656,
+   "edge_mae_8bit": 6.220982074737549,
+   "native_edge_strength_percent": 60.86897277832031,
+   "crop_mae_8bit": 9.66602897644043,
+   "temporal_change_mae_8bit": 3.456564426422119
+  },
+  {
+   "frame": 3062,
+   "stage": 1,
+   "luma_mae_8bit": 1.6634668111801147,
+   "psnr_y_db": 40.12405014038086,
+   "edge_mae_8bit": 2.738379716873169,
+   "native_edge_strength_percent": 84.8482437133789,
+   "crop_mae_8bit": 5.831302642822266,
+   "temporal_change_mae_8bit": 1.8387326002120972
+  },
+  {
+   "frame": 3062,
+   "stage": 2,
+   "luma_mae_8bit": 2.2238142490386963,
+   "psnr_y_db": 37.54031753540039,
+   "edge_mae_8bit": 3.159670114517212,
+   "native_edge_strength_percent": 77.30768585205078,
+   "crop_mae_8bit": 7.799945831298828,
+   "temporal_change_mae_8bit": 2.5067272186279297
+  },
+  {
+   "frame": 3062,
+   "stage": 3,
+   "luma_mae_8bit": 2.7628796100616455,
+   "psnr_y_db": 35.457122802734375,
+   "edge_mae_8bit": 4.648355484008789,
+   "native_edge_strength_percent": 69.11663055419922,
+   "crop_mae_8bit": 9.342185020446777,
+   "temporal_change_mae_8bit": 3.286515951156616
+  },
+  {
+   "frame": 3062,
+   "stage": 4,
+   "luma_mae_8bit": 3.264954090118408,
+   "psnr_y_db": 33.787864685058594,
+   "edge_mae_8bit": 6.265419006347656,
+   "native_edge_strength_percent": 59.05415725708008,
+   "crop_mae_8bit": 10.60236644744873,
+   "temporal_change_mae_8bit": 3.9865381717681885
+  },
+  {
+   "frame": 3063,
+   "stage": 1,
+   "luma_mae_8bit": 1.7337510585784912,
+   "psnr_y_db": 40.101348876953125,
+   "edge_mae_8bit": 2.6334643363952637,
+   "native_edge_strength_percent": 85.60912322998047,
+   "crop_mae_8bit": 5.4834418296813965,
+   "temporal_change_mae_8bit": 1.8363832235336304
+  },
+  {
+   "frame": 3063,
+   "stage": 2,
+   "luma_mae_8bit": 2.3227591514587402,
+   "psnr_y_db": 37.534725189208984,
+   "edge_mae_8bit": 3.382561683654785,
+   "native_edge_strength_percent": 80.22627258300781,
+   "crop_mae_8bit": 7.400058269500732,
+   "temporal_change_mae_8bit": 2.4388978481292725
+  },
+  {
+   "frame": 3063,
+   "stage": 3,
+   "luma_mae_8bit": 2.7226781845092773,
+   "psnr_y_db": 36.12240219116211,
+   "edge_mae_8bit": 3.7469675540924072,
+   "native_edge_strength_percent": 75.68083953857422,
+   "crop_mae_8bit": 8.391143798828125,
+   "temporal_change_mae_8bit": 2.919968605041504
+  },
+  {
+   "frame": 3063,
+   "stage": 4,
+   "luma_mae_8bit": 3.0877902507781982,
+   "psnr_y_db": 35.06769561767578,
+   "edge_mae_8bit": 4.444148540496826,
+   "native_edge_strength_percent": 70.20381164550781,
+   "crop_mae_8bit": 8.757316589355469,
+   "temporal_change_mae_8bit": 3.3196842670440674
+  }
+ ]
+}

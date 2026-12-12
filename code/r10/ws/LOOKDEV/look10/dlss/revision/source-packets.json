@@ -1,0 +1,11 @@
+{
+ "frames": 6884,
+ "zone": [
+  5210,
+  5598
+ ],
+ "matching_payloads_outside": 6496,
+ "changed_encoded_payloads_inside": 388,
+ "first_different": 5210,
+ "last_different": 5597
+}

@@ -1,0 +1,593 @@
+{
+ "assets": {
+  "gesture.py": "9cf257fdfb6f2d43095d7d3270451dc5100ffa1afd36d7c07e3d1200e7b91160"
+ },
+ "base_master": "ae4445f7a2ec9418952b4bc7c03c085dc59f643bd0d0545ae1d227ef00b925f6",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "end": 6059,
+ "jobs": {
+  "SEG6_5960_5971": {
+   "hi": 5971,
+   "host": "5090dv24",
+   "lo": 5960,
+   "settings": {
+    "5960": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5961": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5962": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5963": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5964": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5965": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5966": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5967": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5968": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5969": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5970": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5971": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_5972_5983": {
+   "hi": 5983,
+   "host": "5090dv25",
+   "lo": 5972,
+   "settings": {
+    "5972": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5973": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5974": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5975": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5976": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5977": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5978": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5979": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5980": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5981": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5982": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5983": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_5984_5989": {
+   "hi": 5989,
+   "host": "5090dv25",
+   "lo": 5984,
+   "settings": {
+    "5984": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5985": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5986": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5987": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5988": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5989": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_5990_6001": {
+   "hi": 6001,
+   "host": "5090dv25",
+   "lo": 5990,
+   "settings": {
+    "5990": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5991": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5992": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5993": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5994": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5995": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5996": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5997": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5998": [
+     "look6",
+     false,
+     1.0
+    ],
+    "5999": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6000": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6001": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6002_6013": {
+   "hi": 6013,
+   "host": "5090dv22",
+   "lo": 6002,
+   "settings": {
+    "6002": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6003": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6004": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6005": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6006": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6007": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6008": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6009": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6010": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6011": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6012": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6013": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6014_6025": {
+   "hi": 6025,
+   "host": "5090dv25",
+   "lo": 6014,
+   "settings": {
+    "6014": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6015": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6016": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6017": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6018": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6019": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6020": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6021": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6022": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6023": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6024": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6025": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6026_6029": {
+   "hi": 6029,
+   "host": "5090dv23",
+   "lo": 6026,
+   "settings": {
+    "6026": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6027": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6028": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6029": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6030_6041": {
+   "hi": 6041,
+   "host": "5090dv23",
+   "lo": 6030,
+   "settings": {
+    "6030": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6031": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6032": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6033": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6034": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6035": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6036": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6037": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6038": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6039": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6040": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6041": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6042_6053": {
+   "hi": 6053,
+   "host": "5090dv23",
+   "lo": 6042,
+   "settings": {
+    "6042": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6043": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6044": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6045": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6046": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6047": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6048": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6049": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6050": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6051": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6052": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6053": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG6_6054_6065": {
+   "hi": 6059,
+   "host": "5090dv25",
+   "lo": 6054,
+   "settings": {
+    "6054": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6055": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6056": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6057": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6058": [
+     "look6",
+     false,
+     1.0
+    ],
+    "6059": [
+     "look6",
+     true,
+     1.0
+    ]
+   }
+  }
+ },
+ "patch": "gesture.py",
+ "renderer": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb",
+ "scene": {
+  "native_range": [
+   2980,
+   3381
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG6-450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0.blend",
+  "sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0"
+ },
+ "start": 5960,
+ "tag": "SEG6",
+ "worker": "8e2fe0e005d87b4673615e267c7aa93e921a0cd1ff5c7d438b0fa05a5fffd451"
+}

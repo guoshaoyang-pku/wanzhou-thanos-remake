@@ -1,0 +1,64 @@
+INSPECT camera 75-frame lateral dolly 0.657,-2.100,1.520 1.527,0.000,-0.014 43.0 200.0
+O LIGHT Sun through dust None 8.000,14.000,4.000 1.333,-0.000,2.622 1.000,1.000,1.000 0 False
+O LIGHT Face read None -2.000,-4.000,4.000 1.063,0.000,-0.381 1.000,1.000,1.000 0 False
+O LIGHT Sun edge None 4.000,4.000,4.000 1.083,-0.000,2.356 1.000,1.000,1.000 0 False
+O LIGHT EPIC_backsun None 0.000,0.000,0.000 1.407,0.000,2.868 1.000,1.000,1.000 0 False
+O EMPTY SB_ELDREDA None -0.430,-0.810,-0.035 0.000,-0.000,0.830 1.000,1.000,1.000 1659 False
+O ARMATURE 艾尔妲_arm SB_ELDREDA -0.430,-0.810,-0.035 0.000,-0.000,0.830 1.000,1.000,1.000 3 False
+O EMPTY rigidbodies SB_ELDREDA -0.430,-0.810,-0.035 0.000,-0.000,0.830 1.000,1.000,1.000 702 False
+O EMPTY joints SB_ELDREDA -0.430,-0.810,-0.035 0.000,-0.000,0.830 1.000,1.000,1.000 951 False
+O EMPTY SB_DRACAENE None 0.225,1.200,0.040 0.000,-0.000,0.960 1.000,1.000,1.000 1201 False
+O ARMATURE 德蕾琪娜_arm SB_DRACAENE 0.225,1.200,0.040 0.000,-0.000,0.960 1.000,1.000,1.000 3 False
+O EMPTY rigidbodies.001 SB_DRACAENE 0.225,1.200,0.040 0.000,-0.000,0.960 1.000,1.000,1.000 465 False
+O EMPTY joints.001 SB_DRACAENE 0.225,1.200,0.040 0.000,-0.000,0.960 1.000,1.000,1.000 730 False
+O EMPTY SB_LINDVERNE None 0.600,1.930,0.060 0.000,-0.000,1.326 1.000,1.000,1.000 1672 False
+O ARMATURE 林德薇恩_arm SB_LINDVERNE 0.600,1.930,0.060 0.000,-0.000,1.326 1.000,1.000,1.000 3 False
+M 林德薇恩_mesh p 林德薇恩_arm 38474 0.456,1.961,0.897 0.545,0.618,1.674 0.669,0.268,4.081 ['SUNBRINGER_LINDVERNE']
+O EMPTY rigidbodies.002 SB_LINDVERNE 0.600,1.930,0.060 0.000,-0.000,1.326 1.000,1.000,1.000 725 False
+O EMPTY joints.002 SB_LINDVERNE 0.600,1.930,0.060 0.000,-0.000,1.326 1.000,1.000,1.000 941 False
+M Fractured shale p None 12 -1.044,8.760,0.661 0.204,0.191,0.091 0.540,0.425,10.862 ['Continuity • ruptured dark slate']
+M Fractured shale.036 p None 12 -2.173,11.608,1.743 0.424,0.353,0.272 0.480,0.627,13.644 ['Continuity • ruptured dark slate']
+M Fractured shale.048 p None 12 -0.416,9.873,0.851 0.108,0.119,0.037 0.620,0.474,11.975 ['Continuity • ruptured dark slate']
+M Fractured shale.053 p None 12 -1.349,10.568,1.140 0.120,0.176,0.058 0.538,0.529,12.643 ['Continuity • ruptured dark slate']
+M Fractured shale.056 p None 12 0.996,18.084,1.847 0.371,0.151,0.042 0.748,0.627,20.154 ['Continuity • ruptured dark slate']
+M Fractured shale.057 p None 12 -0.140,10.892,1.354 0.227,0.148,0.122 0.654,0.565,12.975 ['Continuity • ruptured dark slate']
+M Fractured shale.074 p None 12 -1.897,12.257,1.765 0.093,0.209,0.071 0.514,0.629,14.296 ['Continuity • ruptured dark slate']
+M Fractured shale.075 p None 12 -0.637,10.788,1.185 0.271,0.199,0.051 0.607,0.537,12.871 ['Continuity • ruptured dark slate']
+M Fractured shale.144 p None 12 -0.774,8.834,0.498 0.158,0.037,0.038 0.571,0.394,10.947 ['Continuity • ruptured dark slate']
+M Fractured shale.235 p None 12 -0.871,9.955,0.955 0.206,0.405,0.097 0.576,0.493,12.045 ['Continuity • ruptured dark slate']
+M Fractured shale.272 p None 12 -0.335,6.144,-0.101 0.240,0.298,0.187 0.585,0.177,8.292 ['Continuity • ruptured dark slate']
+M Fractured shale.301 p None 12 -0.233,10.308,1.259 0.287,0.071,0.061 0.642,0.548,12.393 ['Continuity • ruptured dark slate']
+M Fractured shale.365 p None 12 -1.169,8.631,0.546 0.251,0.395,0.093 0.524,0.400,10.736 ['Continuity • ruptured dark slate']
+M Fractured shale.417 p None 12 0.645,20.274,1.909 0.166,0.228,0.082 0.727,0.630,22.333 ['Continuity • ruptured dark slate']
+M Fractured shale.422 p None 12 0.611,4.568,0.272 0.224,0.128,0.052 0.719,0.198,6.715 ['Continuity • ruptured dark slate']
+M Fractured shale.493 p None 12 0.740,20.857,1.825 0.270,0.316,0.150 0.732,0.621,22.921 ['Continuity • ruptured dark slate']
+M Fractured shale.556 p None 12 0.553,11.570,1.273 0.135,0.055,0.038 0.718,0.554,13.665 ['Continuity • ruptured dark slate']
+M Fractured shale.565 p None 12 -0.858,10.851,1.193 0.091,0.180,0.050 0.588,0.539,12.930 ['Continuity • ruptured dark slate']
+M Fractured shale.602 p None 12 -1.363,8.045,0.072 0.397,0.148,0.111 0.490,0.290,10.169 ['Continuity • ruptured dark slate']
+M Fractured shale.627 p None 12 0.567,17.885,1.816 0.198,0.225,0.133 0.722,0.624,19.950 ['Continuity • ruptured dark slate']
+M Fractured shale.686 p None 12 -0.152,10.216,0.750 0.059,0.209,0.052 0.649,0.460,12.325 ['Continuity • ruptured dark slate']
+M Fractured shale.720 p None 12 0.901,19.900,1.641 0.165,0.202,0.081 0.741,0.604,21.975 ['Continuity • ruptured dark slate']
+M Fractured shale.731 p None 12 -1.482,11.263,1.377 0.134,0.115,0.112 0.536,0.570,13.325 ['Continuity • ruptured dark slate']
+M Fractured shale.759 p None 12 0.395,8.184,0.065 0.253,0.174,0.095 0.697,0.293,10.333 ['Continuity • ruptured dark slate']
+M Fractured shale.796 p None 12 -0.571,8.770,0.496 0.154,0.082,0.041 0.593,0.393,10.886 ['Continuity • ruptured dark slate']
+M Fractured shale.805 p None 12 0.656,4.637,0.278 0.090,0.212,0.063 0.727,0.203,6.784 ['Continuity • ruptured dark slate']
+M Fractured shale.817 p None 12 -0.474,8.599,0.509 0.232,0.249,0.123 0.601,0.392,10.715 ['Continuity • ruptured dark slate']
+M Fractured shale.822 p None 12 -1.183,11.585,1.663 0.309,0.334,0.098 0.566,0.615,13.638 ['Continuity • ruptured dark slate']
+M Fractured shale.849 p None 12 -0.844,9.094,0.651 0.213,0.338,0.051 0.567,0.428,11.199 ['Continuity • ruptured dark slate']
+M Fractured shale.868 p None 12 -0.611,8.212,0.514 0.240,0.287,0.083 0.581,0.386,10.327 ['Continuity • ruptured dark slate']
+M Fractured shale.878 p None 12 -0.447,8.858,0.508 0.893,0.277,0.136 0.607,0.397,10.975 ['Continuity • ruptured dark slate']
+M Fractured shale.895 p None 12 0.532,4.325,0.327 0.889,0.722,0.192 0.704,0.201,6.469 ['Continuity • ruptured dark slate']
+M Fractured shale.924 p None 12 -0.166,8.016,0.113 0.154,0.330,0.197 0.631,0.298,10.155 ['Continuity • ruptured dark slate']
+M Fractured shale.974 p None 12 0.693,4.273,0.316 0.396,0.200,0.139 0.734,0.194,6.419 ['Continuity • ruptured dark slate']
+M Fractured shale.989 p None 12 -0.470,7.531,0.197 0.244,0.119,0.067 0.588,0.302,9.662 ['Continuity • ruptured dark slate']
+M LOOK low moving dust p None 8 0.000,10.000,1.100 28.000,18.000,2.600 0.663,0.519,12.096 ['LOOK • atmosphere and ruined terrain']
+O LIGHT LOOK small fire None 5.400,9.600,0.615 0.000,-0.000,0.000 1.000,1.000,1.000 0 False
+O LIGHT LOOK small fire.001 None -4.200,11.400,2.092 0.000,-0.000,0.000 1.000,1.000,1.000 0 True
+O LIGHT LOOK small fire.002 None 7.300,15.000,1.289 0.000,-0.000,0.000 1.000,1.000,1.000 0 False
+O LIGHT LOOK2 close warm hair edge None 1.100,0.700,2.150 1.299,0.000,2.350 1.000,1.000,1.000 0 False
+O LIGHT LOOK2 lava reflected glow None 4.300,10.700,0.949 0.000,-0.000,0.000 1.000,1.000,1.000 0 False
+O LIGHT LOOK2 lava reflected glow.001 None 5.800,13.200,1.077 0.000,-0.000,0.000 1.000,1.000,1.000 0 False
+O LIGHT LOOK2 lava reflected glow.002 None 7.800,17.600,1.756 0.000,-0.000,0.000 1.000,1.000,1.000 0 False
+O LIGHT LOOK2 mist light None 6.200,15.000,4.200 1.077,0.000,2.783 1.000,1.000,1.000 0 False
+O LIGHT LOOK3 warm background duo edge None 2.600,3.300,2.500 1.135,0.000,2.241 1.000,1.000,1.000 0 False
+INSPECT Done

@@ -1,0 +1,2053 @@
+{
+  "encoder": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+  "files": {
+    "on_gpu.sh": "ca85c5a2f4a9c08f2784644f2bf15a7bc748ffc6d21d30c5ab8e9089713261b3",
+    "render_job.sh": "856e4c800a127c6c314fa549406ae09f178bfc1e8cd80bcfd988ef9633ed4024",
+    "render_look6.py": "cf6270795a90d5dc6150b1bb53c7f51b4b474a9f4f5ea71cd785c382a7b98259",
+    "scale_compositor.py": "b98112179c82ec884f596b5ca4866215b7cf1f3a8f75d2ff9ee50c5ee75b71b2",
+    "wanzhou_sun.py": "4ac0f9fe0d60e643967539ad19e38ac48af4609409ffaf5b0638b96b64242fa9"
+  },
+  "fps": 60,
+  "height": 2160,
+  "jobs": [
+    {
+      "first": 6764,
+      "last": 6883,
+      "tag": "TAIL",
+      "timeline_first": 6764,
+      "timeline_last": 6883
+    },
+    {
+      "first": 1808,
+      "last": 1839,
+      "tag": "SEG2",
+      "timeline_first": 1808,
+      "timeline_last": 1839
+    },
+    {
+      "first": 1840,
+      "last": 1871,
+      "tag": "SEG2",
+      "timeline_first": 1840,
+      "timeline_last": 1871
+    },
+    {
+      "first": 1872,
+      "last": 1881,
+      "tag": "SEG2",
+      "timeline_first": 1872,
+      "timeline_last": 1881
+    },
+    {
+      "first": 5008,
+      "last": 5039,
+      "tag": "SEG5",
+      "timeline_first": 5008,
+      "timeline_last": 5039
+    },
+    {
+      "first": 5040,
+      "last": 5051,
+      "tag": "SEG5",
+      "timeline_first": 5040,
+      "timeline_last": 5051
+    },
+    {
+      "first": 5990,
+      "last": 6001,
+      "tag": "SEG6",
+      "timeline_first": 5990,
+      "timeline_last": 6001
+    },
+    {
+      "first": 6002,
+      "last": 6013,
+      "tag": "SEG6",
+      "timeline_first": 6002,
+      "timeline_last": 6013
+    },
+    {
+      "first": 6014,
+      "last": 6025,
+      "tag": "SEG6",
+      "timeline_first": 6014,
+      "timeline_last": 6025
+    },
+    {
+      "first": 6026,
+      "last": 6029,
+      "tag": "SEG6",
+      "timeline_first": 6026,
+      "timeline_last": 6029
+    },
+    {
+      "first": 6762,
+      "last": 6763,
+      "tag": "SEG6",
+      "timeline_first": 6762,
+      "timeline_last": 6763
+    },
+    {
+      "first": 3766,
+      "last": 3789,
+      "tag": "SEG4",
+      "timeline_first": 3766,
+      "timeline_last": 3789
+    },
+    {
+      "first": 2768,
+      "last": 2799,
+      "tag": "SEG3",
+      "timeline_first": 2768,
+      "timeline_last": 2799
+    },
+    {
+      "first": 4984,
+      "last": 5007,
+      "tag": "SEG5",
+      "timeline_first": 4984,
+      "timeline_last": 5007
+    },
+    {
+      "first": 1980,
+      "last": 2011,
+      "tag": "SHIELD",
+      "timeline_first": 1980,
+      "timeline_last": 2011
+    },
+    {
+      "first": 974,
+      "last": 1005,
+      "tag": "CLASH",
+      "timeline_first": 974,
+      "timeline_last": 1005
+    },
+    {
+      "first": 1460,
+      "last": 1491,
+      "tag": "SEG2",
+      "timeline_first": 1460,
+      "timeline_last": 1491
+    },
+    {
+      "first": 664,
+      "last": 695,
+      "tag": "SEG1",
+      "timeline_first": 664,
+      "timeline_last": 695
+    },
+    {
+      "first": 2,
+      "last": 33,
+      "tag": "A3",
+      "timeline_first": 308,
+      "timeline_last": 339
+    },
+    {
+      "first": 2,
+      "last": 33,
+      "tag": "A4",
+      "timeline_first": 458,
+      "timeline_last": 489
+    },
+    {
+      "first": 2,
+      "last": 33,
+      "tag": "A1",
+      "timeline_first": 0,
+      "timeline_last": 31
+    },
+    {
+      "first": 2,
+      "last": 33,
+      "tag": "A2",
+      "timeline_first": 212,
+      "timeline_last": 243
+    },
+    {
+      "first": 6750,
+      "last": 6761,
+      "tag": "SEG6",
+      "timeline_first": 6750,
+      "timeline_last": 6761
+    },
+    {
+      "first": 3790,
+      "last": 3813,
+      "tag": "SEG4",
+      "timeline_first": 3790,
+      "timeline_last": 3813
+    },
+    {
+      "first": 2800,
+      "last": 2831,
+      "tag": "SEG3",
+      "timeline_first": 2800,
+      "timeline_last": 2831
+    },
+    {
+      "first": 2012,
+      "last": 2043,
+      "tag": "SHIELD",
+      "timeline_first": 2012,
+      "timeline_last": 2043
+    },
+    {
+      "first": 1006,
+      "last": 1037,
+      "tag": "CLASH",
+      "timeline_first": 1006,
+      "timeline_last": 1037
+    },
+    {
+      "first": 1492,
+      "last": 1523,
+      "tag": "SEG2",
+      "timeline_first": 1492,
+      "timeline_last": 1523
+    },
+    {
+      "first": 696,
+      "last": 727,
+      "tag": "SEG1",
+      "timeline_first": 696,
+      "timeline_last": 727
+    },
+    {
+      "first": 34,
+      "last": 65,
+      "tag": "A3",
+      "timeline_first": 340,
+      "timeline_last": 371
+    },
+    {
+      "first": 34,
+      "last": 65,
+      "tag": "A4",
+      "timeline_first": 490,
+      "timeline_last": 521
+    },
+    {
+      "first": 34,
+      "last": 65,
+      "tag": "A1",
+      "timeline_first": 32,
+      "timeline_last": 63
+    },
+    {
+      "first": 34,
+      "last": 65,
+      "tag": "A2",
+      "timeline_first": 244,
+      "timeline_last": 275
+    },
+    {
+      "first": 6738,
+      "last": 6749,
+      "tag": "SEG6",
+      "timeline_first": 6738,
+      "timeline_last": 6749
+    },
+    {
+      "first": 3814,
+      "last": 3837,
+      "tag": "SEG4",
+      "timeline_first": 3814,
+      "timeline_last": 3837
+    },
+    {
+      "first": 2832,
+      "last": 2863,
+      "tag": "SEG3",
+      "timeline_first": 2832,
+      "timeline_last": 2863
+    },
+    {
+      "first": 2044,
+      "last": 2075,
+      "tag": "SHIELD",
+      "timeline_first": 2044,
+      "timeline_last": 2075
+    },
+    {
+      "first": 1038,
+      "last": 1069,
+      "tag": "CLASH",
+      "timeline_first": 1038,
+      "timeline_last": 1069
+    },
+    {
+      "first": 1524,
+      "last": 1555,
+      "tag": "SEG2",
+      "timeline_first": 1524,
+      "timeline_last": 1555
+    },
+    {
+      "first": 728,
+      "last": 759,
+      "tag": "SEG1",
+      "timeline_first": 728,
+      "timeline_last": 759
+    },
+    {
+      "first": 66,
+      "last": 97,
+      "tag": "A3",
+      "timeline_first": 372,
+      "timeline_last": 403
+    },
+    {
+      "first": 66,
+      "last": 97,
+      "tag": "A4",
+      "timeline_first": 522,
+      "timeline_last": 553
+    },
+    {
+      "first": 66,
+      "last": 97,
+      "tag": "A1",
+      "timeline_first": 64,
+      "timeline_last": 95
+    },
+    {
+      "first": 66,
+      "last": 97,
+      "tag": "A2",
+      "timeline_first": 276,
+      "timeline_last": 307
+    },
+    {
+      "first": 6726,
+      "last": 6737,
+      "tag": "SEG6",
+      "timeline_first": 6726,
+      "timeline_last": 6737
+    },
+    {
+      "first": 3838,
+      "last": 3861,
+      "tag": "SEG4",
+      "timeline_first": 3838,
+      "timeline_last": 3861
+    },
+    {
+      "first": 2864,
+      "last": 2895,
+      "tag": "SEG3",
+      "timeline_first": 2864,
+      "timeline_last": 2895
+    },
+    {
+      "first": 5052,
+      "last": 5083,
+      "tag": "SEG5",
+      "timeline_first": 5052,
+      "timeline_last": 5083
+    },
+    {
+      "first": 2076,
+      "last": 2107,
+      "tag": "SHIELD",
+      "timeline_first": 2076,
+      "timeline_last": 2107
+    },
+    {
+      "first": 1070,
+      "last": 1101,
+      "tag": "CLASH",
+      "timeline_first": 1070,
+      "timeline_last": 1101
+    },
+    {
+      "first": 1556,
+      "last": 1587,
+      "tag": "SEG2",
+      "timeline_first": 1556,
+      "timeline_last": 1587
+    },
+    {
+      "first": 760,
+      "last": 791,
+      "tag": "SEG1",
+      "timeline_first": 760,
+      "timeline_last": 791
+    },
+    {
+      "first": 98,
+      "last": 129,
+      "tag": "A3",
+      "timeline_first": 404,
+      "timeline_last": 435
+    },
+    {
+      "first": 98,
+      "last": 129,
+      "tag": "A4",
+      "timeline_first": 554,
+      "timeline_last": 585
+    },
+    {
+      "first": 98,
+      "last": 129,
+      "tag": "A1",
+      "timeline_first": 96,
+      "timeline_last": 127
+    },
+    {
+      "first": 6714,
+      "last": 6725,
+      "tag": "SEG6",
+      "timeline_first": 6714,
+      "timeline_last": 6725
+    },
+    {
+      "first": 3862,
+      "last": 3885,
+      "tag": "SEG4",
+      "timeline_first": 3862,
+      "timeline_last": 3885
+    },
+    {
+      "first": 2896,
+      "last": 2927,
+      "tag": "SEG3",
+      "timeline_first": 2896,
+      "timeline_last": 2927
+    },
+    {
+      "first": 5084,
+      "last": 5115,
+      "tag": "SEG5",
+      "timeline_first": 5084,
+      "timeline_last": 5115
+    },
+    {
+      "first": 2108,
+      "last": 2139,
+      "tag": "SHIELD",
+      "timeline_first": 2108,
+      "timeline_last": 2139
+    },
+    {
+      "first": 1102,
+      "last": 1133,
+      "tag": "CLASH",
+      "timeline_first": 1102,
+      "timeline_last": 1133
+    },
+    {
+      "first": 1588,
+      "last": 1619,
+      "tag": "SEG2",
+      "timeline_first": 1588,
+      "timeline_last": 1619
+    },
+    {
+      "first": 792,
+      "last": 823,
+      "tag": "SEG1",
+      "timeline_first": 792,
+      "timeline_last": 823
+    },
+    {
+      "first": 130,
+      "last": 151,
+      "tag": "A3",
+      "timeline_first": 436,
+      "timeline_last": 457
+    },
+    {
+      "first": 130,
+      "last": 161,
+      "tag": "A4",
+      "timeline_first": 586,
+      "timeline_last": 617
+    },
+    {
+      "first": 130,
+      "last": 161,
+      "tag": "A1",
+      "timeline_first": 128,
+      "timeline_last": 159
+    },
+    {
+      "first": 6702,
+      "last": 6713,
+      "tag": "SEG6",
+      "timeline_first": 6702,
+      "timeline_last": 6713
+    },
+    {
+      "first": 3886,
+      "last": 3909,
+      "tag": "SEG4",
+      "timeline_first": 3886,
+      "timeline_last": 3909
+    },
+    {
+      "first": 2928,
+      "last": 2959,
+      "tag": "SEG3",
+      "timeline_first": 2928,
+      "timeline_last": 2959
+    },
+    {
+      "first": 5116,
+      "last": 5147,
+      "tag": "SEG5",
+      "timeline_first": 5116,
+      "timeline_last": 5147
+    },
+    {
+      "first": 2140,
+      "last": 2171,
+      "tag": "SHIELD",
+      "timeline_first": 2140,
+      "timeline_last": 2171
+    },
+    {
+      "first": 1134,
+      "last": 1165,
+      "tag": "CLASH",
+      "timeline_first": 1134,
+      "timeline_last": 1165
+    },
+    {
+      "first": 1620,
+      "last": 1651,
+      "tag": "SEG2",
+      "timeline_first": 1620,
+      "timeline_last": 1651
+    },
+    {
+      "first": 824,
+      "last": 855,
+      "tag": "SEG1",
+      "timeline_first": 824,
+      "timeline_last": 855
+    },
+    {
+      "first": 162,
+      "last": 193,
+      "tag": "A4",
+      "timeline_first": 618,
+      "timeline_last": 649
+    },
+    {
+      "first": 162,
+      "last": 193,
+      "tag": "A1",
+      "timeline_first": 160,
+      "timeline_last": 191
+    },
+    {
+      "first": 6690,
+      "last": 6701,
+      "tag": "SEG6",
+      "timeline_first": 6690,
+      "timeline_last": 6701
+    },
+    {
+      "first": 3910,
+      "last": 3933,
+      "tag": "SEG4",
+      "timeline_first": 3910,
+      "timeline_last": 3933
+    },
+    {
+      "first": 2960,
+      "last": 2991,
+      "tag": "SEG3",
+      "timeline_first": 2960,
+      "timeline_last": 2991
+    },
+    {
+      "first": 5148,
+      "last": 5179,
+      "tag": "SEG5",
+      "timeline_first": 5148,
+      "timeline_last": 5179
+    },
+    {
+      "first": 2172,
+      "last": 2203,
+      "tag": "SHIELD",
+      "timeline_first": 2172,
+      "timeline_last": 2203
+    },
+    {
+      "first": 1166,
+      "last": 1197,
+      "tag": "CLASH",
+      "timeline_first": 1166,
+      "timeline_last": 1197
+    },
+    {
+      "first": 1652,
+      "last": 1683,
+      "tag": "SEG2",
+      "timeline_first": 1652,
+      "timeline_last": 1683
+    },
+    {
+      "first": 856,
+      "last": 887,
+      "tag": "SEG1",
+      "timeline_first": 856,
+      "timeline_last": 887
+    },
+    {
+      "first": 194,
+      "last": 207,
+      "tag": "A4",
+      "timeline_first": 650,
+      "timeline_last": 663
+    },
+    {
+      "first": 194,
+      "last": 213,
+      "tag": "A1",
+      "timeline_first": 192,
+      "timeline_last": 211
+    },
+    {
+      "first": 6678,
+      "last": 6689,
+      "tag": "SEG6",
+      "timeline_first": 6678,
+      "timeline_last": 6689
+    },
+    {
+      "first": 3934,
+      "last": 3957,
+      "tag": "SEG4",
+      "timeline_first": 3934,
+      "timeline_last": 3957
+    },
+    {
+      "first": 2992,
+      "last": 3023,
+      "tag": "SEG3",
+      "timeline_first": 2992,
+      "timeline_last": 3023
+    },
+    {
+      "first": 5180,
+      "last": 5211,
+      "tag": "SEG5",
+      "timeline_first": 5180,
+      "timeline_last": 5211
+    },
+    {
+      "first": 2204,
+      "last": 2235,
+      "tag": "SHIELD",
+      "timeline_first": 2204,
+      "timeline_last": 2235
+    },
+    {
+      "first": 1198,
+      "last": 1229,
+      "tag": "CLASH",
+      "timeline_first": 1198,
+      "timeline_last": 1229
+    },
+    {
+      "first": 1684,
+      "last": 1715,
+      "tag": "SEG2",
+      "timeline_first": 1684,
+      "timeline_last": 1715
+    },
+    {
+      "first": 888,
+      "last": 919,
+      "tag": "SEG1",
+      "timeline_first": 888,
+      "timeline_last": 919
+    },
+    {
+      "first": 6666,
+      "last": 6677,
+      "tag": "SEG6",
+      "timeline_first": 6666,
+      "timeline_last": 6677
+    },
+    {
+      "first": 3958,
+      "last": 3981,
+      "tag": "SEG4",
+      "timeline_first": 3958,
+      "timeline_last": 3981
+    },
+    {
+      "first": 3024,
+      "last": 3055,
+      "tag": "SEG3",
+      "timeline_first": 3024,
+      "timeline_last": 3055
+    },
+    {
+      "first": 5212,
+      "last": 5243,
+      "tag": "SEG5",
+      "timeline_first": 5212,
+      "timeline_last": 5243
+    },
+    {
+      "first": 2236,
+      "last": 2267,
+      "tag": "SHIELD",
+      "timeline_first": 2236,
+      "timeline_last": 2267
+    },
+    {
+      "first": 1230,
+      "last": 1261,
+      "tag": "CLASH",
+      "timeline_first": 1230,
+      "timeline_last": 1261
+    },
+    {
+      "first": 1716,
+      "last": 1747,
+      "tag": "SEG2",
+      "timeline_first": 1716,
+      "timeline_last": 1747
+    },
+    {
+      "first": 920,
+      "last": 951,
+      "tag": "SEG1",
+      "timeline_first": 920,
+      "timeline_last": 951
+    },
+    {
+      "first": 6654,
+      "last": 6665,
+      "tag": "SEG6",
+      "timeline_first": 6654,
+      "timeline_last": 6665
+    },
+    {
+      "first": 3982,
+      "last": 4005,
+      "tag": "SEG4",
+      "timeline_first": 3982,
+      "timeline_last": 4005
+    },
+    {
+      "first": 3056,
+      "last": 3087,
+      "tag": "SEG3",
+      "timeline_first": 3056,
+      "timeline_last": 3087
+    },
+    {
+      "first": 5244,
+      "last": 5275,
+      "tag": "SEG5",
+      "timeline_first": 5244,
+      "timeline_last": 5275
+    },
+    {
+      "first": 2268,
+      "last": 2299,
+      "tag": "SHIELD",
+      "timeline_first": 2268,
+      "timeline_last": 2299
+    },
+    {
+      "first": 1262,
+      "last": 1293,
+      "tag": "CLASH",
+      "timeline_first": 1262,
+      "timeline_last": 1293
+    },
+    {
+      "first": 1748,
+      "last": 1779,
+      "tag": "SEG2",
+      "timeline_first": 1748,
+      "timeline_last": 1779
+    },
+    {
+      "first": 952,
+      "last": 973,
+      "tag": "SEG1",
+      "timeline_first": 952,
+      "timeline_last": 973
+    },
+    {
+      "first": 6642,
+      "last": 6653,
+      "tag": "SEG6",
+      "timeline_first": 6642,
+      "timeline_last": 6653
+    },
+    {
+      "first": 4006,
+      "last": 4029,
+      "tag": "SEG4",
+      "timeline_first": 4006,
+      "timeline_last": 4029
+    },
+    {
+      "first": 3088,
+      "last": 3119,
+      "tag": "SEG3",
+      "timeline_first": 3088,
+      "timeline_last": 3119
+    },
+    {
+      "first": 5276,
+      "last": 5307,
+      "tag": "SEG5",
+      "timeline_first": 5276,
+      "timeline_last": 5307
+    },
+    {
+      "first": 2300,
+      "last": 2331,
+      "tag": "SHIELD",
+      "timeline_first": 2300,
+      "timeline_last": 2331
+    },
+    {
+      "first": 1294,
+      "last": 1325,
+      "tag": "CLASH",
+      "timeline_first": 1294,
+      "timeline_last": 1325
+    },
+    {
+      "first": 1780,
+      "last": 1807,
+      "tag": "SEG2",
+      "timeline_first": 1780,
+      "timeline_last": 1807
+    },
+    {
+      "first": 6630,
+      "last": 6641,
+      "tag": "SEG6",
+      "timeline_first": 6630,
+      "timeline_last": 6641
+    },
+    {
+      "first": 4030,
+      "last": 4053,
+      "tag": "SEG4",
+      "timeline_first": 4030,
+      "timeline_last": 4053
+    },
+    {
+      "first": 3120,
+      "last": 3151,
+      "tag": "SEG3",
+      "timeline_first": 3120,
+      "timeline_last": 3151
+    },
+    {
+      "first": 5308,
+      "last": 5339,
+      "tag": "SEG5",
+      "timeline_first": 5308,
+      "timeline_last": 5339
+    },
+    {
+      "first": 2332,
+      "last": 2363,
+      "tag": "SHIELD",
+      "timeline_first": 2332,
+      "timeline_last": 2363
+    },
+    {
+      "first": 1326,
+      "last": 1357,
+      "tag": "CLASH",
+      "timeline_first": 1326,
+      "timeline_last": 1357
+    },
+    {
+      "first": 6618,
+      "last": 6629,
+      "tag": "SEG6",
+      "timeline_first": 6618,
+      "timeline_last": 6629
+    },
+    {
+      "first": 4054,
+      "last": 4077,
+      "tag": "SEG4",
+      "timeline_first": 4054,
+      "timeline_last": 4077
+    },
+    {
+      "first": 3152,
+      "last": 3183,
+      "tag": "SEG3",
+      "timeline_first": 3152,
+      "timeline_last": 3183
+    },
+    {
+      "first": 5340,
+      "last": 5371,
+      "tag": "SEG5",
+      "timeline_first": 5340,
+      "timeline_last": 5371
+    },
+    {
+      "first": 2364,
+      "last": 2395,
+      "tag": "SHIELD",
+      "timeline_first": 2364,
+      "timeline_last": 2395
+    },
+    {
+      "first": 1358,
+      "last": 1389,
+      "tag": "CLASH",
+      "timeline_first": 1358,
+      "timeline_last": 1389
+    },
+    {
+      "first": 6606,
+      "last": 6617,
+      "tag": "SEG6",
+      "timeline_first": 6606,
+      "timeline_last": 6617
+    },
+    {
+      "first": 4078,
+      "last": 4101,
+      "tag": "SEG4",
+      "timeline_first": 4078,
+      "timeline_last": 4101
+    },
+    {
+      "first": 3184,
+      "last": 3215,
+      "tag": "SEG3",
+      "timeline_first": 3184,
+      "timeline_last": 3215
+    },
+    {
+      "first": 5372,
+      "last": 5403,
+      "tag": "SEG5",
+      "timeline_first": 5372,
+      "timeline_last": 5403
+    },
+    {
+      "first": 2396,
+      "last": 2427,
+      "tag": "SHIELD",
+      "timeline_first": 2396,
+      "timeline_last": 2427
+    },
+    {
+      "first": 1390,
+      "last": 1421,
+      "tag": "CLASH",
+      "timeline_first": 1390,
+      "timeline_last": 1421
+    },
+    {
+      "first": 6594,
+      "last": 6605,
+      "tag": "SEG6",
+      "timeline_first": 6594,
+      "timeline_last": 6605
+    },
+    {
+      "first": 4102,
+      "last": 4125,
+      "tag": "SEG4",
+      "timeline_first": 4102,
+      "timeline_last": 4125
+    },
+    {
+      "first": 3216,
+      "last": 3247,
+      "tag": "SEG3",
+      "timeline_first": 3216,
+      "timeline_last": 3247
+    },
+    {
+      "first": 5404,
+      "last": 5435,
+      "tag": "SEG5",
+      "timeline_first": 5404,
+      "timeline_last": 5435
+    },
+    {
+      "first": 2428,
+      "last": 2459,
+      "tag": "SHIELD",
+      "timeline_first": 2428,
+      "timeline_last": 2459
+    },
+    {
+      "first": 1422,
+      "last": 1453,
+      "tag": "CLASH",
+      "timeline_first": 1422,
+      "timeline_last": 1453
+    },
+    {
+      "first": 1882,
+      "last": 1913,
+      "tag": "SEG2",
+      "timeline_first": 1882,
+      "timeline_last": 1913
+    },
+    {
+      "first": 6582,
+      "last": 6593,
+      "tag": "SEG6",
+      "timeline_first": 6582,
+      "timeline_last": 6593
+    },
+    {
+      "first": 4126,
+      "last": 4149,
+      "tag": "SEG4",
+      "timeline_first": 4126,
+      "timeline_last": 4149
+    },
+    {
+      "first": 3248,
+      "last": 3279,
+      "tag": "SEG3",
+      "timeline_first": 3248,
+      "timeline_last": 3279
+    },
+    {
+      "first": 5436,
+      "last": 5467,
+      "tag": "SEG5",
+      "timeline_first": 5436,
+      "timeline_last": 5467
+    },
+    {
+      "first": 2460,
+      "last": 2491,
+      "tag": "SHIELD",
+      "timeline_first": 2460,
+      "timeline_last": 2491
+    },
+    {
+      "first": 1454,
+      "last": 1459,
+      "tag": "CLASH",
+      "timeline_first": 1454,
+      "timeline_last": 1459
+    },
+    {
+      "first": 1914,
+      "last": 1945,
+      "tag": "SEG2",
+      "timeline_first": 1914,
+      "timeline_last": 1945
+    },
+    {
+      "first": 6570,
+      "last": 6581,
+      "tag": "SEG6",
+      "timeline_first": 6570,
+      "timeline_last": 6581
+    },
+    {
+      "first": 4150,
+      "last": 4173,
+      "tag": "SEG4",
+      "timeline_first": 4150,
+      "timeline_last": 4173
+    },
+    {
+      "first": 3280,
+      "last": 3311,
+      "tag": "SEG3",
+      "timeline_first": 3280,
+      "timeline_last": 3311
+    },
+    {
+      "first": 5468,
+      "last": 5499,
+      "tag": "SEG5",
+      "timeline_first": 5468,
+      "timeline_last": 5499
+    },
+    {
+      "first": 2492,
+      "last": 2523,
+      "tag": "SHIELD",
+      "timeline_first": 2492,
+      "timeline_last": 2523
+    },
+    {
+      "first": 1946,
+      "last": 1977,
+      "tag": "SEG2",
+      "timeline_first": 1946,
+      "timeline_last": 1977
+    },
+    {
+      "first": 6558,
+      "last": 6569,
+      "tag": "SEG6",
+      "timeline_first": 6558,
+      "timeline_last": 6569
+    },
+    {
+      "first": 4174,
+      "last": 4197,
+      "tag": "SEG4",
+      "timeline_first": 4174,
+      "timeline_last": 4197
+    },
+    {
+      "first": 3312,
+      "last": 3343,
+      "tag": "SEG3",
+      "timeline_first": 3312,
+      "timeline_last": 3343
+    },
+    {
+      "first": 5500,
+      "last": 5531,
+      "tag": "SEG5",
+      "timeline_first": 5500,
+      "timeline_last": 5531
+    },
+    {
+      "first": 2524,
+      "last": 2555,
+      "tag": "SHIELD",
+      "timeline_first": 2524,
+      "timeline_last": 2555
+    },
+    {
+      "first": 1978,
+      "last": 1979,
+      "tag": "SEG2",
+      "timeline_first": 1978,
+      "timeline_last": 1979
+    },
+    {
+      "first": 6546,
+      "last": 6557,
+      "tag": "SEG6",
+      "timeline_first": 6546,
+      "timeline_last": 6557
+    },
+    {
+      "first": 4198,
+      "last": 4221,
+      "tag": "SEG4",
+      "timeline_first": 4198,
+      "timeline_last": 4221
+    },
+    {
+      "first": 3344,
+      "last": 3375,
+      "tag": "SEG3",
+      "timeline_first": 3344,
+      "timeline_last": 3375
+    },
+    {
+      "first": 5532,
+      "last": 5563,
+      "tag": "SEG5",
+      "timeline_first": 5532,
+      "timeline_last": 5563
+    },
+    {
+      "first": 2556,
+      "last": 2587,
+      "tag": "SHIELD",
+      "timeline_first": 2556,
+      "timeline_last": 2587
+    },
+    {
+      "first": 6534,
+      "last": 6545,
+      "tag": "SEG6",
+      "timeline_first": 6534,
+      "timeline_last": 6545
+    },
+    {
+      "first": 4222,
+      "last": 4245,
+      "tag": "SEG4",
+      "timeline_first": 4222,
+      "timeline_last": 4245
+    },
+    {
+      "first": 3376,
+      "last": 3407,
+      "tag": "SEG3",
+      "timeline_first": 3376,
+      "timeline_last": 3407
+    },
+    {
+      "first": 5564,
+      "last": 5595,
+      "tag": "SEG5",
+      "timeline_first": 5564,
+      "timeline_last": 5595
+    },
+    {
+      "first": 2588,
+      "last": 2619,
+      "tag": "SHIELD",
+      "timeline_first": 2588,
+      "timeline_last": 2619
+    },
+    {
+      "first": 6522,
+      "last": 6533,
+      "tag": "SEG6",
+      "timeline_first": 6522,
+      "timeline_last": 6533
+    },
+    {
+      "first": 4246,
+      "last": 4269,
+      "tag": "SEG4",
+      "timeline_first": 4246,
+      "timeline_last": 4269
+    },
+    {
+      "first": 3408,
+      "last": 3439,
+      "tag": "SEG3",
+      "timeline_first": 3408,
+      "timeline_last": 3439
+    },
+    {
+      "first": 5596,
+      "last": 5627,
+      "tag": "SEG5",
+      "timeline_first": 5596,
+      "timeline_last": 5627
+    },
+    {
+      "first": 2620,
+      "last": 2651,
+      "tag": "SHIELD",
+      "timeline_first": 2620,
+      "timeline_last": 2651
+    },
+    {
+      "first": 6510,
+      "last": 6521,
+      "tag": "SEG6",
+      "timeline_first": 6510,
+      "timeline_last": 6521
+    },
+    {
+      "first": 4270,
+      "last": 4293,
+      "tag": "SEG4",
+      "timeline_first": 4270,
+      "timeline_last": 4293
+    },
+    {
+      "first": 3440,
+      "last": 3471,
+      "tag": "SEG3",
+      "timeline_first": 3440,
+      "timeline_last": 3471
+    },
+    {
+      "first": 5628,
+      "last": 5659,
+      "tag": "SEG5",
+      "timeline_first": 5628,
+      "timeline_last": 5659
+    },
+    {
+      "first": 2652,
+      "last": 2683,
+      "tag": "SHIELD",
+      "timeline_first": 2652,
+      "timeline_last": 2683
+    },
+    {
+      "first": 6498,
+      "last": 6509,
+      "tag": "SEG6",
+      "timeline_first": 6498,
+      "timeline_last": 6509
+    },
+    {
+      "first": 4294,
+      "last": 4317,
+      "tag": "SEG4",
+      "timeline_first": 4294,
+      "timeline_last": 4317
+    },
+    {
+      "first": 3472,
+      "last": 3503,
+      "tag": "SEG3",
+      "timeline_first": 3472,
+      "timeline_last": 3503
+    },
+    {
+      "first": 5660,
+      "last": 5691,
+      "tag": "SEG5",
+      "timeline_first": 5660,
+      "timeline_last": 5691
+    },
+    {
+      "first": 2684,
+      "last": 2715,
+      "tag": "SHIELD",
+      "timeline_first": 2684,
+      "timeline_last": 2715
+    },
+    {
+      "first": 6486,
+      "last": 6497,
+      "tag": "SEG6",
+      "timeline_first": 6486,
+      "timeline_last": 6497
+    },
+    {
+      "first": 4318,
+      "last": 4341,
+      "tag": "SEG4",
+      "timeline_first": 4318,
+      "timeline_last": 4341
+    },
+    {
+      "first": 3504,
+      "last": 3535,
+      "tag": "SEG3",
+      "timeline_first": 3504,
+      "timeline_last": 3535
+    },
+    {
+      "first": 5692,
+      "last": 5723,
+      "tag": "SEG5",
+      "timeline_first": 5692,
+      "timeline_last": 5723
+    },
+    {
+      "first": 2716,
+      "last": 2747,
+      "tag": "SHIELD",
+      "timeline_first": 2716,
+      "timeline_last": 2747
+    },
+    {
+      "first": 6474,
+      "last": 6485,
+      "tag": "SEG6",
+      "timeline_first": 6474,
+      "timeline_last": 6485
+    },
+    {
+      "first": 4342,
+      "last": 4365,
+      "tag": "SEG4",
+      "timeline_first": 4342,
+      "timeline_last": 4365
+    },
+    {
+      "first": 3536,
+      "last": 3567,
+      "tag": "SEG3",
+      "timeline_first": 3536,
+      "timeline_last": 3567
+    },
+    {
+      "first": 5724,
+      "last": 5755,
+      "tag": "SEG5",
+      "timeline_first": 5724,
+      "timeline_last": 5755
+    },
+    {
+      "first": 2748,
+      "last": 2767,
+      "tag": "SHIELD",
+      "timeline_first": 2748,
+      "timeline_last": 2767
+    },
+    {
+      "first": 6462,
+      "last": 6473,
+      "tag": "SEG6",
+      "timeline_first": 6462,
+      "timeline_last": 6473
+    },
+    {
+      "first": 4366,
+      "last": 4389,
+      "tag": "SEG4",
+      "timeline_first": 4366,
+      "timeline_last": 4389
+    },
+    {
+      "first": 3568,
+      "last": 3599,
+      "tag": "SEG3",
+      "timeline_first": 3568,
+      "timeline_last": 3599
+    },
+    {
+      "first": 5756,
+      "last": 5787,
+      "tag": "SEG5",
+      "timeline_first": 5756,
+      "timeline_last": 5787
+    },
+    {
+      "first": 6450,
+      "last": 6461,
+      "tag": "SEG6",
+      "timeline_first": 6450,
+      "timeline_last": 6461
+    },
+    {
+      "first": 4390,
+      "last": 4413,
+      "tag": "SEG4",
+      "timeline_first": 4390,
+      "timeline_last": 4413
+    },
+    {
+      "first": 3600,
+      "last": 3631,
+      "tag": "SEG3",
+      "timeline_first": 3600,
+      "timeline_last": 3631
+    },
+    {
+      "first": 5788,
+      "last": 5819,
+      "tag": "SEG5",
+      "timeline_first": 5788,
+      "timeline_last": 5819
+    },
+    {
+      "first": 6438,
+      "last": 6449,
+      "tag": "SEG6",
+      "timeline_first": 6438,
+      "timeline_last": 6449
+    },
+    {
+      "first": 4414,
+      "last": 4437,
+      "tag": "SEG4",
+      "timeline_first": 4414,
+      "timeline_last": 4437
+    },
+    {
+      "first": 3632,
+      "last": 3663,
+      "tag": "SEG3",
+      "timeline_first": 3632,
+      "timeline_last": 3663
+    },
+    {
+      "first": 5820,
+      "last": 5851,
+      "tag": "SEG5",
+      "timeline_first": 5820,
+      "timeline_last": 5851
+    },
+    {
+      "first": 6426,
+      "last": 6437,
+      "tag": "SEG6",
+      "timeline_first": 6426,
+      "timeline_last": 6437
+    },
+    {
+      "first": 4438,
+      "last": 4461,
+      "tag": "SEG4",
+      "timeline_first": 4438,
+      "timeline_last": 4461
+    },
+    {
+      "first": 3664,
+      "last": 3695,
+      "tag": "SEG3",
+      "timeline_first": 3664,
+      "timeline_last": 3695
+    },
+    {
+      "first": 5852,
+      "last": 5883,
+      "tag": "SEG5",
+      "timeline_first": 5852,
+      "timeline_last": 5883
+    },
+    {
+      "first": 6414,
+      "last": 6425,
+      "tag": "SEG6",
+      "timeline_first": 6414,
+      "timeline_last": 6425
+    },
+    {
+      "first": 4462,
+      "last": 4485,
+      "tag": "SEG4",
+      "timeline_first": 4462,
+      "timeline_last": 4485
+    },
+    {
+      "first": 3696,
+      "last": 3727,
+      "tag": "SEG3",
+      "timeline_first": 3696,
+      "timeline_last": 3727
+    },
+    {
+      "first": 5884,
+      "last": 5915,
+      "tag": "SEG5",
+      "timeline_first": 5884,
+      "timeline_last": 5915
+    },
+    {
+      "first": 6402,
+      "last": 6413,
+      "tag": "SEG6",
+      "timeline_first": 6402,
+      "timeline_last": 6413
+    },
+    {
+      "first": 4486,
+      "last": 4509,
+      "tag": "SEG4",
+      "timeline_first": 4486,
+      "timeline_last": 4509
+    },
+    {
+      "first": 3728,
+      "last": 3759,
+      "tag": "SEG3",
+      "timeline_first": 3728,
+      "timeline_last": 3759
+    },
+    {
+      "first": 5916,
+      "last": 5947,
+      "tag": "SEG5",
+      "timeline_first": 5916,
+      "timeline_last": 5947
+    },
+    {
+      "first": 6390,
+      "last": 6401,
+      "tag": "SEG6",
+      "timeline_first": 6390,
+      "timeline_last": 6401
+    },
+    {
+      "first": 4510,
+      "last": 4533,
+      "tag": "SEG4",
+      "timeline_first": 4510,
+      "timeline_last": 4533
+    },
+    {
+      "first": 3760,
+      "last": 3765,
+      "tag": "SEG3",
+      "timeline_first": 3760,
+      "timeline_last": 3765
+    },
+    {
+      "first": 5948,
+      "last": 5959,
+      "tag": "SEG5",
+      "timeline_first": 5948,
+      "timeline_last": 5959
+    },
+    {
+      "first": 6378,
+      "last": 6389,
+      "tag": "SEG6",
+      "timeline_first": 6378,
+      "timeline_last": 6389
+    },
+    {
+      "first": 4534,
+      "last": 4557,
+      "tag": "SEG4",
+      "timeline_first": 4534,
+      "timeline_last": 4557
+    },
+    {
+      "first": 6366,
+      "last": 6377,
+      "tag": "SEG6",
+      "timeline_first": 6366,
+      "timeline_last": 6377
+    },
+    {
+      "first": 4558,
+      "last": 4581,
+      "tag": "SEG4",
+      "timeline_first": 4558,
+      "timeline_last": 4581
+    },
+    {
+      "first": 6354,
+      "last": 6365,
+      "tag": "SEG6",
+      "timeline_first": 6354,
+      "timeline_last": 6365
+    },
+    {
+      "first": 4582,
+      "last": 4605,
+      "tag": "SEG4",
+      "timeline_first": 4582,
+      "timeline_last": 4605
+    },
+    {
+      "first": 6342,
+      "last": 6353,
+      "tag": "SEG6",
+      "timeline_first": 6342,
+      "timeline_last": 6353
+    },
+    {
+      "first": 4606,
+      "last": 4629,
+      "tag": "SEG4",
+      "timeline_first": 4606,
+      "timeline_last": 4629
+    },
+    {
+      "first": 6330,
+      "last": 6341,
+      "tag": "SEG6",
+      "timeline_first": 6330,
+      "timeline_last": 6341
+    },
+    {
+      "first": 4630,
+      "last": 4653,
+      "tag": "SEG4",
+      "timeline_first": 4630,
+      "timeline_last": 4653
+    },
+    {
+      "first": 6318,
+      "last": 6329,
+      "tag": "SEG6",
+      "timeline_first": 6318,
+      "timeline_last": 6329
+    },
+    {
+      "first": 4654,
+      "last": 4677,
+      "tag": "SEG4",
+      "timeline_first": 4654,
+      "timeline_last": 4677
+    },
+    {
+      "first": 6306,
+      "last": 6317,
+      "tag": "SEG6",
+      "timeline_first": 6306,
+      "timeline_last": 6317
+    },
+    {
+      "first": 4678,
+      "last": 4701,
+      "tag": "SEG4",
+      "timeline_first": 4678,
+      "timeline_last": 4701
+    },
+    {
+      "first": 6294,
+      "last": 6305,
+      "tag": "SEG6",
+      "timeline_first": 6294,
+      "timeline_last": 6305
+    },
+    {
+      "first": 4702,
+      "last": 4725,
+      "tag": "SEG4",
+      "timeline_first": 4702,
+      "timeline_last": 4725
+    },
+    {
+      "first": 6282,
+      "last": 6293,
+      "tag": "SEG6",
+      "timeline_first": 6282,
+      "timeline_last": 6293
+    },
+    {
+      "first": 4726,
+      "last": 4749,
+      "tag": "SEG4",
+      "timeline_first": 4726,
+      "timeline_last": 4749
+    },
+    {
+      "first": 6270,
+      "last": 6281,
+      "tag": "SEG6",
+      "timeline_first": 6270,
+      "timeline_last": 6281
+    },
+    {
+      "first": 4750,
+      "last": 4773,
+      "tag": "SEG4",
+      "timeline_first": 4750,
+      "timeline_last": 4773
+    },
+    {
+      "first": 6258,
+      "last": 6269,
+      "tag": "SEG6",
+      "timeline_first": 6258,
+      "timeline_last": 6269
+    },
+    {
+      "first": 4774,
+      "last": 4797,
+      "tag": "SEG4",
+      "timeline_first": 4774,
+      "timeline_last": 4797
+    },
+    {
+      "first": 6246,
+      "last": 6257,
+      "tag": "SEG6",
+      "timeline_first": 6246,
+      "timeline_last": 6257
+    },
+    {
+      "first": 4798,
+      "last": 4821,
+      "tag": "SEG4",
+      "timeline_first": 4798,
+      "timeline_last": 4821
+    },
+    {
+      "first": 6234,
+      "last": 6245,
+      "tag": "SEG6",
+      "timeline_first": 6234,
+      "timeline_last": 6245
+    },
+    {
+      "first": 4822,
+      "last": 4845,
+      "tag": "SEG4",
+      "timeline_first": 4822,
+      "timeline_last": 4845
+    },
+    {
+      "first": 6222,
+      "last": 6233,
+      "tag": "SEG6",
+      "timeline_first": 6222,
+      "timeline_last": 6233
+    },
+    {
+      "first": 4846,
+      "last": 4869,
+      "tag": "SEG4",
+      "timeline_first": 4846,
+      "timeline_last": 4869
+    },
+    {
+      "first": 6210,
+      "last": 6221,
+      "tag": "SEG6",
+      "timeline_first": 6210,
+      "timeline_last": 6221
+    },
+    {
+      "first": 4870,
+      "last": 4893,
+      "tag": "SEG4",
+      "timeline_first": 4870,
+      "timeline_last": 4893
+    },
+    {
+      "first": 6198,
+      "last": 6209,
+      "tag": "SEG6",
+      "timeline_first": 6198,
+      "timeline_last": 6209
+    },
+    {
+      "first": 4894,
+      "last": 4917,
+      "tag": "SEG4",
+      "timeline_first": 4894,
+      "timeline_last": 4917
+    },
+    {
+      "first": 6186,
+      "last": 6197,
+      "tag": "SEG6",
+      "timeline_first": 6186,
+      "timeline_last": 6197
+    },
+    {
+      "first": 4918,
+      "last": 4941,
+      "tag": "SEG4",
+      "timeline_first": 4918,
+      "timeline_last": 4941
+    },
+    {
+      "first": 6174,
+      "last": 6185,
+      "tag": "SEG6",
+      "timeline_first": 6174,
+      "timeline_last": 6185
+    },
+    {
+      "first": 4942,
+      "last": 4965,
+      "tag": "SEG4",
+      "timeline_first": 4942,
+      "timeline_last": 4965
+    },
+    {
+      "first": 6162,
+      "last": 6173,
+      "tag": "SEG6",
+      "timeline_first": 6162,
+      "timeline_last": 6173
+    },
+    {
+      "first": 4966,
+      "last": 4983,
+      "tag": "SEG4",
+      "timeline_first": 4966,
+      "timeline_last": 4983
+    },
+    {
+      "first": 6150,
+      "last": 6161,
+      "tag": "SEG6",
+      "timeline_first": 6150,
+      "timeline_last": 6161
+    },
+    {
+      "first": 6138,
+      "last": 6149,
+      "tag": "SEG6",
+      "timeline_first": 6138,
+      "timeline_last": 6149
+    },
+    {
+      "first": 6126,
+      "last": 6137,
+      "tag": "SEG6",
+      "timeline_first": 6126,
+      "timeline_last": 6137
+    },
+    {
+      "first": 6114,
+      "last": 6125,
+      "tag": "SEG6",
+      "timeline_first": 6114,
+      "timeline_last": 6125
+    },
+    {
+      "first": 6102,
+      "last": 6113,
+      "tag": "SEG6",
+      "timeline_first": 6102,
+      "timeline_last": 6113
+    },
+    {
+      "first": 6090,
+      "last": 6101,
+      "tag": "SEG6",
+      "timeline_first": 6090,
+      "timeline_last": 6101
+    },
+    {
+      "first": 6078,
+      "last": 6089,
+      "tag": "SEG6",
+      "timeline_first": 6078,
+      "timeline_last": 6089
+    },
+    {
+      "first": 6066,
+      "last": 6077,
+      "tag": "SEG6",
+      "timeline_first": 6066,
+      "timeline_last": 6077
+    },
+    {
+      "first": 6054,
+      "last": 6065,
+      "tag": "SEG6",
+      "timeline_first": 6054,
+      "timeline_last": 6065
+    },
+    {
+      "first": 6042,
+      "last": 6053,
+      "tag": "SEG6",
+      "timeline_first": 6042,
+      "timeline_last": 6053
+    },
+    {
+      "first": 6030,
+      "last": 6041,
+      "tag": "SEG6",
+      "timeline_first": 6030,
+      "timeline_last": 6041
+    },
+    {
+      "first": 5984,
+      "last": 5989,
+      "tag": "SEG6",
+      "timeline_first": 5984,
+      "timeline_last": 5989
+    },
+    {
+      "first": 5972,
+      "last": 5983,
+      "tag": "SEG6",
+      "timeline_first": 5972,
+      "timeline_last": 5983
+    },
+    {
+      "first": 5960,
+      "last": 5971,
+      "tag": "SEG6",
+      "timeline_first": 5960,
+      "timeline_last": 5971
+    }
+  ],
+  "libraries": {
+    "Ideas/wanzhou-thanos-remake/r10/ws/SEG6/round4/assets/father.blend": "1e9da45322ba076959b1b4bd6e7f13e3e15b57fdb320724e9ce4e4e290b1927a",
+    "Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend": "241bdf6a28c318831b7f173b1bb41c0be40a964b99dfefa7564d05bd03d71a28"
+  },
+  "name": "look6-4k60",
+  "samples": 64,
+  "scenes": {
+    "A1": {
+      "native_range": [
+        1,
+        106
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A1-c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e.blend",
+      "sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e"
+    },
+    "A2": {
+      "native_range": [
+        1,
+        48
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A2-402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23.blend",
+      "sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23"
+    },
+    "A3": {
+      "native_range": [
+        1,
+        75
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A3-809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca.blend",
+      "sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca"
+    },
+    "A4": {
+      "native_range": [
+        1,
+        103
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A4-da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45.blend",
+      "sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45"
+    },
+    "CLASH": {
+      "native_range": [
+        487,
+        729
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/CLASH-e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb.blend",
+      "sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb"
+    },
+    "SEG1": {
+      "native_range": [
+        332,
+        486
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG1-c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217.blend",
+      "sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217"
+    },
+    "SEG2": {
+      "native_range": [
+        730,
+        989
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend",
+      "sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c"
+    },
+    "SEG3": {
+      "native_range": [
+        1384,
+        1882
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG3-09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5.blend",
+      "sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5"
+    },
+    "SEG4": {
+      "native_range": [
+        1883,
+        2491
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG4-faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc.blend",
+      "sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc"
+    },
+    "SEG5": {
+      "native_range": [
+        2492,
+        2979
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+      "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+    },
+    "SEG6": {
+      "native_range": [
+        2980,
+        3381
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG6-450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0.blend",
+      "sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0"
+    },
+    "SHIELD": {
+      "native_range": [
+        990,
+        1383
+      ],
+      "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SHIELD-dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7.blend",
+      "sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7"
+    }
+  },
+  "temporal": "Native original scene evaluated at t/2, outgoing camera until its authored cut",
+  "white_frames": 120,
+  "width": 3840
+}

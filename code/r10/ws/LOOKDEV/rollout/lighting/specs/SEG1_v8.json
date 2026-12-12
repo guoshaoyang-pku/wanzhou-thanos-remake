@@ -1,0 +1,140 @@
+{
+ "seg": "SEG1",
+ "shots": {
+  "0": {
+   "k": 0.8,
+   "gain": 1.3,
+   "pw": 1.0,
+   "br": 1.24,
+   "sunglow": 0.6,
+   "light": {
+    "sun_screen": [
+     0.05,
+     0.85
+    ]
+   },
+   "grade": {
+    "beams": 1.5
+   }
+  },
+  "1": {
+   "k": 0.8,
+   "gain": 0.97,
+   "pw": 0.95,
+   "br": 1.48,
+   "sunglow": 0.6,
+   "light": {
+    "sun_screen": [
+     0.05,
+     0.85
+    ]
+   },
+   "grade": {
+    "beams": 1.5
+   }
+  },
+  "2": {
+   "k": 0.8,
+   "gain": 0.93,
+   "pw": 0.92,
+   "br": 1.4,
+   "sunglow": 0.6,
+   "light": {
+    "sun_screen": [
+     0.02,
+     0.7
+    ]
+   },
+   "grade": {
+    "beams": 1.5
+   }
+  },
+  "3": {
+   "k": 0.8,
+   "gain": 1.15,
+   "pw": 1.3,
+   "br": 1.5,
+   "sunglow": 0.6,
+   "light": {
+    "sun_screen": [
+     0.02,
+     0.55
+    ]
+   }
+  },
+  "4": {
+   "k": 0.8,
+   "gain": 0.17,
+   "pw": 0.75,
+   "br": 1.12,
+   "sunglow": 2.0,
+   "light": {
+    "sun_screen": [
+     0.4,
+     0.95
+    ],
+    "titan_key_strength": 35.0,
+    "fog_density": 0.0004
+   },
+   "grade": {
+    "ghosts": 0
+   }
+  },
+  "5": {
+   "k": 0.7,
+   "c0": 1.22,
+   "gain": 1.2,
+   "pw": 0.9,
+   "br": 1.12,
+   "sunglow": 0,
+   "grade": {
+    "beams": 0,
+    "ghosts": 0
+   }
+  },
+  "6": {
+   "k": 1.0,
+   "gain": 0.8,
+   "pw": 1.0,
+   "br": 1.12,
+   "sunglow": 0,
+   "grade": {
+    "beams": 0,
+    "ghosts": 0
+   }
+  }
+ },
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "mul": 0.35
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "mul": 0.4
+  }
+ ],
+ "lights": [
+  {
+   "name": "thanos_face_s4",
+   "type": "AREA",
+   "shots": [
+    4
+   ],
+   "anchor": "titan",
+   "offset": [
+    0.9,
+    0.6,
+    2.5
+   ],
+   "color": [
+    1.0,
+    0.86,
+    0.72
+   ],
+   "energy": 2600,
+   "size": 2.0,
+   "only": "titan"
+  }
+ ]
+}

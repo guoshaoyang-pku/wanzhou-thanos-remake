@@ -1,0 +1,159 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "width": 960,
+      "height": 540,
+      "avg_frame_rate": "30/1",
+      "duration": "13.133333",
+      "nb_read_frames": "394"
+    }
+  ],
+  "format": {
+    "duration": "13.133333"
+  },
+  "sha256": "9dcdd70ee54326bb9fc40a1ff038ec9054a0c9c5d5aa0524eb803f3cbf6f1e8b",
+  "blend_sha256": "efb6763de08c104fa2edef0e52b0a7f998190d9b5f9604d881d86871c9f76707",
+  "step_frames": [
+    990,
+    1005,
+    1020,
+    1035,
+    1050,
+    1065,
+    1080,
+    1095,
+    1110,
+    1125,
+    1140,
+    1155,
+    1170,
+    1185,
+    1200,
+    1215,
+    1230,
+    1245,
+    1260,
+    1275,
+    1290,
+    1305,
+    1320,
+    1335,
+    1350,
+    1365,
+    1380,
+    1383
+  ],
+  "key_frames": {
+    "B00": 994,
+    "B01": 1006,
+    "B02": 1014,
+    "B03": 1052,
+    "B04": 1095,
+    "B05": 1108,
+    "B06": 1135,
+    "B07": 1160,
+    "B08": 1175,
+    "B09": 1203,
+    "B10": 1222,
+    "B11": 1249,
+    "B12": 1276,
+    "B13": 1313,
+    "B14": 1360
+  },
+  "motion": {
+    "B00": {
+      "source": 131.53752431797184,
+      "candidate": 133.61920139232174,
+      "target": 131.53752431797184,
+      "pass": true
+    },
+    "B01": {
+      "source": 35.15625,
+      "candidate": 26.203921611325665,
+      "target": 35,
+      "pass": true
+    },
+    "B02": {
+      "source": 0.0,
+      "candidate": 281.73785812901497,
+      "target": null,
+      "pass": null
+    },
+    "B03": {
+      "source": 11.71875,
+      "candidate": 11.71875,
+      "target": 11.7,
+      "pass": true
+    },
+    "B04": {
+      "source": 33.14563036811941,
+      "candidate": 33.14563036811941,
+      "target": 33,
+      "pass": true
+    },
+    "B05": {
+      "source": 124.3078370288933,
+      "candidate": 181.52608289112226,
+      "target": 124,
+      "pass": true
+    },
+    "B06": {
+      "source": 42.252554009343626,
+      "candidate": 37.057941330098195,
+      "target": 42,
+      "pass": true
+    },
+    "B07": {
+      "source": 11.71875,
+      "candidate": 11.71875,
+      "target": 11.7,
+      "pass": true
+    },
+    "B08": {
+      "source": 63.022697830577144,
+      "candidate": 49.71844555217912,
+      "target": 63,
+      "pass": true
+    },
+    "B09": {
+      "source": 83.67251888250303,
+      "candidate": 64.69933040992315,
+      "target": 84,
+      "pass": true
+    },
+    "B10": {
+      "source": 227.53696686266719,
+      "candidate": 199.56312147570003,
+      "target": 228,
+      "pass": true
+    },
+    "B11": {
+      "source": 94.47958298787363,
+      "candidate": 75.03661215741619,
+      "target": 95,
+      "pass": true
+    },
+    "B12": {
+      "source": 0.0,
+      "candidate": 0.0,
+      "target": 0,
+      "pass": true
+    },
+    "B13": {
+      "source": 11.71875,
+      "candidate": 11.71875,
+      "target": 11.7,
+      "pass": true
+    },
+    "B14": {
+      "source": 11.71875,
+      "candidate": 11.71875,
+      "target": 11.7,
+      "pass": true
+    }
+  },
+  "occupancy_pass": 11,
+  "occupancy_total": 15
+}

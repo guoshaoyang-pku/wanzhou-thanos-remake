@@ -1,0 +1,90 @@
+{
+ "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+ "name": "SEG5_5596_5627-t5598-5604",
+ "frames": {
+  "5598": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05598.png",
+   "sha256": "6a75548aefa3fc6cefd250745c8ee0ef7a874029eb4c3efb2fa21c585bbae554",
+   "time": 2799.0,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5599": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05599.png",
+   "sha256": "09688ef0dd168b15eeb74f6f2b5b34fdebd831a4c5ed4b8ec3e9b672d978de03",
+   "time": 2799.5,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5600": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05600.png",
+   "sha256": "0e1cdeef3776c295ba31ef9d5e80dc2d35ab8d1c2a48b7837793ec6b5606bfa4",
+   "time": 2800.0,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5601": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05601.png",
+   "sha256": "e1d14643da308f05f47e98b69783142c53225b132b870ea37fab7f2c4c67d923",
+   "time": 2800.5,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5602": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05602.png",
+   "sha256": "5d99452a5cef47610d775384aba4327fb62ce720b25bbac6579ae0be19203ecf",
+   "time": 2801.0,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5603": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05603.png",
+   "sha256": "9e912c298c1fcb7cfebffd8a1e50a28fe351cace781d5081fa846b916f7a36ef",
+   "time": 2801.5,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  },
+  "5604": {
+   "path": "/data/r10render/look3/look9-4k60/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/pieces/SEG5_5596_5627-t5598-5604/5598-5604/frames/f_05604.png",
+   "sha256": "a03ef8460a3a4972bb0ea1644aceb17a5f632c65e89e4b11afaedc040e6ab37c",
+   "time": 2802.0,
+   "camera": "S5 2799 slippers teaser",
+   "recipe": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 4,
+   "render_host": "5090dv24"
+  }
+ }
+}

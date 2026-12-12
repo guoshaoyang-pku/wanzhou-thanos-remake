@@ -1,0 +1,34 @@
+{
+ "shots": {
+  "0": {
+   "light": {
+    "sun_screen": [
+     0.82,
+     0.96
+    ]
+   },
+   "grade": {
+    "contrast": 1.05,
+    "sat": 0.95,
+    "bloom": 0.35,
+    "beams": 0.2,
+    "sunglow": 2.5,
+    "cool": 0.6
+   },
+   "npr": {
+    "lref_mul": 0.75
+   }
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": -0.2
+  }
+ ],
+ "look": {
+  "npr": {
+   "hair_white": 0.4
+  }
+ }
+}

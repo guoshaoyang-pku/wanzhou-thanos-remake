@@ -1,0 +1,236 @@
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENVC/seg5/seg5_env.blend"
+Info: Read library: '/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend', '/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend', parent '<direct>'
+
+Error in PyDriver: expression failed: (0.1192033439874649 if frame<2536 else (0.11925030499696732 if frame<2605 else (0.22999852895736694 if frame<2685 else (0.16185572743415833 if frame<2799 else (0.2370479702949524 if frame<2888 else (0.11922787129878998 if frame<2919 else 0.119186565279960
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+  File "<bpy driver>", line 1
+    (0.1192033439874649 if frame<2536 else (0.11925030499696732 if frame<2605 else (0.22999852895736694 if frame<2685 else (0.16185572743415833 if frame<2799 else (0.2370479702949524 if frame<2888 else (0.11922787129878998 if frame<2919 else 0.119186565279960
+                                                                                                                                                                                                          ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.9886023998260498 if frame<2536 else (0.8645358681678772 if frame<2605 else (0.7545839548110962 if frame<2685 else (0.9863436818122864 if frame<2799 else (0.9193179607391357 if frame<2888 else (0.9375210404396057 if frame<2919 else 0.9888056516647339)))
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+  File "<bpy driver>", line 1
+    (0.9886023998260498 if frame<2536 else (0.8645358681678772 if frame<2605 else (0.7545839548110962 if frame<2685 else (0.9863436818122864 if frame<2799 else (0.9193179607391357 if frame<2888 else (0.9375210404396057 if frame<2919 else 0.9888056516647339)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.09195576608181 if frame<2536 else (-0.4882182478904724 if frame<2605 else (-0.6145760416984558 if frame<2685 else (0.030480245128273964 if frame<2799 else (0.3141065537929535 if frame<2888 else (-0.32686224579811096 if frame<2919 else 0.089765653014183
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+  File "<bpy driver>", line 1
+    (0.09195576608181 if frame<2536 else (-0.4882182478904724 if frame<2605 else (-0.6145760416984558 if frame<2685 else (0.030480245128273964 if frame<2799 else (0.3141065537929535 if frame<2888 else (-0.32686224579811096 if frame<2919 else 0.089765653014183
+                                                                                                                                                                                                         ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.24672222137451172 if frame<2536 else (-0.8075299263000488 if frame<2605 else (7.717538833618164 if frame<2685 else (4.615044593811035 if frame<2799 else (4.157970428466797 if frame<2888 else (0.34272366762161255 if frame<2919 else 0.33798807859420776))
+For target: (type=Object, name="ENVC camera side soft fill", property=location, property_index=0)
+
+  File "<bpy driver>", line 1
+    (0.24672222137451172 if frame<2536 else (-0.8075299263000488 if frame<2605 else (7.717538833618164 if frame<2685 else (4.615044593811035 if frame<2799 else (4.157970428466797 if frame<2888 else (0.34272366762161255 if frame<2919 else 0.33798807859420776))
+                                                                                                                          ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.3101940155029297 if frame<2536 else (1.3101940155029297 if frame<2605 else (1.3101937770843506 if frame<2685 else (1.3101940155029297 if frame<2799 else (1.3101940155029297 if frame<2888 else (1.3101941347122192 if frame<2919 else 1.3101938962936401)))
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.3101940155029297 if frame<2536 else (1.3101940155029297 if frame<2605 else (1.3101937770843506 if frame<2685 else (1.3101940155029297 if frame<2799 else (1.3101940155029297 if frame<2888 else (1.3101941347122192 if frame<2919 else 1.3101938962936401)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (-2.8241844177246094 if frame<2536 else (11.42666244506836 if frame<2605 else (9.294509887695312 if frame<2685 else (8.763748168945312 if frame<2799 else (8.796958923339844 if frame<2888 else (-3.0370588302612305 if frame<2919 else -3.172344207763672)))))
+For target: (type=Object, name="ENVC camera side soft fill", property=location, property_index=1)
+
+  File "<bpy driver>", line 1
+    (-2.8241844177246094 if frame<2536 else (11.42666244506836 if frame<2605 else (9.294509887695312 if frame<2685 else (8.763748168945312 if frame<2799 else (8.796958923339844 if frame<2888 else (-3.0370588302612305 if frame<2919 else -3.172344207763672)))))
+    ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (6.0133391599492825e-09 if frame<2536 else (-3.4350264854765555e-09 if frame<2605 else (9.692193714272435e-10 if frame<2685 else (-3.8035052885021514e-10 if frame<2799 else (-5.398243185794627e-09 if frame<2888 else (-8.286683339520096e-09 if frame<2919 e
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (6.0133391599492825e-09 if frame<2536 else (-3.4350264854765555e-09 if frame<2605 else (9.692193714272435e-10 if frame<2685 else (-3.8035052885021514e-10 if frame<2799 else (-5.398243185794627e-09 if frame<2888 else (-8.286683339520096e-09 if frame<2919 e
+                                                                                                                                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+Error in PyDriver: expression failed: (0.08703432232141495 if frame<2536 else (-0.8709973096847534 if frame<2605 else (0.3808440864086151 if frame<2685 else (-0.04197405278682709 if frame<2799 else (-0.10308744758367538 if frame<2888 else (0.11242714524269104 if frame<2919 else 0.098734565079
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (0.08703432232141495 if frame<2536 else (-0.8709973096847534 if frame<2605 else (0.3808440864086151 if frame<2685 else (-0.04197405278682709 if frame<2799 else (-0.10308744758367538 if frame<2888 else (0.11242714524269104 if frame<2919 else 0.098734565079
+                                                                                                                                                                                                             ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.2148361206054688 if frame<2536 else (1.2148345708847046 if frame<2605 else (1.2093747854232788 if frame<2685 else (1.2131764888763428 if frame<2799 else (1.2088956832885742 if frame<2888 else (1.2148351669311523 if frame<2919 else 1.2148367166519165)))
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.2148361206054688 if frame<2536 else (1.2148345708847046 if frame<2605 else (1.2093747854232788 if frame<2685 else (1.2131764888763428 if frame<2799 else (1.2088956832885742 if frame<2888 else (1.2148351669311523 if frame<2919 else 1.2148367166519165)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.877445088283025e-09 if frame<2536 else (2.1415916151568126e-08 if frame<2605 else (1.3488606498412992e-07 if frame<2685 else (7.232134890955422e-08 if frame<2799 else (-5.239471634332915e-10 if frame<2888 else (1.2592228415542195e-07 if frame<2919 else
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (1.877445088283025e-09 if frame<2536 else (2.1415916151568126e-08 if frame<2605 else (1.3488606498412992e-07 if frame<2685 else (7.232134890955422e-08 if frame<2799 else (-5.239471634332915e-10 if frame<2888 else (1.2592228415542195e-07 if frame<2919 else
+                                                                                                                                                                                                                         ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580984115600586 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580984115600586 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+                                                                                                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.2773642539978027 if frame<2536 else (1.2773627042770386 if frame<2605 else (1.2717748880386353 if frame<2685 else (1.2756661176681519 if frame<2799 else (1.271284818649292 if frame<2888 else (1.2773631811141968 if frame<2919 else 1.2773646116256714))))
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.2773642539978027 if frame<2536 else (1.2773627042770386 if frame<2605 else (1.2717748880386353 if frame<2685 else (1.2756661176681519 if frame<2799 else (1.271284818649292 if frame<2888 else (1.2773631811141968 if frame<2919 else 1.2773646116256714))))
+                                           ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (-2.8075753277789772e-08 if frame<2536 else (8.937109896578477e-08 if frame<2605 else (-1.0228811930801385e-07 if frame<2685 else (9.536990575043092e-08 if frame<2799 else (3.336170095735724e-08 if frame<2888 else (-1.0565444341636976e-07 if frame<2919 el
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (-2.8075753277789772e-08 if frame<2536 else (8.937109896578477e-08 if frame<2605 else (-1.0228811930801385e-07 if frame<2685 else (9.536990575043092e-08 if frame<2799 else (3.336170095735724e-08 if frame<2888 else (-1.0565444341636976e-07 if frame<2919 el
+                                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+Error in PyDriver: expression failed: (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580986499786377 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580986499786377 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+                                                                                                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.1192033439874649 if frame<2536 else (0.11925030499696732 if frame<2605 else (0.22999852895736694 if frame<2685 else (0.16185572743415833 if frame<2799 else (0.2370479702949524 if frame<2888 else (0.11922787129878998 if frame<2919 else 0.119186565279960
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/cloud/pack/SEG5.blend"
+  File "<bpy driver>", line 1
+    (0.1192033439874649 if frame<2536 else (0.11925030499696732 if frame<2605 else (0.22999852895736694 if frame<2685 else (0.16185572743415833 if frame<2799 else (0.2370479702949524 if frame<2888 else (0.11922787129878998 if frame<2919 else 0.119186565279960
+                                                                                                                                                                                                          ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.9886023998260498 if frame<2536 else (0.8645358681678772 if frame<2605 else (0.7545839548110962 if frame<2685 else (0.9863436818122864 if frame<2799 else (0.9193179607391357 if frame<2888 else (0.9375210404396057 if frame<2919 else 0.9888056516647339)))
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+  File "<bpy driver>", line 1
+    (0.9886023998260498 if frame<2536 else (0.8645358681678772 if frame<2605 else (0.7545839548110962 if frame<2685 else (0.9863436818122864 if frame<2799 else (0.9193179607391357 if frame<2888 else (0.9375210404396057 if frame<2919 else 0.9888056516647339)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.09195576608181 if frame<2536 else (-0.4882182478904724 if frame<2605 else (-0.6145760416984558 if frame<2685 else (0.030480245128273964 if frame<2799 else (0.3141065537929535 if frame<2888 else (-0.32686224579811096 if frame<2919 else 0.089765653014183
+For target: (type=NodeTree, name="Shader Nodetree", property=default_value, property_index=-1)
+
+  File "<bpy driver>", line 1
+    (0.09195576608181 if frame<2536 else (-0.4882182478904724 if frame<2605 else (-0.6145760416984558 if frame<2685 else (0.030480245128273964 if frame<2799 else (0.3141065537929535 if frame<2888 else (-0.32686224579811096 if frame<2919 else 0.089765653014183
+                                                                                                                                                                                                         ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (0.24672222137451172 if frame<2536 else (-0.8075299263000488 if frame<2605 else (7.717538833618164 if frame<2685 else (4.615044593811035 if frame<2799 else (4.157970428466797 if frame<2888 else (0.34272366762161255 if frame<2919 else 0.33798807859420776))
+For target: (type=Object, name="ENVC camera side soft fill", property=location, property_index=0)
+
+  File "<bpy driver>", line 1
+    (0.24672222137451172 if frame<2536 else (-0.8075299263000488 if frame<2605 else (7.717538833618164 if frame<2685 else (4.615044593811035 if frame<2799 else (4.157970428466797 if frame<2888 else (0.34272366762161255 if frame<2919 else 0.33798807859420776))
+                                                                                                                          ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.3101940155029297 if frame<2536 else (1.3101940155029297 if frame<2605 else (1.3101937770843506 if frame<2685 else (1.3101940155029297 if frame<2799 else (1.3101940155029297 if frame<2888 else (1.3101941347122192 if frame<2919 else 1.3101938962936401)))
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.3101940155029297 if frame<2536 else (1.3101940155029297 if frame<2605 else (1.3101937770843506 if frame<2685 else (1.3101940155029297 if frame<2799 else (1.3101940155029297 if frame<2888 else (1.3101941347122192 if frame<2919 else 1.3101938962936401)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (-2.8241844177246094 if frame<2536 else (11.42666244506836 if frame<2605 else (9.294509887695312 if frame<2685 else (8.763748168945312 if frame<2799 else (8.796958923339844 if frame<2888 else (-3.0370588302612305 if frame<2919 else -3.172344207763672)))))
+For target: (type=Object, name="ENVC camera side soft fill", property=location, property_index=1)
+
+  File "<bpy driver>", line 1
+    (-2.8241844177246094 if frame<2536 else (11.42666244506836 if frame<2605 else (9.294509887695312 if frame<2685 else (8.763748168945312 if frame<2799 else (8.796958923339844 if frame<2888 else (-3.0370588302612305 if frame<2919 else -3.172344207763672)))))
+    ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (6.0133391599492825e-09 if frame<2536 else (-3.4350264854765555e-09 if frame<2605 else (9.692193714272435e-10 if frame<2685 else (-3.8035052885021514e-10 if frame<2799 else (-5.398243185794627e-09 if frame<2888 else (-8.286683339520096e-09 if frame<2919 e
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (6.0133391599492825e-09 if frame<2536 else (-3.4350264854765555e-09 if frame<2605 else (9.692193714272435e-10 if frame<2685 else (-3.8035052885021514e-10 if frame<2799 else (-5.398243185794627e-09 if frame<2888 else (-8.286683339520096e-09 if frame<2919 e
+                                                                                                                                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+Error in PyDriver: expression failed: (0.08703432232141495 if frame<2536 else (-0.8709973096847534 if frame<2605 else (0.3808440864086151 if frame<2685 else (-0.04197405278682709 if frame<2799 else (-0.10308744758367538 if frame<2888 else (0.11242714524269104 if frame<2919 else 0.098734565079
+For target: (type=Object, name="ENVC camera side soft fill", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (0.08703432232141495 if frame<2536 else (-0.8709973096847534 if frame<2605 else (0.3808440864086151 if frame<2685 else (-0.04197405278682709 if frame<2799 else (-0.10308744758367538 if frame<2888 else (0.11242714524269104 if frame<2919 else 0.098734565079
+                                                                                                                                                                                                             ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.2148361206054688 if frame<2536 else (1.2148345708847046 if frame<2605 else (1.2093747854232788 if frame<2685 else (1.2131764888763428 if frame<2799 else (1.2088956832885742 if frame<2888 else (1.2148351669311523 if frame<2919 else 1.2148367166519165)))
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.2148361206054688 if frame<2536 else (1.2148345708847046 if frame<2605 else (1.2093747854232788 if frame<2685 else (1.2131764888763428 if frame<2799 else (1.2088956832885742 if frame<2888 else (1.2148351669311523 if frame<2919 else 1.2148367166519165)))
+                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.877445088283025e-09 if frame<2536 else (2.1415916151568126e-08 if frame<2605 else (1.3488606498412992e-07 if frame<2685 else (7.232134890955422e-08 if frame<2799 else (-5.239471634332915e-10 if frame<2888 else (1.2592228415542195e-07 if frame<2919 else
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (1.877445088283025e-09 if frame<2536 else (2.1415916151568126e-08 if frame<2605 else (1.3488606498412992e-07 if frame<2685 else (7.232134890955422e-08 if frame<2799 else (-5.239471634332915e-10 if frame<2888 else (1.2592228415542195e-07 if frame<2919 else
+                                                                                                                                                                                                                         ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580984115600586 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+For target: (type=Object, name="ENVC rear warm rim", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580984115600586 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+                                                                                                                                                                  ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (1.2773642539978027 if frame<2536 else (1.2773627042770386 if frame<2605 else (1.2717748880386353 if frame<2685 else (1.2756661176681519 if frame<2799 else (1.271284818649292 if frame<2888 else (1.2773631811141968 if frame<2919 else 1.2773646116256714))))
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=0)
+
+  File "<bpy driver>", line 1
+    (1.2773642539978027 if frame<2536 else (1.2773627042770386 if frame<2605 else (1.2717748880386353 if frame<2685 else (1.2756661176681519 if frame<2799 else (1.271284818649292 if frame<2888 else (1.2773631811141968 if frame<2919 else 1.2773646116256714))))
+                                           ^
+SyntaxError: '(' was never closed
+
+Error in PyDriver: expression failed: (-2.8075753277789772e-08 if frame<2536 else (8.937109896578477e-08 if frame<2605 else (-1.0228811930801385e-07 if frame<2685 else (9.536990575043092e-08 if frame<2799 else (3.336170095735724e-08 if frame<2888 else (-1.0565444341636976e-07 if frame<2919 el
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=1)
+
+  File "<bpy driver>", line 1
+    (-2.8075753277789772e-08 if frame<2536 else (8.937109896578477e-08 if frame<2605 else (-1.0228811930801385e-07 if frame<2685 else (9.536990575043092e-08 if frame<2799 else (3.336170095735724e-08 if frame<2888 else (-1.0565444341636976e-07 if frame<2919 el
+                                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+Error in PyDriver: expression failed: (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580986499786377 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+For target: (type=Object, name="ENVC low warm backlight sun", property=rotation_euler, property_index=2)
+
+  File "<bpy driver>", line 1
+    (3.0488436222076416 if frame<2536 else (-2.6275205612182617 if frame<2605 else (-2.4580986499786377 if frame<2685 else (3.1107001304626465 if frame<2799 else (2.812354803085327 if frame<2888 else (-2.8061251640319824 if frame<2919 else 3.0510590076446533)
+                                                                                                                                                                  ^
+SyntaxError: '(' was never closed
+Info: No new files have been packed
+Info: Saved copy as "SEG5.blend"
+Info: Read library: '/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend', '/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend', parent '<direct>'
+PACK_LIB //../../ws/TITAN/round2/TITAN_rigged.blend
+Info: Saved "SEG5.blend"
+PACK_OK /Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/cloud/pack/SEG5.blend 1 libs
+
+Blender quit

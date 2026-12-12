@@ -1,0 +1,174 @@
+{
+ "tag": "A4",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/A4_in.blend",
+ "range": [
+  1,
+  103
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/A4.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 1,
+   "end": 103,
+   "calib": 52,
+   "ov": {
+    "light": {
+     "fog_density": 0.0004,
+     "sun_screen": [
+      0.12,
+      0.95
+     ],
+     "sun_strength": 2.0,
+     "titan_key_strength": 1.2,
+     "titan_key_side": 30,
+     "titan_key_up": 30
+    },
+    "grade": {
+     "beams": 0.0,
+     "ghosts": 0.0,
+     "streak": 0.1,
+     "bloom": 0.25,
+     "sat": 1.0,
+     "contrast": 1.3,
+     "sunglow": 3.0,
+     "warm_size": 0.45,
+     "cool": 0.4
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  20,
+  52,
+  82
+ ],
+ "npr": {
+  "objects": [],
+  "lref": {
+   "1": 1.0
+  },
+  "lref_mul": {}
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": 1.32,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.objects['ENV14 large gold rim'].data.color",
+   "value": [
+    1.0,
+    0.86,
+    0.7
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.objects['ENV14 warm light bank'].hide_render",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.objects['ENV14 distant feathered dust air'].hide_render",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN brushed bronze'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.72,
+    0.75,
+    0.7,
+    1.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN Skin • warmer purple'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.74,
+    0.54,
+    0.66,
+    1.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN dark violet skin'].node_tree.nodes['Mix (Legacy)'].inputs['Color2'].default_value",
+   "value": [
+    0.74,
+    0.54,
+    0.66,
+    1.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN Skin • warmer purple'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Value'].default_value",
+   "value": 0.72,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN dark violet skin'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Value'].default_value",
+   "value": 0.72,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN Skin • warmer purple'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Saturation'].default_value",
+   "value": 0.62,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['TITAN dark violet skin'].node_tree.nodes['R10v2 skin gray-purple'].inputs['Saturation'].default_value",
+   "value": 0.62,
+   "shots": {}
+  }
+ ],
+ "grade_bypass": [],
+ "gain_keys": [],
+ "black": [],
+ "scale": [],
+ "light": [
+  {
+   "start": 1,
+   "end": 103,
+   "calib": 52,
+   "camera": "Camera",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.91,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.12,
+    0.95
+   ],
+   "fog": 0.0004,
+   "rot_p90": 0.614,
+   "pan_p90": 0.0228,
+   "fast": false
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 1,
+   "calib": 52,
+   "strength": 0.8,
+   "contrast": 1.3
+  }
+ ],
+ "fast_shots": [],
+ "fx_lights_volume_scaled": [
+  "Cool reflected skylight",
+  "Narrow front fill",
+  "ENV14 weak slate environment bounce"
+ ],
+ "extra_lights": [
+  "EPIC_xl_titan_fill"
+ ],
+ "build_s": 3.4
+}

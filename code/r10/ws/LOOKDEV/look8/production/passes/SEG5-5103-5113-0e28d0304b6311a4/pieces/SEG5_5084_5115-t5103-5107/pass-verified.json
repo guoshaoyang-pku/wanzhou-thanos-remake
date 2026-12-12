@@ -1,0 +1,66 @@
+{
+ "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+ "name": "SEG5_5084_5115-t5103-5107",
+ "frames": {
+  "5103": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05103.png",
+   "sha256": "b97b23a58b936f7ac4f722c52c6cac1b54e62b7f3fc3e01eaca9289e35510a23",
+   "time": 2551.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv23"
+  },
+  "5104": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05104.png",
+   "sha256": "ae8b3c3ff415c4a04137bace8d75909dc7759be57a37cedff68bf0f5d76601af",
+   "time": 2552.0,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv23"
+  },
+  "5105": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05105.png",
+   "sha256": "fd61e8d6bb13b54539e6791bdf11f879029c1a9fb3c6f3f5e6c1ceea940c2a45",
+   "time": 2552.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv23"
+  },
+  "5106": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05106.png",
+   "sha256": "97377be86d8dd08766524c5367d1ec59e36b41dd078d256ffd560670557b4fe7",
+   "time": 2553.0,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv23"
+  },
+  "5107": {
+   "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05107.png",
+   "sha256": "5d25a1936f59710c0fc117688fc5365b0059db331ea7fac5a592c6fea1b0bab9",
+   "time": 2553.5,
+   "camera": "S2 2536 whip sword lock",
+   "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 1,
+   "render_host": "5090dv23"
+  }
+ }
+}

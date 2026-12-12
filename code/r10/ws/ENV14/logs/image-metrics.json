@@ -1,0 +1,916 @@
+{
+  "frames": {
+    "0": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 242.13,
+          "Y_p95": 247.5,
+          "Y_std": 17.71,
+          "R_minus_B_med": 16.0
+        },
+        "upper_right": {
+          "Y_med": 98.68,
+          "Y_p95": 175.44,
+          "Y_std": 27.76,
+          "R_minus_B_med": -23.0
+        },
+        "sky_middle": {
+          "Y_med": 212.42,
+          "Y_p95": 243.64,
+          "Y_std": 24.88,
+          "R_minus_B_med": 14.0
+        },
+        "bottom": {
+          "Y_med": 42.9,
+          "Y_p95": 156.88,
+          "Y_std": 45.53,
+          "R_minus_B_med": 12.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 191.05,
+          "Y_p95": 204.68,
+          "Y_std": 16.23,
+          "R_minus_B_med": 17.0
+        },
+        "upper_right": {
+          "Y_med": 114.82,
+          "Y_p95": 125.52,
+          "Y_std": 7.1,
+          "R_minus_B_med": -24.0
+        },
+        "sky_middle": {
+          "Y_med": 160.76,
+          "Y_p95": 170.25,
+          "Y_std": 23.39,
+          "R_minus_B_med": 15.0
+        },
+        "bottom": {
+          "Y_med": 31.99,
+          "Y_p95": 133.9,
+          "Y_std": 37.33,
+          "R_minus_B_med": 2.0
+        },
+        "actor_mask_blocks": 7638,
+        "upper_left_actor_rim_blocks": 362,
+        "actor_rim": {
+          "Y_med": 131.46,
+          "Y_p95": 214.88,
+          "Y_std": 62.13,
+          "R_minus_B_med": 17.79
+        },
+        "actor_core": {
+          "Y_med": 65.45,
+          "Y_p95": 184.95,
+          "Y_std": 52.25,
+          "R_minus_B_med": 17.83
+        },
+        "face": {
+          "Y_med": 48.47,
+          "Y_p95": 85.59,
+          "Y_std": 19.96,
+          "R_minus_B_med": -23.19
+        },
+        "armor_shell": {
+          "Y_med": 62.71,
+          "Y_p95": 177.45,
+          "Y_std": 50.24,
+          "R_minus_B_med": 34.44
+        },
+        "blade": {
+          "Y_med": 175.26,
+          "Y_p95": 196.14,
+          "Y_std": 27.88,
+          "R_minus_B_med": 15.92
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 206.56,
+          "Y_p95": 254.93,
+          "Y_std": 26.68,
+          "R_minus_B_med": 8.0
+        },
+        "upper_right": {
+          "Y_med": 73.17,
+          "Y_p95": 91.65,
+          "Y_std": 9.35,
+          "R_minus_B_med": -18.0
+        },
+        "sky_middle": {
+          "Y_med": 207.42,
+          "Y_p95": 241.35,
+          "Y_std": 37.1,
+          "R_minus_B_med": 9.0
+        },
+        "bottom": {
+          "Y_med": 39.77,
+          "Y_p95": 184.73,
+          "Y_std": 49.95,
+          "R_minus_B_med": 17.0
+        },
+        "actor_mask_blocks": 7638,
+        "upper_left_actor_rim_blocks": 362,
+        "actor_rim": {
+          "Y_med": 166.06,
+          "Y_p95": 243.39,
+          "Y_std": 67.43,
+          "R_minus_B_med": 17.86
+        },
+        "actor_core": {
+          "Y_med": 82.51,
+          "Y_p95": 205.29,
+          "Y_std": 61.35,
+          "R_minus_B_med": 28.44
+        },
+        "face": {
+          "Y_med": 70.56,
+          "Y_p95": 123.97,
+          "Y_std": 25.33,
+          "R_minus_B_med": -4.0
+        },
+        "armor_shell": {
+          "Y_med": 83.27,
+          "Y_p95": 210.46,
+          "Y_std": 58.25,
+          "R_minus_B_med": 45.28
+        },
+        "blade": {
+          "Y_med": 201.89,
+          "Y_p95": 217.2,
+          "Y_std": 12.3,
+          "R_minus_B_med": 8.81
+        }
+      }
+    },
+    "60": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 191.46,
+          "Y_p95": 235.56,
+          "Y_std": 39.86,
+          "R_minus_B_med": 31.0
+        },
+        "upper_right": {
+          "Y_med": 66.07,
+          "Y_p95": 92.4,
+          "Y_std": 15.1,
+          "R_minus_B_med": -24.0
+        },
+        "sky_middle": {
+          "Y_med": 153.57,
+          "Y_p95": 237.04,
+          "Y_std": 42.63,
+          "R_minus_B_med": 3.0
+        },
+        "bottom": {
+          "Y_med": 31.35,
+          "Y_p95": 155.44,
+          "Y_std": 44.38,
+          "R_minus_B_med": 9.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 179.17,
+          "Y_p95": 215.26,
+          "Y_std": 20.85,
+          "R_minus_B_med": 8.0
+        },
+        "upper_right": {
+          "Y_med": 115.75,
+          "Y_p95": 128.52,
+          "Y_std": 7.34,
+          "R_minus_B_med": -23.0
+        },
+        "sky_middle": {
+          "Y_med": 161.55,
+          "Y_p95": 171.83,
+          "Y_std": 22.53,
+          "R_minus_B_med": 15.0
+        },
+        "bottom": {
+          "Y_med": 31.93,
+          "Y_p95": 134.32,
+          "Y_std": 38.38,
+          "R_minus_B_med": 1.0
+        },
+        "actor_mask_blocks": 8072,
+        "upper_left_actor_rim_blocks": 371,
+        "actor_rim": {
+          "Y_med": 131.94,
+          "Y_p95": 215.29,
+          "Y_std": 59.58,
+          "R_minus_B_med": 17.69
+        },
+        "actor_core": {
+          "Y_med": 71.45,
+          "Y_p95": 186.07,
+          "Y_std": 54.52,
+          "R_minus_B_med": 16.64
+        },
+        "face": {
+          "Y_med": 50.7,
+          "Y_p95": 91.64,
+          "Y_std": 20.02,
+          "R_minus_B_med": -20.56
+        },
+        "armor_shell": {
+          "Y_med": 63.27,
+          "Y_p95": 186.24,
+          "Y_std": 52.26,
+          "R_minus_B_med": 33.9
+        },
+        "blade": {
+          "Y_med": 163.14,
+          "Y_p95": 192.06,
+          "Y_std": 17.85,
+          "R_minus_B_med": 0.36
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 202.77,
+          "Y_p95": 229.49,
+          "Y_std": 19.03,
+          "R_minus_B_med": 9.0
+        },
+        "upper_right": {
+          "Y_med": 58.23,
+          "Y_p95": 69.87,
+          "Y_std": 7.51,
+          "R_minus_B_med": -15.0
+        },
+        "sky_middle": {
+          "Y_med": 167.98,
+          "Y_p95": 216.63,
+          "Y_std": 40.41,
+          "R_minus_B_med": 13.0
+        },
+        "bottom": {
+          "Y_med": 42.36,
+          "Y_p95": 189.59,
+          "Y_std": 52.27,
+          "R_minus_B_med": 17.0
+        },
+        "actor_mask_blocks": 8072,
+        "upper_left_actor_rim_blocks": 371,
+        "actor_rim": {
+          "Y_med": 166.84,
+          "Y_p95": 239.32,
+          "Y_std": 62.64,
+          "R_minus_B_med": 16.61
+        },
+        "actor_core": {
+          "Y_med": 82.28,
+          "Y_p95": 210.0,
+          "Y_std": 64.4,
+          "R_minus_B_med": 28.6
+        },
+        "face": {
+          "Y_med": 61.36,
+          "Y_p95": 118.53,
+          "Y_std": 25.96,
+          "R_minus_B_med": -2.79
+        },
+        "armor_shell": {
+          "Y_med": 77.01,
+          "Y_p95": 212.4,
+          "Y_std": 57.84,
+          "R_minus_B_med": 48.65
+        },
+        "blade": {
+          "Y_med": 201.21,
+          "Y_p95": 208.4,
+          "Y_std": 11.89,
+          "R_minus_B_med": 8.89
+        }
+      }
+    },
+    "105": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 165.0,
+          "Y_p95": 241.85,
+          "Y_std": 60.77,
+          "R_minus_B_med": 14.0
+        },
+        "upper_right": {
+          "Y_med": 58.61,
+          "Y_p95": 83.32,
+          "Y_std": 12.49,
+          "R_minus_B_med": -25.0
+        },
+        "sky_middle": {
+          "Y_med": 122.6,
+          "Y_p95": 165.43,
+          "Y_std": 30.13,
+          "R_minus_B_med": -20.0
+        },
+        "bottom": {
+          "Y_med": 29.36,
+          "Y_p95": 185.21,
+          "Y_std": 53.12,
+          "R_minus_B_med": 8.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 183.34,
+          "Y_p95": 214.34,
+          "Y_std": 20.18,
+          "R_minus_B_med": 10.0
+        },
+        "upper_right": {
+          "Y_med": 116.96,
+          "Y_p95": 134.93,
+          "Y_std": 9.07,
+          "R_minus_B_med": -22.0
+        },
+        "sky_middle": {
+          "Y_med": 163.06,
+          "Y_p95": 173.97,
+          "Y_std": 22.92,
+          "R_minus_B_med": 16.0
+        },
+        "bottom": {
+          "Y_med": 31.83,
+          "Y_p95": 135.32,
+          "Y_std": 39.26,
+          "R_minus_B_med": 1.0
+        },
+        "actor_mask_blocks": 8152,
+        "upper_left_actor_rim_blocks": 372,
+        "actor_rim": {
+          "Y_med": 129.54,
+          "Y_p95": 208.98,
+          "Y_std": 59.09,
+          "R_minus_B_med": 16.68
+        },
+        "actor_core": {
+          "Y_med": 72.27,
+          "Y_p95": 181.09,
+          "Y_std": 54.88,
+          "R_minus_B_med": 15.81
+        },
+        "face": {
+          "Y_med": 54.05,
+          "Y_p95": 95.94,
+          "Y_std": 21.27,
+          "R_minus_B_med": -19.96
+        },
+        "armor_shell": {
+          "Y_med": 63.72,
+          "Y_p95": 186.45,
+          "Y_std": 52.23,
+          "R_minus_B_med": 33.78
+        },
+        "blade": {
+          "Y_med": 163.93,
+          "Y_p95": 185.07,
+          "Y_std": 11.76,
+          "R_minus_B_med": -5.11
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 203.49,
+          "Y_p95": 234.28,
+          "Y_std": 21.03,
+          "R_minus_B_med": 9.0
+        },
+        "upper_right": {
+          "Y_med": 46.86,
+          "Y_p95": 59.08,
+          "Y_std": 6.28,
+          "R_minus_B_med": -8.0
+        },
+        "sky_middle": {
+          "Y_med": 107.27,
+          "Y_p95": 186.77,
+          "Y_std": 40.64,
+          "R_minus_B_med": 15.0
+        },
+        "bottom": {
+          "Y_med": 42.63,
+          "Y_p95": 190.28,
+          "Y_std": 52.81,
+          "R_minus_B_med": 17.0
+        },
+        "actor_mask_blocks": 8152,
+        "upper_left_actor_rim_blocks": 372,
+        "actor_rim": {
+          "Y_med": 139.88,
+          "Y_p95": 229.73,
+          "Y_std": 60.15,
+          "R_minus_B_med": 20.51
+        },
+        "actor_core": {
+          "Y_med": 81.87,
+          "Y_p95": 209.1,
+          "Y_std": 64.17,
+          "R_minus_B_med": 28.69
+        },
+        "face": {
+          "Y_med": 61.07,
+          "Y_p95": 119.01,
+          "Y_std": 25.85,
+          "R_minus_B_med": -3.53
+        },
+        "armor_shell": {
+          "Y_med": 74.72,
+          "Y_p95": 210.07,
+          "Y_std": 56.9,
+          "R_minus_B_med": 48.58
+        },
+        "blade": {
+          "Y_med": 200.13,
+          "Y_p95": 204.62,
+          "Y_std": 11.57,
+          "R_minus_B_med": 8.86
+        }
+      }
+    },
+    "248": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 249.13,
+          "Y_p95": 251.21,
+          "Y_std": 16.19,
+          "R_minus_B_med": 16.0
+        },
+        "upper_right": {
+          "Y_med": 82.02,
+          "Y_p95": 105.96,
+          "Y_std": 15.31,
+          "R_minus_B_med": -15.0
+        },
+        "sky_middle": {
+          "Y_med": 150.78,
+          "Y_p95": 227.4,
+          "Y_std": 35.06,
+          "R_minus_B_med": 6.0
+        },
+        "bottom": {
+          "Y_med": 60.99,
+          "Y_p95": 157.76,
+          "Y_std": 46.87,
+          "R_minus_B_med": 13.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 196.26,
+          "Y_p95": 217.62,
+          "Y_std": 14.45,
+          "R_minus_B_med": 20.0
+        },
+        "upper_right": {
+          "Y_med": 115.75,
+          "Y_p95": 135.07,
+          "Y_std": 8.28,
+          "R_minus_B_med": -24.0
+        },
+        "sky_middle": {
+          "Y_med": 175.11,
+          "Y_p95": 184.18,
+          "Y_std": 6.49,
+          "R_minus_B_med": 23.0
+        },
+        "bottom": {
+          "Y_med": 36.13,
+          "Y_p95": 129.26,
+          "Y_std": 36.44,
+          "R_minus_B_med": 5.0
+        },
+        "actor_mask_blocks": 6608,
+        "upper_left_actor_rim_blocks": 297,
+        "actor_rim": {
+          "Y_med": 162.49,
+          "Y_p95": 208.83,
+          "Y_std": 60.84,
+          "R_minus_B_med": 18.11
+        },
+        "actor_core": {
+          "Y_med": 59.0,
+          "Y_p95": 189.14,
+          "Y_std": 53.71,
+          "R_minus_B_med": 18.67
+        },
+        "face": {
+          "Y_med": 40.96,
+          "Y_p95": 156.51,
+          "Y_std": 40.34,
+          "R_minus_B_med": -17.25
+        },
+        "armor_shell": {
+          "Y_med": 53.69,
+          "Y_p95": 184.37,
+          "Y_std": 51.76,
+          "R_minus_B_med": 30.74
+        },
+        "blade": {
+          "Y_med": 181.79,
+          "Y_p95": 198.46,
+          "Y_std": 35.28,
+          "R_minus_B_med": 17.5
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 246.21,
+          "Y_p95": 252.21,
+          "Y_std": 28.34,
+          "R_minus_B_med": 6.0
+        },
+        "upper_right": {
+          "Y_med": 58.67,
+          "Y_p95": 73.23,
+          "Y_std": 7.92,
+          "R_minus_B_med": -18.0
+        },
+        "sky_middle": {
+          "Y_med": 200.63,
+          "Y_p95": 239.35,
+          "Y_std": 31.2,
+          "R_minus_B_med": 10.0
+        },
+        "bottom": {
+          "Y_med": 40.12,
+          "Y_p95": 147.2,
+          "Y_std": 40.03,
+          "R_minus_B_med": 15.0
+        },
+        "actor_mask_blocks": 6608,
+        "upper_left_actor_rim_blocks": 297,
+        "actor_rim": {
+          "Y_med": 168.77,
+          "Y_p95": 235.71,
+          "Y_std": 61.53,
+          "R_minus_B_med": 15.39
+        },
+        "actor_core": {
+          "Y_med": 79.52,
+          "Y_p95": 206.35,
+          "Y_std": 58.87,
+          "R_minus_B_med": 29.89
+        },
+        "face": {
+          "Y_med": 71.82,
+          "Y_p95": 159.09,
+          "Y_std": 38.01,
+          "R_minus_B_med": -3.53
+        },
+        "armor_shell": {
+          "Y_med": 78.09,
+          "Y_p95": 205.04,
+          "Y_std": 56.47,
+          "R_minus_B_med": 46.81
+        },
+        "blade": {
+          "Y_med": 199.24,
+          "Y_p95": 217.35,
+          "Y_std": 16.9,
+          "R_minus_B_med": 9.11
+        }
+      }
+    },
+    "278": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 249.13,
+          "Y_p95": 251.21,
+          "Y_std": 4.88,
+          "R_minus_B_med": 14.0
+        },
+        "upper_right": {
+          "Y_med": 83.73,
+          "Y_p95": 106.96,
+          "Y_std": 14.63,
+          "R_minus_B_med": -15.0
+        },
+        "sky_middle": {
+          "Y_med": 137.5,
+          "Y_p95": 219.4,
+          "Y_std": 38.44,
+          "R_minus_B_med": 13.0
+        },
+        "bottom": {
+          "Y_med": 56.47,
+          "Y_p95": 218.89,
+          "Y_std": 59.92,
+          "R_minus_B_med": 12.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 181.54,
+          "Y_p95": 205.76,
+          "Y_std": 55.06,
+          "R_minus_B_med": 25.0
+        },
+        "upper_right": {
+          "Y_med": 169.34,
+          "Y_p95": 174.41,
+          "Y_std": 4.66,
+          "R_minus_B_med": 19.0
+        },
+        "sky_middle": {
+          "Y_med": 184.97,
+          "Y_p95": 209.54,
+          "Y_std": 43.91,
+          "R_minus_B_med": 24.0
+        },
+        "bottom": {
+          "Y_med": 32.71,
+          "Y_p95": 187.19,
+          "Y_std": 58.55,
+          "R_minus_B_med": 0.0
+        },
+        "actor_mask_blocks": 8065,
+        "upper_left_actor_rim_blocks": 356,
+        "actor_rim": {
+          "Y_med": 170.78,
+          "Y_p95": 221.76,
+          "Y_std": 57.79,
+          "R_minus_B_med": 20.54
+        },
+        "actor_core": {
+          "Y_med": 81.89,
+          "Y_p95": 197.48,
+          "Y_std": 61.91,
+          "R_minus_B_med": 14.81
+        },
+        "face": {
+          "Y_med": 64.42,
+          "Y_p95": 187.86,
+          "Y_std": 47.88,
+          "R_minus_B_med": -15.01
+        },
+        "armor_shell": {
+          "Y_med": 80.16,
+          "Y_p95": 183.12,
+          "Y_std": 56.82,
+          "R_minus_B_med": 40.25
+        },
+        "blade": {
+          "Y_med": 182.75,
+          "Y_p95": 198.99,
+          "Y_std": 20.25,
+          "R_minus_B_med": 16.47
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 200.2,
+          "Y_p95": 254.0,
+          "Y_std": 46.13,
+          "R_minus_B_med": 10.0
+        },
+        "upper_right": {
+          "Y_med": 71.17,
+          "Y_p95": 81.23,
+          "Y_std": 6.78,
+          "R_minus_B_med": -21.0
+        },
+        "sky_middle": {
+          "Y_med": 183.84,
+          "Y_p95": 227.28,
+          "Y_std": 53.66,
+          "R_minus_B_med": 10.0
+        },
+        "bottom": {
+          "Y_med": 45.83,
+          "Y_p95": 209.56,
+          "Y_std": 66.01,
+          "R_minus_B_med": 13.0
+        },
+        "actor_mask_blocks": 8065,
+        "upper_left_actor_rim_blocks": 356,
+        "actor_rim": {
+          "Y_med": 173.15,
+          "Y_p95": 238.2,
+          "Y_std": 53.92,
+          "R_minus_B_med": 16.74
+        },
+        "actor_core": {
+          "Y_med": 95.31,
+          "Y_p95": 206.76,
+          "Y_std": 61.72,
+          "R_minus_B_med": 19.22
+        },
+        "face": {
+          "Y_med": 65.06,
+          "Y_p95": 193.72,
+          "Y_std": 50.24,
+          "R_minus_B_med": -4.74
+        },
+        "armor_shell": {
+          "Y_med": 95.03,
+          "Y_p95": 193.38,
+          "Y_std": 54.2,
+          "R_minus_B_med": 53.04
+        },
+        "blade": {
+          "Y_med": 201.58,
+          "Y_p95": 207.32,
+          "Y_std": 16.41,
+          "R_minus_B_med": 8.56
+        }
+      }
+    },
+    "331": {
+      "reference": {
+        "upper_left": {
+          "Y_med": 245.55,
+          "Y_p95": 250.99,
+          "Y_std": 6.25,
+          "R_minus_B_med": 17.0
+        },
+        "upper_right": {
+          "Y_med": 74.38,
+          "Y_p95": 99.17,
+          "Y_std": 13.86,
+          "R_minus_B_med": -18.0
+        },
+        "sky_middle": {
+          "Y_med": 152.41,
+          "Y_p95": 223.4,
+          "Y_std": 33.62,
+          "R_minus_B_med": 8.0
+        },
+        "bottom": {
+          "Y_med": 63.56,
+          "Y_p95": 221.57,
+          "Y_std": 67.6,
+          "R_minus_B_med": 12.0
+        }
+      },
+      "baseline": {
+        "upper_left": {
+          "Y_med": 166.25,
+          "Y_p95": 180.97,
+          "Y_std": 42.17,
+          "R_minus_B_med": 20.0
+        },
+        "upper_right": {
+          "Y_med": 178.11,
+          "Y_p95": 183.25,
+          "Y_std": 11.47,
+          "R_minus_B_med": 26.0
+        },
+        "sky_middle": {
+          "Y_med": 182.11,
+          "Y_p95": 207.76,
+          "Y_std": 56.78,
+          "R_minus_B_med": 24.0
+        },
+        "bottom": {
+          "Y_med": 18.58,
+          "Y_p95": 81.57,
+          "Y_std": 27.9,
+          "R_minus_B_med": -4.0
+        },
+        "actor_mask_blocks": 7137,
+        "upper_left_actor_rim_blocks": 219,
+        "actor_rim": {
+          "Y_med": 153.31,
+          "Y_p95": 215.9,
+          "Y_std": 62.14,
+          "R_minus_B_med": 20.17
+        },
+        "actor_core": {
+          "Y_med": 61.93,
+          "Y_p95": 177.42,
+          "Y_std": 49.76,
+          "R_minus_B_med": 1.14
+        },
+        "face": {
+          "Y_med": 54.21,
+          "Y_p95": 169.32,
+          "Y_std": 40.59,
+          "R_minus_B_med": -14.72
+        },
+        "armor_shell": {
+          "Y_med": 78.37,
+          "Y_p95": 178.82,
+          "Y_std": 54.25,
+          "R_minus_B_med": 44.74
+        },
+        "blade": {
+          "Y_med": 63.16,
+          "Y_p95": 115.55,
+          "Y_std": 20.41,
+          "R_minus_B_med": -14.47
+        }
+      },
+      "env14": {
+        "upper_left": {
+          "Y_med": 254.07,
+          "Y_p95": 255.0,
+          "Y_std": 1.52,
+          "R_minus_B_med": 3.0
+        },
+        "upper_right": {
+          "Y_med": 64.38,
+          "Y_p95": 104.0,
+          "Y_std": 19.44,
+          "R_minus_B_med": -18.0
+        },
+        "sky_middle": {
+          "Y_med": 158.84,
+          "Y_p95": 231.28,
+          "Y_std": 59.77,
+          "R_minus_B_med": 11.0
+        },
+        "bottom": {
+          "Y_med": 38.66,
+          "Y_p95": 126.76,
+          "Y_std": 37.47,
+          "R_minus_B_med": 9.0
+        },
+        "actor_mask_blocks": 7137,
+        "upper_left_actor_rim_blocks": 219,
+        "actor_rim": {
+          "Y_med": 133.88,
+          "Y_p95": 216.64,
+          "Y_std": 53.7,
+          "R_minus_B_med": 16.64
+        },
+        "actor_core": {
+          "Y_med": 64.57,
+          "Y_p95": 166.51,
+          "Y_std": 47.5,
+          "R_minus_B_med": 14.78
+        },
+        "face": {
+          "Y_med": 52.86,
+          "Y_p95": 176.12,
+          "Y_std": 42.69,
+          "R_minus_B_med": -4.33
+        },
+        "armor_shell": {
+          "Y_med": 85.59,
+          "Y_p95": 177.26,
+          "Y_std": 50.05,
+          "R_minus_B_med": 54.99
+        },
+        "blade": {
+          "Y_med": 66.77,
+          "Y_p95": 140.57,
+          "Y_std": 31.79,
+          "R_minus_B_med": 12.94
+        }
+      }
+    }
+  },
+  "ablation": {
+    "A1": {
+      "no_smoke": {
+        "background_pixels_delta_rgb_gt8": 11193,
+        "right_half_pixels_delta_rgb_gt8": 11193,
+        "delta_Y_median_changed": -14.79,
+        "delta_Y_p05_changed": -23.36,
+        "delta_Y_p95_changed": -8.79
+      },
+      "no_fire": {
+        "background_pixels_delta_rgb_gt8": 16582,
+        "right_half_pixels_delta_rgb_gt8": 16582,
+        "delta_Y_median_changed": 12.18,
+        "delta_Y_p05_changed": 4.13,
+        "delta_Y_p95_changed": 177.49
+      },
+      "no_haze": {
+        "background_pixels_delta_rgb_gt8": 148278,
+        "right_half_pixels_delta_rgb_gt8": 107871,
+        "delta_Y_median_changed": 19.98,
+        "delta_Y_p05_changed": 8.21,
+        "delta_Y_p95_changed": 33.91
+      }
+    },
+    "A4": {
+      "no_smoke": {
+        "background_pixels_delta_rgb_gt8": 6352,
+        "right_half_pixels_delta_rgb_gt8": 6352,
+        "delta_Y_median_changed": -10.72,
+        "delta_Y_p05_changed": -18.79,
+        "delta_Y_p95_changed": -7.14
+      },
+      "no_fire": {
+        "background_pixels_delta_rgb_gt8": 15347,
+        "right_half_pixels_delta_rgb_gt8": 15347,
+        "delta_Y_median_changed": 11.46,
+        "delta_Y_p05_changed": 4.06,
+        "delta_Y_p95_changed": 176.05
+      },
+      "no_haze": {
+        "background_pixels_delta_rgb_gt8": 136249,
+        "right_half_pixels_delta_rgb_gt8": 90460,
+        "delta_Y_median_changed": 19.56,
+        "delta_Y_p05_changed": 7.49,
+        "delta_Y_p95_changed": 40.35
+      }
+    }
+  }
+}

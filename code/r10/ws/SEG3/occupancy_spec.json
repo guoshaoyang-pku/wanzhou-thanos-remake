@@ -1,0 +1,14 @@
+{
+ "C0":{"key":1384,"subject":"TD","source_bbox_est":[0.42,0.34,0.66,0.84]},
+ "C0_close":{"key":1428,"subject":"L","source_bbox_est":[0.00,0.00,0.58,1.00]},
+ "C1":{"key":1437,"subject":"Lw","source_bbox_est":[0.36,0.00,0.64,1.00]},
+ "C2_clash":{"key":1464,"subject":"TL","source_bbox_est":[0.04,0.40,1.00,1.00]},
+ "C2_wide":{"key":1475,"subject":"TL","source_bbox_est":[0.50,0.58,0.70,0.87]},
+ "C2":{"key":1536,"subject":"E","source_bbox_est":[0.05,0.00,0.86,1.00]},
+ "C2_air":{"key":1574,"subject":"E","source_bbox_est":[0.33,0.18,0.72,0.83]},
+ "C3":{"key":1586,"subject":"E","source_bbox_est":[0.18,0.20,0.27,0.36]},
+ "C4":{"key":1610,"subject":"E","source_bbox_est":[0.14,0.17,0.20,0.25]},
+ "C5":{"key":1698,"subject":"M","source_bbox_est":[0.00,0.00,1.00,1.00]},
+ "C5_face":{"key":1851,"subject":"Tface","source_bbox_est":[0.42,0.04,0.62,0.67]},
+ "C5_eyes":{"key":1878,"subject":"Tface","source_bbox_est":[0.00,0.00,1.00,1.00]}
+}

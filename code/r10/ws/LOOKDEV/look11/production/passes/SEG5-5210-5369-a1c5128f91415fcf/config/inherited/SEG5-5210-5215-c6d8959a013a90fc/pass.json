@@ -1,0 +1,80 @@
+{
+ "assets": {
+  "reverse.py": "c00e8baf4e59fa2c6dffdf0dd5fefb85713efec61db4b68287269f8913765bf3"
+ },
+ "base_master": "f1239fcdf4aa45a9aba2d9d9b1cd1c95d0d58724e1b031c91540f3e81c2f7724",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "end": 5215,
+ "jobs": {
+  "SEG5_5180_5211-t5210-5211": {
+   "chunk": "SEG5_5180_5211",
+   "hi": 5211,
+   "home": "5090dv27",
+   "host": "5090dv27",
+   "lo": 5210,
+   "settings": {
+    "5210": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5211": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ]
+   }
+  },
+  "SEG5_5212_5243-t5212-5215": {
+   "chunk": "SEG5_5212_5243",
+   "hi": 5215,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5212,
+   "settings": {
+    "5212": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5213": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5214": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5215": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ]
+   }
+  }
+ },
+ "patch": "reverse.py",
+ "renderer": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00",
+ "scene": {
+  "native_range": [
+   2492,
+   2979
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+  "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+ },
+ "start": 5210,
+ "supersedes": {
+  "SEG5-5072-5369-1d0b74f718ad952d": "0a13aa407ca3ffe0980458ae4e37848c4215afa2b1f1be03c02a45fbbda6d627"
+ },
+ "tag": "SEG5",
+ "worker": "2f5ec6965667d903e1c723c703e37a2685fb3068dd23d9c034d6144b7ca5fad2"
+}

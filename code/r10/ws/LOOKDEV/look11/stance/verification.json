@@ -1,0 +1,22 @@
+{
+ "output_60hz_frames": 160,
+ "ground_world_z": 0,
+ "max_hub_error_m": 6.005900772524354e-05,
+ "max_ring_phase_error_rad": 0.0,
+ "exit_wrist_z": 1.3399969339370728,
+ "exit_headroom_960_px": 25,
+ "feet": {
+  "右": {
+   "planted_tick": 5220,
+   "min_sole_z_m": 0.0004993927079144922,
+   "max_sole_z_m": 0.0005006801361904234,
+   "max_horizontal_ankle_drift_m": 9.676580485733879e-07
+  },
+  "左": {
+   "planted_tick": 5230,
+   "min_sole_z_m": 0.0004994224817777421,
+   "max_sole_z_m": 0.0005821137144174648,
+   "max_horizontal_ankle_drift_m": 0.0002137112465350779
+  }
+ }
+}

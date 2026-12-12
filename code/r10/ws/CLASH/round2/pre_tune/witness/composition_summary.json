@@ -1,0 +1,28 @@
+{
+  "rows": 48,
+  "every6_count": 41,
+  "medium_comparable": 18,
+  "low_or_occluded": 30,
+  "raw_mask_pass": 14,
+  "core_mask_pass": 14,
+  "native_projection_vs_authored_target_pass": 48,
+  "raw_failed_frames": [
+    559,
+    562,
+    565,
+    571
+  ],
+  "core_failed_frames": [
+    563,
+    565,
+    571,
+    595
+  ],
+  "projected_failed_frames": [],
+  "max_proj_u_error": 0.046963399946689605,
+  "max_proj_h_rel": 0.06182614604176177,
+  "raw_max_h_rel": 0.5280000000000001,
+  "raw_max_u": 0.23645833333333333,
+  "core_max_h_rel": 0.29813664596273276,
+  "core_max_u": 0.171875
+}

@@ -1,0 +1,44 @@
+{
+  "A1": {
+    "input": {
+      "actions": "5d30f51a0bf1167d863cc1dac9ee8f6436c83f24640e7a912f9c6eee945b4bd5",
+      "actor_all_frames": "5f994824974e48542033f48aff57da5b5ec601d04e71c71d5590ec8511e9db6e",
+      "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+      "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc",
+      "actor_materials": 13,
+      "actor_objects": 57,
+      "camera_all_frames": "d6678f5c4e5cd1b0141c3071ee173cf7a6b07e24ca2bfa9055c74234980cb01e"
+    },
+    "output": {
+      "actions": "5d30f51a0bf1167d863cc1dac9ee8f6436c83f24640e7a912f9c6eee945b4bd5",
+      "actor_all_frames": "5f994824974e48542033f48aff57da5b5ec601d04e71c71d5590ec8511e9db6e",
+      "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+      "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc",
+      "actor_materials": 13,
+      "actor_objects": 57,
+      "camera_all_frames": "d6678f5c4e5cd1b0141c3071ee173cf7a6b07e24ca2bfa9055c74234980cb01e"
+    },
+    "equal": true
+  },
+  "A4": {
+    "input": {
+      "actions": "436110bdfbaa9201dadce8aba8ff463449bd360aaa15cc1bdad2a7956b460eaf",
+      "actor_all_frames": "4c6a552638b254083bb5f0784c11672bf54be1d4b174511088c57e2fafc3d533",
+      "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+      "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc",
+      "actor_materials": 13,
+      "actor_objects": 57,
+      "camera_all_frames": "0faea8a0f1b9530b1e6d07c23de5010074acb55387c04ef0012898d00772114c"
+    },
+    "output": {
+      "actions": "436110bdfbaa9201dadce8aba8ff463449bd360aaa15cc1bdad2a7956b460eaf",
+      "actor_all_frames": "4c6a552638b254083bb5f0784c11672bf54be1d4b174511088c57e2fafc3d533",
+      "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+      "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc",
+      "actor_materials": 13,
+      "actor_objects": 57,
+      "camera_all_frames": "0faea8a0f1b9530b1e6d07c23de5010074acb55387c04ef0012898d00772114c"
+    },
+    "equal": true
+  }
+}

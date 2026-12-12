@@ -1,0 +1,894 @@
+{
+ "tag": "SHIELD",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/shield/round2/SHIELD_env.blend",
+ "range": [
+  990,
+  1383
+ ],
+ "overrides": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SHIELD.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 990,
+   "end": 998,
+   "calib": 994,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.15,
+      0.75
+     ]
+    },
+    "grade": {
+     "contrast": 1.1
+    }
+   }
+  },
+  {
+   "idx": 1,
+   "start": 999,
+   "end": 1012,
+   "calib": 1005,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.12,
+      0.75
+     ]
+    }
+   }
+  },
+  {
+   "idx": 2,
+   "start": 1013,
+   "end": 1014,
+   "calib": 1013,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.2,
+      0.85
+     ]
+    },
+    "grade": {
+     "contrast": 1.0
+    }
+   }
+  },
+  {
+   "idx": 3,
+   "start": 1015,
+   "end": 1088,
+   "calib": 1051,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.03,
+      0.75
+     ]
+    }
+   }
+  },
+  {
+   "idx": 4,
+   "start": 1089,
+   "end": 1100,
+   "calib": 1094,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "contrast": 1.4
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 1101,
+   "end": 1115,
+   "calib": 1108,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.82,
+      0.85
+     ]
+    },
+    "grade": {
+     "contrast": 1.3
+    }
+   }
+  },
+  {
+   "idx": 6,
+   "start": 1116,
+   "end": 1153,
+   "calib": 1134,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.1,
+      0.85
+     ],
+     "titan_key_strength": 6.0,
+     "titan_key_side": 20.0,
+     "focus": "titan",
+     "titan_key_up": 10.0
+    },
+    "grade": {
+     "contrast": 1.05
+    }
+   }
+  },
+  {
+   "idx": 7,
+   "start": 1154,
+   "end": 1165,
+   "calib": 1159,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.45,
+      0.85
+     ]
+    },
+    "grade": {
+     "cool": 2.0,
+     "sat": 0.85,
+     "contrast": 1.3
+    }
+   }
+  },
+  {
+   "idx": 8,
+   "start": 1166,
+   "end": 1184,
+   "calib": 1175,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "cool": 2.0,
+     "sat": 0.85,
+     "contrast": 1.4
+    }
+   }
+  },
+  {
+   "idx": 9,
+   "start": 1185,
+   "end": 1221,
+   "calib": 1203,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.02,
+      0.55
+     ],
+     "titan_key_strength": 6.0,
+     "titan_key_side": 20.0,
+     "focus": "titan",
+     "titan_key_up": 10.0
+    },
+    "grade": {
+     "sunglow": 0.3,
+     "contrast": 1.05
+    }
+   }
+  },
+  {
+   "idx": 10,
+   "start": 1222,
+   "end": 1235,
+   "calib": 1228,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "contrast": 1.5
+    }
+   }
+  },
+  {
+   "idx": 11,
+   "start": 1236,
+   "end": 1261,
+   "calib": 1248,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.02,
+      0.6
+     ]
+    },
+    "grade": {
+     "sunglow": 0.3,
+     "contrast": 1.2
+    }
+   }
+  },
+  {
+   "idx": 12,
+   "start": 1262,
+   "end": 1289,
+   "calib": 1275,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "cool": 2.0,
+     "sat": 0.85,
+     "contrast": 1.4
+    }
+   }
+  },
+  {
+   "idx": 13,
+   "start": 1290,
+   "end": 1335,
+   "calib": 1312,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "bloom": 0.05,
+     "streak": 0,
+     "contrast": 1.3
+    },
+    "npr": {
+     "lref_mul": 0.55
+    },
+    "light": {
+     "rim_boost": 0.8
+    }
+   }
+  },
+  {
+   "idx": 14,
+   "start": 1336,
+   "end": 1383,
+   "calib": 1359,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.1,
+      0.75
+     ]
+    },
+    "grade": {
+     "contrast": 1.1
+    }
+   }
+  }
+ ],
+ "only_frames": null,
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh"
+  ],
+  "lref": {
+   "990": 1.0,
+   "999": 1.0,
+   "1013": 0.5381,
+   "1015": 0.4922,
+   "1089": 0.8798,
+   "1101": 0.3823,
+   "1116": 0.4717,
+   "1154": 0.5132,
+   "1166": 0.7827,
+   "1185": 1.0,
+   "1222": 1.0,
+   "1236": 0.4712,
+   "1262": 1.3209,
+   "1290": 2.8047,
+   "1336": 1.0
+  },
+  "lref_mul": {
+   "1290": 0.55
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": 0.25,
+   "shots": {
+    "0": -0.6,
+    "1": 0.0,
+    "2": -0.15,
+    "3": 0.25,
+    "4": 0.65,
+    "5": -0.1,
+    "6": -0.75,
+    "7": -0.05,
+    "8": -0.3,
+    "9": -0.6,
+    "10": 1.35,
+    "11": -0.35,
+    "12": 0.15,
+    "13": 0.4,
+    "14": -0.75
+   }
+  },
+  {
+   "path": "bpy.data.materials['ENV14 low moving dust belt'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "value": 0.007,
+   "early": true
+  },
+  {
+   "path": "bpy.data.materials['ENV14 low moving dust belt'].node_tree.nodes['Volume Scatter'].inputs['Color'].default_value",
+   "value": [
+    0.62,
+    0.63,
+    0.66,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.materials['ENV14 windblown charcoal and rubble'].node_tree.nodes['Math.004'].inputs[1].default_value",
+   "value": 0.2,
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[0].color",
+   "value": [
+    1.1,
+    0.98,
+    0.85,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[1].color",
+   "value": [
+    0.7,
+    0.66,
+    0.6,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[2].color",
+   "value": [
+    0.4,
+    0.4,
+    0.42,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[3].color",
+   "value": [
+    0.18,
+    0.2,
+    0.24,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[4].color",
+   "value": [
+    0.08,
+    0.09,
+    0.11,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.use_curve_mapping",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.curve_mapping.black_level",
+   "value": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.curve_mapping.white_level",
+   "value": [
+    0.93,
+    0.93,
+    0.93
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Value.004'].outputs[0].default_value",
+   "value": 2.0,
+   "early": true
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['Glare'].inputs['Strength'].default_value",
+   "value": 0.3,
+   "shots": {
+    "13": 0.0
+   }
+  }
+ ],
+ "grade_bypass": [],
+ "gain_keys": [],
+ "black": [
+  [
+   0,
+   0.018
+  ],
+  [
+   1,
+   0.013
+  ],
+  [
+   2,
+   0.018
+  ],
+  [
+   3,
+   0.016
+  ],
+  [
+   4,
+   0.0
+  ],
+  [
+   5,
+   0.008
+  ],
+  [
+   6,
+   0.018
+  ],
+  [
+   7,
+   0.008
+  ],
+  [
+   8,
+   0.0
+  ],
+  [
+   9,
+   0.0
+  ],
+  [
+   10,
+   -0.01
+  ],
+  [
+   11,
+   0.013
+  ],
+  [
+   12,
+   0.0
+  ],
+  [
+   13,
+   0.008
+  ],
+  [
+   14,
+   0.008
+  ]
+ ],
+ "scale": [],
+ "light": [
+  {
+   "start": 990,
+   "end": 998,
+   "calib": 994,
+   "camera": "B00",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.263,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.15,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.717,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 999,
+   "end": 1012,
+   "calib": 1005,
+   "camera": "B01",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.218,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.12,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.466,
+   "pan_p90": 0.0058,
+   "fast": false
+  },
+  {
+   "start": 1013,
+   "end": 1014,
+   "calib": 1013,
+   "camera": "B02",
+   "face_frac": 0.012,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 2.5,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.2,
+    0.85
+   ],
+   "fog": 0.0006,
+   "rot_p90": 1.152,
+   "pan_p90": 0.0204,
+   "fast": false
+  },
+  {
+   "start": 1015,
+   "end": 1088,
+   "calib": 1051,
+   "camera": "B03",
+   "face_frac": 0.019,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.582,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.03,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.285,
+   "pan_p90": 0.0007,
+   "fast": false
+  },
+  {
+   "start": 1089,
+   "end": 1100,
+   "calib": 1094,
+   "camera": "B04",
+   "face_frac": 0.009,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 4.152,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.262,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1101,
+   "end": 1115,
+   "calib": 1108,
+   "camera": "B05",
+   "face_frac": 0.024,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.624,
+   "fstop": 4.18,
+   "sun_screen": [
+    0.82,
+    0.85
+   ],
+   "fog": 0.0006,
+   "rot_p90": 7.324,
+   "pan_p90": 0.2184,
+   "fast": true
+  },
+  {
+   "start": 1116,
+   "end": 1153,
+   "calib": 1134,
+   "camera": "B06",
+   "face_frac": 0.013,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.549,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.1,
+    0.85
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.177,
+   "pan_p90": 0.0008,
+   "fast": false
+  },
+  {
+   "start": 1154,
+   "end": 1165,
+   "calib": 1159,
+   "camera": "B07",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 6.859,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.45,
+    0.85
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.291,
+   "pan_p90": 0.0007,
+   "fast": false
+  },
+  {
+   "start": 1166,
+   "end": 1184,
+   "calib": 1175,
+   "camera": "B08",
+   "face_frac": 0.028,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.385,
+   "fstop": 6.6,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 1.24,
+   "pan_p90": 0.0105,
+   "fast": false
+  },
+  {
+   "start": 1185,
+   "end": 1221,
+   "calib": 1203,
+   "camera": "B09",
+   "face_frac": 0.009,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.14,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.02,
+    0.55
+   ],
+   "fog": 0.0006,
+   "rot_p90": 1.069,
+   "pan_p90": 0.0034,
+   "fast": false
+  },
+  {
+   "start": 1222,
+   "end": 1235,
+   "calib": 1228,
+   "camera": "B10",
+   "face_frac": 0.018,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.391,
+   "fstop": 5.17,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 3.453,
+   "pan_p90": 0.0129,
+   "fast": true
+  },
+  {
+   "start": 1236,
+   "end": 1261,
+   "calib": 1248,
+   "camera": "B11",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 4.457,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.02,
+    0.6
+   ],
+   "fog": 0.0006,
+   "rot_p90": 1.574,
+   "pan_p90": 0.003,
+   "fast": true
+  },
+  {
+   "start": 1262,
+   "end": 1289,
+   "calib": 1275,
+   "camera": "B12",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 7.715,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1290,
+   "end": 1335,
+   "calib": 1312,
+   "camera": "B13",
+   "face_frac": 0.024,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 2.173,
+   "fstop": 5.09,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.168,
+   "pan_p90": 0.0004,
+   "fast": false
+  },
+  {
+   "start": 1336,
+   "end": 1383,
+   "calib": 1359,
+   "camera": "B14",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 4.187,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.1,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.131,
+   "pan_p90": 0.0005,
+   "fast": false
+  }
+ ],
+ "cool": 1.5,
+ "grade": [
+  {
+   "start": 990,
+   "calib": 994,
+   "strength": 0.9,
+   "contrast": 1.1
+  },
+  {
+   "start": 999,
+   "calib": 1005,
+   "strength": 0.9,
+   "contrast": 1.15
+  },
+  {
+   "start": 1013,
+   "calib": 1013,
+   "strength": 1.0,
+   "contrast": 1.0
+  },
+  {
+   "start": 1015,
+   "calib": 1051,
+   "strength": 1.0,
+   "contrast": 1.15
+  },
+  {
+   "start": 1089,
+   "calib": 1094,
+   "strength": 1.0,
+   "contrast": 1.4
+  },
+  {
+   "start": 1101,
+   "calib": 1108,
+   "strength": 1.0,
+   "contrast": 1.3
+  },
+  {
+   "start": 1116,
+   "calib": 1134,
+   "strength": 0.9,
+   "contrast": 1.05
+  },
+  {
+   "start": 1154,
+   "calib": 1159,
+   "strength": 0.9,
+   "contrast": 1.3
+  },
+  {
+   "start": 1166,
+   "calib": 1175,
+   "strength": 1.0,
+   "contrast": 1.4
+  },
+  {
+   "start": 1185,
+   "calib": 1203,
+   "strength": 0.9,
+   "contrast": 1.05
+  },
+  {
+   "start": 1222,
+   "calib": 1228,
+   "strength": 1.0,
+   "contrast": 1.5
+  },
+  {
+   "start": 1236,
+   "calib": 1248,
+   "strength": 0.9,
+   "contrast": 1.2
+  },
+  {
+   "start": 1262,
+   "calib": 1275,
+   "strength": 0.9,
+   "contrast": 1.4
+  },
+  {
+   "start": 1290,
+   "calib": 1312,
+   "strength": 1.0,
+   "contrast": 1.3
+  },
+  {
+   "start": 1336,
+   "calib": 1359,
+   "strength": 0.9,
+   "contrast": 1.1
+  }
+ ],
+ "fast_shots": [
+  1101,
+  1222,
+  1236
+ ],
+ "fx_lights_volume_scaled": [],
+ "extra_lights": [
+  "EPIC_xl_titan_face_fill",
+  "EPIC_xl_titan_face_fill9"
+ ],
+ "build_s": 219.9
+}

@@ -1,0 +1,2425 @@
+{
+ "frames": 13768,
+ "fps": 120,
+ "audio_sha256": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+ "master_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "source_fps": 30,
+ "source_time": "(output_tick + run.offset)/4",
+ "scenes": {
+  "A1": {
+   "native_range": [
+    1,
+    106
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A1-c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e.blend",
+   "sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e"
+  },
+  "A2": {
+   "native_range": [
+    1,
+    48
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A2-402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23.blend",
+   "sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23"
+  },
+  "A3": {
+   "native_range": [
+    1,
+    75
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A3-809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca.blend",
+   "sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca"
+  },
+  "A4": {
+   "native_range": [
+    1,
+    103
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/A4-da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45.blend",
+   "sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45"
+  },
+  "CLASH": {
+   "native_range": [
+    487,
+    729
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/CLASH-e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb.blend",
+   "sha256": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb"
+  },
+  "SEG1": {
+   "native_range": [
+    332,
+    486
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG1-c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217.blend",
+   "sha256": "c89885c6dc0bc672e494aca3ca181181b547df7ce6d64e9440765311597ed217"
+  },
+  "SEG2": {
+   "native_range": [
+    730,
+    989
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG2-5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c.blend",
+   "sha256": "5eb9dc888b5e5ced0236e8545e896aca89a3944d5860a696788e024af6f7e10c"
+  },
+  "SEG3": {
+   "native_range": [
+    1384,
+    1882
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG3-09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5.blend",
+   "sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5"
+  },
+  "SEG4": {
+   "native_range": [
+    1883,
+    2491
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG4-faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc.blend",
+   "sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc"
+  },
+  "SEG5": {
+   "native_range": [
+    2492,
+    2979
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+   "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+  },
+  "SEG6": {
+   "native_range": [
+    2980,
+    3381
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG6-450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0.blend",
+   "sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0"
+  },
+  "SHIELD": {
+   "native_range": [
+    990,
+    1383
+   ],
+   "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SHIELD-dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7.blend",
+   "sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7"
+  }
+ },
+ "runtime": {
+  "blender": "/data/r10render/blender-4.5.17-linux-x64/blender",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples_4k_baseline": 64,
+  "shadow_pool_size": "1024",
+  "minimum_shadow_rays": 4,
+  "white_limited_10bit": [
+   940,
+   512,
+   512
+  ],
+  "external_blend_root": "/data/r10render/proj",
+  "linked_libraries": {
+   "Ideas/wanzhou-thanos-remake/r10/ws/SEG6/round4/assets/father.blend": "1e9da45322ba076959b1b4bd6e7f13e3e15b57fdb320724e9ce4e4e290b1927a",
+   "Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend": "241bdf6a28c318831b7f173b1bb41c0be40a964b99dfefa7564d05bd03d71a28"
+  },
+  "baked_files": {
+   "base/on_gpu.sh": "ca85c5a2f4a9c08f2784644f2bf15a7bc748ffc6d21d30c5ab8e9089713261b3",
+   "base/render_job.sh": "856e4c800a127c6c314fa549406ae09f178bfc1e8cd80bcfd988ef9633ed4024",
+   "base/render_look6.py": "cf6270795a90d5dc6150b1bb53c7f51b4b474a9f4f5ea71cd785c382a7b98259",
+   "base/scale_compositor.py": "b98112179c82ec884f596b5ca4866215b7cf1f3a8f75d2ff9ee50c5ee75b71b2",
+   "base/wanzhou_sun.py": "4ac0f9fe0d60e643967539ad19e38ac48af4609409ffaf5b0638b96b64242fa9",
+   "base/cut_guard.py": "cd23d2e2219eead9e0cd360927cd81b018db7a56446855db705bafd7a6f75848"
+  },
+  "source_configs": {
+   "look6": "rollout/cloud/out/look6-4k60/config/recipe.json",
+   "look6_override": "rollout/cloud/out/look6-4k60/shot-overrides/config/overrides.json"
+  }
+ },
+ "lineage": {
+  "look6": {
+   "assembly": "",
+   "media_sha256": "ae4445f7a2ec9418952b4bc7c03c085dc59f643bd0d0545ae1d227ef00b925f6",
+   "config_sha256": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+   "receipt": "rollout/cloud/out/look6-4k60/delivery.json"
+  },
+  "look7": {
+   "assembly": "4183353cf28c637f",
+   "media_sha256": "f1239fcdf4aa45a9aba2d9d9b1cd1c95d0d58724e1b031c91540f3e81c2f7724",
+   "config_sha256": "d316e0091a28149d74033a023202b92839faa75e168e2315246bdad0036796ce",
+   "receipt": "look7/production/assemblies/4183353cf28c637f/delivery.json"
+  },
+  "look8": {
+   "assembly": "b564a869d04039f6",
+   "media_sha256": "90716338ae63d232f7d30c5f1cd41d3c3c2dc7c431730d82c4d042d16f46e012",
+   "config_sha256": "366871c06352126e47414265d07908470f7817e94ab0f342cd1f71d5a291d91d",
+   "receipt": "look8/production/assemblies/b564a869d04039f6/delivery.json"
+  },
+  "look9": {
+   "assembly": "a2439a3dff6526cd",
+   "media_sha256": "de4d259360cf53a26ad68d6d4204d550902f98dfd3cd714f2c1ec9ac305ebc7a",
+   "config_sha256": "a582816623336a27bfc764dcf3d3e21aa58eed3297232e34b249970e36e4a9c7",
+   "receipt": "look9/production/assemblies/a2439a3dff6526cd/delivery.json"
+  },
+  "look10": {
+   "assembly": "e9eef7cc96be2e6b",
+   "media_sha256": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+   "config_sha256": "c3cd0fa70e1071ef741e23d98aadd8adcb896d2de49332b9230abe19aaee56df",
+   "receipt": "look10/production/assemblies/e9eef7cc96be2e6b/delivery.json"
+  },
+  "look11": {
+   "assembly": "21342efb54dddd1b",
+   "media_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+   "config_sha256": "ba80e1ffd7bf0f6c3533cb094d9667240123a80d47121724484bb7ff4577fea3",
+   "receipt": "look11/production/assemblies/21342efb54dddd1b/delivery.json"
+  }
+ },
+ "patches": {
+  "SEG2-1486-1521-d6d707832e547813": {
+   "version": "look11",
+   "entry": "footfalls.py",
+   "folder": "layers/SEG2-1486-1521-d6d707832e547813",
+   "config_sha256": "68157dc601b116bb6b7ee45758f76404ff37629a73e3337e269f332c4163a6c5",
+   "entry_sha256": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+   "assets": {
+    "footfalls.py": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+    "ground.py": "5fa6fdb65c3c9693336a78bdde9ff2a21d0e7886df896209513542595152d1cc",
+    "ground_support.py": "63247695f0d2fc0952cf7d767906c1270d262c30e2320a2954850a7b9e68f1c0"
+   },
+   "source_range_60hz": [
+    1486,
+    1522
+   ],
+   "source_config": "look11/production/passes/SEG2-1486-1521-d6d707832e547813/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG2-1704-1909-51c50d8d44005b3e": {
+   "version": "look7",
+   "entry": "paper.py",
+   "folder": "layers/SEG2-1704-1909-51c50d8d44005b3e",
+   "config_sha256": "e59c44618e471586b2570c4b9a8454e812300527a098e8f67402d0a2ad66f1f6",
+   "entry_sha256": "98961fddbbf902b30970fc52e5476851d47b6c55f4c487f9ad9565c8c1d5020a",
+   "assets": {
+    "dialogue.png": "6463f4fdc590119a2e7cd7d81c3be8eb7b8a37ba288744dbfc3e76c8f20427ba",
+    "paper.py": "98961fddbbf902b30970fc52e5476851d47b6c55f4c487f9ad9565c8c1d5020a"
+   },
+   "source_range_60hz": [
+    1704,
+    1910
+   ],
+   "source_config": "look7/production/passes/SEG2-1704-1909-51c50d8d44005b3e/config/pass.json",
+   "render_shim_sha256": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb"
+  },
+  "SEG3-2770-2865-f4ffc327a81117c4": {
+   "version": "look11",
+   "entry": "footfalls.py",
+   "folder": "layers/SEG3-2770-2865-f4ffc327a81117c4",
+   "config_sha256": "1a8cacea0f11bbe212ff6b1082c834bab6c5a7dc383971052733f1d20eac484a",
+   "entry_sha256": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+   "assets": {
+    "footfalls.py": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+    "ground.py": "5fa6fdb65c3c9693336a78bdde9ff2a21d0e7886df896209513542595152d1cc",
+    "ground_support.py": "63247695f0d2fc0952cf7d767906c1270d262c30e2320a2954850a7b9e68f1c0"
+   },
+   "source_range_60hz": [
+    2770,
+    2866
+   ],
+   "source_config": "look11/production/passes/SEG3-2770-2865-f4ffc327a81117c4/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG3-2815-2865-1dfe1c2486c9a105": {
+   "version": "look7",
+   "entry": "wanzhou_brace_step.py",
+   "folder": "layers/SEG3-2815-2865-1dfe1c2486c9a105",
+   "config_sha256": "f8ea89894e109a83f83f4dc59748a4ee10d504b09435b1da128f6670b09a92f0",
+   "entry_sha256": "2220cdb061602de32ab4f122f9979ca674ba031174d9479676e9c9f209e86919",
+   "assets": {
+    "footwork_keys.json": "96482541053de5f799178413679f1b62a6a2422835bb600a0be60d94216ca703",
+    "wanzhou_brace_step.py": "2220cdb061602de32ab4f122f9979ca674ba031174d9479676e9c9f209e86919"
+   },
+   "source_range_60hz": [
+    2815,
+    2866
+   ],
+   "source_config": "look7/production/passes/SEG3-2815-2865-1dfe1c2486c9a105/config/pass.json",
+   "render_shim_sha256": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb"
+  },
+  "SEG3-2958-3027-8b8c3a3d1e365a6c": {
+   "version": "look11",
+   "entry": "footfalls.py",
+   "folder": "layers/SEG3-2958-3027-8b8c3a3d1e365a6c",
+   "config_sha256": "440cfc448233c5585bb3f861da7b40f6882899deb1f1fdd5f4407db95ecfacba",
+   "entry_sha256": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+   "assets": {
+    "footfalls.py": "cabd0d0ce0979b7699240c2a4aa3d2447f4f6686495a0957cd6d00c898e1b2f2",
+    "ground.py": "5fa6fdb65c3c9693336a78bdde9ff2a21d0e7886df896209513542595152d1cc",
+    "ground_support.py": "63247695f0d2fc0952cf7d767906c1270d262c30e2320a2954850a7b9e68f1c0"
+   },
+   "source_range_60hz": [
+    2958,
+    3028
+   ],
+   "source_config": "look11/production/passes/SEG3-2958-3027-8b8c3a3d1e365a6c/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG3-3536-3599-a2848afa50b7c1b7": {
+   "version": "look8",
+   "entry": "descent.py",
+   "folder": "layers/SEG3-3536-3599-a2848afa50b7c1b7",
+   "config_sha256": "f268b10bc2a4840eb2cd9c77ac250e9cd8d6d11fe821de475d96634c88210b5f",
+   "entry_sha256": "a3750991a4071ac3b78beaa0109b631a4eac7594f8d7deb8a33afc51f6382991",
+   "assets": {
+    "descent.py": "a3750991a4071ac3b78beaa0109b631a4eac7594f8d7deb8a33afc51f6382991"
+   },
+   "source_range_60hz": [
+    3536,
+    3600
+   ],
+   "source_config": "look8/production/passes/SEG3-3536-3599-a2848afa50b7c1b7/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG3-3556-3685-b37472f402162885": {
+   "version": "look8",
+   "entry": "shield.py",
+   "folder": "layers/SEG3-3556-3685-b37472f402162885",
+   "config_sha256": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+   "entry_sha256": "1c76bff6d95f2a0d80dffce89c7816d5acde382129c3488ce256598c4c1ad380",
+   "assets": {
+    "shield.py": "1c76bff6d95f2a0d80dffce89c7816d5acde382129c3488ce256598c4c1ad380"
+   },
+   "source_range_60hz": [
+    3556,
+    3686
+   ],
+   "source_config": "look8/production/passes/SEG3-3556-3685-b37472f402162885/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG3-3619-3621-b99f74360bc7c82a": {
+   "version": "look8",
+   "entry": "overhead.py",
+   "folder": "layers/SEG3-3619-3621-b99f74360bc7c82a",
+   "config_sha256": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+   "entry_sha256": "1fb0a26905287581c22d469c25ff488b0829e6a565ef5fd3a7b2d855d3efe98c",
+   "assets": {
+    "overhead.py": "1fb0a26905287581c22d469c25ff488b0829e6a565ef5fd3a7b2d855d3efe98c"
+   },
+   "source_range_60hz": [
+    3619,
+    3622
+   ],
+   "source_config": "look8/production/passes/SEG3-3619-3621-b99f74360bc7c82a/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG4-4356-4461-142e6379425b2405": {
+   "version": "look11",
+   "entry": "recoil.py",
+   "folder": "layers/SEG4-4356-4461-142e6379425b2405",
+   "config_sha256": "f0b59e723d0469ffaf2b773ccc46ad796f83455999a7abdbd4211953eb8daa80",
+   "entry_sha256": "e1442ce1566d7e8b64b1b56129479cfd52f7e85dbf6a591b3f322958dd5e7a65",
+   "assets": {
+    "recoil.py": "e1442ce1566d7e8b64b1b56129479cfd52f7e85dbf6a591b3f322958dd5e7a65",
+    "recoil_keys.json": "dac2d730b69d9f3c4f5828e2e2b37d9c64cb6556c6dab8c19fb9c4e119bfe559"
+   },
+   "source_range_60hz": [
+    4356,
+    4462
+   ],
+   "source_config": "look11/production/passes/SEG4-4356-4461-142e6379425b2405/config/pass.json",
+   "render_shim_sha256": "10ba38339cddd3749d51b53a4c150ffe73177fc0ad3db8141b6b41f932c3465a"
+  },
+  "SEG5-5072-5091-555df56bec3c0fd2": {
+   "version": "look11",
+   "entry": "launch.py",
+   "folder": "layers/SEG5-5072-5091-555df56bec3c0fd2",
+   "config_sha256": "668b44d5a17a51ed2f85a677c16b7d6213e9de85883b77e8707fa9cd3e61b7a1",
+   "entry_sha256": "d4a129be3f70be0e01d548e0daa14b2f028bcd4806d27c95706c1319f14ee72a",
+   "assets": {
+    "launch.json": "dbb74fa5c86ff7ddaf94f2ac1cedb9824bada9e972cf8143152ed2bff5a82835",
+    "launch.py": "d4a129be3f70be0e01d548e0daa14b2f028bcd4806d27c95706c1319f14ee72a"
+   },
+   "source_range_60hz": [
+    5072,
+    5092
+   ],
+   "source_config": "look11/production/passes/SEG5-5072-5091-555df56bec3c0fd2/config/pass.json",
+   "render_shim_sha256": "10ba38339cddd3749d51b53a4c150ffe73177fc0ad3db8141b6b41f932c3465a"
+  },
+  "SEG5-5072-5369-1d0b74f718ad952d": {
+   "version": "look8",
+   "entry": "lock.py",
+   "folder": "layers/SEG5-5072-5369-1d0b74f718ad952d",
+   "config_sha256": "0a13aa407ca3ffe0980458ae4e37848c4215afa2b1f1be03c02a45fbbda6d627",
+   "entry_sha256": "583d3abcd3d6c20e333b54ddcce2c9c09191614840dbcc4c172a07b66294a120",
+   "assets": {
+    "lock.json": "54f741eaaa7fe8c7c29ef84f38f1565b402aee58552f94d014b5c403a64e49ba",
+    "lock.py": "583d3abcd3d6c20e333b54ddcce2c9c09191614840dbcc4c172a07b66294a120"
+   },
+   "source_range_60hz": [
+    5072,
+    5370
+   ],
+   "source_config": "look8/production/passes/SEG5-5072-5369-1d0b74f718ad952d/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG5-5103-5113-0e28d0304b6311a4": {
+   "version": "look8",
+   "entry": "whip.py",
+   "folder": "layers/SEG5-5103-5113-0e28d0304b6311a4",
+   "config_sha256": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+   "entry_sha256": "4354d72575152aee3fef7d16cc4fb1ad9c723fde01dd16a156a86593a07e232c",
+   "assets": {
+    "whip.py": "4354d72575152aee3fef7d16cc4fb1ad9c723fde01dd16a156a86593a07e232c"
+   },
+   "source_range_60hz": [
+    5103,
+    5114
+   ],
+   "source_config": "look8/production/passes/SEG5-5103-5113-0e28d0304b6311a4/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG5-5210-5215-c6d8959a013a90fc": {
+   "version": "look8",
+   "entry": "reverse.py",
+   "folder": "layers/SEG5-5210-5215-c6d8959a013a90fc",
+   "config_sha256": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+   "entry_sha256": "c00e8baf4e59fa2c6dffdf0dd5fefb85713efec61db4b68287269f8913765bf3",
+   "assets": {
+    "reverse.py": "c00e8baf4e59fa2c6dffdf0dd5fefb85713efec61db4b68287269f8913765bf3"
+   },
+   "source_range_60hz": [
+    5210,
+    5216
+   ],
+   "source_config": "look8/production/passes/SEG5-5210-5215-c6d8959a013a90fc/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG5-5210-5369-74b1613dc94f15fc": {
+   "version": "look10",
+   "entry": "press.py",
+   "folder": "layers/SEG5-5210-5369-74b1613dc94f15fc",
+   "config_sha256": "54cee6408a1445082ac0c14a7859e11abae2e1ebf0dd312974a24e9ac163e1c1",
+   "entry_sha256": "50b6ae0d422ae57f4f5ad603c3b327eebb8513580c5a86924d0f394268e5acfc",
+   "assets": {
+    "press.json": "eba639921463103f0cc58692ca4a96d1df346dcef3be64526b3b9afbecc7b6f0",
+    "press.py": "50b6ae0d422ae57f4f5ad603c3b327eebb8513580c5a86924d0f394268e5acfc"
+   },
+   "source_range_60hz": [
+    5210,
+    5370
+   ],
+   "source_config": "look10/production/passes/SEG5-5210-5369-74b1613dc94f15fc/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG5-5210-5369-a1c5128f91415fcf": {
+   "version": "look11",
+   "entry": "kick.py",
+   "folder": "layers/SEG5-5210-5369-a1c5128f91415fcf",
+   "config_sha256": "ad6703b9b553349199e94543b20c80fd0af9a0db67b0ad4874bee0d1d3504a11",
+   "entry_sha256": "67a50f40c74ddb2102a57b9e4c35185387e4c18f761b117bf04140c6b786e103",
+   "assets": {
+    "ground.py": "5fa6fdb65c3c9693336a78bdde9ff2a21d0e7886df896209513542595152d1cc",
+    "ground_support.py": "63247695f0d2fc0952cf7d767906c1270d262c30e2320a2954850a7b9e68f1c0",
+    "hotsteel.py": "f76e813c708412379ee584ef7e8b03510b1514e219a175a8cca95754bb6bee6f",
+    "kick.json": "961fa958662ede1ccd676659528a7a5b25b9d07ba0aef07839952e8d79f97f85",
+    "kick.py": "67a50f40c74ddb2102a57b9e4c35185387e4c18f761b117bf04140c6b786e103",
+    "opposition.py": "d5b34be7b6c83501e9686af9cbe229ade72663f4762d2e6ba43178df1921f640",
+    "press_metal.json": "6e80eb4d31e277c6379cf11fa1cb3226bf578833a96515d0600c1c459d9a5fbf",
+    "stance.json": "0bd7eeca44ba914266e4c8231d8ec12fa93a867d2e8084bd5641e102635f7cf5",
+    "stance.py": "75c13f124d6168ee0e4739e7910edb978172646b34d093b8ba409e9b8d110c27",
+    "teeth.py": "5b3985952ac7c8401443705deef7e386f59b5d4f4f5764d183175d2ab1fb5031"
+   },
+   "source_range_60hz": [
+    5210,
+    5370
+   ],
+   "source_config": "look11/production/passes/SEG5-5210-5369-a1c5128f91415fcf/config/pass.json",
+   "render_shim_sha256": "10ba38339cddd3749d51b53a4c150ffe73177fc0ad3db8141b6b41f932c3465a"
+  },
+  "SEG5-5370-5597-6d62478443bff506": {
+   "version": "look8",
+   "entry": "clash.py",
+   "folder": "layers/SEG5-5370-5597-6d62478443bff506",
+   "config_sha256": "6964313700f01c88c3bc0e0460b1f3f3b058849d0078a3f9a217968295a6379e",
+   "entry_sha256": "e876248f4a1c4e144e6d27ea4ccba4ba1118910f05b89b1b099548e12e967220",
+   "assets": {
+    "clash.py": "e876248f4a1c4e144e6d27ea4ccba4ba1118910f05b89b1b099548e12e967220",
+    "poses.json": "b3bc9b11a3f391a2785a82a522008aee6122b3c830dc5d38b271158b49d28f94"
+   },
+   "source_range_60hz": [
+    5370,
+    5598
+   ],
+   "source_config": "look8/production/passes/SEG5-5370-5597-6d62478443bff506/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG5-5370-5597-8eb5f2b6249dd479": {
+   "version": "look10",
+   "entry": "fall.py",
+   "folder": "layers/SEG5-5370-5597-8eb5f2b6249dd479",
+   "config_sha256": "2f33ecf238f1c0e311948917fe0b6c8f1d48448ca7672e101c971b685ef9cda9",
+   "entry_sha256": "8d4b79a829f812b5842f75e489a6592671be8f0eb234b46ce78a57cdd94acfb7",
+   "assets": {
+    "fall.json": "27f869cab750fa0448cee041a194de2ccf77f4e24fd1a9976e4a8a76a022a80a",
+    "fall.py": "8d4b79a829f812b5842f75e489a6592671be8f0eb234b46ce78a57cdd94acfb7",
+    "ground9.py": "28777adc51176684ac9a7fcd6e9ed8b51ac11a4971d4167ea0229540add3e4bd"
+   },
+   "source_range_60hz": [
+    5370,
+    5598
+   ],
+   "source_config": "look10/production/passes/SEG5-5370-5597-8eb5f2b6249dd479/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG5-5370-5597-90f62719371d5555": {
+   "version": "look11",
+   "entry": "plant.py",
+   "folder": "layers/SEG5-5370-5597-90f62719371d5555",
+   "config_sha256": "8add39880fef2240b2116a168645aeae5f70b3867b870c1d30baab20e5bbeb1e",
+   "entry_sha256": "4c1e1e4171899c09f684cc09e7732067e2bb0441a1eac77007d85d0f20627e49",
+   "assets": {
+    "after_contact.py": "e5e736fac252761286a18dc508eead882bc4982906d5bba84480e2b3c4ea44ad",
+    "contacts.json": "773163259fb50b4bb5f6ca95dbb9f70dcbc92c88c26668d54484db19da6d9c81",
+    "fall.json": "27f869cab750fa0448cee041a194de2ccf77f4e24fd1a9976e4a8a76a022a80a",
+    "fall.py": "8d4b79a829f812b5842f75e489a6592671be8f0eb234b46ce78a57cdd94acfb7",
+    "ground9.py": "28777adc51176684ac9a7fcd6e9ed8b51ac11a4971d4167ea0229540add3e4bd",
+    "ignite.py": "7c7103313581ae20098c072b5c1b634f2ab61a27f30905a592d7539a7e5ba283",
+    "plant.json": "f6a8f1dc7ecce9cb2f0ef76db78492028b5a481808b62616d101fcaa65f3743b",
+    "plant.py": "4c1e1e4171899c09f684cc09e7732067e2bb0441a1eac77007d85d0f20627e49"
+   },
+   "source_range_60hz": [
+    5370,
+    5598
+   ],
+   "source_config": "look11/production/passes/SEG5-5370-5597-90f62719371d5555/config/pass.json",
+   "render_shim_sha256": "10ba38339cddd3749d51b53a4c150ffe73177fc0ad3db8141b6b41f932c3465a"
+  },
+  "SEG5-5598-5775-0d19484b3c9f3c22": {
+   "version": "look8",
+   "entry": "approach.py",
+   "folder": "layers/SEG5-5598-5775-0d19484b3c9f3c22",
+   "config_sha256": "b3d7c68b25cb469f87bdea2a0198b5a44ebabc0e8a6cb0175151f3a3237daff9",
+   "entry_sha256": "73663516c3fe3f18b9cd19d857f264b23df237bbed0ed77e0ba7a8033f9ae7e4",
+   "assets": {
+    "approach.py": "73663516c3fe3f18b9cd19d857f264b23df237bbed0ed77e0ba7a8033f9ae7e4"
+   },
+   "source_range_60hz": [
+    5598,
+    5776
+   ],
+   "source_config": "look8/production/passes/SEG5-5598-5775-0d19484b3c9f3c22/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG5-5598-5775-15d94dcbb7c6d4b3": {
+   "version": "look9",
+   "entry": "fall.py",
+   "folder": "layers/SEG5-5598-5775-15d94dcbb7c6d4b3",
+   "config_sha256": "ee32fef705353a9059ea4d7924a2c35a88b5b54b1a69bba56de726fe3121e68a",
+   "entry_sha256": "0e38abadb822ec465bedbc6a47ccf59515f56726190376931e09affa6a54e5ef",
+   "assets": {
+    "fall.json": "d921fc80ab5f0cefa84b5283351002fe041cbe4a3b66d4b7619a718586ba0151",
+    "fall.py": "0e38abadb822ec465bedbc6a47ccf59515f56726190376931e09affa6a54e5ef"
+   },
+   "source_range_60hz": [
+    5598,
+    5776
+   ],
+   "source_config": "look9/production/passes/SEG5-5598-5775-15d94dcbb7c6d4b3/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG5-5776-5837-7edeba2a927f9d7d": {
+   "version": "look7",
+   "entry": "reaction_light.py",
+   "folder": "layers/SEG5-5776-5837-7edeba2a927f9d7d",
+   "config_sha256": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "entry_sha256": "47c1b37fd56f4433de6a2a0b3cea82501ba4d65cc5786f16f33fbd18891b1cdb",
+   "assets": {
+    "reaction_light.py": "47c1b37fd56f4433de6a2a0b3cea82501ba4d65cc5786f16f33fbd18891b1cdb"
+   },
+   "source_range_60hz": [
+    5776,
+    5838
+   ],
+   "source_config": "look7/production/passes/SEG5-5776-5837-7edeba2a927f9d7d/config/pass.json",
+   "render_shim_sha256": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb"
+  },
+  "SEG6-5960-6059-a12bae04895db59f": {
+   "version": "look7",
+   "entry": "gesture.py",
+   "folder": "layers/SEG6-5960-6059-a12bae04895db59f",
+   "config_sha256": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd",
+   "entry_sha256": "9cf257fdfb6f2d43095d7d3270451dc5100ffa1afd36d7c07e3d1200e7b91160",
+   "assets": {
+    "gesture.py": "9cf257fdfb6f2d43095d7d3270451dc5100ffa1afd36d7c07e3d1200e7b91160"
+   },
+   "source_range_60hz": [
+    5960,
+    6060
+   ],
+   "source_config": "look7/production/passes/SEG6-5960-6059-a12bae04895db59f/config/pass.json",
+   "render_shim_sha256": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb"
+  },
+  "SEG6-6060-6179-5e88ee06b304c483": {
+   "version": "look8",
+   "entry": "beard_lips.py",
+   "folder": "layers/SEG6-6060-6179-5e88ee06b304c483",
+   "config_sha256": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+   "entry_sha256": "9f710df984adca6d0c4a7488c6704b723d7769ad3e6324798385756eb9e677af",
+   "assets": {
+    "beard_lips.py": "9f710df984adca6d0c4a7488c6704b723d7769ad3e6324798385756eb9e677af"
+   },
+   "source_range_60hz": [
+    6060,
+    6180
+   ],
+   "source_config": "look8/production/passes/SEG6-6060-6179-5e88ee06b304c483/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  },
+  "SEG6-6069-6167-1f90651fda9b0e4c": {
+   "version": "look9",
+   "entry": "father_silent_reaction.py",
+   "folder": "layers/SEG6-6069-6167-1f90651fda9b0e4c",
+   "config_sha256": "8b4108d4b05d9eac551be7c913ba90e18672fd8c560d7c7a1fe021ce76876fec",
+   "entry_sha256": "4826354fe3de9f881fa937b494a4b4d1501a08cc196f491ffc5fa82928e1bb64",
+   "assets": {
+    "father_silent_reaction.py": "4826354fe3de9f881fa937b494a4b4d1501a08cc196f491ffc5fa82928e1bb64"
+   },
+   "source_range_60hz": [
+    6069,
+    6168
+   ],
+   "source_config": "look9/production/passes/SEG6-6069-6167-1f90651fda9b0e4c/config/pass.json",
+   "render_shim_sha256": "355a8a02042a3f5242f5fbec2cf89eb2aa326c681592043d2ee884e5055dc1f4"
+  },
+  "SEG6-6488-6763-ce693e6365fa8d2e": {
+   "version": "look8",
+   "entry": "beard_lips.py",
+   "folder": "layers/SEG6-6488-6763-ce693e6365fa8d2e",
+   "config_sha256": "4178d993506aecdce89d2c7bd93b2ad2e07193e7835c15d507778b96451e594d",
+   "entry_sha256": "9f710df984adca6d0c4a7488c6704b723d7769ad3e6324798385756eb9e677af",
+   "assets": {
+    "beard_lips.py": "9f710df984adca6d0c4a7488c6704b723d7769ad3e6324798385756eb9e677af"
+   },
+   "source_range_60hz": [
+    6488,
+    6764
+   ],
+   "source_config": "look8/production/passes/SEG6-6488-6763-ce693e6365fa8d2e/config/pass.json",
+   "render_shim_sha256": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00"
+  }
+ },
+ "runs": [
+  {
+   "start": 0,
+   "end": 424,
+   "tag": "A1",
+   "offset": 4,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "Camera",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 424,
+   "end": 616,
+   "tag": "A2",
+   "offset": -420,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "28mm ground observer",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 616,
+   "end": 916,
+   "tag": "A3",
+   "offset": -612,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "75-frame lateral dolly",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 916,
+   "end": 1328,
+   "tag": "A4",
+   "offset": -912,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "Camera",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 1328,
+   "end": 1449,
+   "tag": "SEG1",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1A high approach",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 1449,
+   "end": 1452,
+   "tag": "SEG1",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1A high approach",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 362,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 1452,
+   "end": 1620,
+   "tag": "SEG1",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1B low tracking",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 1620,
+   "end": 1948,
+   "tag": "SEG1",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1C tilt / orbit / whip",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 1948,
+   "end": 2249,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "A low heroic",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2249,
+   "end": 2252,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "A low heroic",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 562,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 2252,
+   "end": 2349,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B close start",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2349,
+   "end": 2352,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B close start",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 587,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 2352,
+   "end": 2805,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "C low wide follow",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2805,
+   "end": 2808,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "C low wide follow",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 701,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 2808,
+   "end": 2828,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "D f702 hit close",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2828,
+   "end": 2920,
+   "tag": "CLASH",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "E f707 stagger medium",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2920,
+   "end": 2972,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S20 approach",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 2972,
+   "end": 3044,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S20 approach",
+   "lighting": "look6",
+   "layers": [
+    "SEG2-1486-1521-d6d707832e547813"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3044,
+   "end": 3113,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S21 blade clash",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3113,
+   "end": 3116,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S21 blade clash",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 778,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 3116,
+   "end": 3181,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S22 counter close",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3181,
+   "end": 3184,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S22 counter close",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 795,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 3184,
+   "end": 3341,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S23 Titan recoil",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3341,
+   "end": 3344,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S23 Titan recoil",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 835,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 3344,
+   "end": 3405,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S24 impact insert",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3405,
+   "end": 3408,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S24 impact insert",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 851,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 3408,
+   "end": 3817,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S25 exchange",
+   "lighting": "look6",
+   "layers": [
+    "SEG2-1704-1909-51c50d8d44005b3e"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3817,
+   "end": 3820,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S25 exchange",
+   "lighting": "look6",
+   "layers": [
+    "SEG2-1704-1909-51c50d8d44005b3e"
+   ],
+   "guard_frame": 954,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 3820,
+   "end": 3960,
+   "tag": "SEG2",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B00",
+   "lighting": "original",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3960,
+   "end": 3993,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B00",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 3993,
+   "end": 3996,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B00",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 998,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 3996,
+   "end": 4049,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B01",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4049,
+   "end": 4052,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B01",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1012,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4052,
+   "end": 4057,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B02",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4057,
+   "end": 4060,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B02",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1014,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4060,
+   "end": 4353,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B03",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4353,
+   "end": 4356,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B03",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1088,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4356,
+   "end": 4401,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B04",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4401,
+   "end": 4404,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B04",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1100,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4404,
+   "end": 4461,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B05",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4461,
+   "end": 4464,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B05",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1115,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4464,
+   "end": 4613,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B06",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4613,
+   "end": 4616,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B06",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1153,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 4616,
+   "end": 4664,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B07",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4664,
+   "end": 4740,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B08",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4740,
+   "end": 4888,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B09",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4888,
+   "end": 4944,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B10",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 4944,
+   "end": 5045,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B11",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5045,
+   "end": 5048,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B11",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1261,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 5048,
+   "end": 5160,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B12",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5160,
+   "end": 5344,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B13",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5344,
+   "end": 5536,
+   "tag": "SHIELD",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "B14",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5536,
+   "end": 5540,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C0",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5540,
+   "end": 5630,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C0",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-2770-2865-f4ffc327a81117c4"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5630,
+   "end": 5729,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C0",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-2815-2865-1dfe1c2486c9a105",
+    "SEG3-2770-2865-f4ffc327a81117c4"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5729,
+   "end": 5732,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C0",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-2815-2865-1dfe1c2486c9a105",
+    "SEG3-2770-2865-f4ffc327a81117c4"
+   ],
+   "guard_frame": 1432,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 5732,
+   "end": 5825,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C1",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5825,
+   "end": 5828,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C1",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1456,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 5828,
+   "end": 5916,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C2",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 5916,
+   "end": 6056,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C2",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-2958-3027-8b8c3a3d1e365a6c"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 6056,
+   "end": 6336,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C2",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 6336,
+   "end": 6384,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C3",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 6384,
+   "end": 6468,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C4",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 6468,
+   "end": 6588,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.75,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 6588,
+   "end": 7072,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7072,
+   "end": 7112,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-3536-3599-a2848afa50b7c1b7"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7112,
+   "end": 7200,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-3556-3685-b37472f402162885",
+    "SEG3-3536-3599-a2848afa50b7c1b7"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7200,
+   "end": 7238,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-3556-3685-b37472f402162885"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7238,
+   "end": 7244,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-3556-3685-b37472f402162885",
+    "SEG3-3619-3621-b99f74360bc7c82a"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7244,
+   "end": 7372,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [
+    "SEG3-3556-3685-b37472f402162885"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7372,
+   "end": 7532,
+   "tag": "SEG3",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG3 C5",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7532,
+   "end": 7689,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C00",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7689,
+   "end": 7692,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C00",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1922,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 7692,
+   "end": 7716,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C01",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7716,
+   "end": 7841,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "SEG4_C02",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 7841,
+   "end": 7844,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "SEG4_C02",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 1960,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 7844,
+   "end": 8013,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "SEG4_C03",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8013,
+   "end": 8016,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "SEG4_C03",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2003,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 8016,
+   "end": 8164,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.85,
+   "camera": "SEG4_C04",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8164,
+   "end": 8168,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_BLACK",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8168,
+   "end": 8417,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C05",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8417,
+   "end": 8420,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C05",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2104,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 8420,
+   "end": 8504,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C06",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8504,
+   "end": 8633,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C07",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8633,
+   "end": 8636,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C07",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2158,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 8636,
+   "end": 8712,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C08",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8712,
+   "end": 8921,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C08",
+   "lighting": "look6",
+   "layers": [
+    "SEG4-4356-4461-142e6379425b2405"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 8921,
+   "end": 8924,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C08",
+   "lighting": "look6",
+   "layers": [
+    "SEG4-4356-4461-142e6379425b2405"
+   ],
+   "guard_frame": 2230,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 8924,
+   "end": 9076,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C09",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9076,
+   "end": 9205,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C10",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9205,
+   "end": 9208,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C10",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2301,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 9208,
+   "end": 9308,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C11",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9308,
+   "end": 9609,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "SEG4_C11",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9609,
+   "end": 9612,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "SEG4_C11",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2402,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 9612,
+   "end": 9644,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "SEG4_C12",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9644,
+   "end": 9789,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C12",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9789,
+   "end": 9792,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C12",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2447,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 9792,
+   "end": 9837,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C13",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9837,
+   "end": 9840,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C13",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2459,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 9840,
+   "end": 9968,
+   "tag": "SEG4",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "SEG4_C14",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 9968,
+   "end": 10141,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1 2492 determined face",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10141,
+   "end": 10144,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1 2492 determined face",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 2535,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 10144,
+   "end": 10184,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "S2 2536 whip sword lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5072-5091-555df56bec3c0fd2"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10184,
+   "end": 10206,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 2536 whip sword lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10206,
+   "end": 10228,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 2536 whip sword lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5103-5113-0e28d0304b6311a4"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10228,
+   "end": 10417,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 2536 whip sword lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10417,
+   "end": 10420,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 2536 whip sword lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d"
+   ],
+   "guard_frame": 2604,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 10420,
+   "end": 10432,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "S3 2605 reverse lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5210-5215-c6d8959a013a90fc",
+    "SEG5-5210-5369-74b1613dc94f15fc",
+    "SEG5-5210-5369-a1c5128f91415fcf"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10432,
+   "end": 10444,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.88,
+   "camera": "S3 2605 reverse lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5210-5369-74b1613dc94f15fc",
+    "SEG5-5210-5369-a1c5128f91415fcf"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10444,
+   "end": 10456,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 0.88,
+   "shadow_scale": 0.792,
+   "camera": "S3 2605 reverse lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5210-5369-74b1613dc94f15fc",
+    "SEG5-5210-5369-a1c5128f91415fcf"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10456,
+   "end": 10737,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.9,
+   "camera": "S3 2605 reverse lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5210-5369-74b1613dc94f15fc",
+    "SEG5-5210-5369-a1c5128f91415fcf"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 10737,
+   "end": 10740,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.9,
+   "camera": "S3 2605 reverse lock",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5072-5369-1d0b74f718ad952d",
+    "SEG5-5210-5369-74b1613dc94f15fc",
+    "SEG5-5210-5369-a1c5128f91415fcf"
+   ],
+   "guard_frame": 2684,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 10740,
+   "end": 11193,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.9,
+   "camera": "S4 2685 diagonal lunge",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5370-5597-6d62478443bff506",
+    "SEG5-5370-5597-8eb5f2b6249dd479",
+    "SEG5-5370-5597-90f62719371d5555"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 11193,
+   "end": 11196,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 0.9,
+   "camera": "S4 2685 diagonal lunge",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5370-5597-6d62478443bff506",
+    "SEG5-5370-5597-8eb5f2b6249dd479",
+    "SEG5-5370-5597-90f62719371d5555"
+   ],
+   "guard_frame": 2798,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 11196,
+   "end": 11549,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S5 2799 slippers teaser",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5598-5775-0d19484b3c9f3c22",
+    "SEG5-5598-5775-15d94dcbb7c6d4b3"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 11549,
+   "end": 11552,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S5 2799 slippers teaser",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5598-5775-0d19484b3c9f3c22",
+    "SEG5-5598-5775-15d94dcbb7c6d4b3"
+   ],
+   "guard_frame": 2887,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 11552,
+   "end": 11673,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5776-5837-7edeba2a927f9d7d"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 11673,
+   "end": 11676,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "lighting": "look6",
+   "layers": [
+    "SEG5-5776-5837-7edeba2a927f9d7d"
+   ],
+   "guard_frame": 2918,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 11676,
+   "end": 11920,
+   "tag": "SEG5",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S7 2919 red collar reaction",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 11920,
+   "end": 12117,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1 2980 Dracaene CU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-5960-6059-a12bae04895db59f"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12117,
+   "end": 12120,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S1 2980 Dracaene CU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-5960-6059-a12bae04895db59f"
+   ],
+   "guard_frame": 3029,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 12120,
+   "end": 12138,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 3030 father MCU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6060-6179-5e88ee06b304c483"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12138,
+   "end": 12336,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 3030 father MCU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6060-6179-5e88ee06b304c483",
+    "SEG6-6069-6167-1f90651fda9b0e4c"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12336,
+   "end": 12357,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 3030 father MCU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6060-6179-5e88ee06b304c483"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12357,
+   "end": 12360,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S2 3030 father MCU",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6060-6179-5e88ee06b304c483"
+   ],
+   "guard_frame": 3089,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 12360,
+   "end": 12489,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S3 3090 Eldreda side CU",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12489,
+   "end": 12492,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S3 3090 Eldreda side CU",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 3122,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 12492,
+   "end": 12973,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S4 3123 group wide",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 12973,
+   "end": 12976,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S4 3123 group wide",
+   "lighting": "look6",
+   "layers": [],
+   "guard_frame": 3243,
+   "guard_order": "before_lighting"
+  },
+  {
+   "start": 12976,
+   "end": 13525,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S5 3244 father snap",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6488-6763-ce693e6365fa8d2e"
+   ],
+   "guard_frame": null,
+   "guard_order": null
+  },
+  {
+   "start": 13525,
+   "end": 13528,
+   "tag": "SEG6",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": "S5 3244 father snap",
+   "lighting": "look6",
+   "layers": [
+    "SEG6-6488-6763-ce693e6365fa8d2e"
+   ],
+   "guard_frame": 3381,
+   "guard_order": "after_layers"
+  },
+  {
+   "start": 13528,
+   "end": 13768,
+   "tag": "TAIL",
+   "offset": 0,
+   "factor": 1.0,
+   "shadow_scale": 1.0,
+   "camera": null,
+   "lighting": "white",
+   "layers": [],
+   "guard_frame": null,
+   "guard_order": null
+  }
+ ]
+}

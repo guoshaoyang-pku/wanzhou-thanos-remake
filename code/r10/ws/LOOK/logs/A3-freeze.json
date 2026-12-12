@@ -1,0 +1,28 @@
+{
+  "shot": "A3",
+  "actions_before": "1081f0b40e28bcc031e861787805ba04048776fa40e8fea0f743e6203f74d9e8",
+  "actions_after": "1081f0b40e28bcc031e861787805ba04048776fa40e8fea0f743e6203f74d9e8",
+  "camera_before": "95b48a1643be4cb4f209eb31a833c1917404f5f5ef7d8ec62d36ab44e512bfde",
+  "camera_after": "95b48a1643be4cb4f209eb31a833c1917404f5f5ef7d8ec62d36ab44e512bfde",
+  "skin_materials": [
+    "\u4f53\u808c+",
+    "\u624b",
+    "\u624b\u808c+",
+    "\u808c\u4e0a",
+    "\u808c\u4e0a.001",
+    "\u808c\u4e0b",
+    "\u808c\u4e0b.001",
+    "\u8116",
+    "\u8116.001",
+    "\u8116.002",
+    "\u8116\u808c+",
+    "\u989c",
+    "\u989c.001",
+    "\u989c.002"
+  ],
+  "new_environment_objects": 49,
+  "range": [
+    1,
+    75
+  ]
+}

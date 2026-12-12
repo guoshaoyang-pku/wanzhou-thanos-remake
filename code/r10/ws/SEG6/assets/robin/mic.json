@@ -1,0 +1,14 @@
+{
+ "pmx": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG6/assets/robin_src/base/知更鸟/知更鸟_麦克风.pmx",
+ "root": "SB_ROBIN_MIC",
+ "collection": "CHAR_ROBIN_MIC",
+ "bones": 46,
+ "top_z": 1.4801772832870483,
+ "meshes": [
+  [
+   "知更鸟_麦克风_mesh",
+   2572
+  ]
+ ],
+ "blender": "4.5.17 LTS"
+}

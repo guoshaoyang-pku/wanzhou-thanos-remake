@@ -1,0 +1,142 @@
+[
+  {
+    "t": 2492.5,
+    "native": 2492.5,
+    "camera": "S1 2492 determined face",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2535.5,
+    "native": 2535.5,
+    "camera": "S1 2492 determined face",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2536.5,
+    "native": 2536.5,
+    "camera": "S2 2536 whip sword lock",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2604.5,
+    "native": 2604.5,
+    "camera": "S2 2536 whip sword lock",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2605.5,
+    "native": 2605.5,
+    "camera": "S3 2605 reverse lock",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2735.5,
+    "native": 2735.5,
+    "camera": "S4 2685 diagonal lunge",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 2978.5,
+    "native": 2978.5,
+    "camera": "S7 2919 red collar reaction",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  }
+]

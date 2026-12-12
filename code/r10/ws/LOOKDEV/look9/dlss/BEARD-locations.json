@@ -1,0 +1,54 @@
+{
+  "scene_sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+  "master": "/data/r10render/look3/look8-4k60/assemblies/b564a869d04039f6/delivery/R10-look8-check.mp4",
+  "rows": [
+    {
+      "frame": 3058,
+      "tick": 6116,
+      "best_edge_match_tick": 6116,
+      "edge_correlation": 0.9894735959885084,
+      "mean_abs_rgb_8bit": 0.9480904936790466,
+      "median_luma_delta": -0.6430000066757202
+    },
+    {
+      "frame": 3059,
+      "tick": 6118,
+      "best_edge_match_tick": 6118,
+      "edge_correlation": 0.985327427972562,
+      "mean_abs_rgb_8bit": 0.9565419554710388,
+      "median_luma_delta": -0.6430000066757202
+    },
+    {
+      "frame": 3060,
+      "tick": 6120,
+      "best_edge_match_tick": 6120,
+      "edge_correlation": 0.9849001211986649,
+      "mean_abs_rgb_8bit": 0.9812192320823669,
+      "median_luma_delta": -0.6430000066757202
+    },
+    {
+      "frame": 3061,
+      "tick": 6122,
+      "best_edge_match_tick": 6122,
+      "edge_correlation": 0.9885157683475052,
+      "mean_abs_rgb_8bit": 0.9756693243980408,
+      "median_luma_delta": -0.6430000066757202
+    },
+    {
+      "frame": 3062,
+      "tick": 6124,
+      "best_edge_match_tick": 6124,
+      "edge_correlation": 0.9881179808175892,
+      "mean_abs_rgb_8bit": 0.9784985184669495,
+      "median_luma_delta": -0.6430000066757202
+    },
+    {
+      "frame": 3063,
+      "tick": 6126,
+      "best_edge_match_tick": 6126,
+      "edge_correlation": 0.9897106928330273,
+      "mean_abs_rgb_8bit": 0.9421657919883728,
+      "median_luma_delta": -0.6430000066757202
+    }
+  ]
+}

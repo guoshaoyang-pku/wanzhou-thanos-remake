@@ -1,0 +1,104 @@
+{
+ "tag": "A2",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/A2_in.blend",
+ "range": [
+  1,
+  48
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/A2.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 1,
+   "end": 48,
+   "calib": 24,
+   "ov": {
+    "light": {
+     "fog_density": 0.0008,
+     "sun_screen": [
+      0.06,
+      0.95
+     ],
+     "fstop": 8.0
+    },
+    "grade": {
+     "beams": 0.3,
+     "ghosts": 0.3,
+     "streak": 0.2,
+     "bloom": 0.35,
+     "sat": 1.0,
+     "contrast": 1.2,
+     "sunglow": 2.5
+    },
+    "npr": {
+     "lref_mul": 0.65
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  24,
+  48
+ ],
+ "npr": {
+  "objects": [
+   "林德薇恩_mesh",
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "1": 1.5166
+  },
+  "lref_mul": {
+   "1": 0.65
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": -0.6,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.objects['LOOK2 luminous midgap'].hide_render",
+   "value": true,
+   "shots": {}
+  }
+ ],
+ "scale": [],
+ "light": [
+  {
+   "start": 1,
+   "end": 48,
+   "calib": 24,
+   "camera": "28mm ground observer",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_德蕾琪娜_mesh",
+   "dist": 2.067,
+   "fstop": 8.0,
+   "sun_screen": [
+    0.06,
+    0.95
+   ],
+   "fog": 0.0008,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0005,
+   "fast": false
+  }
+ ],
+ "cool": 1.7,
+ "grade": [
+  {
+   "start": 1,
+   "calib": 24,
+   "strength": 1.0,
+   "contrast": 1.2
+  }
+ ],
+ "fast_shots": [],
+ "fx_lights_volume_scaled": [],
+ "extra_lights": null,
+ "build_s": 39.6
+}

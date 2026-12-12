@@ -1,0 +1,10 @@
+{
+  "shots": {
+    "7":     { "light": { "fstop": 8, "fog_density": 0 }, "grade": { "bloom": 0.3 } },
+    "f1500": { "light": { "focus": "hero:SEG3_E_艾尔妲_mesh" }, "npr": { "lref_mul": 1.2 } }
+  },
+  "lights": [
+    { "name": "eld_fill", "type": "AREA", "shots": [5], "anchor": "hero:SEG3_E_艾尔妲_mesh",
+      "offset": [0.6, 0.3, 1.2], "color": [1, 0.9, 0.8], "energy": 40, "size": 0.8, "only": "heroes" }
+  ]
+}

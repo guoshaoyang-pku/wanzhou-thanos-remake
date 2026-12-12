@@ -1,0 +1,446 @@
+{
+  "recipe": "76ff9eb4439ec635385f63070fc99f76a23147aa63b16f2b996d8157f40b2f2c",
+  "chunks": {
+    "SEG5_5052_5083": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5052_5083",
+      "sha256": "d781fe0693d05841ac457ac13faef8e4687c40da4ecf47bcc82c8cd9b547c0c0",
+      "base_sha256": "2b19b76e5e115bf485b38adbe5439cc4734e533b1a0ec1e1f77f3019b587bc36",
+      "changed_ticks": [
+        "5071"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5052_5083.json"
+    },
+    "SEG4_3838_3861": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_3838_3861",
+      "sha256": "c60f4483e69ec19ccde26b52a24e5ec830d2a57b074451b8d71bc002539dc21b",
+      "base_sha256": "8a980f229d20eaacfbbb4ac76ec9b887bb85640c8b9d774bd97d241105a4b380",
+      "changed_ticks": [
+        "3845"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_3838_3861.json"
+    },
+    "SEG3_2896_2927": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG3_2896_2927",
+      "sha256": "06c53edc6232ae8c2aa7e3ab4a64b66633fb527015b7ac6ac6fa1f8663affd87",
+      "base_sha256": "113bf4975a02f89ebac087c8849a710280d08b5e76fc4531b71723e9c046c7fe",
+      "changed_ticks": [
+        "2913"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG3_2896_2927.json"
+    },
+    "SEG2_1914_1945": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1914_1945",
+      "sha256": "d9a411a6ff926b99cf601117360f0bed38e694654b2a704662e27912ee1c9f3e",
+      "base_sha256": "d9a411a6ff926b99cf601117360f0bed38e694654b2a704662e27912ee1c9f3e",
+      "changed_ticks": [
+        "1914",
+        "1915",
+        "1916",
+        "1917",
+        "1918",
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1923",
+        "1924",
+        "1925",
+        "1926",
+        "1927",
+        "1928",
+        "1929",
+        "1930",
+        "1931",
+        "1932",
+        "1933",
+        "1934",
+        "1935",
+        "1936",
+        "1937",
+        "1938",
+        "1939",
+        "1940",
+        "1941",
+        "1942",
+        "1943",
+        "1944",
+        "1945"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1914_1945.json"
+    },
+    "SEG2_1946_1977": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1946_1977",
+      "sha256": "f08620100527153a11fa4fadeeeb50c9a33c782d875a82a8143a00a2ffc4250b",
+      "base_sha256": "f08620100527153a11fa4fadeeeb50c9a33c782d875a82a8143a00a2ffc4250b",
+      "changed_ticks": [
+        "1946",
+        "1947",
+        "1948",
+        "1949",
+        "1950",
+        "1951",
+        "1952",
+        "1953",
+        "1954",
+        "1955",
+        "1956",
+        "1957",
+        "1958",
+        "1959",
+        "1960",
+        "1961",
+        "1962",
+        "1963",
+        "1964",
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1971",
+        "1972",
+        "1973",
+        "1974",
+        "1975",
+        "1976",
+        "1977"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1946_1977.json"
+    },
+    "SEG2_1978_1979": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1978_1979",
+      "sha256": "c8ee8fc7e36215a885ad72802640e651e7b5a9a44350e3be2f9a761aa0b6f4ab",
+      "base_sha256": "c8ee8fc7e36215a885ad72802640e651e7b5a9a44350e3be2f9a761aa0b6f4ab",
+      "changed_ticks": [
+        "1978",
+        "1979"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1978_1979.json"
+    },
+    "SEG3_2864_2895": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG3_2864_2895",
+      "sha256": "e5958d5e104d849ed50709d469ca30a8ec179a0a44395167d893212cef73d140",
+      "base_sha256": "8083eff7e1c2ba72fe1229f8c476915017eea066e7dbfdec1e06fba44086bf4f",
+      "changed_ticks": [
+        "2865"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG3_2864_2895.json"
+    },
+    "SEG1_696_727": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG1_696_727",
+      "sha256": "f16374e0987578320d3512c928771a7ac990ce471443261171ffeb67139bf464",
+      "base_sha256": "8073ba073f97990e7d22867edcff9a844432020dd49d15f9ccd6d10a53c96e85",
+      "changed_ticks": [
+        "725"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG1_696_727.json"
+    },
+    "SHIELD_1980_2011": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_1980_2011",
+      "sha256": "41c28564b6f93e35360564fe59e9e91790463f949ee51950387d084f8418a092",
+      "base_sha256": "5383cd28d40bb44be9d2a40eb0adec6fa09e26e78ada440a361a1eb22b75a28f",
+      "changed_ticks": [
+        "1997"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_1980_2011.json"
+    },
+    "SEG2_1556_1587": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1556_1587",
+      "sha256": "1cdfa1d7604a54beec229f0dfd912b9d69537b3928ed9b2635ef974e2f7e4062",
+      "base_sha256": "8bc70923fd1748d18e9a60d3c67dca9874e6adb8bc42dbbed42e6878e0eba805",
+      "changed_ticks": [
+        "1557"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1556_1587.json"
+    },
+    "SHIELD_2012_2043": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2012_2043",
+      "sha256": "ad203f21595cc3bff533e495ea47c150455a58e7aa76915930e09ccc91d0a87c",
+      "base_sha256": "a1f33d37c2a49795e88473f79bc385fde45f8992b71269d21f6e2d414efe4a24",
+      "changed_ticks": [
+        "2025",
+        "2029"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2012_2043.json"
+    },
+    "SEG2_1588_1619": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1588_1619",
+      "sha256": "3ddbfc2f1430d5852a62850eddb92e853f0ffd3c1f377a78e07caa8d6f6c6690",
+      "base_sha256": "5a7a88daaade497cc8ffe9ce18cfc0775a30f9c59cde30d82323c8fcc8b3ebed",
+      "changed_ticks": [
+        "1591"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1588_1619.json"
+    },
+    "SEG4_3910_3933": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_3910_3933",
+      "sha256": "4d4c77cb5d127e25f0ef7008162e85e761291dc4dfbd2e2542c4bd870fdbf40b",
+      "base_sha256": "14bd424d9d188b509afec7ece994af72b95c1173b5a1b77506b0971edb12e9c7",
+      "changed_ticks": [
+        "3921"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_3910_3933.json"
+    },
+    "CLASH_1102_1133": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1102_1133",
+      "sha256": "9aa2b61e127d26db22ed189e2c2236e8a9a614c87cad6056916cecaa38899057",
+      "base_sha256": "d3d2fb693305e292e4eafde71bd07d1c86696bc16287d6e4489579fb2ce2fdeb",
+      "changed_ticks": [
+        "1125"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1102_1133.json"
+    },
+    "SHIELD_2172_2203": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2172_2203",
+      "sha256": "39404004a1b7c56ed8bc4a17d16170e4371b00dfa0c6f57230c6821a8aa442f7",
+      "base_sha256": "6e5feb48db006edf6dc459a3696ece6776b254b19313ad1493f93dcad43978e1",
+      "changed_ticks": [
+        "2177",
+        "2201"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2172_2203.json"
+    },
+    "SEG2_1652_1683": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1652_1683",
+      "sha256": "d811246f55cf9cbe86cd76d42b69f183fc0e5e03efacb9fff44ad6c7a3582667",
+      "base_sha256": "c562516c01c438e961258a53a7a90e56281db731c1a267e9ff4e300c44c9e03b",
+      "changed_ticks": [
+        "1671"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1652_1683.json"
+    },
+    "SHIELD_2204_2235": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2204_2235",
+      "sha256": "121bb63ff957844456443a0055fad4db804ad62f7da899532e088a891aecdcdb",
+      "base_sha256": "2bd0fbc32a129b04616772e1085092bcf4c1a3e73f379882b3204438ea40efd7",
+      "changed_ticks": [
+        "2231"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2204_2235.json"
+    },
+    "SEG2_1882_1913": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/results/SEG2_1882_1913",
+      "sha256": "bb1b5b0b19a2bc44f3c790cfe5ed178e5e626326d117aae4254219b66381ef38",
+      "base_sha256": "bb1b5b0b19a2bc44f3c790cfe5ed178e5e626326d117aae4254219b66381ef38",
+      "changed_ticks": [
+        "1909",
+        "1910",
+        "1911",
+        "1912",
+        "1913"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1882_1913.json"
+    },
+    "SEG4_4006_4029": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4006_4029",
+      "sha256": "e71b6d9ff29ee03c53f1fe48534e11a2aea285ec8ce20e342d96dfa877ffaa1a",
+      "base_sha256": "4d536df967390053052ec9a535dae5b0a7f6a72fb66e31c07e2ba0e6e0eda237",
+      "changed_ticks": [
+        "4007"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4006_4029.json"
+    },
+    "SEG2_1684_1715": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG2_1684_1715",
+      "sha256": "ba786a155d6d96760da197d9fe9f7268fb89782b123e31177fcb177c37ce41f7",
+      "base_sha256": "5dbe308d8c01dfc9e5c064e2114456cdc4090ec78082f0aca62b440c47c5c4fb",
+      "changed_ticks": [
+        "1703"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG2_1684_1715.json"
+    },
+    "CLASH_1166_1197": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1166_1197",
+      "sha256": "a9fd880363fb9a0f650ba2ecaf9937fd5880ca3bf1d6ac664378372018df5685",
+      "base_sha256": "6c63e8ac3cea3122f5b63dc7f9b79be48fefcc744475cd216830c9b725f47da5",
+      "changed_ticks": [
+        "1175"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1166_1197.json"
+    },
+    "SHIELD_2300_2331": {
+      "host": "5090dv25",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2300_2331",
+      "sha256": "d6e93982eaad3c2cd96d4a9c4d8939b77bc429c83649263131de52c4d2246ab7",
+      "base_sha256": "96d784b4d58649b024a81eb94520cda957482abdb725a6c5520c611c8538e9f9",
+      "changed_ticks": [
+        "2307"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2300_2331.json"
+    },
+    "SEG5_5340_5371": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5340_5371",
+      "sha256": "3b7e8d60114e79f141a5df59d970f81ca8b064a4b58c3cd9cd4ac84228a762ef",
+      "base_sha256": "b99f6980d056ca5042b44370ff5eb883cbc76b88ed839c12062ec64f453adba6",
+      "changed_ticks": [
+        "5369"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5340_5371.json"
+    },
+    "CLASH_1390_1421": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/CLASH_1390_1421",
+      "sha256": "6ef828dd073aee591ac8039d90b9b01ecd95b8defc16e2019f310953c27e1e65",
+      "base_sha256": "366de3f7f6be6975ab06991aac04c8702960116ffb51221c6fdd0a652a0c34c5",
+      "changed_ticks": [
+        "1403"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/CLASH_1390_1421.json"
+    },
+    "SEG4_4198_4221": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4198_4221",
+      "sha256": "7f7774bc46f952aba6dad17b59510c4706a65a72e90e92a642226c3a7d4be54e",
+      "base_sha256": "2f8f3e75dade4c1b1f2ac0988cd9c4fe4bcab14fe5f48b07e83dbdb2549b6ea3",
+      "changed_ticks": [
+        "4209"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4198_4221.json"
+    },
+    "SEG4_4294_4317": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4294_4317",
+      "sha256": "d5b376f6622e092afdc3422dcb816e3aced74361be7d44590b1e419872d414f8",
+      "base_sha256": "b0d82e2cbd7d38a48b675226a27928df0fb1764615764c9a01285033fb27bcc5",
+      "changed_ticks": [
+        "4317"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4294_4317.json"
+    },
+    "SHIELD_2492_2523": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SHIELD_2492_2523",
+      "sha256": "75252d3d821d29ab5420a3dc5bc51298e164bd551870c858fc363ccdf210e107",
+      "base_sha256": "48d49f834c48461653ee5bc049431f6bcbfb91a467f6af638f51e887f7378ac5",
+      "changed_ticks": [
+        "2523"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SHIELD_2492_2523.json"
+    },
+    "SEG5_5596_5627": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5596_5627",
+      "sha256": "6ae1605b3e9e3434a6362b5eed90483fb76def1550e06d824eec9843f6c2e127",
+      "base_sha256": "5ab5fe60a608d947ab90ef53adfedc34e625a8ca657d279cd121879aa5299ad6",
+      "changed_ticks": [
+        "5597"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5596_5627.json"
+    },
+    "SEG6_6486_6497": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG6_6486_6497",
+      "sha256": "34d0a44aa00b241f20442548da4838a13a530017e7f3faaf77f32dbb794b99a5",
+      "base_sha256": "6f9950b40c6362d8a9d1a8b4e23f355149387fb1d168714fec9213fa7a9af4ed",
+      "changed_ticks": [
+        "6487"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG6_6486_6497.json"
+    },
+    "SEG4_4438_4461": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4438_4461",
+      "sha256": "921a46c20aacfc7bbd729268be405d18a864eb1a6c16034ac2ff0be53d4870f6",
+      "base_sha256": "2a52d1bee416a5d48d036b35fc9f0bb4626d9179fe3a3414f8adf61628ed15c7",
+      "changed_ticks": [
+        "4461"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4438_4461.json"
+    },
+    "SEG5_5820_5851": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5820_5851",
+      "sha256": "4ca2b7d1e1c83a3333fa101e9e0d50726d5bc004234311cdafe996d66118d565",
+      "base_sha256": "027366bf8d8e219f1a181aca9dbc2bbc5c6090972f13b39833824cef0240ddec",
+      "changed_ticks": [
+        "5837"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5820_5851.json"
+    },
+    "SEG5_5756_5787": {
+      "host": "5090dv26",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG5_5756_5787",
+      "sha256": "4730cf2a4800672204b7c29125ae6cb4e34b65e3c2a1a4984dc60c217d528f56",
+      "base_sha256": "add222a9761779ffeae93e193f59adce18172c9c1da5970269c892ccc110375e",
+      "changed_ticks": [
+        "5775"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG5_5756_5787.json"
+    },
+    "SEG6_6234_6245": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG6_6234_6245",
+      "sha256": "b0cdc64f138116c302652dbd680d6f4062ad8991605105d7b224b53baaf5fd78",
+      "base_sha256": "b0cdc64f138116c302652dbd680d6f4062ad8991605105d7b224b53baaf5fd78",
+      "changed_ticks": [
+        "6245"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG6_6234_6245.json"
+    },
+    "SEG4_4582_4605": {
+      "host": "5090dv24",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4582_4605",
+      "sha256": "fe0c1f4f2e79099c1c1ac06e42fa062fc4f0bce6d1d8419666752058fc9457bc",
+      "base_sha256": "bae34214a23e63509b82597eac0ebc532911e9442570eb12c140df1f75b87cbf",
+      "changed_ticks": [
+        "4603"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4582_4605.json"
+    },
+    "SEG4_4918_4941": {
+      "host": "5090dv22",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4918_4941",
+      "sha256": "d4325c477d4e3b3cb07bd59be1ab278f0ecff6ef34af8ad7a8442b0390515488",
+      "base_sha256": "e9baf1f7a68c763102afd6e8f0dd962965c396f7c9953ecdd208590537b9ffcc",
+      "changed_ticks": [
+        "4919"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4918_4941.json"
+    },
+    "SEG4_4894_4917": {
+      "host": "5090dv27",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4894_4917",
+      "sha256": "9304f1f6cfd67be883530fd7bf62c4fde36f265945afd8ba16cdd990d59671a1",
+      "base_sha256": "5bfa69c141124323f06840763a9fcafd6ee9c6d77256e8e34f4bd234eea45e3c",
+      "changed_ticks": [
+        "4895"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4894_4917.json"
+    },
+    "SEG4_4798_4821": {
+      "host": "5090dv23",
+      "remote": "/data/r10render/look3/look6-4k60/overrides/shot-repair-v1/results/SEG4_4798_4821",
+      "sha256": "ee219d5d09c6bc70442b9c76bebec019095a96d6b93ceeefc10c1c87d8246e74",
+      "base_sha256": "02ce2030caa1290f54f140cfd29ae5f719028599bb6faab4e34bbf6d7e2d7123",
+      "changed_ticks": [
+        "4805"
+      ],
+      "evidence": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look6-4k60/shot-overrides/receipts/SEG4_4798_4821.json"
+    }
+  },
+  "integer_original_lighting": 35,
+  "half_original_lighting": 35
+}

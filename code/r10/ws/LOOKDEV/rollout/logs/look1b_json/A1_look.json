@@ -1,0 +1,49 @@
+{
+ "tag": "A1",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/merge/open_v3/A1_env.blend",
+ "range": [
+  1,
+  106
+ ],
+ "shots": [
+  {
+   "start": 1,
+   "end": 106,
+   "calib": 53
+  }
+ ],
+ "npr": {
+  "objects": [],
+  "lref": {
+   "1": 1.0
+  }
+ },
+ "light": [
+  {
+   "start": 1,
+   "end": 106,
+   "calib": 53,
+   "camera": "Camera",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.737,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 1,
+   "calib": 53,
+   "strength": 0.75,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 4.1
+}

@@ -1,0 +1,1682 @@
+{
+ "changed_native_ticks": 716,
+ "compute_native_ticks": 820,
+ "dlaa_output_intervals": [
+  [
+   1486,
+   1522
+  ],
+  [
+   2770,
+   2866
+  ],
+  [
+   2958,
+   3083
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5141
+  ],
+  [
+   5210,
+   5598
+  ]
+ ],
+ "temporal_only_ticks": 104,
+ "reused_packets": 6064,
+ "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "remote_source": "/data/r10render/look3/look11-4k60/delivery/R10-full-look11-4K60-HEVC.mp4",
+ "previous_native_sha256": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+ "baseline_dlaa_sha256": "710eba839fb233a6e5b5e0f48a4f1556daba88dd1c31f9e2994fddc2bdf9ab1c",
+ "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+ "approved_ranges": [
+  [
+   1486,
+   1522
+  ],
+  [
+   2770,
+   2866
+  ],
+  [
+   2958,
+   3028
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5092
+  ],
+  [
+   5210,
+   5370
+  ],
+  [
+   5370,
+   5598
+  ]
+ ],
+ "native_encoding_ranges": [
+  [
+   1486,
+   1524
+  ],
+  [
+   2770,
+   2896
+  ],
+  [
+   2958,
+   3056
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5103
+  ],
+  [
+   5210,
+   5598
+  ]
+ ],
+ "source_effective_intervals": [
+  [
+   1486,
+   1524
+  ],
+  [
+   2770,
+   2896
+  ],
+  [
+   2958,
+   3056
+  ],
+  [
+   4356,
+   4462
+  ],
+  [
+   5072,
+   5103
+  ],
+  [
+   5210,
+   5598
+  ]
+ ],
+ "native_outside_proven": 6097,
+ "actual_cuts": [
+  0,
+  212,
+  308,
+  458,
+  664,
+  726,
+  810,
+  974,
+  1126,
+  1176,
+  1404,
+  1414,
+  1460,
+  1522,
+  1558,
+  1592,
+  1672,
+  1704,
+  1910,
+  1980,
+  1998,
+  2026,
+  2030,
+  2178,
+  2202,
+  2232,
+  2308,
+  2332,
+  2370,
+  2444,
+  2472,
+  2524,
+  2580,
+  2672,
+  2768,
+  2866,
+  2914,
+  3168,
+  3192,
+  3234,
+  3766,
+  3846,
+  3858,
+  3922,
+  4008,
+  4082,
+  4084,
+  4210,
+  4252,
+  4318,
+  4462,
+  4538,
+  4604,
+  4806,
+  4896,
+  4920,
+  4984,
+  5072,
+  5210,
+  5370,
+  5598,
+  5776,
+  5838,
+  5960,
+  6060,
+  6180,
+  6246,
+  6488,
+  6764
+ ],
+ "kick": {
+  "pass": "SEG5-5210-5369-a1c5128f91415fcf",
+  "pass_sha256": "ad6703b9b553349199e94543b20c80fd0af9a0db67b0ad4874bee0d1d3504a11",
+  "assets": {
+   "kick.py": "67a50f40c74ddb2102a57b9e4c35185387e4c18f761b117bf04140c6b786e103",
+   "kick.json": "961fa958662ede1ccd676659528a7a5b25b9d07ba0aef07839952e8d79f97f85",
+   "teeth.py": "5b3985952ac7c8401443705deef7e386f59b5d4f4f5764d183175d2ab1fb5031"
+  }
+ },
+ "native_delivery_sha256": "38f77010d6b3cc3f75e453a9c5250a881f7289f4da273358f0cf317f469bd71f",
+ "parts": [
+  {
+   "baseline_start": 0,
+   "baseline_end": 106,
+   "baseline_guide_start": 0,
+   "start": 0,
+   "end": 106,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "419d717e0efac88d5410c64fff63a51653b18f2b9ff6ab8c30485d1e018dbda2",
+    "first_packet_in_source": 0,
+    "copied_packets": 106
+   }
+  },
+  {
+   "baseline_start": 106,
+   "baseline_end": 212,
+   "baseline_guide_start": 90,
+   "start": 106,
+   "end": 212,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "16f5f55c628f2729feecb024a9853c81c1986486594b974fc9319c966b792d8e",
+    "first_packet_in_source": 0,
+    "copied_packets": 106
+   }
+  },
+  {
+   "baseline_start": 212,
+   "baseline_end": 308,
+   "baseline_guide_start": 212,
+   "start": 212,
+   "end": 308,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "c0a6ba490decb24d12f76b43a76d10f649a8fa675ffd6d10de11032464f4e8ce",
+    "first_packet_in_source": 0,
+    "copied_packets": 96
+   }
+  },
+  {
+   "baseline_start": 308,
+   "baseline_end": 383,
+   "baseline_guide_start": 308,
+   "start": 308,
+   "end": 383,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "6cab231306da6319c2c107ccbf77b451b3f384c36f4b886924018435ffff9291",
+    "first_packet_in_source": 0,
+    "copied_packets": 75
+   }
+  },
+  {
+   "baseline_start": 383,
+   "baseline_end": 458,
+   "baseline_guide_start": 367,
+   "start": 383,
+   "end": 458,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "04b29c732adc9f8125a8a691a9f9afc8ca4ac9189d0de52ae034736e881615fd",
+    "first_packet_in_source": 0,
+    "copied_packets": 75
+   }
+  },
+  {
+   "baseline_start": 458,
+   "baseline_end": 561,
+   "baseline_guide_start": 458,
+   "start": 458,
+   "end": 561,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "a68f49170c4de7d16643cd7a11b818eefbd79dc0d46e3411ff52d687a2e6df0d",
+    "first_packet_in_source": 0,
+    "copied_packets": 103
+   }
+  },
+  {
+   "baseline_start": 561,
+   "baseline_end": 664,
+   "baseline_guide_start": 545,
+   "start": 561,
+   "end": 664,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "652a2dac5ed3c020d40e42a8a3693648f134b2fcba1d32204261657296cc36ee",
+    "first_packet_in_source": 0,
+    "copied_packets": 103
+   }
+  },
+  {
+   "baseline_start": 664,
+   "baseline_end": 726,
+   "baseline_guide_start": 664,
+   "start": 664,
+   "end": 726,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "adf53c149c7c0c0eb87a97b54f5484c6b6b782ea423761965750ae8e1a3367dc",
+    "first_packet_in_source": 0,
+    "copied_packets": 62
+   }
+  },
+  {
+   "baseline_start": 726,
+   "baseline_end": 810,
+   "baseline_guide_start": 726,
+   "start": 726,
+   "end": 810,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "6a586afdb4d873e564de8636fbcaa2199b6a08953e1c2ece54592a9030618310",
+    "first_packet_in_source": 0,
+    "copied_packets": 84
+   }
+  },
+  {
+   "baseline_start": 810,
+   "baseline_end": 892,
+   "baseline_guide_start": 810,
+   "start": 810,
+   "end": 892,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "7abda1080ae2165f76ecf59b614c5f7b8b54fc6651746814d164bb98bfd222bb",
+    "first_packet_in_source": 0,
+    "copied_packets": 82
+   }
+  },
+  {
+   "baseline_start": 892,
+   "baseline_end": 974,
+   "baseline_guide_start": 876,
+   "start": 892,
+   "end": 974,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "7fd8fd7210b58498fd2cf8da29256733607b96b7b07d47bbf5630fc8e5fb6d3e",
+    "first_packet_in_source": 0,
+    "copied_packets": 82
+   }
+  },
+  {
+   "baseline_start": 974,
+   "baseline_end": 1050,
+   "baseline_guide_start": 974,
+   "start": 974,
+   "end": 1050,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1314fd88bd2aa12f4dd45b19fb3c78868465d78c93764fbb006b84978b5f0e67",
+    "first_packet_in_source": 0,
+    "copied_packets": 76
+   }
+  },
+  {
+   "baseline_start": 1050,
+   "baseline_end": 1126,
+   "baseline_guide_start": 1034,
+   "start": 1050,
+   "end": 1126,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "c173619a40bab7a4279833b7293241f16ca98d44db379f1c4390fa8b35eee9c6",
+    "first_packet_in_source": 0,
+    "copied_packets": 76
+   }
+  },
+  {
+   "baseline_start": 1126,
+   "baseline_end": 1176,
+   "baseline_guide_start": 1126,
+   "start": 1126,
+   "end": 1176,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "4599dd168290d68a8297ec334a82479d319ac13b4afabb18226344334928dba1",
+    "first_packet_in_source": 0,
+    "copied_packets": 50
+   }
+  },
+  {
+   "baseline_start": 1176,
+   "baseline_end": 1290,
+   "baseline_guide_start": 1176,
+   "start": 1176,
+   "end": 1290,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "2f308ac3b92b13cb9d9b4f61fbd6f7b6bac882595ceda08ed0bc3c1b89ca0b32",
+    "first_packet_in_source": 0,
+    "copied_packets": 114
+   }
+  },
+  {
+   "baseline_start": 1290,
+   "baseline_end": 1404,
+   "baseline_guide_start": 1274,
+   "start": 1290,
+   "end": 1404,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "71af9bc1e03aa3a76a996e6b5d6db9d276c59d12990bbdcd9e157c02df418b56",
+    "first_packet_in_source": 0,
+    "copied_packets": 114
+   }
+  },
+  {
+   "baseline_start": 1404,
+   "baseline_end": 1414,
+   "baseline_guide_start": 1404,
+   "start": 1404,
+   "end": 1414,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "2b2f1a665fc35385112511bf26a666e2a5c08bb3cac10a7c29da32733f87daf7",
+    "first_packet_in_source": 0,
+    "copied_packets": 10
+   }
+  },
+  {
+   "baseline_start": 1414,
+   "baseline_end": 1460,
+   "baseline_guide_start": 1414,
+   "start": 1414,
+   "end": 1460,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "a0c1853a7e892513d25b224f51d18331d08e871bf6531ebfe92f2ec4d5baec09",
+    "first_packet_in_source": 0,
+    "copied_packets": 46
+   }
+  },
+  {
+   "baseline_start": 1460,
+   "baseline_end": 1522,
+   "baseline_guide_start": 1460,
+   "start": 1460,
+   "end": 1486,
+   "method": "copy_prefix",
+   "source": {
+    "retained_from_sha256": "8993e1b0826a4707671e14a7b04e67d53ec859280be7196322fa03d704a0c974",
+    "first_packet_in_source": 0,
+    "copied_packets": 26
+   }
+  },
+  {
+   "baseline_start": 1460,
+   "baseline_end": 1522,
+   "baseline_guide_start": 1460,
+   "start": 1486,
+   "end": 1522,
+   "method": "NGX",
+   "guide_start": 1460,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 1460,
+    "start": 1486,
+    "end": 1522,
+    "gpu": 3,
+    "pci": "0000:61:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 62,
+    "encoded_frames": 36,
+    "seconds": 48.401,
+    "guide_seconds": 1.547,
+    "file_sha256": "cd081e521a77efe6aa4bc159523284bf6da6277ac179b6aa4a8409dea46c4a22",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     1460
+    ]
+   }
+  },
+  {
+   "baseline_start": 1522,
+   "baseline_end": 1558,
+   "baseline_guide_start": 1522,
+   "start": 1522,
+   "end": 1558,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "17d54114aa6755144c2fafc6b6131467e5efb57a8657d2b0bac88a456a25c78b",
+    "first_packet_in_source": 0,
+    "copied_packets": 36
+   }
+  },
+  {
+   "baseline_start": 1558,
+   "baseline_end": 1592,
+   "baseline_guide_start": 1558,
+   "start": 1558,
+   "end": 1592,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "6594b9258dd4a2ced34eddad417a79d2147253e7839b927cf692e55ec33fe262",
+    "first_packet_in_source": 0,
+    "copied_packets": 34
+   }
+  },
+  {
+   "baseline_start": 1592,
+   "baseline_end": 1672,
+   "baseline_guide_start": 1592,
+   "start": 1592,
+   "end": 1672,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "b9c4b70e371ad49c33327d172e473d736f456e3d2b52bd1afbfa2cf3c3ed6f95",
+    "first_packet_in_source": 0,
+    "copied_packets": 80
+   }
+  },
+  {
+   "baseline_start": 1672,
+   "baseline_end": 1704,
+   "baseline_guide_start": 1672,
+   "start": 1672,
+   "end": 1704,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1bbc47b6d895cc74fb988b5c1bdebab341099c27a873799c829ca48581aefd02",
+    "first_packet_in_source": 0,
+    "copied_packets": 32
+   }
+  },
+  {
+   "baseline_start": 1704,
+   "baseline_end": 1807,
+   "baseline_guide_start": 1704,
+   "start": 1704,
+   "end": 1807,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "015ea41bf1932de7971fb3ad99ee6b02117a75bf86b22f7df7acc97386412586",
+    "first_packet_in_source": 0,
+    "copied_packets": 103
+   }
+  },
+  {
+   "baseline_start": 1807,
+   "baseline_end": 1910,
+   "baseline_guide_start": 1791,
+   "start": 1807,
+   "end": 1910,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "3da90f3a0b61dfb416d6c37155dc0d680041189760679369a3dea5b5a57fc8b2",
+    "first_packet_in_source": 0,
+    "copied_packets": 103
+   }
+  },
+  {
+   "baseline_start": 1910,
+   "baseline_end": 1980,
+   "baseline_guide_start": 1910,
+   "start": 1910,
+   "end": 1980,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "7c0690aef14e8d45ce2171a234916401306ea45c225810d163a87a6ad32f0c47",
+    "first_packet_in_source": 0,
+    "copied_packets": 70
+   }
+  },
+  {
+   "baseline_start": 1980,
+   "baseline_end": 1998,
+   "baseline_guide_start": 1980,
+   "start": 1980,
+   "end": 1998,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "2044609a21d24191fcd071f0243623dc5fc7925c522b1feee817913529046018",
+    "first_packet_in_source": 0,
+    "copied_packets": 18
+   }
+  },
+  {
+   "baseline_start": 1998,
+   "baseline_end": 2026,
+   "baseline_guide_start": 1998,
+   "start": 1998,
+   "end": 2026,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "2f9ac31aba487126d90e7bfc8c0820db4498eeb7c694e6985805cff6f5887828",
+    "first_packet_in_source": 0,
+    "copied_packets": 28
+   }
+  },
+  {
+   "baseline_start": 2026,
+   "baseline_end": 2030,
+   "baseline_guide_start": 2026,
+   "start": 2026,
+   "end": 2030,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "42d49ee5eaddcfc8254b598316cc2b860804e9305bb2236ad86bc1e85296c473",
+    "first_packet_in_source": 0,
+    "copied_packets": 4
+   }
+  },
+  {
+   "baseline_start": 2030,
+   "baseline_end": 2104,
+   "baseline_guide_start": 2030,
+   "start": 2030,
+   "end": 2104,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "46bd6d6bdeb64b759bf7d980e206e3cbf07386955588e6f794335e34fbcfe33f",
+    "first_packet_in_source": 0,
+    "copied_packets": 74
+   }
+  },
+  {
+   "baseline_start": 2104,
+   "baseline_end": 2178,
+   "baseline_guide_start": 2088,
+   "start": 2104,
+   "end": 2178,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "9ddfe25807711dfdc15b293b440fffeca2998a5faea2a865d6a2971d8ac79d79",
+    "first_packet_in_source": 0,
+    "copied_packets": 74
+   }
+  },
+  {
+   "baseline_start": 2178,
+   "baseline_end": 2202,
+   "baseline_guide_start": 2178,
+   "start": 2178,
+   "end": 2202,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "a0aff7e4432cc1766da8b487bbb2c97e6d234793e53a53f03ccf5bf4dc68068f",
+    "first_packet_in_source": 0,
+    "copied_packets": 24
+   }
+  },
+  {
+   "baseline_start": 2202,
+   "baseline_end": 2232,
+   "baseline_guide_start": 2202,
+   "start": 2202,
+   "end": 2232,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "741d8a136a60a27666cf3d443345bc1d9c8b29bce77a1040ab7455797166e064",
+    "first_packet_in_source": 0,
+    "copied_packets": 30
+   }
+  },
+  {
+   "baseline_start": 2232,
+   "baseline_end": 2308,
+   "baseline_guide_start": 2232,
+   "start": 2232,
+   "end": 2308,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "7561bdc326d67ecb42ea4487897051c04f4505e2d2fbc81110ae480ddf26951c",
+    "first_packet_in_source": 0,
+    "copied_packets": 76
+   }
+  },
+  {
+   "baseline_start": 2308,
+   "baseline_end": 2332,
+   "baseline_guide_start": 2308,
+   "start": 2308,
+   "end": 2332,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "f11659fc73e1ba34655a2bb3bc969ab43e678a15eece69abfd45197f774ea54c",
+    "first_packet_in_source": 0,
+    "copied_packets": 24
+   }
+  },
+  {
+   "baseline_start": 2332,
+   "baseline_end": 2370,
+   "baseline_guide_start": 2332,
+   "start": 2332,
+   "end": 2370,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "5e9c08fc19044d7416b336808f320ea9045d0089ae1858d98fb56fba9117a028",
+    "first_packet_in_source": 0,
+    "copied_packets": 38
+   }
+  },
+  {
+   "baseline_start": 2370,
+   "baseline_end": 2444,
+   "baseline_guide_start": 2370,
+   "start": 2370,
+   "end": 2444,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "e5ee03c3ce584ded9e060c496e97e16d114ba79b04ebe5f75f4c9842e5126e77",
+    "first_packet_in_source": 0,
+    "copied_packets": 74
+   }
+  },
+  {
+   "baseline_start": 2444,
+   "baseline_end": 2472,
+   "baseline_guide_start": 2444,
+   "start": 2444,
+   "end": 2472,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "bf2946641a02817bcda28b12f30d0e6927a45686319e418ea49c0d166ddef34f",
+    "first_packet_in_source": 0,
+    "copied_packets": 28
+   }
+  },
+  {
+   "baseline_start": 2472,
+   "baseline_end": 2524,
+   "baseline_guide_start": 2472,
+   "start": 2472,
+   "end": 2524,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1585caf4dba060a5ce0e3a1f762c5833a17539c67ea800cc181c95f5f80aefd8",
+    "first_packet_in_source": 0,
+    "copied_packets": 52
+   }
+  },
+  {
+   "baseline_start": 2524,
+   "baseline_end": 2580,
+   "baseline_guide_start": 2524,
+   "start": 2524,
+   "end": 2580,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "d61608691d60a43e13cea5b84e0ada5260c82009b9ec02c634a07a3474196082",
+    "first_packet_in_source": 0,
+    "copied_packets": 56
+   }
+  },
+  {
+   "baseline_start": 2580,
+   "baseline_end": 2672,
+   "baseline_guide_start": 2580,
+   "start": 2580,
+   "end": 2672,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "e87f578b33d3bb2cb39b7706f403eeec8eee532e795c1b99a3d576fb660b553d",
+    "first_packet_in_source": 0,
+    "copied_packets": 92
+   }
+  },
+  {
+   "baseline_start": 2672,
+   "baseline_end": 2768,
+   "baseline_guide_start": 2672,
+   "start": 2672,
+   "end": 2768,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "e449badf9c04684b78a979028dcf273b8a64ff84fb2cfcfffa3932e72e5cfe05",
+    "first_packet_in_source": 0,
+    "copied_packets": 96
+   }
+  },
+  {
+   "baseline_start": 2768,
+   "baseline_end": 2866,
+   "baseline_guide_start": 2768,
+   "start": 2768,
+   "end": 2770,
+   "method": "copy_prefix",
+   "source": {
+    "retained_from_sha256": "c31127fd0e259d6615fecc30da875e24da47f8257f0a39dc17e83fb23bb1820b",
+    "first_packet_in_source": 0,
+    "copied_packets": 2
+   }
+  },
+  {
+   "baseline_start": 2768,
+   "baseline_end": 2866,
+   "baseline_guide_start": 2768,
+   "start": 2770,
+   "end": 2866,
+   "method": "NGX",
+   "guide_start": 2768,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 2768,
+    "start": 2770,
+    "end": 2866,
+    "gpu": 6,
+    "pci": "0000:c1:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 98,
+    "encoded_frames": 96,
+    "seconds": 81.232,
+    "guide_seconds": 2.525,
+    "file_sha256": "3b28faae33d8aadefa0b678054e1147f08fdd27a798b057a3ce02b7c2320140a",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     2768
+    ]
+   }
+  },
+  {
+   "baseline_start": 2866,
+   "baseline_end": 2914,
+   "baseline_guide_start": 2866,
+   "start": 2866,
+   "end": 2914,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "a1656a1217828156386ffe83e19945cd1a00d5db3963c9ba287616a032f773d1",
+    "first_packet_in_source": 0,
+    "copied_packets": 48
+   }
+  },
+  {
+   "baseline_start": 2914,
+   "baseline_end": 2998,
+   "baseline_guide_start": 2914,
+   "start": 2914,
+   "end": 2958,
+   "method": "copy_prefix",
+   "source": {
+    "retained_from_sha256": "7df7605c46570712a4c5c9cedfaef7d0ab7457a7eeb002e1d5ba371e11da9d8b",
+    "first_packet_in_source": 0,
+    "copied_packets": 44
+   }
+  },
+  {
+   "baseline_start": 2914,
+   "baseline_end": 2998,
+   "baseline_guide_start": 2914,
+   "start": 2958,
+   "end": 2998,
+   "method": "NGX",
+   "guide_start": 2914,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 2914,
+    "start": 2958,
+    "end": 2998,
+    "gpu": 5,
+    "pci": "0000:a1:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 84,
+    "encoded_frames": 40,
+    "seconds": 55.403,
+    "guide_seconds": 2.273,
+    "file_sha256": "4e69a53c61377fbe117ba79116b83256a9fddac2094bce95321988928b5ff49b",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     2914
+    ]
+   }
+  },
+  {
+   "baseline_start": 2998,
+   "baseline_end": 3083,
+   "baseline_guide_start": 2982,
+   "start": 2998,
+   "end": 3083,
+   "method": "NGX",
+   "guide_start": 2982,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 2982,
+    "start": 2998,
+    "end": 3083,
+    "gpu": 2,
+    "pci": "0000:41:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 101,
+    "encoded_frames": 85,
+    "seconds": 74.998,
+    "guide_seconds": 2.737,
+    "file_sha256": "37dbd746fa8f6d058965dbdba2a8a14897877f9d0d7011a0a896ee2dcb8bdcad",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": []
+   }
+  },
+  {
+   "baseline_start": 3083,
+   "baseline_end": 3168,
+   "baseline_guide_start": 3067,
+   "start": 3083,
+   "end": 3168,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "2a038ec58f3a83f80cdd3eb6a9e52608d7e44ac7e66bdc1340997da29b44ef27",
+    "first_packet_in_source": 0,
+    "copied_packets": 85
+   }
+  },
+  {
+   "baseline_start": 3168,
+   "baseline_end": 3192,
+   "baseline_guide_start": 3168,
+   "start": 3168,
+   "end": 3192,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "286f993bf145bc50da74ffbe492ee47e7b097d783420c292f200fe198e573520",
+    "first_packet_in_source": 0,
+    "copied_packets": 24
+   }
+  },
+  {
+   "baseline_start": 3192,
+   "baseline_end": 3234,
+   "baseline_guide_start": 3192,
+   "start": 3192,
+   "end": 3234,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "22945221ebbc6fa69e81f168da877a700804d60e622bf7f2c26657fc435c6a92",
+    "first_packet_in_source": 0,
+    "copied_packets": 42
+   }
+  },
+  {
+   "baseline_start": 3234,
+   "baseline_end": 3340,
+   "baseline_guide_start": 3234,
+   "start": 3234,
+   "end": 3340,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "36c0c158ca100a95e5d257764c08c88b5f185592d7c012c0f8ffd4a21b1612b0",
+    "first_packet_in_source": 0,
+    "copied_packets": 106
+   }
+  },
+  {
+   "baseline_start": 3340,
+   "baseline_end": 3446,
+   "baseline_guide_start": 3324,
+   "start": 3340,
+   "end": 3446,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "6e23ee0eb6e84ac6963428dd66dfe5e636a77a45e32e7dd5123e9405c1bfa617",
+    "first_packet_in_source": 0,
+    "copied_packets": 106
+   }
+  },
+  {
+   "baseline_start": 3446,
+   "baseline_end": 3553,
+   "baseline_guide_start": 3430,
+   "start": 3446,
+   "end": 3553,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "db797ca18dad163975619e77647be1408e4e773a1f2266b681be109b09a5cbf4",
+    "first_packet_in_source": 0,
+    "copied_packets": 107
+   }
+  },
+  {
+   "baseline_start": 3553,
+   "baseline_end": 3659,
+   "baseline_guide_start": 3537,
+   "start": 3553,
+   "end": 3659,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "fc8a08b9dd1c5760d2f3689d67939468d706d064d477666486bc7d502bcc53be",
+    "first_packet_in_source": 0,
+    "copied_packets": 106
+   }
+  },
+  {
+   "baseline_start": 3659,
+   "baseline_end": 3766,
+   "baseline_guide_start": 3643,
+   "start": 3659,
+   "end": 3766,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "c28a44318c52c9d0435b081a298fd84079d8476e12662530790b6005c43a8b79",
+    "first_packet_in_source": 0,
+    "copied_packets": 107
+   }
+  },
+  {
+   "baseline_start": 3766,
+   "baseline_end": 3846,
+   "baseline_guide_start": 3766,
+   "start": 3766,
+   "end": 3846,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "08819750fa58167a06f26c0a22ffb4cb64690c7c9b623bd54a4404ab96d81552",
+    "first_packet_in_source": 0,
+    "copied_packets": 80
+   }
+  },
+  {
+   "baseline_start": 3846,
+   "baseline_end": 3858,
+   "baseline_guide_start": 3846,
+   "start": 3846,
+   "end": 3858,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "38e384cec6cb87dd5bbde7b33044f46b923c8c52d8af2934ea6def85470db616",
+    "first_packet_in_source": 0,
+    "copied_packets": 12
+   }
+  },
+  {
+   "baseline_start": 3858,
+   "baseline_end": 3922,
+   "baseline_guide_start": 3858,
+   "start": 3858,
+   "end": 3922,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1b59545750e33c056924116ff1fdbcda06428df004c341246baaf8de3f59479a",
+    "first_packet_in_source": 0,
+    "copied_packets": 64
+   }
+  },
+  {
+   "baseline_start": 3922,
+   "baseline_end": 4008,
+   "baseline_guide_start": 3922,
+   "start": 3922,
+   "end": 4008,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "280e893c1dd3873c514ca84c2240d78bbb9984925e08c3c31a4d5be7e06af8c1",
+    "first_packet_in_source": 0,
+    "copied_packets": 86
+   }
+  },
+  {
+   "baseline_start": 4008,
+   "baseline_end": 4082,
+   "baseline_guide_start": 4008,
+   "start": 4008,
+   "end": 4082,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "661729df0b8104a6c89a4f01cc8c27fb243e9ca7871c40b38b93cb5ba46b2384",
+    "first_packet_in_source": 0,
+    "copied_packets": 74
+   }
+  },
+  {
+   "baseline_start": 4082,
+   "baseline_end": 4084,
+   "baseline_guide_start": 4082,
+   "start": 4082,
+   "end": 4084,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "42dd9a86f3a71d450233b6a2258190da0d4525a353fee9c4157dd3aed13c00f7",
+    "first_packet_in_source": 0,
+    "copied_packets": 2
+   }
+  },
+  {
+   "baseline_start": 4084,
+   "baseline_end": 4147,
+   "baseline_guide_start": 4084,
+   "start": 4084,
+   "end": 4147,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "06c2ead43b6b2dadc03835fc9fdc3e3dea75195c846a6d56e47e73f9d834f2fa",
+    "first_packet_in_source": 0,
+    "copied_packets": 63
+   }
+  },
+  {
+   "baseline_start": 4147,
+   "baseline_end": 4210,
+   "baseline_guide_start": 4131,
+   "start": 4147,
+   "end": 4210,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "63a3e9f9c91245beeab2e5bb8bc6f621eb4d7daaeae091be198372889de65407",
+    "first_packet_in_source": 0,
+    "copied_packets": 63
+   }
+  },
+  {
+   "baseline_start": 4210,
+   "baseline_end": 4252,
+   "baseline_guide_start": 4210,
+   "start": 4210,
+   "end": 4252,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "0e6563d7a7e1e0ae407ac472d94387e375246b7c7f607817d9b1752848555b90",
+    "first_packet_in_source": 0,
+    "copied_packets": 42
+   }
+  },
+  {
+   "baseline_start": 4252,
+   "baseline_end": 4318,
+   "baseline_guide_start": 4252,
+   "start": 4252,
+   "end": 4318,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1475b0004ceb1d70178add38b774cbc09d2718138d854281517e4be084d6ccca",
+    "first_packet_in_source": 0,
+    "copied_packets": 66
+   }
+  },
+  {
+   "baseline_start": 4318,
+   "baseline_end": 4390,
+   "baseline_guide_start": 4318,
+   "start": 4318,
+   "end": 4356,
+   "method": "copy_prefix",
+   "source": {
+    "retained_from_sha256": "483c5f000e17bd1200a191b5a99cb47ca84439ddfe4eb4cf8efba512e96aeb19",
+    "first_packet_in_source": 0,
+    "copied_packets": 38
+   }
+  },
+  {
+   "baseline_start": 4318,
+   "baseline_end": 4390,
+   "baseline_guide_start": 4318,
+   "start": 4356,
+   "end": 4390,
+   "method": "NGX",
+   "guide_start": 4318,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 4318,
+    "start": 4356,
+    "end": 4390,
+    "gpu": 0,
+    "pci": "0000:21:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 72,
+    "encoded_frames": 34,
+    "seconds": 35.032,
+    "guide_seconds": 1.85,
+    "file_sha256": "48fe5e27b9480584a2037feb78b63a275285b935127484b8195fe63e5ddaa62e",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     4318
+    ]
+   }
+  },
+  {
+   "baseline_start": 4390,
+   "baseline_end": 4462,
+   "baseline_guide_start": 4374,
+   "start": 4390,
+   "end": 4462,
+   "method": "NGX",
+   "guide_start": 4374,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 4374,
+    "start": 4390,
+    "end": 4462,
+    "gpu": 7,
+    "pci": "0000:e1:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 88,
+    "encoded_frames": 72,
+    "seconds": 63.528,
+    "guide_seconds": 2.461,
+    "file_sha256": "6b406b86e9c43fa9728138c3f8f747a53ee30303b527ae42bdb17345849ac1d4",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": []
+   }
+  },
+  {
+   "baseline_start": 4462,
+   "baseline_end": 4538,
+   "baseline_guide_start": 4462,
+   "start": 4462,
+   "end": 4538,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "192105e6529689c3dd35d7858d8c957307a0c7d499e60203471060dc906c77c1",
+    "first_packet_in_source": 0,
+    "copied_packets": 76
+   }
+  },
+  {
+   "baseline_start": 4538,
+   "baseline_end": 4604,
+   "baseline_guide_start": 4538,
+   "start": 4538,
+   "end": 4604,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "ee7835c0f7c83375c59bdd3fd36856800b856947969c4efc6a4b8330ff719688",
+    "first_packet_in_source": 0,
+    "copied_packets": 66
+   }
+  },
+  {
+   "baseline_start": 4604,
+   "baseline_end": 4705,
+   "baseline_guide_start": 4604,
+   "start": 4604,
+   "end": 4705,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "de7339347496c139cf5030b0195c18e490eeba3b83d3de10f12c79b14c00b2fb",
+    "first_packet_in_source": 0,
+    "copied_packets": 101
+   }
+  },
+  {
+   "baseline_start": 4705,
+   "baseline_end": 4806,
+   "baseline_guide_start": 4689,
+   "start": 4705,
+   "end": 4806,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "001486e2be3b5807125f9e94bb261c51244275d68a68b8b07164a4f70793e10e",
+    "first_packet_in_source": 0,
+    "copied_packets": 101
+   }
+  },
+  {
+   "baseline_start": 4806,
+   "baseline_end": 4896,
+   "baseline_guide_start": 4806,
+   "start": 4806,
+   "end": 4896,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "3ebbc3314514c7691e20f8f48115dfd4b6b119bc525d66b5d287158a88e5ec97",
+    "first_packet_in_source": 0,
+    "copied_packets": 90
+   }
+  },
+  {
+   "baseline_start": 4896,
+   "baseline_end": 4920,
+   "baseline_guide_start": 4896,
+   "start": 4896,
+   "end": 4920,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "9837f9abab8199646a85cab0f2e3b2e2905151aa65e79ed4e036bb6b22d4e101",
+    "first_packet_in_source": 0,
+    "copied_packets": 24
+   }
+  },
+  {
+   "baseline_start": 4920,
+   "baseline_end": 4984,
+   "baseline_guide_start": 4920,
+   "start": 4920,
+   "end": 4984,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "1b683a443d3de67454a86554e40a4dd096acb9e6190b16638abf43a21f8d7a06",
+    "first_packet_in_source": 0,
+    "copied_packets": 64
+   }
+  },
+  {
+   "baseline_start": 4984,
+   "baseline_end": 5072,
+   "baseline_guide_start": 4984,
+   "start": 4984,
+   "end": 5072,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "ae93689f2d70ed269240258fa9009fc91b8da284bfce42c44ad329f89e1e1ca1",
+    "first_packet_in_source": 0,
+    "copied_packets": 88
+   }
+  },
+  {
+   "baseline_start": 5072,
+   "baseline_end": 5141,
+   "baseline_guide_start": 5072,
+   "start": 5072,
+   "end": 5141,
+   "method": "NGX",
+   "guide_start": 5072,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 5072,
+    "start": 5072,
+    "end": 5141,
+    "gpu": 4,
+    "pci": "0000:81:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 69,
+    "encoded_frames": 69,
+    "seconds": 60.257,
+    "guide_seconds": 2.005,
+    "file_sha256": "89268d798b70be681af3185d59d8cf5f50e10ae5b24bf5e098c5d4dee65b5b6a",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     5072
+    ]
+   }
+  },
+  {
+   "baseline_start": 5141,
+   "baseline_end": 5210,
+   "baseline_guide_start": 5125,
+   "start": 5141,
+   "end": 5210,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "4077f96dee822c73bbfdbba43a6648749ba8d8c8643e9b4a6c31490f87ca9e49",
+    "first_packet_in_source": 0,
+    "copied_packets": 69
+   }
+  },
+  {
+   "baseline_start": 5210,
+   "baseline_end": 5290,
+   "baseline_guide_start": 5210,
+   "start": 5210,
+   "end": 5290,
+   "method": "NGX",
+   "guide_start": 5210,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 5210,
+    "start": 5210,
+    "end": 5290,
+    "gpu": 1,
+    "pci": "0000:31:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 80,
+    "encoded_frames": 80,
+    "seconds": 68.831,
+    "guide_seconds": 1.777,
+    "file_sha256": "7cc7e52c9a1f3c0f0d8644542e1aea09703cef3d10d90d42400b82ba0bbbdcbf",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     5210
+    ]
+   }
+  },
+  {
+   "baseline_start": 5290,
+   "baseline_end": 5370,
+   "baseline_guide_start": 5274,
+   "start": 5290,
+   "end": 5370,
+   "method": "NGX",
+   "guide_start": 5274,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 5274,
+    "start": 5290,
+    "end": 5370,
+    "gpu": 0,
+    "pci": "0000:21:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 96,
+    "encoded_frames": 80,
+    "seconds": 74.809,
+    "guide_seconds": 2.428,
+    "file_sha256": "4a14f2e0eb9c5fcb46d3d2103fe4ef5cf8fe605bcbe029445f8c6a1b6a269a15",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": []
+   }
+  },
+  {
+   "baseline_start": 5370,
+   "baseline_end": 5484,
+   "baseline_guide_start": 5370,
+   "start": 5370,
+   "end": 5484,
+   "method": "NGX",
+   "guide_start": 5370,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 5370,
+    "start": 5370,
+    "end": 5484,
+    "gpu": 3,
+    "pci": "0000:61:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 114,
+    "encoded_frames": 114,
+    "seconds": 89.507,
+    "guide_seconds": 2.844,
+    "file_sha256": "3dce182209aa61be7edd1ab1dd08a7c113622bca07a3fd63be6ff62d35ab3f9b",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": [
+     5370
+    ]
+   }
+  },
+  {
+   "baseline_start": 5484,
+   "baseline_end": 5598,
+   "baseline_guide_start": 5468,
+   "start": 5484,
+   "end": 5598,
+   "method": "NGX",
+   "guide_start": 5468,
+   "source": {
+    "input_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+    "codec": "hevc Main 10",
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "guide_start": 5468,
+    "start": 5484,
+    "end": 5598,
+    "gpu": 5,
+    "pci": "0000:a1:00.0",
+    "host": "VM-0-5-ubuntu",
+    "eval_count": 130,
+    "encoded_frames": 114,
+    "seconds": 89.963,
+    "guide_seconds": 3.17,
+    "file_sha256": "e9ae4ea6b0948b21304d4564a366e31b2760ed33875c0771eea034dcacd450c8",
+    "runner_sha256": "f100d1c556eee490ff02117c4250b9de64e8b1fdbc90442a31d9e3e73d4065cb",
+    "cuts": []
+   }
+  },
+  {
+   "baseline_start": 5598,
+   "baseline_end": 5687,
+   "baseline_guide_start": 5598,
+   "start": 5598,
+   "end": 5687,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "7176a398e3961afb2334749f6e1e5c2d25f5eff7c6e820562cb855292cb55f35",
+    "first_packet_in_source": 0,
+    "copied_packets": 89
+   }
+  },
+  {
+   "baseline_start": 5687,
+   "baseline_end": 5776,
+   "baseline_guide_start": 5671,
+   "start": 5687,
+   "end": 5776,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "baa12abf973c4774611aaaf224faf9f9cd5b4886e20e23569ab00b8897317b2c",
+    "first_packet_in_source": 0,
+    "copied_packets": 89
+   }
+  },
+  {
+   "baseline_start": 5776,
+   "baseline_end": 5838,
+   "baseline_guide_start": 5776,
+   "start": 5776,
+   "end": 5838,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "de433c3bb7ea42e6157e7e823da76bc592c16a7bd830cf47a91b37ba045c4cef",
+    "first_packet_in_source": 0,
+    "copied_packets": 62
+   }
+  },
+  {
+   "baseline_start": 5838,
+   "baseline_end": 5899,
+   "baseline_guide_start": 5838,
+   "start": 5838,
+   "end": 5899,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "e297d5b9e8c6b2508a2b360781fb5d3c214508ffb7dfc67c347b6c636728e283",
+    "first_packet_in_source": 0,
+    "copied_packets": 61
+   }
+  },
+  {
+   "baseline_start": 5899,
+   "baseline_end": 5960,
+   "baseline_guide_start": 5883,
+   "start": 5899,
+   "end": 5960,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "a1752c2b472cadd0d1cbe8091a576a4f9cde82a5e6d6077c5ab51225a9c3fe4b",
+    "first_packet_in_source": 0,
+    "copied_packets": 61
+   }
+  },
+  {
+   "baseline_start": 5960,
+   "baseline_end": 6060,
+   "baseline_guide_start": 5960,
+   "start": 5960,
+   "end": 6060,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "d6f5d38f293439097504709328f17c206dae05f9c5d6c697dab65b9452fc7cea",
+    "first_packet_in_source": 0,
+    "copied_packets": 100
+   }
+  },
+  {
+   "baseline_start": 6060,
+   "baseline_end": 6180,
+   "baseline_guide_start": 6060,
+   "start": 6060,
+   "end": 6180,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "b27492ea2aa5a03773757da3e70bcb5b34cffd791419ff89d5da366a6814c24c",
+    "first_packet_in_source": 0,
+    "copied_packets": 120
+   }
+  },
+  {
+   "baseline_start": 6180,
+   "baseline_end": 6246,
+   "baseline_guide_start": 6180,
+   "start": 6180,
+   "end": 6246,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "0f718f1708ead60d902f46fca8a14a4abf190407acb04e9cefb10f2181edb541",
+    "first_packet_in_source": 0,
+    "copied_packets": 66
+   }
+  },
+  {
+   "baseline_start": 6246,
+   "baseline_end": 6326,
+   "baseline_guide_start": 6246,
+   "start": 6246,
+   "end": 6326,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "87a8e8e5e90b6b9fc0d625d79dd8bc90aeb2760e6671c527897ba9b54e65deae",
+    "first_packet_in_source": 0,
+    "copied_packets": 80
+   }
+  },
+  {
+   "baseline_start": 6326,
+   "baseline_end": 6407,
+   "baseline_guide_start": 6310,
+   "start": 6326,
+   "end": 6407,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "4c510e01d0debc23dcd8c06f0c2f5d8571a899f6f8c8e9d958b11fddd147c14b",
+    "first_packet_in_source": 0,
+    "copied_packets": 81
+   }
+  },
+  {
+   "baseline_start": 6407,
+   "baseline_end": 6488,
+   "baseline_guide_start": 6391,
+   "start": 6407,
+   "end": 6488,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "f6a492ce004c12487e72a52f7ec2fcffd125484c132b0d9adaaba76ce1fe4f63",
+    "first_packet_in_source": 0,
+    "copied_packets": 81
+   }
+  },
+  {
+   "baseline_start": 6488,
+   "baseline_end": 6580,
+   "baseline_guide_start": 6488,
+   "start": 6488,
+   "end": 6580,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "4e5934b0e71cbb1d1e993e3c00de1c7560d1d927156cc7891eadebf12ec08dfa",
+    "first_packet_in_source": 0,
+    "copied_packets": 92
+   }
+  },
+  {
+   "baseline_start": 6580,
+   "baseline_end": 6672,
+   "baseline_guide_start": 6564,
+   "start": 6580,
+   "end": 6672,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "94523bf3a4413103d74848e5408b8de0c165d63f2efed76a0c129a29d19b0a86",
+    "first_packet_in_source": 0,
+    "copied_packets": 92
+   }
+  },
+  {
+   "baseline_start": 6672,
+   "baseline_end": 6764,
+   "baseline_guide_start": 6656,
+   "start": 6672,
+   "end": 6764,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "06ac4ed4506386d8c855ecdb8e6a6f8b7ac60fe2d00e8c2f9d2354e15a616327",
+    "first_packet_in_source": 0,
+    "copied_packets": 92
+   }
+  },
+  {
+   "baseline_start": 6764,
+   "baseline_end": 6884,
+   "baseline_guide_start": 6764,
+   "start": 6764,
+   "end": 6884,
+   "method": "copy",
+   "source": {
+    "retained_from_sha256": "fabeb3586168f1bb34bc2f42899838e01ed613e29c9e37a65d563b36a1c661fb",
+    "first_packet_in_source": 0,
+    "copied_packets": 120
+   }
+  }
+ ],
+ "master_sha256": "2437d131c80b51f471361cf07ab29965db4645e9510f16b1f741c3480c6ec0ef",
+ "output_bytes": 276393599
+}

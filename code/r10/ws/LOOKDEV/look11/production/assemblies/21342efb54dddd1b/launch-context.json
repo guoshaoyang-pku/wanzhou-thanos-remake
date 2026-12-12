@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 51200,
+ "audio_packets": 51,
+ "frames": 64,
+ "master": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "original_audio_packet_start": 3947,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look11/production/launch-4K60.mp4",
+ "sha256": "61d63fdbf460ce27bec805fb88c98e0ef38da49d4f35b85c5ee0fe0a0ffc3822",
+ "source_ranges_60fps": [
+  [
+   5052,
+   5116
+  ]
+ ],
+ "verified_video_packets": 64
+}

@@ -1,0 +1,104 @@
+{
+  "frames": 394,
+  "range": [
+    990,
+    1383
+  ],
+  "stream": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "30/1",
+    "nb_read_frames": "394"
+  },
+  "blend_sha256": "c19e3647babd4601d470c6b0512013ad21ff66d55604aad738b603fd98b9f215",
+  "video_sha256": "18850f2156629eccd26d7f0c7c91ff994f5437bd6ee404180c47051da12ea72e",
+  "source_and_prior_sha_unchanged": true,
+  "freeze": {
+    "input": {
+      "actions": "a91358e10b4de4bfc18735c52130f6d7b176678c0aeedf4101a39c489225ed26",
+      "camera_all_394": "ba48b88a2b0fb389fb0d956cb17ff03a90cc61414f08b09d858abe151c9eb1ae",
+      "linked_libraries": [
+        [
+          "TITAN_rigged.blend",
+          "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+          "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+        ]
+      ],
+      "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+      "material_count": 51,
+      "materials": "69bb691c649bea68364ff83aba685d20556bf74ec8f90d09cdfbd84ebf44500a",
+      "mesh_data": "4524e3b48fe21a959039a55c44b75f06018317d5ecee35583e929e8d8372bf73",
+      "pose_all_394": "cc161831a980c94c86bc2b91671231f5c42c263e35c974a1d965cc96310a6a2e",
+      "protected_objects": 1317,
+      "sampled_dynamic_objects": 562,
+      "structure": "cc605543aaf6a6908f585d385e83635c80c8983e3fa3fc83c69174b0701c461e"
+    },
+    "output": {
+      "actions": "a91358e10b4de4bfc18735c52130f6d7b176678c0aeedf4101a39c489225ed26",
+      "camera_all_394": "ba48b88a2b0fb389fb0d956cb17ff03a90cc61414f08b09d858abe151c9eb1ae",
+      "linked_libraries": [
+        [
+          "TITAN_rigged.blend",
+          "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+          "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6"
+        ]
+      ],
+      "markers": "3db5e107c91ecc0c39e49a412cb7387bfa78283c1e747f9233e69610520da4c3",
+      "material_count": 51,
+      "materials": "69bb691c649bea68364ff83aba685d20556bf74ec8f90d09cdfbd84ebf44500a",
+      "mesh_data": "4524e3b48fe21a959039a55c44b75f06018317d5ecee35583e929e8d8372bf73",
+      "pose_all_394": "cc161831a980c94c86bc2b91671231f5c42c263e35c974a1d965cc96310a6a2e",
+      "protected_objects": 1317,
+      "sampled_dynamic_objects": 562,
+      "structure": "cc605543aaf6a6908f585d385e83635c80c8983e3fa3fc83c69174b0701c461e"
+    },
+    "equal": true,
+    "differing_fields": []
+  },
+  "sky_rays": {
+    "994": {
+      "new_sky_rays": 9468,
+      "new_sky_median": 148.0,
+      "new_sky_lt65_pct": 0.010561892691170258,
+      "old_sky_rays": 9468,
+      "old_sky_median": 77.0,
+      "old_sky_lt65_pct": 37.1461765948458
+    },
+    "1006": {
+      "new_sky_rays": 11123,
+      "new_sky_median": 199.0,
+      "new_sky_lt65_pct": 0.008990380293086398,
+      "old_sky_rays": 12050,
+      "old_sky_median": 71.0,
+      "old_sky_lt65_pct": 46.15767634854772
+    },
+    "1052": {
+      "new_sky_rays": 3838,
+      "new_sky_median": 144.0,
+      "new_sky_lt65_pct": 0.0,
+      "old_sky_rays": 6805,
+      "old_sky_median": 82.0,
+      "old_sky_lt65_pct": 31.8295371050698
+    },
+    "1160": {
+      "new_sky_rays": 942,
+      "new_sky_median": 227.0,
+      "new_sky_lt65_pct": 0.0
+    },
+    "1360": {
+      "new_sky_rays": 9946,
+      "new_sky_median": 192.0,
+      "new_sky_lt65_pct": 0.010054293183189221,
+      "old_sky_rays": 11278,
+      "old_sky_median": 60.0,
+      "old_sky_lt65_pct": 53.20092214931725
+    }
+  },
+  "mean_luma_range": [
+    53.34847222222222,
+    175.47826388888888
+  ],
+  "first_png_sha": "ffd6788ad4e0d51134a6a6ef1a77465749ea335778096571c7bf2029d9035eb4",
+  "last_png_sha": "7639b3abb6f2c9b6a41e9c5572f3a65f659d8c83af0678a7ffbf9594089966c3"
+}

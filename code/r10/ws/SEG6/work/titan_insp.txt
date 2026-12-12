@@ -1,0 +1,82 @@
+COL glTF_not_exported ['Icosphere']
+OBJ Box004_Cobertor_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 1350 [] 
+OBJ Box006_MangoMedio_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 96 [] 
+OBJ Box008_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box009_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 960 [] 
+OBJ Box013_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box014_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 960 [] 
+OBJ Box017_MangoMedio_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 96 [] 
+OBJ Box019_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box020_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 960 [] 
+OBJ Box024_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box025_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 960 [] 
+OBJ Box026_MangoMedio_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 96 [] 
+OBJ Box027_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 2091 [] 
+OBJ Box028_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box029_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box030_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 2178 [] 
+OBJ Box031_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box032_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 2105 [] 
+OBJ Box033_MangoMedio_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 96 [] 
+OBJ Box034_MangoSuperior_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 128 [] 
+OBJ Box035_MangoLateral_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 2178 [] 
+OBJ Box036_Cobertor_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 1626 [] 
+OBJ Cool fill LIGHT None  (4.0, -2.0, 3.6) False   
+OBJ Cylinder001_Empunadura_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 5560 [] 
+OBJ GLTF_created_0_4 EMPTY SK_M_XLG_Jim_01_Export.ao_121_3  (0.0, 0.0, 0.0) False   
+OBJ GLTF_SceneRootNode EMPTY root  (0.0, 0.0, 0.0) False   
+OBJ GLTF_SceneRootNode_2 EMPTY root_1  (0.0, 0.0, 0.0) False   
+OBJ Icosphere MESH TITAN_ROOT  (0.0, 0.0, 0.0) False 42 [] 
+OBJ Line001_Sable_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 363 [] 
+OBJ Line003_Sable_0 MESH TITAN_SWORD_GRIP  (0.0, 0.0, 0.0) False 363 [] 
+OBJ Object_10_10 EMPTY Object_10_10_correction  (0.0, 0.0, 0.0) False   
+OBJ Object_10_10_correction EMPTY TITAN_RIG  (0.0, 0.0, 0.0) False   
+OBJ Object_11_11 EMPTY Object_11_11_correction  (0.0, 0.0, 0.0) False   
+OBJ Object_11_11_correction EMPTY TITAN_RIG  (0.0, 0.0, 0.0) False   
+OBJ Object_7_7 EMPTY Object_7_7_correction  (0.0, 0.0, 0.0) False   
+OBJ Object_7_7_correction EMPTY TITAN_RIG  (0.0, 0.0, 0.0) False   
+OBJ Object_8_8 EMPTY Object_8_8_correction  (0.0, 0.0, 0.0) False   
+OBJ Object_8_8_correction EMPTY TITAN_RIG  (0.0, 0.0, 0.0) False   
+OBJ Object_9_9 EMPTY Object_9_9_correction  (0.0, 0.0, 0.0) False   
+OBJ Object_9_9_correction EMPTY TITAN_RIG  (0.0, 0.0, 0.0) False   
+OBJ QA_detail CAMERA None  (1.25, -3.4, 2.95) False   
+OBJ QA_f248 CAMERA None  (0.58, -4.6, 1.45) False   
+OBJ QA_front CAMERA None  (-0.08, -4.9, 1.6) False   
+OBJ QA_full CAMERA None  (4.8, -10.0, 4.2) False   
+OBJ QA_overhead CAMERA None  (1.8, -7.6, 1.05) False   
+OBJ QA_side CAMERA None  (3.4, -2.8, 2.75) False   
+OBJ root EMPTY Sketchfab_model  (0.0, 0.0, 0.0) False   
+OBJ root_1 EMPTY Sketchfab_model_0  (0.0, 0.0, 0.0) False   
+OBJ SK_M_XLG_Jim_01_Export.ao_121_3 EMPTY GLTF_SceneRootNode_2  (0.0, 0.0, 0.0) False   
+OBJ Sketchfab_model EMPTY TITAN_ROOT  (0.0, 0.0, 0.0) False   
+OBJ Sketchfab_model_0 EMPTY GLTF_SceneRootNode  (0.0, 0.0, 0.0) False   
+OBJ Soft key LIGHT None  (-3.0, -4.0, 5.0) False   
+OBJ TITAN.body MESH TITAN_RIG  (0.0, 0.0, 0.0) False 7313 ['ARMATURE', 'CORRECTIVE_SMOOTH'] 
+OBJ TITAN.cuff.L MESH TITAN_RIG  (0.0, 0.0, 0.0) False 414 ['ARMATURE'] 
+OBJ TITAN.cuff.R MESH TITAN_RIG  (0.0, 0.0, 0.0) False 415 ['ARMATURE'] 
+OBJ TITAN.face MESH TITAN_RIG  (0.0, 0.0, 0.0) False 2973 ['ARMATURE'] 
+OBJ TITAN.helmet MESH TITAN_RIG  (0.0, 0.0, 0.0) True 1233 ['ARMATURE'] 
+OBJ TITAN.left_bare_forearm MESH TITAN_RIG  (0.0, 0.0, 0.0) False 1177 ['ARMATURE'] 
+OBJ TITAN.shell.Abdomen MESH TITAN_RIG  (0.0, 0.0, 0.0) False 435 ['ARMATURE', 'SOLIDIFY'] 
+OBJ TITAN.shell.Chest MESH TITAN_RIG  (0.0, 0.0, 0.0) False 576 ['ARMATURE', 'SOLIDIFY'] 
+OBJ TITAN.shell.L MESH TITAN_RIG  (0.0, 0.0, 0.0) False 343 ['ARMATURE', 'SOLIDIFY'] 
+OBJ TITAN.shell.R MESH TITAN_RIG  (0.0, 0.0, 0.0) False 343 ['ARMATURE', 'SOLIDIFY'] 
+OBJ TITAN_RIG ARMATURE GLTF_created_0_4  (0.0, 0.0, 0.0) False   
+OBJ TITAN_ROOT EMPTY None  (0.0, 0.0, 0.0) False   
+OBJ TITAN_SWORD_GRIP EMPTY None  (-0.859, -1.05, 1.949) False   
+OBJ Warm rim LIGHT None  (-3.0, 2.5, 5.0) False   
+ARM TITAN_RIG 133
+['GLTF_created_0_rootJoint', 'GLTF_created_0_rootJoint_5', 'root_119_12', 'attach_0_13', 'pelvis_118_14', 'Flap_Back_Parent_Space_3_15', 'Flap_Back_Driven_Bone_2_16', 'dyn_Flap_Back_1_17', 'Flap_Front_Parent_Space_6_18', 'Flap_Front_Driven_Bone_5_19', 'dyn_Flap_Front_4_20', 'Flap_Left_Parent_Space_9_21', 'Flap_Left_Driven_Bone_8_22', 'dyn_Flap_Left_7_23', 'Flap_Right_Parent_Space_12_24', 'Flap_Right_Driven_Bone_11_25', 'dyn_Flap_Right_10_26', 'spine_01_103_27', 'spine_02_102_28', 'spine_03_101_29', 'spine_04_100_30', 'spine_05_99_31', 'clavicle_l_40_32', 'upperarm_l_39_33', 'lowerarm_l_36_34', 'hand_l_33_35', 'index_metacarpal_l_16_36', 'index_01_l_15_37', 'index_02_l_14_38', 'index_03_l_13_39', 'middle_metacarpal_l_20_40', 'middle_01_l_19_41', 'middle_02_l_18_42', 'middle_03_l_17_43', 'pinky_metacarpal_l_24_44', 'pinky_01_l_23_45', 'pinky_02_l_22_46', 'pinky_03_l_21_47', 'ring_metacarpal_l_28_48', 'ring_01_l_27_49', 'ring_02_l_26_50', 'ring_03_l_25_51', 'thumb_01_l_31_52', 'thumb_02_l_30_53', 'thumb_03_l_29_54', 'weapon_l_32_55', 'lowerarm_twist_01_l_34_56', 'lowerarm_twist_02_l_35_57', 'CTRL_Cuff.L', 'upperarm_twist_01_l_37_58', 'upperarm_twist_02_l_38_59', 'CTRL_Armor.L', 'clavicle_r_68_60', 'upperarm_r_67_61', 'lowerarm_r_64_62', 'hand_r_61_63', 'index_metacarpal_r_44_64', 'index_01_r_43_65', 'index_02_r_42_66', 'index_03_r_41_67', 'middle_metacarpal_r_48_68', 'middle_01_r_47_69', 'middle_02_r_46_70', 'middle_03_r_45_71', 'pinky_metacarpal_r_52_72', 'pinky_01_r_51_73', 'pinky_02_r_50_74', 'pinky_03_r_49_75', 'ring_metacarpal_r_56_76', 'ring_01_r_55_77', 'ring_02_r_54_78', 'ring_03_r_53_79', 'thumb_01_r_59_80', 'thumb_02_r_58_81', 'thumb_03_r_57_82', 'weapon_r_60_83', 'CTRL_Grip_L', 'lowerarm_twist_01_r_62_84', 'lowerarm_twist_02_r_63_85', 'CTRL_Cuff.R', 'upperarm_twist_01_r_65_86', 'upperarm_twist_02_r_66_87', 'CTRL_Armor.R', 'neck_01_98_88', 'neck_02_97_89', 'head_96_90', 'faceAttach_95_91', 'C_brow_mid_69_92', 'L_brow_mid_70_93', 'L_brow_outer_71_94', 'L_cheek_inner_72_95', 'C_lip_upper_mid_73_96', 'L_lip_upper_outer_74_97', 'L_lip_corner_75_98', 'C_nose_bridge_76_99', 'R_brow_mid_77_100', 'R_brow_outer_78_101', 'R_cheek_inner_79_102', 'R_lip_corner_80_103', 'C_jaw_86_104', 'L_lip_lower_outer_81_105', 'C_lip_lower_mid_82_106', 'R_lip_lower_outer_83_107', 'teeth_lower_84_108', 'tongue_85_109', 'R_eye_89_110', 'R_eye_lid_upper_mid_87_111', 'R_eye_lid_lower_mid_88_112', 'L_eye_92_113', 'L_eye_lid_upper_mid_90_114', 'L_eye_lid_lower_mid_91_115', 'teeth_upper_93_116', 'R_lip_upper_outer_94_117', 'CTRL_Armor.Chest', 'CTRL_Armor.Abdomen', 'thigh_l_110_118', 'calf_l_108_119', 'calf_twist_01_l_104_120', 'calf_twist_02_l_105_121', 'foot_l_107_122', 'ball_l_106_123', 'thigh_twist_01_l_109_124', 'thigh_r_117_125', 'calf_r_115_126', 'calf_twist_01_r_111_127', 'calf_twist_02_r_112_128', 'foot_r_114_129', 'ball_r_113_130', 'thigh_twist_01_r_116_131', 'CTRL_Foot_IK.L', 'CTRL_Knee_Pole.L', 'CTRL_Foot_IK.R', 'CTRL_Knee_Pole.R']
+MAT Cobertor
+MAT Empunadura
+MAT MangoLateral
+MAT MangoMedio
+MAT MangoSuperior
+MAT Material.001
+MAT Material.002
+MAT Material.004
+MAT Sable
+MAT TITAN armor underlayer
+MAT TITAN brushed bronze
+MAT TITAN dark violet skin
+MAT TITAN Skin • warmer purple

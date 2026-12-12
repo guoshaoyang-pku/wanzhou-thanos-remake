@@ -1,0 +1,19 @@
+{
+ "changed_ticks": [
+  1872,
+  1873,
+  1874,
+  1875,
+  1876,
+  1877,
+  1878,
+  1879,
+  1880,
+  1881
+ ],
+ "content_key": "c6ea524e449ce7893ad75ffd36388061a61174bba56f6a7dffc03ee47c635fe4",
+ "frames": 10,
+ "name": "SEG2_1872_1881",
+ "recipe": "685962e8c6f0b9e626a98a49942521fcb6c8032e36274cd57f36ec3f636f4d6a",
+ "sha256": "858503d2a5e9b3796504a66a1b17dc1867646670fecfe2458dd5f5e6efaca6ed"
+}

@@ -1,0 +1,80 @@
+MAT 颜
+mmd_shader GROUP [('Ambient Color', '[0.7529411911964417, 0.7529411911964417, 0.7529411911964417, 1.0]', []), ('Diffuse Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Specular Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Reflect', '1.0', []), ('Base Tex Fac', '1.0', []), ('Base Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_base_tex', 'Color')]), ('Toon Tex Fac', '1.0', []), ('Toon Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_toon_tex', 'Color')]), ('Sphere Tex Fac', '0.0', []), ('Sphere Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Mul/Add', '0.0', []), ('Double Sided', '1.0', []), ('Alpha', '1.0', []), ('Base Alpha', '1.0', [('mmd_base_tex', 'Alpha')]), ('Toon Alpha', '1.0', [('mmd_toon_tex', 'Alpha')]), ('Sphere Alpha', '1.0', [])]
+mmd_tex_uv GROUP []
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+mmd_base_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Base UV')])]
+IMAGE 颜.png True
+mmd_toon_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Toon UV')])]
+IMAGE skin.bmp True
+MAT 颜.001
+mmd_shader GROUP [('Ambient Color', '[0.7529411911964417, 0.7529411911964417, 0.7529411911964417, 1.0]', []), ('Diffuse Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Specular Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Reflect', '1.0', []), ('Base Tex Fac', '1.0', []), ('Base Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_base_tex', 'Color')]), ('Toon Tex Fac', '1.0', []), ('Toon Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_toon_tex', 'Color')]), ('Sphere Tex Fac', '0.0', []), ('Sphere Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Mul/Add', '0.0', []), ('Double Sided', '1.0', []), ('Alpha', '1.0', []), ('Base Alpha', '1.0', [('mmd_base_tex', 'Alpha')]), ('Toon Alpha', '1.0', [('mmd_toon_tex', 'Alpha')]), ('Sphere Alpha', '1.0', [])]
+mmd_tex_uv GROUP []
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+mmd_base_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Base UV')])]
+IMAGE 颜.png.001 True
+mmd_toon_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Toon UV')])]
+IMAGE skin.bmp.001 True
+MAT 颜.002
+mmd_shader GROUP [('Ambient Color', '[0.7529411911964417, 0.7529411911964417, 0.7529411911964417, 1.0]', []), ('Diffuse Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Specular Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Reflect', '1.0', []), ('Base Tex Fac', '1.0', []), ('Base Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_base_tex', 'Color')]), ('Toon Tex Fac', '1.0', []), ('Toon Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_toon_tex', 'Color')]), ('Sphere Tex Fac', '0.0', []), ('Sphere Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Mul/Add', '0.0', []), ('Double Sided', '1.0', []), ('Alpha', '1.0', []), ('Base Alpha', '1.0', [('mmd_base_tex', 'Alpha')]), ('Toon Alpha', '1.0', [('mmd_toon_tex', 'Alpha')]), ('Sphere Alpha', '1.0', [])]
+mmd_tex_uv GROUP []
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+mmd_base_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Base UV')])]
+IMAGE 颜.png.002 True
+mmd_toon_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Toon UV')])]
+IMAGE skin.bmp.002 True
+MAT 前发
+mmd_shader GROUP [('Ambient Color', '[0.7529411911964417, 0.7529411911964417, 0.7529411911964417, 1.0]', []), ('Diffuse Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Specular Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Reflect', '1.0', []), ('Base Tex Fac', '1.0', []), ('Base Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_base_tex', 'Color')]), ('Toon Tex Fac', '1.0', []), ('Toon Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_toon_tex', 'Color')]), ('Sphere Tex Fac', '0.0', []), ('Sphere Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Mul/Add', '0.0', []), ('Double Sided', '1.0', []), ('Alpha', '1.0', []), ('Base Alpha', '1.0', [('mmd_base_tex', 'Alpha')]), ('Toon Alpha', '1.0', [('mmd_toon_tex', 'Alpha')]), ('Sphere Alpha', '1.0', [])]
+mmd_tex_uv GROUP []
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+mmd_base_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Base UV')])]
+IMAGE 发.png True
+mmd_toon_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Toon UV')])]
+IMAGE hair.bmp True
+MAT 衣
+mmd_shader GROUP [('Ambient Color', '[0.7529411911964417, 0.7529411911964417, 0.7529411911964417, 1.0]', []), ('Diffuse Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Specular Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Reflect', '1.0', []), ('Base Tex Fac', '1.0', []), ('Base Tex', '[1.0, 1.0, 1.0, 1.0]', [('mmd_base_tex', 'Color')]), ('Toon Tex Fac', '1.0', []), ('Toon Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Tex Fac', '0.0', []), ('Sphere Tex', '[1.0, 1.0, 1.0, 1.0]', []), ('Sphere Mul/Add', '0.0', []), ('Double Sided', '1.0', []), ('Alpha', '1.0', []), ('Base Alpha', '1.0', [('mmd_base_tex', 'Alpha')]), ('Toon Alpha', '1.0', []), ('Sphere Alpha', '1.0', [])]
+mmd_tex_uv GROUP []
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+mmd_base_tex TEX_IMAGE [('Vector', '[0.0, 0.0, 0.0]', [('mmd_tex_uv', 'Base UV')])]
+IMAGE 体.png True
+MAT Charcoal scree
+Principled BSDF BSDF_PRINCIPLED [('Base Color', '[0.007000000216066837, 0.006000000052154064, 0.006000000052154064, 1.0]', [('Color Ramp', 'Color')]), ('Metallic', '0.0', []), ('Roughness', '0.8600000143051147', []), ('IOR', '1.5', []), ('Alpha', '1.0', []), ('Normal', '[0.0, 0.0, 0.0]', [('Bump', 'Normal')]), ('Weight', '0.0', []), ('Diffuse Roughness', '0.0', []), ('Subsurface Weight', '0.0', []), ('Subsurface Radius', '[1.0, 0.20000000298023224, 0.10000000149011612]', []), ('Subsurface Scale', '0.05000000074505806', []), ('Subsurface IOR', '1.399999976158142', []), ('Subsurface Anisotropy', '0.0', []), ('Specular IOR Level', '0.5', []), ('Specular Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Anisotropic', '0.0', []), ('Anisotropic Rotation', '0.0', []), ('Tangent', '[0.0, 0.0, 0.0]', []), ('Transmission Weight', '0.0', []), ('Coat Weight', '0.0', []), ('Coat Roughness', '0.029999999329447746', []), ('Coat IOR', '1.5', []), ('Coat Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Coat Normal', '[0.0, 0.0, 0.0]', []), ('Sheen Weight', '0.0', []), ('Sheen Roughness', '0.5', []), ('Sheen Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Strength', '0.0', []), ('Thin Film Thickness', '0.0', [])]
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+Texture Coordinate TEX_COORD []
+Noise Texture TEX_NOISE [('Vector', '[0.0, 0.0, 0.0]', [('Texture Coordinate', 'Object')]), ('W', '0.0', []), ('Scale', '22.0', []), ('Detail', '4.0', []), ('Roughness', '0.5', []), ('Lacunarity', '2.0', []), ('Offset', '0.0', []), ('Gain', '1.0', []), ('Distortion', '0.0', [])]
+Color Ramp VALTORGB [('Fac', '0.5', [('Noise Texture', 'Fac')])]
+Bump BUMP [('Strength', '0.7200000286102295', []), ('Distance', '0.08500000089406967', []), ('Filter Width', '0.10000000149011612', []), ('Height', '1.0', [('Noise Texture', 'Fac')]), ('Normal', '[0.0, 0.0, 0.0]', [])]
+MAT Backlit ash clouds
+Principled BSDF BSDF_PRINCIPLED [('Base Color', '[0.25999999046325684, 0.23999999463558197, 0.23999999463558197, 1.0]', []), ('Metallic', '0.0', []), ('Roughness', '0.8600000143051147', []), ('IOR', '1.5', []), ('Alpha', '1.0', []), ('Normal', '[0.0, 0.0, 0.0]', []), ('Weight', '0.0', []), ('Diffuse Roughness', '0.0', []), ('Subsurface Weight', '0.0', []), ('Subsurface Radius', '[1.0, 0.20000000298023224, 0.10000000149011612]', []), ('Subsurface Scale', '0.05000000074505806', []), ('Subsurface IOR', '1.399999976158142', []), ('Subsurface Anisotropy', '0.0', []), ('Specular IOR Level', '0.5', []), ('Specular Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Anisotropic', '0.0', []), ('Anisotropic Rotation', '0.0', []), ('Tangent', '[0.0, 0.0, 0.0]', []), ('Transmission Weight', '0.0', []), ('Coat Weight', '0.0', []), ('Coat Roughness', '0.029999999329447746', []), ('Coat IOR', '1.5', []), ('Coat Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Coat Normal', '[0.0, 0.0, 0.0]', []), ('Sheen Weight', '0.0', []), ('Sheen Roughness', '0.5', []), ('Sheen Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Strength', '0.0', []), ('Thin Film Thickness', '0.0', [])]
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+Texture Coordinate TEX_COORD []
+Separate XYZ SEPXYZ [('Vector', '[0.0, 0.0, 0.0]', [('Texture Coordinate', 'Generated')])]
+Noise Texture TEX_NOISE [('Vector', '[0.0, 0.0, 0.0]', [('Texture Coordinate', 'Generated')]), ('W', '0.0', []), ('Scale', '5.0', []), ('Detail', '4.0', []), ('Roughness', '0.7099999785423279', []), ('Lacunarity', '2.0', []), ('Offset', '0.0', []), ('Gain', '1.0', []), ('Distortion', '0.0', [])]
+Color Ramp VALTORGB [('Fac', '0.5', [('Noise Texture', 'Fac')])]
+Math MATH [('Value', '0.5', [('Separate XYZ', 'X')]), ('Value', '-4.0', []), ('Value', '2.0', [])]
+Math.001 MATH [('Value', '0.5', [('Math', 'Value')]), ('Value', '0.25999999046325684', []), ('Value', '0.5', [])]
+Emission EMISSION [('Color', '[1.0, 1.0, 1.0, 1.0]', [('Color Ramp', 'Color')]), ('Strength', '1.0', [('Math.001', 'Value')]), ('Weight', '0.0', [])]
+MAT Layered light shafts
+Principled BSDF BSDF_PRINCIPLED [('Base Color', '[0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0]', []), ('Metallic', '0.0', []), ('Roughness', '0.5', []), ('IOR', '1.5', []), ('Alpha', '1.0', []), ('Normal', '[0.0, 0.0, 0.0]', []), ('Weight', '0.0', []), ('Diffuse Roughness', '0.0', []), ('Subsurface Weight', '0.0', []), ('Subsurface Radius', '[1.0, 0.20000000298023224, 0.10000000149011612]', []), ('Subsurface Scale', '0.05000000074505806', []), ('Subsurface IOR', '1.399999976158142', []), ('Subsurface Anisotropy', '0.0', []), ('Specular IOR Level', '0.5', []), ('Specular Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Anisotropic', '0.0', []), ('Anisotropic Rotation', '0.0', []), ('Tangent', '[0.0, 0.0, 0.0]', []), ('Transmission Weight', '0.0', []), ('Coat Weight', '0.0', []), ('Coat Roughness', '0.029999999329447746', []), ('Coat IOR', '1.5', []), ('Coat Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Coat Normal', '[0.0, 0.0, 0.0]', []), ('Sheen Weight', '0.0', []), ('Sheen Roughness', '0.5', []), ('Sheen Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Strength', '0.0', []), ('Thin Film Thickness', '0.0', [])]
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+Principled Volume PRINCIPLED_VOLUME [('Color', '[0.6100000143051147, 0.5799999833106995, 0.5400000214576721, 1.0]', []), ('Color Attribute', '[]', []), ('Density', '0.023000000044703484', []), ('Density Attribute', "['d', 'e', 'n', 's', 'i', 't', 'y']", []), ('Anisotropy', '0.41999998688697815', []), ('Absorption Color', '[0.0, 0.0, 0.0, 1.0]', []), ('Emission Strength', '0.0', []), ('Emission Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Blackbody Intensity', '0.0', []), ('Blackbody Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Temperature', '1000.0', []), ('Temperature Attribute', "['t', 'e', 'm', 'p', 'e', 'r', 'a', 't', 'u', 'r', 'e']", []), ('Weight', '0.0', [])]
+MAT Ember core
+Principled BSDF BSDF_PRINCIPLED [('Base Color', '[0.5299999713897705, 0.0989999994635582, 0.03400000184774399, 1.0]', []), ('Metallic', '0.0', []), ('Roughness', '0.8600000143051147', []), ('IOR', '1.5', []), ('Alpha', '1.0', []), ('Normal', '[0.0, 0.0, 0.0]', []), ('Weight', '0.0', []), ('Diffuse Roughness', '0.0', []), ('Subsurface Weight', '0.0', []), ('Subsurface Radius', '[1.0, 0.20000000298023224, 0.10000000149011612]', []), ('Subsurface Scale', '0.05000000074505806', []), ('Subsurface IOR', '1.399999976158142', []), ('Subsurface Anisotropy', '0.0', []), ('Specular IOR Level', '0.5', []), ('Specular Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Anisotropic', '0.0', []), ('Anisotropic Rotation', '0.0', []), ('Tangent', '[0.0, 0.0, 0.0]', []), ('Transmission Weight', '0.0', []), ('Coat Weight', '0.0', []), ('Coat Roughness', '0.029999999329447746', []), ('Coat IOR', '1.5', []), ('Coat Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Coat Normal', '[0.0, 0.0, 0.0]', []), ('Sheen Weight', '0.0', []), ('Sheen Roughness', '0.5', []), ('Sheen Tint', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Color', '[1.0, 1.0, 1.0, 1.0]', []), ('Emission Strength', '0.0', []), ('Thin Film Thickness', '0.0', [])]
+Material Output OUTPUT_MATERIAL [('Displacement', '[0.0, 0.0, 0.0]', []), ('Thickness', '0.0', [])]
+Emission EMISSION [('Color', '[1.0, 0.054999999701976776, 0.007000000216066837, 1.0]', []), ('Strength', '1.7999999523162842', []), ('Weight', '0.0', [])]
+WORLD Background BACKGROUND [('Color', '<bpy_float[4], NodeSocketColor.default_value>', []), ('Strength', '0.3499999940395355', []), ('Weight', '0.0', [])]
+WORLD World Output OUTPUT_WORLD []
+OBJ Cloud wall MESH (0.0, 0.0, 0.0) (105.0, 0.0, 31.0) False [(-55.0, 45.0, -2.0), (-55.0, 45.0, 29.0)]
+OBJ Serrated ridge 0 MESH (0.0, 0.0, 0.0) (80.0, 0.96, 3.18) False [(-38.0, 17.33, -2.0), (-38.0, 17.33, 1.18)]
+OBJ Serrated ridge 1 MESH (0.0, 0.0, 0.0) (80.0, 0.85, 6.23) False [(-38.0, 23.61, -2.0), (-38.0, 23.61, 4.23)]
+OBJ Serrated ridge 2 MESH (0.0, 0.0, 0.0) (80.0, 0.94, 9.39) False [(-38.0, 35.51, -2.0), (-38.0, 35.51, 7.39)]
+OBJ Dust and orange fire LIGHT (0.9, 13.2, 0.6) (0.0, 0.0, 0.0) False 
+OBJ Ember MESH (0.0, 0.0, 0.0) (0.07, 0.0, 0.09) False [(0.45, 13.21, 0.28), (0.45, 13.21, 0.37)]
+OBJ titan/boot shaft MESH (-0.34, 0.04, 0.36) (0.31, 0.37, 0.49) False [(1.26, 14.61, -0.19), (1.32, 14.43, 0.27)]
+L Low warm silhouette key 2850.0 False False 4.5
+L Quiet blue camera bounce 78.0 False False 5.0
+L Dust and orange fire 155.0 False False 
+RENDER BLENDER_EEVEE_NEXT True 6.300000190734863 0.3499999940395355
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/blend/A2_r10v3.blend"
+
+Blender quit

@@ -1,0 +1,107 @@
+{
+ "tag": "CLASH",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/CLASH_in.blend",
+ "range": [
+  487,
+  729
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/CLASH.json",
+ "shots": [
+  {
+   "idx": 4,
+   "start": 702,
+   "end": 706,
+   "calib": 704,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      1.6182,
+      1.7052,
+      1.8792
+     ],
+     "contrast": 1.15,
+     "sunglow": 2.61,
+     "ghosts": 0
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  704
+ ],
+ "npr": {
+  "objects": [
+   "艾尔妲_mesh",
+   "德蕾琪娜_mesh"
+  ],
+  "lref": {
+   "702": 1.0
+  },
+  "lref_mul": {}
+ },
+ "set": [],
+ "grade_bypass": [
+  [
+   666,
+   681
+  ]
+ ],
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.3
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.35
+  }
+ ],
+ "light": [
+  {
+   "start": 702,
+   "end": 706,
+   "calib": 704,
+   "camera": "D f702 hit close",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.526,
+   "fstop": 4.14,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0015,
+   "rot_p90": 5.045,
+   "pan_p90": 0.1516,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 702,
+   "calib": 704,
+   "strength": 0.8,
+   "contrast": 1.15
+  }
+ ],
+ "fast_shots": [
+  702
+ ],
+ "fx_lights_volume_scaled": [
+  "cool weak camera fill",
+  "R10 collision local blue",
+  "R4 D strike lower blue fill",
+  "R4 D lower reflected blue",
+  "ENVC cool overhead sky bounce"
+ ],
+ "extra_lights": [
+  "EPIC_xl_thanos_face_s3"
+ ],
+ "build_s": 20.7
+}

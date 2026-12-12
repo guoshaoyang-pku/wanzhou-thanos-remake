@@ -1,0 +1,515 @@
+{
+ "tag": "SEG6",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/SEG6/round4/seg6_env.blend",
+ "range": [
+  2980,
+  3381
+ ],
+ "overrides": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SEG6.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 2980,
+   "end": 3027,
+   "calib": 3003,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.9,
+      0.9
+     ],
+     "fog_density": 0.0006,
+     "focus_depth": 0.15,
+     "rim_boost": 1.0
+    },
+    "grade": {
+     "contrast": 1.45,
+     "cool": 1.0,
+     "cool_rgb": [
+      1.0,
+      1.13,
+      1.24
+     ],
+     "sunglow": 2.0,
+     "beams": 0.6,
+     "bloom": 0.3
+    },
+    "npr": {
+     "lref_mul": 0.8
+    }
+   }
+  },
+  {
+   "idx": 1,
+   "start": 3028,
+   "end": 3029,
+   "calib": 3028,
+   "ov": {}
+  },
+  {
+   "idx": 2,
+   "start": 3030,
+   "end": 3089,
+   "calib": 3059,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.06,
+      0.78
+     ],
+     "fog_density": 0.0,
+     "titan_key_strength": 3.0,
+     "titan_key_color": [
+      1.0,
+      0.9,
+      0.78
+     ]
+    },
+    "grade": {
+     "contrast": 1.6,
+     "sat": 1.15,
+     "cool": 1.0,
+     "cool_rgb": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "beams": 0.0,
+     "ghosts": 0.0,
+     "sunglow": 2.5,
+     "bloom": 0.3
+    }
+   }
+  },
+  {
+   "idx": 3,
+   "start": 3090,
+   "end": 3122,
+   "calib": 3106,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.9,
+      0.45
+     ],
+     "fog_density": 0.0004,
+     "rim_boost": 1.0
+    },
+    "grade": {
+     "contrast": 1.5,
+     "cool": 1.0,
+     "cool_rgb": [
+      0.9,
+      1.08,
+      1.3
+     ],
+     "sunglow": 1.3,
+     "bloom": 0.3
+    },
+    "npr": {
+     "lref_mul": 0.9
+    }
+   }
+  },
+  {
+   "idx": 4,
+   "start": 3123,
+   "end": 3243,
+   "calib": 3183,
+   "ov": {
+    "light": {
+     "fog_density": 0.0008,
+     "rim_boost": 1.0
+    },
+    "grade": {
+     "contrast": 1.35,
+     "cool": 1.0,
+     "cool_rgb": [
+      0.85,
+      0.93,
+      1.04
+     ],
+     "sunglow": 1.2,
+     "bloom": 0.3
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 3244,
+   "end": 3381,
+   "calib": 3312,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.06,
+      0.72
+     ],
+     "fog_density": 0.0,
+     "titan_key_strength": 3.0,
+     "titan_key_color": [
+      1.0,
+      0.9,
+      0.78
+     ]
+    },
+    "grade": {
+     "contrast": 1.8,
+     "sat": 1.15,
+     "cool": 1.0,
+     "cool_rgb": [
+      0.88,
+      0.88,
+      0.88
+     ],
+     "beams": 0.0,
+     "ghosts": 0.0,
+     "sunglow": 1.8,
+     "bloom": 0.3
+    }
+   }
+  }
+ ],
+ "only_frames": null,
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh",
+   "林德薇恩_mesh",
+   "知更鸟_mesh",
+   "知更鸟皮肤_mesh",
+   "知更鸟_mesh.001"
+  ],
+  "lref": {
+   "2980": 1.002,
+   "3028": 1.002,
+   "3030": 1.0,
+   "3090": 0.9409,
+   "3123": 0.6807,
+   "3244": 1.0
+  },
+  "lref_mul": {
+   "2980": 0.8,
+   "3090": 0.9
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg6'].node_tree.nodes['sun power'].outputs[0].default_value",
+   "value": 1.0,
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg6'].node_tree.nodes['sky tint Red'].outputs[0].default_value",
+   "value": 0.6,
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg6'].node_tree.nodes['sky tint Green'].outputs[0].default_value",
+   "value": 0.36,
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg6'].node_tree.nodes['sky tint Blue'].outputs[0].default_value",
+   "value": 1.0,
+   "early": true
+  },
+  {
+   "path": "bpy.data.objects['throne back'].hide_render",
+   "value": false,
+   "shots": {
+    "f3060": true,
+    "f3320": true
+   }
+  },
+  {
+   "path": "bpy.data.objects['father key'].data.volume_factor",
+   "value": 0.0,
+   "early": true
+  }
+ ],
+ "grade_bypass": [
+  [
+   3028,
+   3029
+  ]
+ ],
+ "gain_keys": [
+  {
+   "shot": 5,
+   "keys": [
+    [
+     3280,
+     [
+      0.9,
+      0.9,
+      0.9
+     ]
+    ],
+    [
+     3318,
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "black": [
+  [
+   0,
+   0.0
+  ],
+  [
+   1,
+   0.0
+  ],
+  [
+   2,
+   0.0
+  ],
+  [
+   3,
+   0.0
+  ],
+  [
+   4,
+   0.0
+  ],
+  [
+   5,
+   -0.012
+  ]
+ ],
+ "scale": [
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['ENVC per-shot grade tint'].inputs[2].default_value",
+   "keys": 15,
+   "lerp_to": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "t": 0.6
+  },
+  {
+   "path": "bpy.data.materials['ENVC violet energy fog'].node_tree.nodes['Math.017'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.3
+  },
+  {
+   "path": "bpy.data.materials['teleport L'].node_tree.nodes['Principled BSDF'].inputs[28].default_value",
+   "keys": 4,
+   "mul": 0.12
+  },
+  {
+   "path": "bpy.data.materials['teleport K'].node_tree.nodes['Principled BSDF'].inputs[28].default_value",
+   "keys": 4,
+   "mul": 0.12
+  },
+  {
+   "path": "bpy.data.materials['teleport R'].node_tree.nodes['Principled BSDF'].inputs[28].default_value",
+   "keys": 4,
+   "mul": 0.12
+  },
+  {
+   "path": "bpy.data.materials['teleport L'].node_tree.nodes['Principled BSDF'].inputs[4].default_value",
+   "keys": 4,
+   "mul": 0.5
+  },
+  {
+   "path": "bpy.data.materials['teleport K'].node_tree.nodes['Principled BSDF'].inputs[4].default_value",
+   "keys": 4,
+   "mul": 0.5
+  },
+  {
+   "path": "bpy.data.materials['teleport R'].node_tree.nodes['Principled BSDF'].inputs[4].default_value",
+   "keys": 4,
+   "mul": 0.5
+  },
+  {
+   "path": "bpy.data.materials['ENVC violet energy fog'].node_tree.nodes['Math.018'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.1
+  },
+  {
+   "path": "bpy.data.materials['fog sweep'].node_tree.nodes['Emission'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.45
+  }
+ ],
+ "light": [
+  {
+   "start": 2980,
+   "end": 3027,
+   "calib": 3003,
+   "camera": "S1 2980 Dracaene CU",
+   "face_frac": 0.042,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.253,
+   "fstop": 4.98,
+   "sun_screen": [
+    0.9,
+    0.9
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.04,
+   "pan_p90": 0.0016,
+   "fast": false
+  },
+  {
+   "start": 3028,
+   "end": 3029,
+   "calib": 3028,
+   "camera": "S1 2980 Dracaene CU",
+   "face_frac": 0.043,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.272,
+   "fstop": 9.66,
+   "sun_screen": [
+    0.466,
+    0.97
+   ],
+   "fog": 0.0015,
+   "rot_p90": 12.662,
+   "pan_p90": 0.219,
+   "fast": true
+  },
+  {
+   "start": 3030,
+   "end": 3089,
+   "calib": 3059,
+   "camera": "S2 3030 father MCU",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.076,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.06,
+    0.78
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.079,
+   "pan_p90": 0.0307,
+   "fast": false
+  },
+  {
+   "start": 3090,
+   "end": 3122,
+   "calib": 3106,
+   "camera": "S3 3090 Eldreda side CU",
+   "face_frac": 0.044,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.496,
+   "fstop": 8.44,
+   "sun_screen": [
+    0.9,
+    0.45
+   ],
+   "fog": 0.0004,
+   "rot_p90": 2.229,
+   "pan_p90": 0.0613,
+   "fast": true
+  },
+  {
+   "start": 3123,
+   "end": 3243,
+   "calib": 3183,
+   "camera": "S4 3123 group wide",
+   "face_frac": 0.01,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.379,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.82,
+    0.9
+   ],
+   "fog": 0.0008,
+   "rot_p90": 0.112,
+   "pan_p90": 0.0175,
+   "fast": false
+  },
+  {
+   "start": 3244,
+   "end": 3381,
+   "calib": 3312,
+   "camera": "S5 3244 father snap",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.87,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.06,
+    0.72
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0012,
+   "fast": false
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 2980,
+   "calib": 3003,
+   "strength": 1.0,
+   "contrast": 1.45
+  },
+  {
+   "start": 3028,
+   "calib": 3028,
+   "strength": 1.0,
+   "contrast": 1.15
+  },
+  {
+   "start": 3030,
+   "calib": 3059,
+   "strength": 0.8,
+   "contrast": 1.6
+  },
+  {
+   "start": 3090,
+   "calib": 3106,
+   "strength": 1.0,
+   "contrast": 1.5
+  },
+  {
+   "start": 3123,
+   "calib": 3183,
+   "strength": 1.0,
+   "contrast": 1.35
+  },
+  {
+   "start": 3244,
+   "calib": 3312,
+   "strength": 0.8,
+   "contrast": 1.8
+  }
+ ],
+ "fast_shots": [
+  3028,
+  3090
+ ],
+ "fx_lights_volume_scaled": [
+  "father purple rim",
+  "ENVC cool overhead sky bounce"
+ ],
+ "extra_lights": null,
+ "build_s": 857.2
+}

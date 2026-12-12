@@ -1,0 +1,340 @@
+{
+ "base_master": "62536ced3eae32e458f4b0ed36605da56b6b0aeb4c47ef9189d8eabda23842c2",
+ "jobs": {
+  "SEG3_3600_3631": {
+   "copy_tail_from": 3632,
+   "factor": 1.0,
+   "first": 3600,
+   "inherited": {},
+   "inherited_guards": [],
+   "intra": [
+    3600
+   ],
+   "last": 3631,
+   "prior": {
+    "host": "5090dv24",
+    "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/d98a150004531024/chunks/SEG3_3600_3631/chunk.mp4",
+    "remote": "/data/r10render/look3/look8-4k60/assemblies/83bd0a7d0b7f7c0e/chunks/SEG3_3600_3631",
+    "sha256": "7681467dba85e72ffcfcb70e73ebc5d157d7701698b2a7e54d059d93e2f8ac0c"
+   },
+   "replacements": {
+    "3619": {
+     "camera": "SEG3 C5",
+     "cut_guard": false,
+     "gpu": 0,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3619-3621-b99f74360bc7c82a/pieces/SEG3_3600_3631-t3619-3621/3619-3621/frames/f_03619.png",
+     "recipe": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+     "render_host": "5090dv24",
+     "sha256": "74dec328673e20e9d526c30230b0834e8c33d45aa128753bd71c6bbf06ca4c83",
+     "shadow_factor": 1.0,
+     "time": 1809.5
+    },
+    "3620": {
+     "camera": "SEG3 C5",
+     "cut_guard": false,
+     "gpu": 0,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3619-3621-b99f74360bc7c82a/pieces/SEG3_3600_3631-t3619-3621/3619-3621/frames/f_03620.png",
+     "recipe": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+     "render_host": "5090dv24",
+     "sha256": "768e4f49d72c8143c97b43ad51e4eb34d3bba8cced2314d36d1af51e0d54c79b",
+     "shadow_factor": 1.0,
+     "time": 1810.0
+    },
+    "3621": {
+     "camera": "SEG3 C5",
+     "cut_guard": false,
+     "gpu": 0,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG3-3619-3621-b99f74360bc7c82a/pieces/SEG3_3600_3631-t3619-3621/3619-3621/frames/f_03621.png",
+     "recipe": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+     "render_host": "5090dv24",
+     "sha256": "aa5bd2d007ec35884790854a410f515aec158f1bde3b351d8c4b31a674288227",
+     "shadow_factor": 1.0,
+     "time": 1810.5
+    }
+   },
+   "tag": "SEG3",
+   "timeline_first": 3600,
+   "timeline_last": 3631
+  },
+  "SEG5_5084_5115": {
+   "copy_tail_from": 5116,
+   "factor": 1.0,
+   "first": 5084,
+   "inherited": {},
+   "inherited_guards": [],
+   "intra": [
+    5084
+   ],
+   "last": 5115,
+   "prior": {
+    "host": "5090dv23",
+    "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/d98a150004531024/chunks/SEG5_5084_5115/chunk.mp4",
+    "remote": "/data/r10render/look3/look8-4k60/assemblies/395847a14cf29e56/chunks/SEG5_5084_5115",
+    "sha256": "25dd335b42300f6da9a510d157bf5da7cd652b3ea766d886bb8ff92c6b899d12"
+   },
+   "replacements": {
+    "5103": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 1,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05103.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "b97b23a58b936f7ac4f722c52c6cac1b54e62b7f3fc3e01eaca9289e35510a23",
+     "shadow_factor": 1.0,
+     "time": 2551.5
+    },
+    "5104": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 1,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05104.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "ae8b3c3ff415c4a04137bace8d75909dc7759be57a37cedff68bf0f5d76601af",
+     "shadow_factor": 1.0,
+     "time": 2552.0
+    },
+    "5105": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 1,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05105.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "fd61e8d6bb13b54539e6791bdf11f879029c1a9fb3c6f3f5e6c1ceea940c2a45",
+     "shadow_factor": 1.0,
+     "time": 2552.5
+    },
+    "5106": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 1,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05106.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "97377be86d8dd08766524c5367d1ec59e36b41dd078d256ffd560670557b4fe7",
+     "shadow_factor": 1.0,
+     "time": 2553.0
+    },
+    "5107": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 1,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5103-5107/5103-5107/frames/f_05107.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "5d25a1936f59710c0fc117688fc5365b0059db331ea7fac5a592c6fea1b0bab9",
+     "shadow_factor": 1.0,
+     "time": 2553.5
+    },
+    "5108": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05108.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "3e20687173d575f548216e4de0f2fdd971b255b0098ddec0d0aba7ce4e1c220f",
+     "shadow_factor": 1.0,
+     "time": 2554.0
+    },
+    "5109": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05109.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "84a0a234227eac60dc2d9973a28c2f60e6a451338e6cae274e966047ba0d421c",
+     "shadow_factor": 1.0,
+     "time": 2554.5
+    },
+    "5110": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05110.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "e2ebb9f171d19f9ccb96b6461efa7498cb193bb10a3e7f93606a06737831f5a4",
+     "shadow_factor": 1.0,
+     "time": 2555.0
+    },
+    "5111": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05111.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "1c1ce7f7be3637bc1da708ee505c68381c7c02272145041b06f66c5c6c1ddd45",
+     "shadow_factor": 1.0,
+     "time": 2555.5
+    },
+    "5112": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05112.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "b3bad6e8ca3c8dbc733c71e4da2645c9a4fa33c1fdc79870426a62b3d7d098a2",
+     "shadow_factor": 1.0,
+     "time": 2556.0
+    },
+    "5113": {
+     "camera": "S2 2536 whip sword lock",
+     "cut_guard": false,
+     "gpu": 2,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5103-5113-0e28d0304b6311a4/pieces/SEG5_5084_5115-t5108-5113/5108-5113/frames/f_05113.png",
+     "recipe": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+     "render_host": "5090dv23",
+     "sha256": "7bb77ffb4b7cd4c56c795de091605bb3318cfc82423de2518475e853e3efff81",
+     "shadow_factor": 1.0,
+     "time": 2556.5
+    }
+   },
+   "tag": "SEG5",
+   "timeline_first": 5084,
+   "timeline_last": 5115
+  },
+  "SEG5_5180_5211": {
+   "copy_tail_from": 5212,
+   "factor": 1.0,
+   "first": 5180,
+   "inherited": {},
+   "inherited_guards": [],
+   "intra": [
+    5180
+   ],
+   "last": 5211,
+   "prior": {
+    "host": "5090dv27",
+    "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/d98a150004531024/chunks/SEG5_5180_5211/chunk.mp4",
+    "remote": "/data/r10render/look3/look8-4k60/assemblies/395847a14cf29e56/chunks/SEG5_5180_5211",
+    "sha256": "84abd6b894d970a25a04042b8bb12fa51f34d4742b2f03b1c3655a56709f7675"
+   },
+   "replacements": {
+    "5210": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5180_5211-t5210-5211/5210-5211/frames/f_05210.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv27",
+     "sha256": "c373690c67c0b3fd8cb5913ebcec3c0f0dcd790876e0ffcd20acdb5722c059a0",
+     "shadow_factor": 1.0,
+     "time": 2605.0
+    },
+    "5211": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5180_5211-t5210-5211/5210-5211/frames/f_05211.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv27",
+     "sha256": "fb0e018af2333b75d32695a5af4807d2ee5c6fc7d979e073f0b9238caefdab30",
+     "shadow_factor": 1.0,
+     "time": 2605.5
+    }
+   },
+   "tag": "SEG5",
+   "timeline_first": 5180,
+   "timeline_last": 5211
+  },
+  "SEG5_5212_5243": {
+   "copy_tail_from": 5244,
+   "factor": 1.0,
+   "first": 5212,
+   "inherited": {},
+   "inherited_guards": [],
+   "intra": [
+    5212
+   ],
+   "last": 5243,
+   "prior": {
+    "host": "5090dv25",
+    "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/d98a150004531024/chunks/SEG5_5212_5243/chunk.mp4",
+    "remote": "/data/r10render/look3/look8-4k60/assemblies/395847a14cf29e56/chunks/SEG5_5212_5243",
+    "sha256": "5bad54fe8eb2706ffe96d5bb1604445741d1eb71df8c4fceb61370f7f54ad291"
+   },
+   "replacements": {
+    "5212": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5212_5243-t5212-5215/5212-5215/frames/f_05212.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv25",
+     "sha256": "890633f2e22f85440cb9ba6b9c292b0441d7c9a00d952ac257b4a4ff8a747f6c",
+     "shadow_factor": 1.0,
+     "time": 2606.0
+    },
+    "5213": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5212_5243-t5212-5215/5212-5215/frames/f_05213.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv25",
+     "sha256": "f6a105189b582bfb328f30b76abd9d49e4310f8dc995a2f6d52fa9195d021844",
+     "shadow_factor": 1.0,
+     "time": 2606.5
+    },
+    "5214": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5212_5243-t5212-5215/5212-5215/frames/f_05214.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv25",
+     "sha256": "446a8f09776577a356c38d66d5100e485d7948bb52d46fd94f50f8e41159dcc5",
+     "shadow_factor": 1.0,
+     "time": 2607.0
+    },
+    "5215": {
+     "camera": "S3 2605 reverse lock",
+     "cut_guard": false,
+     "gpu": 4,
+     "lighting": "look6",
+     "path": "/data/r10render/look3/look8-4k60/passes/SEG5-5210-5215-c6d8959a013a90fc/pieces/SEG5_5212_5243-t5212-5215/5212-5215/frames/f_05215.png",
+     "recipe": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd",
+     "render_host": "5090dv25",
+     "sha256": "aa917087e46dc0f3ae5604c08f49bc796610d2057508be3c3d0622ecf2398bbf",
+     "shadow_factor": 1.0,
+     "time": 2607.5
+    }
+   },
+   "tag": "SEG5",
+   "timeline_first": 5212,
+   "timeline_last": 5243
+  }
+ },
+ "passes": {
+  "SEG3-3619-3621-b99f74360bc7c82a": "876f128f730e0c9ced2a2728580f0f944ca9847d29d8f597cfc7beb1a1abbcef",
+  "SEG5-5103-5113-0e28d0304b6311a4": "1267d70d47d899547bb5a582a37eca1ab662907a9d365dcedba2016d952ad147",
+  "SEG5-5210-5215-c6d8959a013a90fc": "d3a64936bd2f89fd37e1a5881a301779b809a437c85092710852a019e1dab0fd"
+ },
+ "pickup": true,
+ "worker": "2f5ec6965667d903e1c723c703e37a2685fb3068dd23d9c034d6144b7ca5fad2"
+}

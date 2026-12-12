@@ -1,0 +1,5145 @@
+[
+  {
+    "f": 487,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "distant instance; foreground entrance not identified",
+    "source_raw_huv": [
+      0.19629629629629625,
+      0.5260416666666667,
+      0.48703703703703705
+    ],
+    "candidate_raw_huv": null,
+    "source_core_huv": [
+      0.1962962962962963,
+      0.5260416666666666,
+      0.48703703703703705
+    ],
+    "candidate_core_huv": null,
+    "source_instance_id": 1,
+    "candidate_instance_id": null,
+    "target_huv": [
+      0.94,
+      0.08,
+      0.54
+    ],
+    "candidate_native_projection_huv": [
+      0.9517144978046417,
+      0.10171329073607915,
+      0.5241427510976792
+    ],
+    "raw_relative_h_u_v_err": null,
+    "core_relative_h_u_v_err": null,
+    "blocking_projection_err": [
+      0.012462231707065674,
+      0.021713290736079152,
+      0.015857248902320875
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "entry from left; front 3/4",
+    "candidate_facing_camera_dot": 0.8945115804672241,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 85,
+      "support_span_px": 25.7,
+      "edge_samples": 26,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 89.00150622738188,
+    "source_camera_height_prior_m": 0.65,
+    "candidate_camera_height_m": 0.8799999952316284,
+    "source_camera_motion_prior": "track forward / enter",
+    "candidate_camera_motion_world": null,
+    "candidate_camera_forward_motion_m": null,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      -0.199530690908432,
+      -0.9302147626876831,
+      2.057187557220459
+    ],
+    "candidate_tail_uv": [
+      -0.22230041027069092,
+      1.3923533260822296,
+      2.118190050125122
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 493,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.22604166666666667,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.2375,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9851851851851852,
+      0.22083333333333333,
+      0.5074074074074074
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.228125,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.22604166666666667,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      1,
+      0.2206804910302162,
+      0.5
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.01145833333333332,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.015037593984962428,
+      0.0072916666666666685,
+      0.007407407407407418
+    ],
+    "blocking_projection_err": [
+      0.0,
+      0.0053611756364504715,
+      0.0
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8383585214614868,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -80,
+      "support_span_px": 127.3,
+      "edge_samples": 157,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 90.79761642127794,
+    "source_camera_height_prior_m": 0.6685714285714286,
+    "candidate_camera_height_m": 0.8838775753974915,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      -0.19425344467163086,
+      0.24822092056274414,
+      0.003877580165863037
+    ],
+    "candidate_camera_forward_motion_m": 0.12848645003396086,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.031435299664735794,
+      -0.8970446586608887,
+      2.1409709453582764
+    ],
+    "candidate_tail_uv": [
+      0.0490855872631073,
+      1.3568299412727356,
+      2.153921365737915
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 499,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.2989583333333333,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.29270833333333335,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9296296296296296,
+      0.271875,
+      0.5351851851851852
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.303125,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.2989583333333333,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      1,
+      0.29729109574109314,
+      0.5
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.006249999999999978,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.07569721115537854,
+      0.03125,
+      0.03518518518518521
+    ],
+    "blocking_projection_err": [
+      0.0,
+      0.0016672375922401894,
+      0.0
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8155903816223145,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -65,
+      "support_span_px": 201.4,
+      "edge_samples": 261,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 89.43836668963951,
+    "source_camera_height_prior_m": 0.6871428571428572,
+    "candidate_camera_height_m": 0.8938775658607483,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      -0.04595303535461426,
+      0.012671470642089844,
+      0.009999990463256836
+    ],
+    "candidate_camera_forward_motion_m": 0.040185543708503246,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.1303967982530594,
+      -0.8568894863128662,
+      2.1719229221343994
+    ],
+    "candidate_tail_uv": [
+      0.11789711564779282,
+      1.4100103080272675,
+      2.0710763931274414
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 505,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.36666666666666664,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.3697916666666667,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9333333333333333,
+      0.3645833333333333,
+      0.5333333333333333
+    ],
+    "candidate_core_huv": [
+      0.9962962962962963,
+      0.37395833333333334,
+      0.5018518518518519
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.36666666666666664,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      0.9935719484090805,
+      0.3663071152567863,
+      0.5032140257954597
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.0031250000000000444,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.0674603174603175,
+      0.009375000000000022,
+      0.031481481481481444
+    ],
+    "blocking_projection_err": [
+      0.006428051590919526,
+      0.0003595514098803654,
+      0.0032140257954597073
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8187280297279358,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 85,
+      "support_span_px": 203.3,
+      "edge_samples": 307,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 90.22587050817268,
+    "source_camera_height_prior_m": 0.7057142857142857,
+    "candidate_camera_height_m": 0.9075510501861572,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      0.23319673538208008,
+      -0.06699573993682861,
+      0.013673484325408936
+    ],
+    "candidate_camera_forward_motion_m": -0.19590203976258636,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.18672996759414673,
+      -0.84099280834198,
+      2.1662819385528564
+    ],
+    "candidate_tail_uv": [
+      0.1917046308517456,
+      1.4023829102516174,
+      2.1405274868011475
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 511,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.3979166666666667,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.40520833333333334,
+      0.5
+    ],
+    "source_core_huv": [
+      1.0,
+      0.3875,
+      0.5
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.4,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.3979166666666667,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      1,
+      0.3926491741091012,
+      0.5
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.007291666666666641,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.0,
+      0.012500000000000011,
+      0.0
+    ],
+    "blocking_projection_err": [
+      0.0,
+      0.0052674925575654785,
+      0.0
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8429135084152222,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -80,
+      "support_span_px": 195.7,
+      "edge_samples": 306,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 90.73197524656949,
+    "source_camera_height_prior_m": 0.7242857142857143,
+    "candidate_camera_height_m": 0.922448992729187,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      0.16950631141662598,
+      -0.012704849243164062,
+      0.014897942543029785
+    ],
+    "candidate_camera_forward_motion_m": -0.15414924046490341,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.20459769666194916,
+      -0.8157155513763428,
+      2.2555229663848877
+    ],
+    "candidate_tail_uv": [
+      0.22007322311401367,
+      1.3376884460449219,
+      2.2305150032043457
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 517,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.325,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.31875000000000003,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9851851851851852,
+      0.3260416666666667,
+      0.5074074074074074
+    ],
+    "candidate_core_huv": [
+      0.9851851851851852,
+      0.3572916666666667,
+      0.5074074074074074
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.325,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      0.997626529932022,
+      0.34681924980133766,
+      0.5011867350339889
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.006249999999999978,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.0,
+      0.03125,
+      0.0
+    ],
+    "blocking_projection_err": [
+      0.0023734700679779452,
+      0.021819249801337648,
+      0.0011867350339889171
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8561398386955261,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 136.1,
+      "edge_samples": 300,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 90.96972409644471,
+    "source_camera_height_prior_m": 0.7428571428571429,
+    "candidate_camera_height_m": 0.936122477054596,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      0.15612578392028809,
+      -0.10888779163360596,
+      0.013673484325408936
+    ],
+    "candidate_camera_forward_motion_m": -0.12152901594527066,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.15115776658058167,
+      -0.8597128391265869,
+      2.1618142127990723
+    ],
+    "candidate_tail_uv": [
+      0.1724909394979477,
+      1.3808952569961548,
+      2.153184175491333
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 523,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.4375,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.4375,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9333333333333333,
+      0.41458333333333336,
+      0.5333333333333333
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.4354166666666667,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.4375,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      1,
+      0.42416934713721277,
+      0.5
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.07142857142857141,
+      0.020833333333333315,
+      0.033333333333333326
+    ],
+    "blocking_projection_err": [
+      0.0,
+      0.013330652862787229,
+      0.0
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8459054827690125,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 65,
+      "support_span_px": 129.6,
+      "edge_samples": 265,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 92.04889699538508,
+    "source_camera_height_prior_m": 0.7614285714285715,
+    "candidate_camera_height_m": 0.9461224675178528,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      -0.002948284149169922,
+      -0.04485344886779785,
+      0.009999990463256836
+    ],
+    "candidate_camera_forward_motion_m": 0.017739557893946767,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.20939411222934723,
+      -0.9065955877304077,
+      2.0584232807159424
+    ],
+    "candidate_tail_uv": [
+      0.2563452422618866,
+      1.4265446960926056,
+      2.0921707153320312
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 529,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.38958333333333334,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.41041666666666665,
+      0.5
+    ],
+    "source_core_huv": [
+      0.8703703703703703,
+      0.40729166666666666,
+      0.5648148148148148
+    ],
+    "candidate_core_huv": [
+      0.9851851851851852,
+      0.41770833333333335,
+      0.5074074074074074
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1.0,
+      0.38958333333333334,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      0.9868541324138641,
+      0.4004719588905573,
+      0.5065729337930679
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.020833333333333315,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.13191489361702127,
+      0.010416666666666685,
+      0.05740740740740735
+    ],
+    "blocking_projection_err": [
+      0.013145867586135895,
+      0.010888625557223974,
+      0.006572933793067892
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "front 3/4 toward camera; vertical carry",
+    "candidate_facing_camera_dot": 0.8079096078872681,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -85,
+      "support_span_px": 181.7,
+      "edge_samples": 272,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 92.7605316885674,
+    "source_camera_height_prior_m": 0.78,
+    "candidate_camera_height_m": 0.949999988079071,
+    "source_camera_motion_prior": "forward/tracking; head and fabric lead",
+    "candidate_camera_motion_world": [
+      0.05043911933898926,
+      0.07696199417114258,
+      0.0038775205612182617
+    ],
+    "candidate_camera_forward_motion_m": -0.07340162791660987,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.16666173934936523,
+      -0.9359732866287231,
+      1.9504237174987793
+    ],
+    "candidate_tail_uv": [
+      0.23270852863788605,
+      1.4991606175899506,
+      2.0308732986450195
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 535,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.8444444444444444,
+      0.4864583333333333,
+      0.5777777777777777
+    ],
+    "candidate_raw_huv": [
+      0.9185185185185185,
+      0.44999999999999996,
+      0.5407407407407407
+    ],
+    "source_core_huv": [
+      0.762962962962963,
+      0.5083333333333333,
+      0.6185185185185185
+    ],
+    "candidate_core_huv": [
+      0.8444444444444444,
+      0.47708333333333336,
+      0.5777777777777777
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.88,
+      0.4864583333333333,
+      0.59
+    ],
+    "candidate_native_projection_huv": [
+      0.858776291012764,
+      0.47702967561781406,
+      0.5706118544936181
+    ],
+    "raw_relative_h_u_v_err": [
+      0.08771929824561403,
+      0.03645833333333337,
+      0.03703703703703698
+    ],
+    "core_relative_h_u_v_err": [
+      0.10679611650485438,
+      0.031249999999999944,
+      0.040740740740740744
+    ],
+    "blocking_projection_err": [
+      0.024117851121859116,
+      0.009428657715519262,
+      0.019388145506381904
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": 0.40595847368240356,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -85,
+      "support_span_px": 191.3,
+      "edge_samples": 291,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 96.04004597138007,
+    "source_camera_height_prior_m": 0.78,
+    "candidate_camera_height_m": 0.8648009300231934,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -0.7474229335784912,
+      1.3096683025360107,
+      -0.08519905805587769
+    ],
+    "candidate_camera_forward_motion_m": -0.7782029304653406,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": null,
+    "ally_native_projection": {
+      "bbox": [
+        0.7485293066501617,
+        0.20428827047348022,
+        1,
+        1
+      ],
+      "h": 0.7957117295265198,
+      "u": 0.8742646533250809,
+      "v": 0.6021441352367402,
+      "raw_bbox": [
+        0.7485293066501617,
+        0.20428827047348022,
+        1.009979996681213,
+        2.2025725406408307
+      ]
+    },
+    "candidate_tip_uv": [
+      0.2230888456106186,
+      -0.4766124486923218,
+      2.618454933166504
+    ],
+    "candidate_tail_uv": [
+      0.33415699005126953,
+      1.3894939720630646,
+      2.5231122970581055
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 539,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.50625,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.465625,
+      0.5
+    ],
+    "source_core_huv": [
+      1.0,
+      0.5166666666666667,
+      0.5
+    ],
+    "candidate_core_huv": [
+      0.8185185185185185,
+      0.465625,
+      0.5907407407407408
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.784,
+      0.50625,
+      0.614
+    ],
+    "candidate_native_projection_huv": [
+      0.7798333042860031,
+      0.5073898358643054,
+      0.6100833478569985
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.04062499999999997,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.18148148148148147,
+      0.05104166666666671,
+      0.09074074074074079
+    ],
+    "blocking_projection_err": [
+      0.00531466290050634,
+      0.0011398358643054385,
+      0.00391665214300152
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": -0.34829750657081604,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -80,
+      "support_span_px": 188.2,
+      "edge_samples": 289,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 98.18101099162396,
+    "source_camera_height_prior_m": 0.7533333333333333,
+    "candidate_camera_height_m": 0.8034936189651489,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -2.072974681854248,
+      0.5368239879608154,
+      -0.061307311058044434
+    ],
+    "candidate_camera_forward_motion_m": -1.1733751632273197,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0,
+        0.37221275180578234,
+        0,
+        1
+      ],
+      "h": 0.6277872481942177,
+      "u": 0.0,
+      "v": 0.6861063759028911,
+      "raw_bbox": [
+        -1.521109282374382,
+        0.37221275180578234,
+        -1.0662164962291718,
+        1.3071161672472953
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.20032220877707005,
+        0.3251770403981209,
+        0.46873953193426093,
+        1
+      ],
+      "h": 0.6748229596018791,
+      "u": 0.3345308703556655,
+      "v": 0.6625885201990604,
+      "raw_bbox": [
+        0.20032220877707005,
+        0.3251770403981209,
+        0.46873953193426093,
+        1.930332563519478
+      ]
+    },
+    "candidate_tip_uv": [
+      0.37135571241378784,
+      -0.20007264614105225,
+      3.4260404109954834
+    ],
+    "candidate_tail_uv": [
+      0.48900172114372253,
+      1.2547323405742645,
+      3.073084831237793
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 540,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.7444444444444445,
+      0.5239583333333333,
+      0.6277777777777778
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.41770833333333335,
+      0.5
+    ],
+    "source_core_huv": [
+      0.6666666666666666,
+      0.5270833333333333,
+      0.6666666666666666
+    ],
+    "candidate_core_huv": [
+      0.7592592592592593,
+      0.42083333333333334,
+      0.6203703703703703
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.76,
+      0.5239583333333333,
+      0.62
+    ],
+    "candidate_native_projection_huv": [
+      0.7759514945745468,
+      0.5050424489378929,
+      0.6120242527127266
+    ],
+    "raw_relative_h_u_v_err": [
+      0.34328358208955223,
+      0.10624999999999996,
+      0.12777777777777777
+    ],
+    "core_relative_h_u_v_err": [
+      0.138888888888889,
+      0.10625000000000001,
+      0.04629629629629628
+    ],
+    "blocking_projection_err": [
+      0.020988808650719486,
+      0.018915884395440452,
+      0.00797574728727335
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": -0.5015209913253784,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 80,
+      "support_span_px": 170.3,
+      "edge_samples": 220,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 98.26837344082138,
+    "source_camera_height_prior_m": 0.7466666666666667,
+    "candidate_camera_height_m": 0.800000011920929,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -0.5421509742736816,
+      -0.05919528007507324,
+      -0.0034936070442199707
+    ],
+    "candidate_camera_forward_motion_m": -0.20954325137427077,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0,
+        0.4475286248326302,
+        0,
+        1
+      ],
+      "h": 0.5524713751673698,
+      "u": 0.0,
+      "v": 0.7237643124163151,
+      "raw_bbox": [
+        -0.9364647006988526,
+        0.4475286248326302,
+        -0.6499688988924026,
+        1.1824666766822338
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.13809669226408006,
+        0.3636754223704338,
+        0.379083200097084,
+        1
+      ],
+      "h": 0.6363245776295662,
+      "u": 0.25858994618058206,
+      "v": 0.681837711185217,
+      "raw_bbox": [
+        0.13809669226408006,
+        0.3636754223704338,
+        0.379083200097084,
+        1.7696239817142487
+      ]
+    },
+    "candidate_tip_uv": [
+      0.4018058776855469,
+      -0.17186403274536133,
+      3.6340575218200684
+    ],
+    "candidate_tail_uv": [
+      0.5136865377426147,
+      1.1968272775411606,
+      3.253554582595825
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 541,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.9814814814814815,
+      0.5197916666666667,
+      0.5092592592592593
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5177083333333333,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9592592592592593,
+      0.5260416666666666,
+      0.5203703703703704
+    ],
+    "candidate_core_huv": [
+      0.7518518518518519,
+      0.5229166666666667,
+      0.6240740740740741
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.7471428571428571,
+      0.5197916666666667,
+      0.6228571428571429
+    ],
+    "candidate_native_projection_huv": [
+      0.7534000557661057,
+      0.5179910761117935,
+      0.6232999721169472
+    ],
+    "raw_relative_h_u_v_err": [
+      0.01886792452830186,
+      0.002083333333333326,
+      0.0092592592592593
+    ],
+    "core_relative_h_u_v_err": [
+      0.21621621621621617,
+      0.0031249999999999334,
+      0.10370370370370374
+    ],
+    "blocking_projection_err": [
+      0.008374835633411105,
+      0.0018005905548731382,
+      0.00044282925980432264
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": -0.5976611375808716,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -80,
+      "support_span_px": 153.7,
+      "edge_samples": 255,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 98.30322435797773,
+    "source_camera_height_prior_m": 0.74,
+    "candidate_camera_height_m": 0.7995191812515259,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -0.39108753204345703,
+      -0.07786846160888672,
+      -0.00048083066940307617
+    ],
+    "candidate_camera_forward_motion_m": -0.1684613120451104,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0,
+        0.495491535961628,
+        0,
+        1
+      ],
+      "h": 0.504508464038372,
+      "u": 0.0,
+      "v": 0.7477457679808139,
+      "raw_bbox": [
+        -0.6343853321671485,
+        0.495491535961628,
+        -0.4133726415038109,
+        1.1358430499583483
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.13114676848053933,
+        0.41122821301221846,
+        0.3480984827876091,
+        1
+      ],
+      "h": 0.5887717869877815,
+      "u": 0.23962262563407422,
+      "v": 0.7056141065061092,
+      "raw_bbox": [
+        0.13114676848053933,
+        0.41122821301221846,
+        0.3480984827876091,
+        1.68355332583189
+      ]
+    },
+    "candidate_tip_uv": [
+      0.43594321608543396,
+      -0.1330949068069458,
+      3.8101439476013184
+    ],
+    "candidate_tail_uv": [
+      0.5431856513023376,
+      1.173270732164383,
+      3.391735076904297
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 547,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.9185185185185185,
+      0.490625,
+      0.5407407407407407
+    ],
+    "candidate_raw_huv": [
+      0.9666666666666667,
+      0.4760416666666667,
+      0.5166666666666667
+    ],
+    "source_core_huv": [
+      0.8518518518518519,
+      0.5041666666666667,
+      0.5740740740740741
+    ],
+    "candidate_core_huv": [
+      0.7222222222222222,
+      0.47708333333333336,
+      0.6388888888888888
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.67,
+      0.490625,
+      0.64
+    ],
+    "candidate_native_projection_huv": [
+      0.6785252034664154,
+      0.48498970210552217,
+      0.6607373982667923
+    ],
+    "raw_relative_h_u_v_err": [
+      0.05241935483870969,
+      0.014583333333333282,
+      0.024074074074074026
+    ],
+    "core_relative_h_u_v_err": [
+      0.15217391304347827,
+      0.027083333333333293,
+      0.06481481481481477
+    ],
+    "blocking_projection_err": [
+      0.012724184278231921,
+      0.005635297894477809,
+      0.02073739826679233
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": -0.8538345098495483,
+    "source_weapon_angle_prior_deg": 86,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -80,
+      "support_span_px": 104.4,
+      "edge_samples": 223,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 97.13602785910184,
+    "source_camera_height_prior_m": 0.7,
+    "candidate_camera_height_m": 0.7808564901351929,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -2.148591995239258,
+      -0.12582659721374512,
+      -0.018662691116333008
+    ],
+    "candidate_camera_forward_motion_m": -1.7500691199675202,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0,
+        0.46784630298614505,
+        0.09501287352293729,
+        0.9096795969456434
+      ],
+      "h": 0.44183329395949833,
+      "u": 0.047506436761468644,
+      "v": 0.6887629499658943,
+      "raw_bbox": [
+        -0.023200214290991426,
+        0.46784630298614505,
+        0.09501287352293729,
+        0.9096795969456434
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.19795429699122905,
+        0.48050233066082,
+        0.3046256592869758,
+        1
+      ],
+      "h": 0.51949766933918,
+      "u": 0.2512899781391024,
+      "v": 0.74025116533041,
+      "raw_bbox": [
+        0.19795429699122905,
+        0.48050233066082,
+        0.3046256592869758,
+        1.183172446861863
+      ]
+    },
+    "candidate_tip_uv": [
+      0.4752514064311981,
+      0.026065587997436523,
+      5.320150852203369
+    ],
+    "candidate_tail_uv": [
+      0.5400820970535278,
+      0.9466645084321499,
+      4.899852275848389
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 553,
+    "shot": "A",
+    "source_confidence": "LOW",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.662962962962963,
+      0.45416666666666666,
+      0.6685185185185185
+    ],
+    "candidate_raw_huv": [
+      0.9037037037037037,
+      0.4354166666666667,
+      0.5481481481481482
+    ],
+    "source_core_huv": [
+      0.5888888888888889,
+      0.4552083333333333,
+      0.7055555555555556
+    ],
+    "candidate_core_huv": [
+      0.7,
+      0.4375,
+      0.65
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.64,
+      0.45416666666666666,
+      0.66
+    ],
+    "candidate_native_projection_huv": [
+      0.6373567771911621,
+      0.46046025678515434,
+      0.654850291609764
+    ],
+    "raw_relative_h_u_v_err": [
+      0.3631284916201117,
+      0.01874999999999999,
+      0.12037037037037035
+    ],
+    "core_relative_h_u_v_err": [
+      0.18867924528301877,
+      0.017708333333333326,
+      0.05555555555555558
+    ],
+    "blocking_projection_err": [
+      0.004130035638809197,
+      0.00629359011848768,
+      0.005149708390235985
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "continuous turn into rear view",
+    "candidate_facing_camera_dot": -0.918994128704071,
+    "source_weapon_angle_prior_deg": 80,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 142.2,
+      "edge_samples": 250,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 96.25568923926281,
+    "source_camera_height_prior_m": 0.6799999999999999,
+    "candidate_camera_height_m": 0.7492111325263977,
+    "source_camera_motion_prior": "pull back / reveal second actor",
+    "candidate_camera_motion_world": [
+      -1.3343019485473633,
+      -0.1704714298248291,
+      -0.031645357608795166
+    ],
+    "candidate_camera_forward_motion_m": -1.1430575381964445,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0.1229443384706974,
+        0.431868115067482,
+        0.2236503107845783,
+        0.8208975055068731
+      ],
+      "h": 0.3890293904393911,
+      "u": 0.17329732462763786,
+      "v": 0.6263828102871776,
+      "raw_bbox": [
+        0.1229443384706974,
+        0.431868115067482,
+        0.2236503107845783,
+        0.8208975055068731
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.22895273141562938,
+        0.47025487422943113,
+        0.3071152646839619,
+        1
+      ],
+      "h": 0.5297451257705689,
+      "u": 0.26803399804979566,
+      "v": 0.7351274371147156,
+      "raw_bbox": [
+        0.22895273141562938,
+        0.47025487422943113,
+        0.3071152646839619,
+        1.0088251232961192
+      ]
+    },
+    "candidate_tip_uv": [
+      0.47203704714775085,
+      0.08752584457397461,
+      6.430625915527344
+    ],
+    "candidate_tail_uv": [
+      0.5186439752578735,
+      0.8433919847011566,
+      5.998755931854248
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 559,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.5185185185185185,
+      0.48541666666666666,
+      0.6518518518518519
+    ],
+    "candidate_raw_huv": [
+      0.7703703703703704,
+      0.46770833333333334,
+      0.5592592592592592
+    ],
+    "source_core_huv": [
+      0.5111111111111111,
+      0.49375,
+      0.6555555555555556
+    ],
+    "candidate_core_huv": [
+      0.5888888888888889,
+      0.46979166666666666,
+      0.6462962962962963
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.5185185185185185,
+      0.48541666666666666,
+      0.6518518518518519
+    ],
+    "candidate_native_projection_huv": [
+      0.5346270958334207,
+      0.49153603598475454,
+      0.6455110223963856
+    ],
+    "raw_relative_h_u_v_err": [
+      0.4857142857142858,
+      0.017708333333333326,
+      0.09259259259259267
+    ],
+    "core_relative_h_u_v_err": [
+      0.15217391304347838,
+      0.02395833333333336,
+      0.0092592592592593
+    ],
+    "blocking_projection_err": [
+      0.031066541964454297,
+      0.006119369318087875,
+      0.006340829455466324
+    ],
+    "raw_threshold_pass": false,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear view; ally to screen left",
+    "candidate_facing_camera_dot": -0.9307942390441895,
+    "source_weapon_angle_prior_deg": 80,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 113.4,
+      "edge_samples": 197,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 96.13702538199793,
+    "source_camera_height_prior_m": 0.66,
+    "candidate_camera_height_m": 0.7240570783615112,
+    "source_camera_motion_prior": "settle wide",
+    "candidate_camera_motion_world": [
+      -1.086130142211914,
+      0.2510077953338623,
+      -0.025154054164886475
+    ],
+    "candidate_camera_forward_motion_m": -1.1009928507264704,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0.2011471013724804,
+        0.44022954642772677,
+        0.29459511905908586,
+        0.7967661800235509
+      ],
+      "h": 0.35653663359582416,
+      "u": 0.24787111021578312,
+      "v": 0.6184978632256388,
+      "raw_bbox": [
+        0.2011471013724804,
+        0.44022954642772677,
+        0.29459511905908586,
+        0.7967661800235509
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.2997949023544788,
+        0.4928515240550041,
+        0.3635868217051029,
+        0.9356590895354747
+      ],
+      "h": 0.4428075654804706,
+      "u": 0.33169086202979087,
+      "v": 0.7142553067952394,
+      "raw_bbox": [
+        0.2997949023544788,
+        0.4928515240550041,
+        0.3635868217051029,
+        0.9356590895354747
+      ]
+    },
+    "candidate_tip_uv": [
+      0.5044575929641724,
+      0.1656475067138672,
+      7.557032585144043
+    ],
+    "candidate_tail_uv": [
+      0.5432159304618835,
+      0.806476280093193,
+      7.09131383895874
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 562,
+    "shot": "A",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.46296296296296297,
+      0.5020833333333333,
+      0.6129629629629629
+    ],
+    "candidate_raw_huv": [
+      0.7074074074074075,
+      0.48333333333333334,
+      0.5388888888888889
+    ],
+    "source_core_huv": [
+      0.45185185185185184,
+      0.5104166666666666,
+      0.6074074074074074
+    ],
+    "candidate_core_huv": [
+      0.5407407407407407,
+      0.48541666666666666,
+      0.6185185185185185
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.46296296296296297,
+      0.5020833333333333,
+      0.6129629629629629
+    ],
+    "candidate_native_projection_huv": [
+      0.49099187389016147,
+      0.5043076185882092,
+      0.6206442398577928
+    ],
+    "raw_relative_h_u_v_err": [
+      0.5280000000000001,
+      0.01874999999999999,
+      0.07407407407407407
+    ],
+    "core_relative_h_u_v_err": [
+      0.1967213114754099,
+      0.024999999999999967,
+      0.011111111111111072
+    ],
+    "blocking_projection_err": [
+      0.06054244760274877,
+      0.002224285254875835,
+      0.0076812768948298915
+    ],
+    "raw_threshold_pass": false,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear view; ally to screen left",
+    "candidate_facing_camera_dot": -0.9308119416236877,
+    "source_weapon_angle_prior_deg": 80,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 95.7,
+      "edge_samples": 166,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 96.14995153226432,
+    "source_camera_height_prior_m": 0.65,
+    "candidate_camera_height_m": 0.7200000286102295,
+    "source_camera_motion_prior": "settle wide",
+    "candidate_camera_motion_world": [
+      -0.5671958923339844,
+      0.23404788970947266,
+      -0.004057049751281738
+    ],
+    "candidate_camera_forward_motion_m": -0.6120358988409862,
+    "candidate_lens_mm": 45.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        0.22451649487018585,
+        0.4224506661295891,
+        0.314090371131897,
+        0.7643128912150859
+      ],
+      "h": 0.34186222508549685,
+      "u": 0.2693034330010414,
+      "v": 0.5933817786723375,
+      "raw_bbox": [
+        0.22451649487018585,
+        0.4224506661295891,
+        0.314090371131897,
+        0.7643128912150859
+      ]
+    },
+    "ally_native_projection": {
+      "bbox": [
+        0.32895538106560707,
+        0.48164820551872256,
+        0.3871635879576206,
+        0.8849786119163037
+      ],
+      "h": 0.4033304063975811,
+      "u": 0.35805948451161385,
+      "v": 0.6833134087175131,
+      "raw_bbox": [
+        0.32895538106560707,
+        0.48164820551872256,
+        0.3871635879576206,
+        0.8849786119163037
+      ]
+    },
+    "candidate_tip_uv": [
+      0.5155249834060669,
+      0.177290141582489,
+      8.161723136901855
+    ],
+    "candidate_tail_uv": [
+      0.5513925552368164,
+      0.7690670639276505,
+      7.715255260467529
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 563,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.8629629629629629,
+      0.32916666666666666,
+      0.5685185185185185
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.3125,
+      0.5
+    ],
+    "source_core_huv": [
+      0.8111111111111111,
+      0.471875,
+      0.5944444444444444
+    ],
+    "candidate_core_huv": [
+      0.9703703703703703,
+      0.3,
+      0.5148148148148148
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8629629629629629,
+      0.32916666666666666,
+      0.5685185185185185
+    ],
+    "candidate_native_projection_huv": [
+      0.859340061545372,
+      0.32504702188074586,
+      0.570329969227314
+    ],
+    "raw_relative_h_u_v_err": [
+      0.15879828326180262,
+      0.016666666666666663,
+      0.06851851851851853
+    ],
+    "core_relative_h_u_v_err": [
+      0.19634703196347025,
+      0.171875,
+      0.0796296296296296
+    ],
+    "blocking_projection_err": [
+      0.0041982119431311065,
+      0.004119644785920806,
+      0.0018114507087955145
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": false,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": 0.27683523297309875,
+    "source_weapon_angle_prior_deg": -70,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 186.7,
+      "edge_samples": 244,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -65.81744121379,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": null,
+    "candidate_camera_forward_motion_m": null,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        0.4982125043869016
+      ],
+      "h": 0.4982125043869016,
+      "u": 1.0,
+      "v": 0.2491062521934508,
+      "raw_bbox": [
+        6.98175006866455,
+        -10.110530815124513,
+        73.42325805664062,
+        0.4982125043869016
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.8801854252815247,
+      2.566598057746887,
+      1.077560544013977
+    ],
+    "candidate_tail_uv": [
+      0.21480658650398254,
+      -0.06760859489440918,
+      1.9449959993362427
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 565,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.8592592592592593,
+      0.3125,
+      0.5703703703703704
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5489583333333333,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7851851851851852,
+      0.45208333333333334,
+      0.6074074074074074
+    ],
+    "candidate_core_huv": [
+      0.8481481481481481,
+      0.5520833333333334,
+      0.575925925925926
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8592592592592593,
+      0.3125,
+      0.5703703703703704
+    ],
+    "candidate_native_projection_huv": [
+      0.8840742570161819,
+      0.31949120141565795,
+      0.557962871491909
+    ],
+    "raw_relative_h_u_v_err": [
+      0.16379310344827583,
+      0.23645833333333333,
+      0.07037037037037042
+    ],
+    "core_relative_h_u_v_err": [
+      0.08018867924528292,
+      0.10000000000000003,
+      0.031481481481481444
+    ],
+    "blocking_projection_err": [
+      0.028879523251591006,
+      0.006991201415657955,
+      0.012407498878461376
+    ],
+    "raw_threshold_pass": false,
+    "core_threshold_pass": false,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": 0.2718355357646942,
+    "source_weapon_angle_prior_deg": -61.25,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 90,
+      "support_span_px": 187.4,
+      "edge_samples": 232,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -55.16774396451202,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": [
+      -0.01780080795288086,
+      0.001062154769897461,
+      0.0
+    ],
+    "candidate_camera_forward_motion_m": 0.003541931975632906,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        0.4987702707946263
+      ],
+      "h": 0.4987702707946263,
+      "u": 1.0,
+      "v": 0.24938513539731316,
+      "raw_bbox": [
+        6.674722547531128,
+        -7.461614713668824,
+        61.06509609222368,
+        0.4987702707946263
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      1.0988001823425293,
+      2.3362280130386353,
+      1.0346876382827759
+    ],
+    "candidate_tail_uv": [
+      0.1730680912733078,
+      -0.028847813606262207,
+      1.962078332901001
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 571,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      0.9962962962962963,
+      0.3645833333333333,
+      0.5018518518518519
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.521875,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7962962962962963,
+      0.3958333333333333,
+      0.6018518518518519
+    ],
+    "candidate_core_huv": [
+      0.9185185185185185,
+      0.5447916666666667,
+      0.5407407407407407
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.9962962962962963,
+      0.3645833333333333,
+      0.5018518518518519
+    ],
+    "candidate_native_projection_huv": [
+      0.9796089965105057,
+      0.36410607889294616,
+      0.5101955017447471
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0037174721189590573,
+      0.15729166666666666,
+      0.0018518518518518823
+    ],
+    "core_relative_h_u_v_err": [
+      0.15348837209302327,
+      0.14895833333333336,
+      0.061111111111111116
+    ],
+    "blocking_projection_err": [
+      0.016749334357485032,
+      0.0004772544403871537,
+      0.008343649892895266
+    ],
+    "raw_threshold_pass": false,
+    "core_threshold_pass": false,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": 0.17997294664382935,
+    "source_weapon_angle_prior_deg": -35.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -55,
+      "support_span_px": 224.1,
+      "edge_samples": 241,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -1.8245866011106455,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": [
+      -0.2762484550476074,
+      0.06913256645202637,
+      0.0
+    ],
+    "candidate_camera_forward_motion_m": 0.08840250037610531,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        0.25892953693866727
+      ],
+      "h": 0.25892953693866727,
+      "u": 1.0,
+      "v": 0.12946476846933364,
+      "raw_bbox": [
+        5.408718421459198,
+        -3.705062367916107,
+        18.79481485366821,
+        0.25892953693866727
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      1.700460433959961,
+      0.34414786100387573,
+      1.1194849014282227
+    ],
+    "candidate_tail_uv": [
+      0.037078604102134705,
+      0.24994629621505737,
+      1.7996675968170166
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 577,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.3677083333333333,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.37083333333333335,
+      0.5
+    ],
+    "source_core_huv": [
+      0.8740740740740741,
+      0.365625,
+      0.562962962962963
+    ],
+    "candidate_core_huv": [
+      0.9777777777777777,
+      0.3729166666666667,
+      0.5111111111111111
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1,
+      0.3677083333333333,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      0.9939557451009751,
+      0.3861924988031387,
+      0.5030221274495125
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.0031250000000000444,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.11864406779661008,
+      0.007291666666666696,
+      0.05185185185185193
+    ],
+    "blocking_projection_err": [
+      0.006044254899024937,
+      0.018484165469805414,
+      0.0030221274495124684
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": 0.04951620101928711,
+    "source_weapon_angle_prior_deg": 30.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 0,
+      "support_span_px": 224.1,
+      "edge_samples": 252,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 97.45644125936117,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": [
+      -0.3036532402038574,
+      -0.04111504554748535,
+      0.0
+    ],
+    "candidate_camera_forward_motion_m": -0.053681693971157074,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        0.6763525964319705
+      ],
+      "h": 0.6763525964319705,
+      "u": 1.0,
+      "v": 0.33817629821598527,
+      "raw_bbox": [
+        3.4964822363853454,
+        -1.1290005683898925,
+        6.045866506099701,
+        0.6763525964319705
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.27438679337501526,
+      -1.262181282043457,
+      1.8874564170837402
+    ],
+    "candidate_tail_uv": [
+      0.43585142493247986,
+      0.9310498312115669,
+      1.5418624877929688
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 583,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.58125,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5729166666666666,
+      0.5
+    ],
+    "source_core_huv": [
+      1.0,
+      0.578125,
+      0.5
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.5885416666666666,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1,
+      0.58125,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      1,
+      0.5538079281151295,
+      0.5
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.008333333333333415,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.0,
+      0.01041666666666663,
+      0.0
+    ],
+    "blocking_projection_err": [
+      0.0,
+      0.027442071884870578,
+      0.0
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": -0.007175663486123085,
+    "source_weapon_angle_prior_deg": 72.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 45,
+      "support_span_px": 278.2,
+      "edge_samples": 197,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 39.62898926387991,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": [
+      0.10476112365722656,
+      0.06048917770385742,
+      0.0
+    ],
+    "candidate_camera_forward_motion_m": 0.04826948884874582,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        0.6624530040472744
+      ],
+      "h": 0.6624530040472744,
+      "u": 1.0,
+      "v": 0.3312265020236372,
+      "raw_bbox": [
+        5.519979939460755,
+        -3.4934981441497803,
+        16.38637454986572,
+        0.6624530040472744
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      1.4653968811035156,
+      -0.8681864738464355,
+      1.552385926246643
+    ],
+    "candidate_tail_uv": [
+      0.36822736263275146,
+      0.7470899522304535,
+      1.8732854127883911
+    ],
+    "left_grip_influence": 0.0
+  },
+  {
+    "f": 587,
+    "shot": "B",
+    "source_confidence": "MEDIUM",
+    "source_role": "hero",
+    "source_raw_huv": [
+      1,
+      0.578125,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.6135416666666667,
+      0.5
+    ],
+    "source_core_huv": [
+      1.0,
+      0.584375,
+      0.5
+    ],
+    "candidate_core_huv": [
+      0.9592592592592593,
+      0.625,
+      0.5203703703703704
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      1,
+      0.578125,
+      0.5
+    ],
+    "candidate_native_projection_huv": [
+      0.9982219010591507,
+      0.5834842790663242,
+      0.5008890494704247
+    ],
+    "raw_relative_h_u_v_err": [
+      0.0,
+      0.03541666666666665,
+      0.0
+    ],
+    "core_relative_h_u_v_err": [
+      0.040740740740740744,
+      0.04062500000000002,
+      0.020370370370370372
+    ],
+    "blocking_projection_err": [
+      0.0017780989408493486,
+      0.005359279066324163,
+      0.0008890494704246743
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "side/backlit, single-hand sweep",
+    "candidate_facing_camera_dot": -0.1198119968175888,
+    "source_weapon_angle_prior_deg": 10.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -5,
+      "support_span_px": 168.1,
+      "edge_samples": 308,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 6.850563205767117,
+    "source_camera_height_prior_m": 0.43,
+    "candidate_camera_height_m": 0.46000000834465027,
+    "source_camera_motion_prior": "low rise / swing follow",
+    "candidate_camera_motion_world": [
+      -0.05281686782836914,
+      0.05896615982055664,
+      0.0
+    ],
+    "candidate_camera_forward_motion_m": 0.05445090972352773,
+    "candidate_lens_mm": 38.0,
+    "boss_target_huv": null,
+    "boss_native_projection": {
+      "bbox": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "h": 1,
+      "u": 1.0,
+      "v": 0.5,
+      "raw_bbox": [
+        3.959657791852951,
+        -1.1623067557811737,
+        7.297356550693512,
+        1.0455905076069756
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      1.4888644218444824,
+      0.2488926649093628,
+      1.9616940021514893
+    ],
+    "candidate_tail_uv": [
+      0.3152347505092621,
+      0.49955475330352783,
+      1.8185040950775146
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 588,
+    "shot": "C",
+    "source_confidence": "MEDIUM",
+    "source_role": "near hero mask",
+    "source_raw_huv": [
+      0.7111111111111111,
+      0.265625,
+      0.6407407407407408
+    ],
+    "candidate_raw_huv": [
+      0.8148148148148148,
+      0.30625,
+      0.5629629629629629
+    ],
+    "source_core_huv": [
+      0.662962962962963,
+      0.23958333333333334,
+      0.6611111111111111
+    ],
+    "candidate_core_huv": [
+      0.774074074074074,
+      0.30520833333333336,
+      0.575925925925926
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.7111111111111111,
+      0.265625,
+      0.6407407407407408
+    ],
+    "candidate_native_projection_huv": [
+      0.7085472484678028,
+      0.2660902958363295,
+      0.5419885150715708
+    ],
+    "raw_relative_h_u_v_err": [
+      0.14583333333333323,
+      0.04062500000000002,
+      0.07777777777777795
+    ],
+    "core_relative_h_u_v_err": [
+      0.1675977653631284,
+      0.06562500000000002,
+      0.08518518518518514
+    ],
+    "blocking_projection_err": [
+      0.0036054318421523297,
+      0.00046529583632948235,
+      0.09875222566917008
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear-left follow / lunge",
+    "candidate_facing_camera_dot": -0.7991288304328918,
+    "source_weapon_angle_prior_deg": 8,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 20,
+      "support_span_px": 157.3,
+      "edge_samples": 295,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -15.565703631030129,
+    "source_camera_height_prior_m": 0.42,
+    "candidate_camera_height_m": 0.41999998688697815,
+    "source_camera_motion_prior": "follow forward / converge",
+    "candidate_camera_motion_world": null,
+    "candidate_camera_forward_motion_m": null,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.34,
+      0.63,
+      0.39
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6008458361029625,
+        0.45327767342329023,
+        0.6679026281833649,
+        0.7570518685132265
+      ],
+      "h": 0.30377419508993625,
+      "u": 0.6343742321431637,
+      "v": 0.6051647709682584,
+      "raw_bbox": [
+        0.6008458361029625,
+        0.45327767342329023,
+        0.6679026281833649,
+        0.7570518685132265
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.44822365045547485,
+      0.4626360535621643,
+      4.344379901885986
+    ],
+    "candidate_tail_uv": [
+      0.19576697051525116,
+      0.33761507272720337,
+      2.2719101905822754
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 589,
+    "shot": "C",
+    "source_confidence": "MEDIUM",
+    "source_role": "near hero mask",
+    "source_raw_huv": [
+      0.7185185185185186,
+      0.265625,
+      0.6407407407407407
+    ],
+    "candidate_raw_huv": [
+      0.8222222222222222,
+      0.29270833333333335,
+      0.5740740740740741
+    ],
+    "source_core_huv": [
+      0.6666666666666666,
+      0.23958333333333334,
+      0.6592592592592592
+    ],
+    "candidate_core_huv": [
+      0.7888888888888889,
+      0.296875,
+      0.5833333333333334
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.7185185185185186,
+      0.265625,
+      0.6407407407407407
+    ],
+    "candidate_native_projection_huv": [
+      0.7100782909989357,
+      0.25722220934927464,
+      0.5445359797775745
+    ],
+    "raw_relative_h_u_v_err": [
+      0.1443298969072164,
+      0.027083333333333348,
+      0.06666666666666665
+    ],
+    "core_relative_h_u_v_err": [
+      0.18333333333333335,
+      0.05729166666666666,
+      0.07592592592592584
+    ],
+    "blocking_projection_err": [
+      0.011746708403543133,
+      0.008402790650725356,
+      0.09620476096316621
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": true,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear-left follow / lunge",
+    "candidate_facing_camera_dot": -0.781214714050293,
+    "source_weapon_angle_prior_deg": 8.473684210526315,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 25,
+      "support_span_px": 204.5,
+      "edge_samples": 302,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -14.603236376328208,
+    "source_camera_height_prior_m": 0.42684210526315786,
+    "candidate_camera_height_m": 0.42104241251945496,
+    "source_camera_motion_prior": "follow forward / converge",
+    "candidate_camera_motion_world": [
+      0.0979604721069336,
+      -0.052922725677490234,
+      0.0010424256324768066
+    ],
+    "candidate_camera_forward_motion_m": 0.073564831080148,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.34,
+      0.63,
+      0.39
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6090826120972633,
+        0.45535696268081666,
+        0.6774195280671119,
+        0.7593118635565043
+      ],
+      "h": 0.3039549008756876,
+      "u": 0.6432510700821876,
+      "v": 0.6073344131186604,
+      "raw_bbox": [
+        0.6090826120972633,
+        0.45535696268081666,
+        0.6774195280671119,
+        0.7593118635565043
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.44934046268463135,
+      0.46587806940078735,
+      4.302391529083252
+    ],
+    "candidate_tail_uv": [
+      0.181148961186409,
+      0.3416561484336853,
+      2.24404239654541
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 595,
+    "shot": "C",
+    "source_confidence": "MEDIUM",
+    "source_role": "near hero mask",
+    "source_raw_huv": [
+      0.6851851851851851,
+      0.2989583333333333,
+      0.6574074074074074
+    ],
+    "candidate_raw_huv": [
+      0.8148148148148149,
+      0.35208333333333336,
+      0.5925925925925926
+    ],
+    "source_core_huv": [
+      0.5962962962962963,
+      0.23645833333333333,
+      0.6833333333333333
+    ],
+    "candidate_core_huv": [
+      0.774074074074074,
+      0.33229166666666665,
+      0.6018518518518519
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.6851851851851851,
+      0.2989583333333333,
+      0.6574074074074074
+    ],
+    "candidate_native_projection_huv": [
+      0.6820415984839201,
+      0.2975895039737224,
+      0.5535287069901824
+    ],
+    "raw_relative_h_u_v_err": [
+      0.1891891891891894,
+      0.05312500000000003,
+      0.06481481481481488
+    ],
+    "core_relative_h_u_v_err": [
+      0.29813664596273276,
+      0.09583333333333333,
+      0.08148148148148149
+    ],
+    "blocking_projection_err": [
+      0.004587937347792195,
+      0.0013688293596109125,
+      0.10387870041722502
+    ],
+    "raw_threshold_pass": true,
+    "core_threshold_pass": false,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear-left follow / lunge",
+    "candidate_facing_camera_dot": -0.8128359913825989,
+    "source_weapon_angle_prior_deg": 11.31578947368421,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 25,
+      "support_span_px": 79.2,
+      "edge_samples": 150,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -6.785645678125178,
+    "source_camera_height_prior_m": 0.46789473684210525,
+    "candidate_camera_height_m": 0.45993438363075256,
+    "source_camera_motion_prior": "follow forward / converge",
+    "candidate_camera_motion_world": [
+      0.43879175186157227,
+      0.1826615333557129,
+      0.03889197111129761
+    ],
+    "candidate_camera_forward_motion_m": 0.4741747174412012,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.34,
+      0.63,
+      0.39
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5999589109420777,
+        0.42839126944541933,
+        0.6813142147660255,
+        0.7499434043467045
+      ],
+      "h": 0.32155213490128515,
+      "u": 0.6406365628540516,
+      "v": 0.5891673368960619,
+      "raw_bbox": [
+        0.5999589109420777,
+        0.42839126944541933,
+        0.6813142147660255,
+        0.7499434043467045
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.4782577157020569,
+      0.44679802656173706,
+      4.296454906463623
+    ],
+    "candidate_tail_uv": [
+      0.23295626044273376,
+      0.39490807056427,
+      2.2343642711639404
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 601,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.3296296296296296,
+      0.6322916666666667,
+      0.387037037037037
+    ],
+    "candidate_raw_huv": [
+      0.9518518518518518,
+      0.29062499999999997,
+      0.524074074074074
+    ],
+    "source_core_huv": [
+      0.31851851851851853,
+      0.6354166666666666,
+      0.3851851851851852
+    ],
+    "candidate_core_huv": [
+      0.9148148148148149,
+      0.296875,
+      0.5425925925925926
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.83,
+      0.24,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.859050439633429,
+      0.22428949907422063,
+      0.5156936198659241
+    ],
+    "raw_relative_h_u_v_err": [
+      1.8876404494382024,
+      0.34166666666666673,
+      0.137037037037037
+    ],
+    "core_relative_h_u_v_err": [
+      1.872093023255814,
+      0.33854166666666663,
+      0.15740740740740744
+    ],
+    "blocking_projection_err": [
+      0.03500052967883014,
+      0.015710500925779358,
+      0.06430638013407586
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "rear-left follow / lunge",
+    "candidate_facing_camera_dot": -0.7425230145454407,
+    "source_weapon_angle_prior_deg": 14.157894736842106,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -25,
+      "support_span_px": 46.8,
+      "edge_samples": 63,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 1.2893825776350853,
+    "source_camera_height_prior_m": 0.5089473684210527,
+    "candidate_camera_height_m": 0.5192958116531372,
+    "source_camera_motion_prior": "follow forward / converge",
+    "candidate_camera_motion_world": [
+      1.3986010551452637,
+      0.15784168243408203,
+      0.059361428022384644
+    ],
+    "candidate_camera_forward_motion_m": 1.3574289418756962,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.4,
+      0.63,
+      0.39
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5784805676341057,
+        0.28565358132123947,
+        0.6947310760617256,
+        0.7371255748718977
+      ],
+      "h": 0.4514719935506582,
+      "u": 0.6366058218479156,
+      "v": 0.5113895780965686,
+      "raw_bbox": [
+        0.5784805676341057,
+        0.28565358132123947,
+        0.6947310760617256,
+        0.7371255748718977
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.4837570786476135,
+      0.3376496434211731,
+      3.6812617778778076
+    ],
+    "candidate_tail_uv": [
+      0.1340254247188568,
+      0.35164374113082886,
+      1.6593259572982788
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 607,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6777777777777778,
+      0.625,
+      0.5018518518518519
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5208333333333334,
+      0.5
+    ],
+    "source_core_huv": [
+      0.6148148148148148,
+      0.61875,
+      0.5111111111111111
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.5677083333333334,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.94,
+      0.3,
+      0.56
+    ],
+    "candidate_native_projection_huv": [
+      0.9020959955453872,
+      0.30335109569132324,
+      0.5489520022273063
+    ],
+    "raw_relative_h_u_v_err": [
+      0.4754098360655737,
+      0.10416666666666663,
+      0.0018518518518518823
+    ],
+    "core_relative_h_u_v_err": [
+      0.6265060240963856,
+      0.05104166666666665,
+      0.011111111111111072
+    ],
+    "blocking_projection_err": [
+      0.04032340899426886,
+      0.003351095691323247,
+      0.011047997772693718
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.6465680599212646,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 5,
+      "support_span_px": 89.3,
+      "edge_samples": 63,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 21.46420169106567,
+    "source_camera_height_prior_m": 0.55,
+    "candidate_camera_height_m": 0.550000011920929,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      1.5440711975097656,
+      0.18967533111572266,
+      0.030704200267791748
+    ],
+    "candidate_camera_forward_motion_m": 1.4046642170287669,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.84,
+      0.7,
+      0.48
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5930138194561004,
+        0.010911300778388977,
+        0.8174165171384812,
+        0.8327137907594442
+      ],
+      "h": 0.8218024899810552,
+      "u": 0.7052151682972908,
+      "v": 0.4218125457689166,
+      "raw_bbox": [
+        0.5930138194561004,
+        0.010911300778388977,
+        0.8174165171384812,
+        0.8327137907594442
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.6128120422363281,
+      0.2811151146888733,
+      3.1050868034362793
+    ],
+    "candidate_tail_uv": [
+      0.18641221523284912,
+      0.5791696608066559,
+      1.2975009679794312
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 613,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.8740740740740741,
+      0.43645833333333334,
+      0.562962962962963
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "source_core_huv": [
+      0.8148148148148148,
+      0.44583333333333336,
+      0.5925925925925926
+    ],
+    "candidate_core_huv": [
+      0.9777777777777777,
+      0.5645833333333333,
+      0.5111111111111111
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.9566666666666667,
+      0.2866666666666667,
+      0.5620689655172414
+    ],
+    "candidate_native_projection_huv": [
+      0.924481936097145,
+      0.2702229276672006,
+      0.5377590319514275
+    ],
+    "raw_relative_h_u_v_err": [
+      0.14406779661016944,
+      0.06354166666666666,
+      0.062962962962963
+    ],
+    "core_relative_h_u_v_err": [
+      0.20000000000000004,
+      0.11874999999999997,
+      0.08148148148148149
+    ],
+    "blocking_projection_err": [
+      0.03364257550821078,
+      0.016443738999466107,
+      0.0243099335658139
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5941587686538696,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 50,
+      "support_span_px": 265.4,
+      "edge_samples": 149,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 16.50676507527201,
+    "source_camera_height_prior_m": 0.5551724137931034,
+    "candidate_camera_height_m": 0.5511956214904785,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      0.03794240951538086,
+      -0.22748041152954102,
+      0.0011956095695495605
+    ],
+    "candidate_camera_forward_motion_m": -0.09976853207626846,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.8866666666666666,
+      0.69,
+      0.48
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5966419672966004,
+        0.034777603447437286,
+        0.8244179916381836,
+        0.8732004235684871
+      ],
+      "h": 0.8384228201210498,
+      "u": 0.710529979467392,
+      "v": 0.4539890135079622,
+      "raw_bbox": [
+        0.5966419672966004,
+        0.034777603447437286,
+        0.8244179916381836,
+        0.8732004235684871
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.6093100309371948,
+      0.26277339458465576,
+      3.1492130756378174
+    ],
+    "candidate_tail_uv": [
+      0.13911214470863342,
+      0.5104877948760986,
+      1.4251606464385986
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 619,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.8629629629629629,
+      0.3854166666666667,
+      0.5685185185185185
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7925925925925926,
+      0.3802083333333333,
+      0.6037037037037037
+    ],
+    "candidate_core_huv": [
+      0.9925925925925926,
+      0.5708333333333333,
+      0.5037037037037037
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.9733333333333333,
+      0.2733333333333333,
+      0.5641379310344828
+    ],
+    "candidate_native_projection_huv": [
+      0.9365942370891571,
+      0.2634179275855422,
+      0.5317028814554214
+    ],
+    "raw_relative_h_u_v_err": [
+      0.15879828326180262,
+      0.11458333333333331,
+      0.06851851851851853
+    ],
+    "core_relative_h_u_v_err": [
+      0.25233644859813076,
+      0.190625,
+      0.10000000000000009
+    ],
+    "blocking_projection_err": [
+      0.03774564682620837,
+      0.009915405747791095,
+      0.032435049579061404
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.6008904576301575,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 25,
+      "support_span_px": 175.1,
+      "edge_samples": 247,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 16.035394080538467,
+    "source_camera_height_prior_m": 0.560344827586207,
+    "candidate_camera_height_m": 0.554428219795227,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.030421018600463867,
+      0.05126523971557617,
+      0.003232598304748535
+    ],
+    "candidate_camera_forward_motion_m": 0.0043509736424311996,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.9333333333333333,
+      0.68,
+      0.48
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5922948345541954,
+        0.028340557515621187,
+        0.817798358798027,
+        0.8752518693357706
+      ],
+      "h": 0.8469113118201494,
+      "u": 0.7050465966761112,
+      "v": 0.45179621342569587,
+      "raw_bbox": [
+        0.5922948345541954,
+        0.028340557515621187,
+        0.817798358798027,
+        0.8752518693357706
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.6041277050971985,
+      0.26831620931625366,
+      3.103733539581299
+    ],
+    "candidate_tail_uv": [
+      0.11984546482563019,
+      0.5157642364501953,
+      1.3550466299057007
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 625,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.8037037037037037,
+      0.39166666666666666,
+      0.5981481481481481
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7481481481481481,
+      0.36354166666666665,
+      0.6259259259259259
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.5489583333333333,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.99,
+      0.26,
+      0.5662068965517242
+    ],
+    "candidate_native_projection_huv": [
+      0.9357819217443466,
+      0.2130366000533104,
+      0.5321090391278267
+    ],
+    "raw_relative_h_u_v_err": [
+      0.24423963133640553,
+      0.10833333333333334,
+      0.0981481481481481
+    ],
+    "core_relative_h_u_v_err": [
+      0.3366336633663367,
+      0.18541666666666667,
+      0.12592592592592589
+    ],
+    "blocking_projection_err": [
+      0.0547657356117711,
+      0.046963399946689605,
+      0.03409785742389748
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.4986860752105713,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 30,
+      "support_span_px": 319.1,
+      "edge_samples": 226,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 15.369315799333535,
+    "source_camera_height_prior_m": 0.5655172413793104,
+    "candidate_camera_height_m": 0.559166431427002,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      0.17817330360412598,
+      -0.1826338768005371,
+      0.004738211631774902
+    ],
+    "candidate_camera_forward_motion_m": 0.024495042103808373,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.98,
+      0.67,
+      0.48
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5934054124355316,
+        0,
+        0.8224120244383812,
+        0.8700586673244833
+      ],
+      "h": 0.8700586673244833,
+      "u": 0.7079087184369564,
+      "v": 0.43502933366224167,
+      "raw_bbox": [
+        0.5934054124355316,
+        -0.002959909439086913,
+        0.8224120244383812,
+        0.8700586673244833
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5992394685745239,
+      0.25584661960601807,
+      3.0390682220458984
+    ],
+    "candidate_tail_uv": [
+      0.051956452429294586,
+      0.523280531167984,
+      1.380317211151123
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 631,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7518518518518519,
+      0.3770833333333333,
+      0.6240740740740741
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7296296296296296,
+      0.36666666666666664,
+      0.6351851851851852
+    ],
+    "candidate_core_huv": [
+      0.9962962962962963,
+      0.5541666666666667,
+      0.5018518518518519
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.986,
+      0.254,
+      0.5682758620689655
+    ],
+    "candidate_native_projection_huv": [
+      0.9378112894296646,
+      0.21695327758789062,
+      0.5310943552851677
+    ],
+    "raw_relative_h_u_v_err": [
+      0.3300492610837438,
+      0.12291666666666667,
+      0.12407407407407411
+    ],
+    "core_relative_h_u_v_err": [
+      0.36548223350253817,
+      0.18750000000000006,
+      0.1333333333333333
+    ],
+    "blocking_projection_err": [
+      0.048872931612916184,
+      0.03704672241210938,
+      0.037181506783797835
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5190021395683289,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 45,
+      "support_span_px": 264.8,
+      "edge_samples": 258,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 14.165524759086653,
+    "source_camera_height_prior_m": 0.5706896551724138,
+    "candidate_camera_height_m": 0.5648788213729858,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.016956567764282227,
+      0.06170797348022461,
+      0.005712389945983887
+    ],
+    "candidate_camera_forward_motion_m": 0.024916279944591224,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.97,
+      0.656,
+      0.488
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5903643608093262,
+        0.012309008836746217,
+        0.8183748173713684,
+        0.8818151890113949
+      ],
+      "h": 0.8695061801746486,
+      "u": 0.7043695890903473,
+      "v": 0.44706209892407056,
+      "raw_bbox": [
+        0.5903643608093262,
+        0.012309008836746217,
+        0.8183748173713684,
+        0.8818151890113949
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5974655151367188,
+      0.27104806900024414,
+      3.047914981842041
+    ],
+    "candidate_tail_uv": [
+      0.05969817563891411,
+      0.5123490691184998,
+      1.3386096954345703
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 637,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7296296296296296,
+      0.35833333333333334,
+      0.6351851851851852
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.496875,
+      0.5
+    ],
+    "source_core_huv": [
+      0.7185185185185186,
+      0.3541666666666667,
+      0.6407407407407407
+    ],
+    "candidate_core_huv": [
+      0.9888888888888889,
+      0.5229166666666667,
+      0.5055555555555555
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.982,
+      0.248,
+      0.5703448275862069
+    ],
+    "candidate_native_projection_huv": [
+      0.9376872617006302,
+      0.21320827633142472,
+      0.5311563691496849
+    ],
+    "raw_relative_h_u_v_err": [
+      0.37055837563451777,
+      0.13854166666666667,
+      0.13518518518518519
+    ],
+    "core_relative_h_u_v_err": [
+      0.37628865979381443,
+      0.16875,
+      0.13518518518518519
+    ],
+    "blocking_projection_err": [
+      0.045124988084897934,
+      0.034791723668575275,
+      0.03918845843652197
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5450325608253479,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 40,
+      "support_span_px": 197.3,
+      "edge_samples": 240,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 12.962374322088486,
+    "source_camera_height_prior_m": 0.5758620689655173,
+    "candidate_camera_height_m": 0.5710340738296509,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.04860186576843262,
+      0.03064727783203125,
+      0.006155252456665039
+    ],
+    "candidate_camera_forward_motion_m": -0.020727893919683993,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.96,
+      0.642,
+      0.496
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.568993379175663,
+        0.032153363525867465,
+        0.7901865124702454,
+        0.8818753395602107
+      ],
+      "h": 0.8497219760343432,
+      "u": 0.6795899458229542,
+      "v": 0.4570143515430391,
+      "raw_bbox": [
+        0.568993379175663,
+        0.032153363525867465,
+        0.7901865124702454,
+        0.8818753395602107
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.577162504196167,
+      0.28563082218170166,
+      3.1072604656219482
+    ],
+    "candidate_tail_uv": [
+      0.06090072914958,
+      0.49688661098480225,
+      1.3243210315704346
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 643,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6925925925925926,
+      0.3489583333333333,
+      0.6537037037037037
+    ],
+    "candidate_raw_huv": [
+      0.9925925925925926,
+      0.48541666666666666,
+      0.5037037037037037
+    ],
+    "source_core_huv": [
+      0.6777777777777778,
+      0.29583333333333334,
+      0.6611111111111111
+    ],
+    "candidate_core_huv": [
+      0.9777777777777777,
+      0.5,
+      0.5111111111111111
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.978,
+      0.242,
+      0.5724137931034483
+    ],
+    "candidate_native_projection_huv": [
+      0.934426155090332,
+      0.2077757716178894,
+      0.5327869224548339
+    ],
+    "raw_relative_h_u_v_err": [
+      0.4331550802139036,
+      0.13645833333333335,
+      0.15000000000000002
+    ],
+    "core_relative_h_u_v_err": [
+      0.442622950819672,
+      0.20416666666666666,
+      0.15000000000000002
+    ],
+    "blocking_projection_err": [
+      0.04455403364996726,
+      0.03422422838211059,
+      0.039626870648614365
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5379667282104492,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 40,
+      "support_span_px": 244.2,
+      "edge_samples": 229,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 12.09930142282191,
+    "source_camera_height_prior_m": 0.5810344827586207,
+    "candidate_camera_height_m": 0.5771007537841797,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      0.0075414180755615234,
+      -0.02655196189880371,
+      0.006066679954528809
+    ],
+    "candidate_camera_forward_motion_m": -0.007982540875673294,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.9500000000000001,
+      0.628,
+      0.504
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5568657666444778,
+        0.04177772462368012,
+        0.7770561581850052,
+        0.884515380859375
+      ],
+      "h": 0.8427376562356949,
+      "u": 0.6669609624147415,
+      "v": 0.46314655274152755,
+      "raw_bbox": [
+        0.5568657666444778,
+        0.04177772462368012,
+        0.7770561581850052,
+        0.884515380859375
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5645118951797485,
+      0.29504823684692383,
+      3.1353707313537598
+    ],
+    "candidate_tail_uv": [
+      0.05051243677735329,
+      0.490933358669281,
+      1.325540542602539
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 649,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6703703703703704,
+      0.346875,
+      0.6648148148148147
+    ],
+    "candidate_raw_huv": [
+      0.9888888888888889,
+      0.47604166666666664,
+      0.5055555555555555
+    ],
+    "source_core_huv": [
+      0.6555555555555556,
+      0.3,
+      0.6722222222222223
+    ],
+    "candidate_core_huv": [
+      0.9740740740740741,
+      0.4875,
+      0.512962962962963
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.974,
+      0.23600000000000002,
+      0.5744827586206896
+    ],
+    "candidate_native_projection_huv": [
+      0.9283875423669815,
+      0.2051548145711422,
+      0.5358062288165093
+    ],
+    "raw_relative_h_u_v_err": [
+      0.47513812154696133,
+      0.12916666666666665,
+      0.1592592592592592
+    ],
+    "core_relative_h_u_v_err": [
+      0.4858757062146893,
+      0.1875,
+      0.15925925925925932
+    ],
+    "blocking_projection_err": [
+      0.04683003863759596,
+      0.030845185428857808,
+      0.03867652980418035
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5330065488815308,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 40,
+      "support_span_px": 234.5,
+      "edge_samples": 186,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 11.947521467175209,
+    "source_camera_height_prior_m": 0.5862068965517241,
+    "candidate_camera_height_m": 0.5825474858283997,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.011630773544311523,
+      -0.04724860191345215,
+      0.005446732044219971
+    ],
+    "candidate_camera_forward_motion_m": -0.035512266331352293,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.9400000000000001,
+      0.614,
+      0.512
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5512169405817986,
+        0.046502607762813564,
+        0.7695745140314102,
+        0.879722576290369
+      ],
+      "h": 0.8332199685275554,
+      "u": 0.6603957273066043,
+      "v": 0.4631125920265913,
+      "raw_bbox": [
+        0.5512169405817986,
+        0.046502607762813564,
+        0.7695745140314102,
+        0.879722576290369
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5583399534225464,
+      0.2981843948364258,
+      3.1766324043273926
+    ],
+    "candidate_tail_uv": [
+      0.05386799946427345,
+      0.4879550337791443,
+      1.3608092069625854
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 655,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6703703703703704,
+      0.34375,
+      0.6648148148148147
+    ],
+    "candidate_raw_huv": [
+      0.9888888888888889,
+      0.465625,
+      0.5055555555555555
+    ],
+    "source_core_huv": [
+      0.6592592592592592,
+      0.33125,
+      0.6703703703703704
+    ],
+    "candidate_core_huv": [
+      0.9666666666666667,
+      0.46770833333333334,
+      0.5166666666666667
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.97,
+      0.23,
+      0.576551724137931
+    ],
+    "candidate_native_projection_huv": [
+      0.9344295513629913,
+      0.20068539679050446,
+      0.5327852243185043
+    ],
+    "raw_relative_h_u_v_err": [
+      0.47513812154696133,
+      0.12187500000000001,
+      0.1592592592592592
+    ],
+    "core_relative_h_u_v_err": [
+      0.4662921348314608,
+      0.13645833333333335,
+      0.15370370370370368
+    ],
+    "blocking_projection_err": [
+      0.03667056560516355,
+      0.029314603209495554,
+      0.04376649981942671
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5442429780960083,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 35,
+      "support_span_px": 246.1,
+      "edge_samples": 239,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 12.162989111719883,
+    "source_camera_height_prior_m": 0.5913793103448276,
+    "candidate_camera_height_m": 0.5868428349494934,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.013257741928100586,
+      0.0377802848815918,
+      0.00429534912109375
+    ],
+    "candidate_camera_forward_motion_m": 0.010208917374256998,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.93,
+      0.6,
+      0.52
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5352969759702683,
+        0.05536866515874862,
+        0.7517122477293015,
+        0.8854712514579296
+      ],
+      "h": 0.830102586299181,
+      "u": 0.6435046118497849,
+      "v": 0.4704199583083391,
+      "raw_bbox": [
+        0.5352969759702683,
+        0.05536866515874862,
+        0.7517122477293015,
+        0.8854712514579296
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5441625118255615,
+      0.2970210313796997,
+      3.173832416534424
+    ],
+    "candidate_tail_uv": [
+      0.041390787810087204,
+      0.4896667003631592,
+      1.3223669528961182
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 661,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6666666666666667,
+      0.340625,
+      0.6666666666666666
+    ],
+    "candidate_raw_huv": [
+      0.9777777777777777,
+      0.46458333333333335,
+      0.5111111111111111
+    ],
+    "source_core_huv": [
+      0.6518518518518519,
+      0.33541666666666664,
+      0.674074074074074
+    ],
+    "candidate_core_huv": [
+      0.9592592592592593,
+      0.478125,
+      0.5203703703703704
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.948,
+      0.24000000000000002,
+      0.5786206896551723
+    ],
+    "candidate_native_projection_huv": [
+      0.9118626165390015,
+      0.2040288895368576,
+      0.5440686917304993
+    ],
+    "raw_relative_h_u_v_err": [
+      0.46666666666666645,
+      0.12395833333333334,
+      0.15555555555555556
+    ],
+    "core_relative_h_u_v_err": [
+      0.47159090909090895,
+      0.14270833333333338,
+      0.15370370370370368
+    ],
+    "blocking_projection_err": [
+      0.03811960280696043,
+      0.035971110463142414,
+      0.034551997924673006
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "left-to-right blade bind",
+    "candidate_facing_camera_dot": -0.5428023934364319,
+    "source_weapon_angle_prior_deg": 17.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -20,
+      "support_span_px": 129.9,
+      "edge_samples": 315,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 14.866964940895082,
+    "source_camera_height_prior_m": 0.596551724137931,
+    "candidate_camera_height_m": 0.5894554853439331,
+    "source_camera_motion_prior": "contact close push / hold",
+    "candidate_camera_motion_world": [
+      -0.03990626335144043,
+      -0.06600570678710938,
+      0.0026126503944396973
+    ],
+    "candidate_camera_forward_motion_m": -0.06915321739506908,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.91,
+      0.604,
+      0.5167567567567568
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.541588186621666,
+        0.05883786082267761,
+        0.7584643334150314,
+        0.8786770986765623
+      ],
+      "h": 0.8198392378538847,
+      "u": 0.6500262600183486,
+      "v": 0.46875747974961995,
+      "raw_bbox": [
+        0.541588186621666,
+        0.05883786082267761,
+        0.7584643334150314,
+        0.8786770986765623
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.550702691078186,
+      0.28761619329452515,
+      3.2274296283721924
+    ],
+    "candidate_tail_uv": [
+      0.06901229172945023,
+      0.5149416327476501,
+      1.4137017726898193
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 667,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.625925925925926,
+      0.334375,
+      0.687037037037037
+    ],
+    "candidate_raw_huv": [
+      0.9666666666666667,
+      0.240625,
+      0.5166666666666667
+    ],
+    "source_core_huv": [
+      0.6037037037037037,
+      0.29270833333333335,
+      0.6981481481481482
+    ],
+    "candidate_core_huv": [
+      0.9074074074074074,
+      0.26145833333333335,
+      0.5462962962962963
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.9259999999999999,
+      0.25,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9131635165214539,
+      0.2248715457227081,
+      0.5434182417392731
+    ],
+    "raw_relative_h_u_v_err": [
+      0.5443786982248519,
+      0.09374999999999997,
+      0.17037037037037028
+    ],
+    "core_relative_h_u_v_err": [
+      0.5030674846625767,
+      0.03125,
+      0.1518518518518519
+    ],
+    "blocking_projection_err": [
+      0.01386229317337586,
+      0.025128454277291906,
+      0.03658175826072685
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.615246593952179,
+    "source_weapon_angle_prior_deg": 18.636363636363637,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 5,
+      "support_span_px": 254.1,
+      "edge_samples": 169,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 12.701058661072466,
+    "source_camera_height_prior_m": 0.584,
+    "candidate_camera_height_m": 0.5855200290679932,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.18232345581054688,
+      0.10311031341552734,
+      -0.003935456275939941
+    ],
+    "candidate_camera_forward_motion_m": -0.10508649575058371,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.89,
+      0.608,
+      0.5135135135135135
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5502227029204368,
+        0.14137670636177063,
+        0.7497829028964043,
+        0.9025076776742935
+      ],
+      "h": 0.7611309713125229,
+      "u": 0.6500028029084206,
+      "v": 0.521942192018032,
+      "raw_bbox": [
+        0.5502227029204368,
+        0.14137670636177063,
+        0.7497829028964043,
+        0.9025076776742935
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5424988865852356,
+      0.3091368079185486,
+      3.309849500656128
+    ],
+    "candidate_tail_uv": [
+      0.09947558492422104,
+      0.4866447448730469,
+      1.4297990798950195
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 673,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      0.9666666666666667,
+      0.4541666666666667,
+      0.5166666666666667
+    ],
+    "source_core_huv": [
+      0.8407407407407408,
+      0.5,
+      0.5796296296296296
+    ],
+    "candidate_core_huv": [
+      0.8962962962962963,
+      0.4708333333333333,
+      0.5518518518518518
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.904,
+      0.26,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9118028867244721,
+      0.2359253258258104,
+      0.544098556637764
+    ],
+    "raw_relative_h_u_v_err": [
+      0.033333333333333326,
+      0.04583333333333328,
+      0.01666666666666672
+    ],
+    "core_relative_h_u_v_err": [
+      0.06607929515418491,
+      0.029166666666666674,
+      0.02777777777777779
+    ],
+    "blocking_projection_err": [
+      0.008631511863354034,
+      0.024074674174189598,
+      0.035901443362235996
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.6362075805664062,
+    "source_weapon_angle_prior_deg": 23.545454545454547,
+    "source_hough_line_unconfirmed": null,
+    "candidate_blade_screen_angle_deg": 8.240568272360997,
+    "source_camera_height_prior_m": 0.536,
+    "candidate_camera_height_m": 0.5336800217628479,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.34211134910583496,
+      -0.043745994567871094,
+      -0.051840007305145264
+    ],
+    "candidate_camera_forward_motion_m": -0.32433335948735476,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.87,
+      0.612,
+      0.5102702702702703
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.572864424586296,
+        0.28962259501218796,
+        0.7564819058775901,
+        0.9275936649926007
+      ],
+      "h": 0.6379710699804126,
+      "u": 0.6646731652319431,
+      "v": 0.6086081300023943,
+      "raw_bbox": [
+        0.572864424586296,
+        0.28962259501218796,
+        0.7564819058775901,
+        0.9275936649926007
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5236481428146362,
+      0.35539960861206055,
+      3.3386590480804443
+    ],
+    "candidate_tail_uv": [
+      0.05497978255152702,
+      0.47606611251831055,
+      1.4331613779067993
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 679,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.24814814814814817,
+      0.24375,
+      0.5388888888888889
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.29583333333333334,
+      0.5
+    ],
+    "source_core_huv": [
+      0.24074074074074073,
+      0.24166666666666667,
+      0.5388888888888889
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.28541666666666665,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.882,
+      0.27,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9217113128304479,
+      0.24746729597449302,
+      0.46085565641522397
+    ],
+    "raw_relative_h_u_v_err": [
+      3.029850746268656,
+      0.05208333333333334,
+      0.03888888888888886
+    ],
+    "core_relative_h_u_v_err": [
+      3.153846153846154,
+      0.04374999999999998,
+      0.03888888888888886
+    ],
+    "blocking_projection_err": [
+      0.045024164206857065,
+      0.022532704025507,
+      0.11914434358477599
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7029682397842407,
+    "source_weapon_angle_prior_deg": 25.32075471698113,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 45,
+      "support_span_px": 36.1,
+      "edge_samples": 34,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 1.5003255602114944,
+    "source_camera_height_prior_m": 0.488,
+    "candidate_camera_height_m": 0.46456000208854675,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.3072376251220703,
+      0.16103744506835938,
+      -0.06912001967430115
+    ],
+    "candidate_camera_forward_motion_m": -0.217902060598135,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.85,
+      0.616,
+      0.5070270270270271
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5961535370349884,
+        0.2589617696404457,
+        0.751236096918583,
+        0.7845564460009337
+      ],
+      "h": 0.525594676360488,
+      "u": 0.6736948169767857,
+      "v": 0.5217591078206897,
+      "raw_bbox": [
+        0.5961535370349884,
+        0.2589617696404457,
+        0.751236096918583,
+        0.7845564460009337
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5251284837722778,
+      0.22382491827011108,
+      3.2639060020446777
+    ],
+    "candidate_tail_uv": [
+      0.06184346228837967,
+      0.24539679288864136,
+      1.344300389289856
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 685,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6814814814814815,
+      0.4104166666666667,
+      0.6592592592592592
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.31354166666666666,
+      0.5
+    ],
+    "source_core_huv": [
+      0.662962962962963,
+      0.39375,
+      0.6685185185185185
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.31145833333333334,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.86,
+      0.28,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9045170006155966,
+      0.26724491238594056,
+      0.4522585003077983
+    ],
+    "raw_relative_h_u_v_err": [
+      0.4673913043478261,
+      0.09687500000000004,
+      0.1592592592592592
+    ],
+    "core_relative_h_u_v_err": [
+      0.5083798882681564,
+      0.08229166666666665,
+      0.1685185185185185
+    ],
+    "blocking_projection_err": [
+      0.051763954204182096,
+      0.012755087614059468,
+      0.12774149969220167
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7614806890487671,
+    "source_weapon_angle_prior_deg": 23.962264150943398,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 50,
+      "support_span_px": 157.6,
+      "edge_samples": 190,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": -0.5120659600917509,
+    "source_camera_height_prior_m": 0.44,
+    "candidate_camera_height_m": 0.4300000071525574,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.4703495502471924,
+      0.1170649528503418,
+      -0.03455999493598938
+    ],
+    "candidate_camera_forward_motion_m": -0.39614420710131526,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.83,
+      0.62,
+      0.5037837837837837
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.585701045691967,
+        0.300593643784523,
+        0.7294862252473832,
+        0.7643666362017393
+      ],
+      "h": 0.46377299241721626,
+      "u": 0.6575936354696751,
+      "v": 0.5324801399931312,
+      "raw_bbox": [
+        0.585701045691967,
+        0.300593643784523,
+        0.7294862252473832,
+        0.7643666362017393
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5211350917816162,
+      0.19619983434677124,
+      3.311030864715576
+    ],
+    "candidate_tail_uv": [
+      0.10198155045509338,
+      0.18953996896743774,
+      1.3574168682098389
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 691,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7074074074074075,
+      0.3572916666666667,
+      0.6462962962962963
+    ],
+    "candidate_raw_huv": [
+      0.9851851851851852,
+      0.315625,
+      0.4925925925925926
+    ],
+    "source_core_huv": [
+      0.7037037037037037,
+      0.35520833333333335,
+      0.6481481481481481
+    ],
+    "candidate_core_huv": [
+      0.9777777777777777,
+      0.31666666666666665,
+      0.4888888888888889
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8572727272727273,
+      0.28545454545454546,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9098007390648126,
+      0.2683454433083534,
+      0.4549003695324063
+    ],
+    "raw_relative_h_u_v_err": [
+      0.39267015706806263,
+      0.041666666666666685,
+      0.15370370370370368
+    ],
+    "core_relative_h_u_v_err": [
+      0.38947368421052625,
+      0.038541666666666696,
+      0.15925925925925927
+    ],
+    "blocking_projection_err": [
+      0.06127339657613347,
+      0.017109102146192046,
+      0.12509963046759365
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7646112442016602,
+    "source_weapon_angle_prior_deg": 22.60377358490566,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 45,
+      "support_span_px": 167.7,
+      "edge_samples": 219,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 3.891966812151114,
+    "source_camera_height_prior_m": 0.46863636363636363,
+    "candidate_camera_height_m": 0.43963560461997986,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.2550044059753418,
+      -0.059050559997558594,
+      0.009635597467422485
+    ],
+    "candidate_camera_forward_motion_m": -0.2554856208153069,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.8190909090909091,
+      0.62,
+      0.5005405405405405
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.5947544914484024,
+        0.3139552155137062,
+        0.7291219881176948,
+        0.7733820024132728
+      ],
+      "h": 0.4594267868995666,
+      "u": 0.6619382397830487,
+      "v": 0.5436686089634895,
+      "raw_bbox": [
+        0.5947544914484024,
+        0.3139552155137062,
+        0.7291219881176948,
+        0.7733820024132728
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5163246393203735,
+      0.18671083450317383,
+      3.3798136711120605
+    ],
+    "candidate_tail_uv": [
+      0.11268369853496552,
+      0.23552972078323364,
+      1.4475990533828735
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 697,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7037037037037037,
+      0.3052083333333333,
+      0.6481481481481481
+    ],
+    "candidate_raw_huv": [
+      0.9851851851851852,
+      0.32395833333333335,
+      0.4925925925925926
+    ],
+    "source_core_huv": [
+      0.662962962962963,
+      0.303125,
+      0.6685185185185185
+    ],
+    "candidate_core_huv": [
+      0.9814814814814815,
+      0.3229166666666667,
+      0.49074074074074076
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8545454545454545,
+      0.29090909090909095,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9009313757717607,
+      0.2743924172967672,
+      0.4504656878858804
+    ],
+    "raw_relative_h_u_v_err": [
+      0.3999999999999999,
+      0.018750000000000044,
+      0.15555555555555556
+    ],
+    "core_relative_h_u_v_err": [
+      0.48044692737430167,
+      0.019791666666666707,
+      0.17777777777777776
+    ],
+    "blocking_projection_err": [
+      0.05428139717972008,
+      0.01651667361232373,
+      0.1295343121141196
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7623767852783203,
+    "source_weapon_angle_prior_deg": 21.245283018867923,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 30,
+      "support_span_px": 111.6,
+      "edge_samples": 189,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 8.462610309068504,
+    "source_camera_height_prior_m": 0.4972727272727273,
+    "candidate_camera_height_m": 0.4646882116794586,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.07614421844482422,
+      -0.007082939147949219,
+      0.02505260705947876
+    ],
+    "candidate_camera_forward_motion_m": -0.07003398169763386,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.8081818181818181,
+      0.62,
+      0.49729729729729727
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6038244780898094,
+        0.2976682683825493,
+        0.7322689974308014,
+        0.7468227271735668
+      ],
+      "h": 0.4491544587910175,
+      "u": 0.6680467377603054,
+      "v": 0.5222454977780581,
+      "raw_bbox": [
+        0.6038244780898094,
+        0.2976682683825493,
+        0.7322689974308014,
+        0.7468227271735668
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5149301290512085,
+      0.1596803069114685,
+      3.380547523498535
+    ],
+    "candidate_tail_uv": [
+      0.12459520995616913,
+      0.26292574405670166,
+      1.4693865776062012
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 703,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.9703703703703703,
+      0.5,
+      0.5148148148148148
+    ],
+    "candidate_raw_huv": [
+      1,
+      0.32708333333333334,
+      0.5
+    ],
+    "source_core_huv": [
+      0.9592592592592593,
+      0.5,
+      0.5203703703703704
+    ],
+    "candidate_core_huv": [
+      1.0,
+      0.32916666666666666,
+      0.5
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8518181818181818,
+      0.2963636363636364,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.9044828171283007,
+      0.279880798086524,
+      0.45224140856415035
+    ],
+    "raw_relative_h_u_v_err": [
+      0.030534351145038212,
+      0.17291666666666666,
+      0.014814814814814836
+    ],
+    "core_relative_h_u_v_err": [
+      0.042471042471042476,
+      0.17083333333333334,
+      0.020370370370370372
+    ],
+    "blocking_projection_err": [
+      0.06182614604176177,
+      0.016482838277112388,
+      0.1277585914358496
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.77045738697052,
+    "source_weapon_angle_prior_deg": 19.88679245283019,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -20,
+      "support_span_px": 111.2,
+      "edge_samples": 113,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 11.635048936561772,
+    "source_camera_height_prior_m": 0.5259090909090909,
+    "candidate_camera_height_m": 0.49937641620635986,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.11073684692382812,
+      0.03853750228881836,
+      0.034688204526901245
+    ],
+    "candidate_camera_forward_motion_m": -0.08600109722465277,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.7972727272727272,
+      0.62,
+      0.49405405405405406
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6030055424571037,
+        0.2898851302266121,
+        0.7202960297465324,
+        0.711310502588749
+      ],
+      "h": 0.42142537236213684,
+      "u": 0.661650786101818,
+      "v": 0.5005978164076805,
+      "raw_bbox": [
+        0.6030055424571037,
+        0.2898851302266121,
+        0.7202960297465324,
+        0.711310502588749
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.5060510635375977,
+      0.1467992663383484,
+      3.404757499694824
+    ],
+    "candidate_tail_uv": [
+      0.14452704787254333,
+      0.27913832664489746,
+      1.481516718864441
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 709,
+    "shot": "C",
+    "source_confidence": "FX_OCCLUDED",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      1,
+      0.5,
+      0.5
+    ],
+    "candidate_raw_huv": [
+      0.937037037037037,
+      0.31875,
+      0.5314814814814814
+    ],
+    "source_core_huv": [
+      1.0,
+      0.49895833333333334,
+      0.5
+    ],
+    "candidate_core_huv": [
+      0.8925925925925926,
+      0.325,
+      0.5537037037037037
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8490909090909091,
+      0.3018181818181818,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.8949227654933929,
+      0.2915984497219324,
+      0.5525386172533036
+    ],
+    "raw_relative_h_u_v_err": [
+      0.062962962962963,
+      0.18125000000000002,
+      0.031481481481481444
+    ],
+    "core_relative_h_u_v_err": [
+      0.1074074074074074,
+      0.17395833333333333,
+      0.0537037037037037
+    ],
+    "blocking_projection_err": [
+      0.053977561073589024,
+      0.010219732096249434,
+      0.027461382746696406
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7758392691612244,
+    "source_weapon_angle_prior_deg": 18.528301886792452,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 50,
+      "support_span_px": 82.0,
+      "edge_samples": 176,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 12.8452673374346,
+    "source_camera_height_prior_m": 0.5545454545454546,
+    "candidate_camera_height_m": 0.5379188656806946,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.15970802307128906,
+      -0.07766532897949219,
+      0.03854244947433472
+    ],
+    "candidate_camera_forward_motion_m": -0.16535600181668997,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.7863636363636364,
+      0.62,
+      0.4908108108108108
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6121561568975449,
+        0.43953055679798125,
+        0.7114461416006088,
+        0.8694190949946642
+      ],
+      "h": 0.42988853819668293,
+      "u": 0.6618011492490768,
+      "v": 0.6544748258963227,
+      "raw_bbox": [
+        0.6121561568975449,
+        0.43953055679798125,
+        0.7114461416006088,
+        0.8694190949946642
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.49637529253959656,
+      0.334966778755188,
+      3.652886152267456
+    ],
+    "candidate_tail_uv": [
+      0.17415042221546173,
+      0.46558982133865356,
+      1.644636631011963
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 715,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.6962962962962963,
+      0.5,
+      0.6518518518518519
+    ],
+    "candidate_raw_huv": [
+      0.9407407407407408,
+      0.321875,
+      0.5296296296296297
+    ],
+    "source_core_huv": [
+      0.6666666666666666,
+      0.46979166666666666,
+      0.6666666666666666
+    ],
+    "candidate_core_huv": [
+      0.8851851851851852,
+      0.328125,
+      0.5574074074074075
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8463636363636363,
+      0.3072727272727273,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.8849901884794236,
+      0.29074128955602646,
+      0.5575049057602882
+    ],
+    "raw_relative_h_u_v_err": [
+      0.35106382978723405,
+      0.17812499999999998,
+      0.12222222222222223
+    ],
+    "core_relative_h_u_v_err": [
+      0.32777777777777783,
+      0.14166666666666666,
+      0.10925925925925917
+    ],
+    "blocking_projection_err": [
+      0.04563824632370137,
+      0.016531437716700847,
+      0.022495094239711744
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7711619138717651,
+    "source_weapon_angle_prior_deg": 17.169811320754718,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": -20,
+      "support_span_px": 109.4,
+      "edge_samples": 57,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 10.223472396359956,
+    "source_camera_height_prior_m": 0.5831818181818182,
+    "candidate_camera_height_m": 0.5745341777801514,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.06861209869384766,
+      -0.04392385482788086,
+      0.03661531209945679
+    ],
+    "candidate_camera_forward_motion_m": -0.07170858746394515,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.7754545454545454,
+      0.62,
+      0.4875675675675676
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6177204123139381,
+        0.42249359279870985,
+        0.7127790305018424,
+        0.8344457780569792
+      ],
+      "h": 0.4119521852582693,
+      "u": 0.6652497214078903,
+      "v": 0.6284696854278445,
+      "raw_bbox": [
+        0.6177204123139381,
+        0.42249359279870985,
+        0.7127790305018424,
+        0.8344457780569792
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.49277085065841675,
+      0.353043794631958,
+      3.7091026306152344
+    ],
+    "candidate_tail_uv": [
+      0.1782124638557434,
+      0.45389896631240845,
+      1.68528413772583
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 721,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7666666666666666,
+      0.44791666666666663,
+      0.6166666666666667
+    ],
+    "candidate_raw_huv": [
+      0.9333333333333333,
+      0.3270833333333334,
+      0.5333333333333333
+    ],
+    "source_core_huv": [
+      0.7481481481481481,
+      0.45729166666666665,
+      0.6259259259259259
+    ],
+    "candidate_core_huv": [
+      0.8851851851851852,
+      0.33229166666666665,
+      0.5574074074074075
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8436363636363636,
+      0.31272727272727274,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.8843460828065872,
+      0.2937672584503889,
+      0.5578269585967064
+    ],
+    "raw_relative_h_u_v_err": [
+      0.2173913043478262,
+      0.12083333333333324,
+      0.08333333333333337
+    ],
+    "core_relative_h_u_v_err": [
+      0.18316831683168322,
+      0.125,
+      0.06851851851851842
+    ],
+    "blocking_projection_err": [
+      0.048255055050911586,
+      0.01896001427688382,
+      0.02217304140329357
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7711989283561707,
+    "source_weapon_angle_prior_deg": 15.81132075471698,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 5,
+      "support_span_px": 97.8,
+      "edge_samples": 113,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 6.488756585671041,
+    "source_camera_height_prior_m": 0.6118181818181818,
+    "candidate_camera_height_m": 0.6034409999847412,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.06959676742553711,
+      -0.009487152099609375,
+      0.028906822204589844
+    ],
+    "candidate_camera_forward_motion_m": -0.062166994670405984,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.7645454545454545,
+      0.62,
+      0.4843243243243243
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6222287037968636,
+        0.40806636929512025,
+        0.7144696062803269,
+        0.813859117180109
+      ],
+      "h": 0.4057927478849887,
+      "u": 0.6683491550385952,
+      "v": 0.6109627432376146,
+      "raw_bbox": [
+        0.6222287037968636,
+        0.40806636929512025,
+        0.7144696062803269,
+        0.813859117180109
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.492794930934906,
+      0.36888813972473145,
+      3.7398388385772705
+    ],
+    "candidate_tail_uv": [
+      0.18415366113185883,
+      0.4312950372695923,
+      1.7018402814865112
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 727,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.8148148148148149,
+      0.3979166666666667,
+      0.5925925925925926
+    ],
+    "candidate_raw_huv": [
+      0.9296296296296296,
+      0.33645833333333336,
+      0.5351851851851852
+    ],
+    "source_core_huv": [
+      0.8037037037037037,
+      0.4822916666666667,
+      0.5981481481481481
+    ],
+    "candidate_core_huv": [
+      0.8814814814814815,
+      0.3416666666666667,
+      0.5592592592592592
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.8409090909090908,
+      0.3181818181818182,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.8824825078248978,
+      0.29974839486181737,
+      0.5587587460875512
+    ],
+    "raw_relative_h_u_v_err": [
+      0.14090909090909076,
+      0.06145833333333334,
+      0.05740740740740735
+    ],
+    "core_relative_h_u_v_err": [
+      0.09677419354838716,
+      0.140625,
+      0.03888888888888886
+    ],
+    "blocking_projection_err": [
+      0.049438657953932603,
+      0.018433423320000808,
+      0.0212412539124488
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7753621935844421,
+    "source_weapon_angle_prior_deg": 14.452830188679245,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 40,
+      "support_span_px": 113.7,
+      "edge_samples": 111,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 3.819204643246816,
+    "source_camera_height_prior_m": 0.6404545454545455,
+    "candidate_camera_height_m": 0.6188579797744751,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.049652099609375,
+      0.013153076171875,
+      0.015416979789733887
+    ],
+    "candidate_camera_forward_motion_m": -0.03809567680582404,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.7536363636363637,
+      0.62,
+      0.48108108108108105
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.624228658080101,
+        0.40360919445753096,
+        0.715562983751297,
+        0.814513475894928
+      ],
+      "h": 0.410904281437397,
+      "u": 0.669895820915699,
+      "v": 0.6090613351762295,
+      "raw_bbox": [
+        0.624228658080101,
+        0.40360919445753096,
+        0.715562983751297,
+        0.814513475894928
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.495360791683197,
+      0.3813328742980957,
+      3.75351881980896
+    ],
+    "candidate_tail_uv": [
+      0.1921805888414383,
+      0.417313814163208,
+      1.7074024677276611
+    ],
+    "left_grip_influence": 1.0
+  },
+  {
+    "f": 729,
+    "shot": "C",
+    "source_confidence": "LOW",
+    "source_role": "merged/FX or distant opponent; body target is blocking prior",
+    "source_raw_huv": [
+      0.7962962962962963,
+      0.4979166666666667,
+      0.6018518518518519
+    ],
+    "candidate_raw_huv": [
+      0.9185185185185185,
+      0.3375,
+      0.5407407407407407
+    ],
+    "source_core_huv": [
+      0.7777777777777778,
+      0.50625,
+      0.6111111111111112
+    ],
+    "candidate_core_huv": [
+      0.8777777777777778,
+      0.34270833333333334,
+      0.5611111111111111
+    ],
+    "source_instance_id": 1,
+    "candidate_instance_id": 1,
+    "target_huv": [
+      0.84,
+      0.32,
+      0.58
+    ],
+    "candidate_native_projection_huv": [
+      0.877611037492752,
+      0.3009959953278303,
+      0.5611944812536239
+    ],
+    "raw_relative_h_u_v_err": [
+      0.15348837209302327,
+      0.16041666666666665,
+      0.061111111111111116
+    ],
+    "core_relative_h_u_v_err": [
+      0.12857142857142853,
+      0.16354166666666664,
+      0.050000000000000044
+    ],
+    "blocking_projection_err": [
+      0.04477504463422866,
+      0.019004004672169728,
+      0.018805518746376038
+    ],
+    "raw_threshold_pass": null,
+    "core_threshold_pass": null,
+    "projection_vs_target_pass": true,
+    "source_orientation": "physical recoil / regroup",
+    "candidate_facing_camera_dot": -0.7779079675674438,
+    "source_weapon_angle_prior_deg": 14.0,
+    "source_hough_line_unconfirmed": {
+      "angle_deg": 15,
+      "support_span_px": 251.6,
+      "edge_samples": 179,
+      "semantic_confirmed": false
+    },
+    "candidate_blade_screen_angle_deg": 3.588931224591853,
+    "source_camera_height_prior_m": 0.65,
+    "candidate_camera_height_m": 0.6200000047683716,
+    "source_camera_motion_prior": "recoil following / orbit",
+    "candidate_camera_motion_world": [
+      -0.009731769561767578,
+      0.007983684539794922,
+      0.0011420249938964844
+    ],
+    "candidate_camera_forward_motion_m": -0.005825855216244236,
+    "candidate_lens_mm": 26.0,
+    "boss_target_huv": [
+      0.75,
+      0.62,
+      0.48
+    ],
+    "boss_native_projection": {
+      "bbox": [
+        0.6229048535227776,
+        0.4078860151767731,
+        0.7140205454826355,
+        0.8182200931012631
+      ],
+      "h": 0.41033407792449,
+      "u": 0.6684626995027065,
+      "v": 0.6130530541390181,
+      "raw_bbox": [
+        0.6229048535227776,
+        0.4078860151767731,
+        0.7140205454826355,
+        0.8182200931012631
+      ]
+    },
+    "ally_native_projection": null,
+    "candidate_tip_uv": [
+      0.4951934814453125,
+      0.3867377042770386,
+      3.7577645778656006
+    ],
+    "candidate_tail_uv": [
+      0.19417808949947357,
+      0.42030197381973267,
+      1.708595871925354
+    ],
+    "left_grip_influence": 1.0
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "baseline_overlap": {
+    "TITAN.shell.L": {
+      "TITAN.shell.R": 0,
+      "TITAN.shell.Chest": 131,
+      "TITAN.shell.Abdomen": 0,
+      "TITAN.body": 539,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.R": {
+      "TITAN.shell.L": 0,
+      "TITAN.shell.Chest": 77,
+      "TITAN.shell.Abdomen": 0,
+      "TITAN.body": 617,
+      "TITAN.cuff.R": 58,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.Chest": {
+      "TITAN.shell.L": 131,
+      "TITAN.shell.R": 77,
+      "TITAN.shell.Abdomen": 12,
+      "TITAN.body": 1418,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.Abdomen": {
+      "TITAN.shell.L": 0,
+      "TITAN.shell.R": 0,
+      "TITAN.shell.Chest": 12,
+      "TITAN.body": 1432,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    }
+  },
+  "variants": {
+    "A": {
+      "fit": {
+        "TITAN.shell.L": {
+          "mapped": 343,
+          "uvmatched": 343,
+          "max_displacement_m": 0.6328014173893955,
+          "edge_p99": 6.827008512857655,
+          "edges_gt2": 122,
+          "max_fit_error_m": 3.198257735723522e-05
+        },
+        "TITAN.shell.R": {
+          "mapped": 343,
+          "uvmatched": 343,
+          "max_displacement_m": 0.1955466407503232,
+          "edge_p99": 3.444318018167386,
+          "edges_gt2": 45,
+          "max_fit_error_m": 1.3415283401180954e-05
+        },
+        "TITAN.shell.Chest": {
+          "mapped": 576,
+          "uvmatched": 576,
+          "max_displacement_m": 0.34414806139674475,
+          "edge_p99": 2.7028007129453693,
+          "edges_gt2": 48,
+          "max_fit_error_m": 1.020319690040516e-05
+        },
+        "TITAN.shell.Abdomen": {
+          "mapped": 435,
+          "uvmatched": 435,
+          "max_displacement_m": 0.1604395038390286,
+          "edge_p99": 1.6950541711360907,
+          "edges_gt2": 5,
+          "max_fit_error_m": 3.7540759654616395e-06
+        }
+      },
+      "overlap": {
+        "TITAN.shell.L": {
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 392,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 1777,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.R": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.Chest": 173,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 1066,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Chest": {
+          "TITAN.shell.L": 392,
+          "TITAN.shell.R": 173,
+          "TITAN.shell.Abdomen": 148,
+          "TITAN.body": 859,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Abdomen": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 148,
+          "TITAN.body": 532,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        }
+      }
+    },
+    "B": {
+      "fit": {
+        "TITAN.shell.L": {
+          "mapped": 343,
+          "uvmatched": 343,
+          "max_displacement_m": 0.6457158752566252,
+          "edge_p99": 4.964873468701759,
+          "edges_gt2": 73,
+          "max_fit_error_m": 3.2388315350250886e-05
+        },
+        "TITAN.shell.R": {
+          "mapped": 343,
+          "uvmatched": 343,
+          "max_displacement_m": 0.2076163506750724,
+          "edge_p99": 3.8928243009299446,
+          "edges_gt2": 60,
+          "max_fit_error_m": 1.9927747226670358e-05
+        },
+        "TITAN.shell.Chest": {
+          "mapped": 576,
+          "uvmatched": 576,
+          "max_displacement_m": 0.35117152815453717,
+          "edge_p99": 2.9017931683546236,
+          "edges_gt2": 55,
+          "max_fit_error_m": 1.049946174589628e-05
+        },
+        "TITAN.shell.Abdomen": {
+          "mapped": 435,
+          "uvmatched": 435,
+          "max_displacement_m": 0.1637135109882455,
+          "edge_p99": 1.9078511391320079,
+          "edges_gt2": 9,
+          "max_fit_error_m": 3.873527799680338e-06
+        }
+      },
+      "overlap": {
+        "TITAN.shell.L": {
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 272,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 1716,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.R": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.Chest": 139,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 1312,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Chest": {
+          "TITAN.shell.L": 272,
+          "TITAN.shell.R": 139,
+          "TITAN.shell.Abdomen": 223,
+          "TITAN.body": 558,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Abdomen": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 223,
+          "TITAN.body": 449,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        }
+      }
+    }
+  }
+}

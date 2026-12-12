@@ -1,0 +1,191 @@
+{
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "30/1",
+    "duration": "16.266667",
+    "nb_read_frames": "488"
+  },
+  "pts_error_s": 3.3333333604446125e-07,
+  "source_frame_range": [
+    2492,
+    2979
+  ],
+  "camera_cuts": [
+    2492,
+    2536,
+    2605,
+    2685,
+    2799,
+    2888,
+    2919
+  ],
+  "scene_scores_at_cuts": {
+    "2536": 0.272047,
+    "2605": 0.184331,
+    "2685": 0.322231,
+    "2799": 0.26371,
+    "2888": 0.394521,
+    "2919": 0.210621
+  },
+  "scene_scores_other_over_03": {},
+  "motion": [
+    {
+      "shot": 1,
+      "start": 2492,
+      "end": 2535,
+      "source_speed": 11.71875,
+      "render_speed": 0.0,
+      "pass_50pct": false,
+      "source_net": [
+        9,
+        2
+      ],
+      "render_net": [
+        -1,
+        -5
+      ]
+    },
+    {
+      "shot": 2,
+      "start": 2536,
+      "end": 2604,
+      "source_speed": 23.4375,
+      "render_speed": 23.4375,
+      "pass_50pct": true,
+      "source_net": [
+        126,
+        19
+      ],
+      "render_net": [
+        -56,
+        139
+      ]
+    },
+    {
+      "shot": 3,
+      "start": 2605,
+      "end": 2684,
+      "source_speed": 16.572815184059706,
+      "render_speed": 0.0,
+      "pass_50pct": false,
+      "source_net": [
+        7,
+        -57
+      ],
+      "render_net": [
+        79,
+        -39
+      ]
+    },
+    {
+      "shot": 4,
+      "start": 2685,
+      "end": 2798,
+      "source_speed": 11.71875,
+      "render_speed": 0.0,
+      "pass_50pct": false,
+      "source_net": [
+        -17,
+        16
+      ],
+      "render_net": [
+        -3,
+        2
+      ]
+    },
+    {
+      "shot": 5,
+      "start": 2799,
+      "end": 2887,
+      "source_speed": 0.0,
+      "render_speed": 0.0,
+      "pass_50pct": true,
+      "source_net": [
+        -43,
+        -53
+      ],
+      "render_net": [
+        -138,
+        52
+      ]
+    },
+    {
+      "shot": 6,
+      "start": 2888,
+      "end": 2918,
+      "source_speed": 0.0,
+      "render_speed": 0.0,
+      "pass_50pct": true,
+      "source_net": [
+        -13,
+        -5
+      ],
+      "render_net": [
+        0,
+        0
+      ]
+    },
+    {
+      "shot": 7,
+      "start": 2919,
+      "end": 2979,
+      "source_speed": 0.0,
+      "render_speed": 0.0,
+      "pass_50pct": true,
+      "source_net": [
+        0,
+        0
+      ],
+      "render_net": [
+        0,
+        0
+      ]
+    }
+  ],
+  "native_frame_count": 488,
+  "render_seconds": 223.9042337089777,
+  "preview_sha256": "bb6721a5f2d2235dd9d49e580153cf78206d8f8b532dbd07a9e8fa118f70f31d",
+  "comparison_frames": [
+    2492,
+    2507,
+    2516,
+    2522,
+    2537,
+    2552,
+    2556,
+    2567,
+    2582,
+    2597,
+    2612,
+    2627,
+    2640,
+    2642,
+    2657,
+    2672,
+    2687,
+    2702,
+    2717,
+    2732,
+    2744,
+    2747,
+    2762,
+    2777,
+    2792,
+    2807,
+    2822,
+    2837,
+    2852,
+    2867,
+    2882,
+    2897,
+    2904,
+    2912,
+    2927,
+    2940,
+    2942,
+    2957,
+    2972,
+    2979
+  ]
+}

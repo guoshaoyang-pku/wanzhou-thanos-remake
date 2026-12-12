@@ -1,0 +1,138 @@
+{
+ "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+ "name": "SEG5_5756_5787",
+ "frames": {
+  "5776": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05776.png",
+   "sha256": "beaceccfb98fd63e15b45dfe877426d1bcb4bb17bed47d443f1ab176d7a39729",
+   "time": 2888.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5777": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05777.png",
+   "sha256": "999dab6a771d1533190df0c70f84545a963ec09cf2b4a56b73a0c8400eaf8c1b",
+   "time": 2888.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5778": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05778.png",
+   "sha256": "16ea1d19f79beea455e765deb4a613d53fde855d2d23d1896f70f56f03eb979c",
+   "time": 2889.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5779": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05779.png",
+   "sha256": "f72a3f42faff94c7c9eda0a75bd185d69dd7b09bfcf0f15521f96c6be2e65615",
+   "time": 2889.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5780": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05780.png",
+   "sha256": "6c80fdc5752f39993852b0d04e171cc06756b49fc4cff4c776dc67ec2cf17c92",
+   "time": 2890.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5781": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05781.png",
+   "sha256": "8d7e07d6986a64b6fed009bc0069cf0715914368fddae2aa163f16982804b43f",
+   "time": 2890.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5782": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05782.png",
+   "sha256": "ef043c1b41a6aeb8e53a429dfa824a8d48c8ecabcddc9266204f4e7006f0723d",
+   "time": 2891.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5783": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05783.png",
+   "sha256": "753ca1eab7cf89c7f82b23eef732e7dbc49f47e4ee7d817cbf61bb6cf9802031",
+   "time": 2891.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5784": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05784.png",
+   "sha256": "a892cef2436ce81d444453a65ced935f455c8dfa3e516f4af7c923b9f97a0d3d",
+   "time": 2892.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5785": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05785.png",
+   "sha256": "e7cf6422ad8daa5dee1eb00a915818e672ea42961f67632444eeddb7dfb15bb1",
+   "time": 2892.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5786": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05786.png",
+   "sha256": "29f259c9cd139081d1de572ea35fcfe5c91f3e1f3809ddd421e8bf74849e3a13",
+   "time": 2893.0,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  },
+  "5787": {
+   "path": "/data/r10render/look3/look7-4k60/passes/SEG5-5776-5837-7edeba2a927f9d7d/pieces/SEG5_5756_5787/5776-5787/frames/f_05787.png",
+   "sha256": "25df750ff4a128bb8b1fb064ae693887c9f094d833bb08853ca03fe821ed291d",
+   "time": 2893.5,
+   "camera": "S6 2888 Lindverne reaction",
+   "recipe": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+   "lighting": "look6",
+   "cut_guard": false,
+   "shadow_factor": 1.0,
+   "gpu": 3
+  }
+ }
+}

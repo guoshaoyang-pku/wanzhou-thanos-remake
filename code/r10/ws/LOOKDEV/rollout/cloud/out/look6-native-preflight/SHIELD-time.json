@@ -1,0 +1,142 @@
+[
+  {
+    "t": 990.5,
+    "native": 990.5,
+    "camera": "B00",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 998.5,
+    "native": 998.5,
+    "camera": "B00",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 999.5,
+    "native": 999.5,
+    "camera": "B01",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1012.5,
+    "native": 1012.5,
+    "camera": "B01",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1013.5,
+    "native": 1013.5,
+    "camera": "B02",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1186.5,
+    "native": 1186.5,
+    "camera": "B09",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1382.5,
+    "native": 1382.5,
+    "camera": "B14",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  }
+]

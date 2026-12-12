@@ -1,0 +1,186 @@
+{
+  "SEG6-look4.blend": {
+    "host": "5090dv22",
+    "sha256": "450dd59e54a269b8d0c542befe6d27c6dccea878bcce97b029e35b46c6a405f0",
+    "bytes": 144139652,
+    "reopened": {
+      "libs": {
+        "father.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../SEG6/round4/assets/father.blend"
+      },
+      "range": [
+        2980,
+        3381
+      ],
+      "frame": 2980,
+      "camera": "S1 2980 Dracaene CU"
+    }
+  },
+  "SEG3-look4.blend": {
+    "host": "5090dv27",
+    "sha256": "818081585515998251ff0840737944281bcb53d6567d4bca8025e6f65158b7b9",
+    "bytes": 73155564,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        1384,
+        1882
+      ],
+      "frame": 1384,
+      "camera": "SEG3 C0"
+    }
+  },
+  "SEG4-look4.blend": {
+    "host": "5090dv25",
+    "sha256": "068aede84599153f5c5d78507036dd964d5dd99e74245588e771550cf3c0a11c",
+    "bytes": 71690737,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        1883,
+        2491
+      ],
+      "frame": 1883,
+      "camera": "SEG4_C00"
+    }
+  },
+  "A2-look4.blend": {
+    "host": "5090dv27",
+    "sha256": "402c684eb9db9cadadc6d3900ea55f30018eeb1ca7013cf3275fb569fdc84a23",
+    "bytes": 65442862,
+    "reopened": {
+      "libs": {},
+      "range": [
+        1,
+        48
+      ],
+      "frame": 1,
+      "camera": "28mm ground observer"
+    }
+  },
+  "A3-look4.blend": {
+    "host": "5090dv23",
+    "sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "bytes": 63967842,
+    "reopened": {
+      "libs": {},
+      "range": [
+        1,
+        75
+      ],
+      "frame": 1,
+      "camera": "75-frame lateral dolly"
+    }
+  },
+  "CLASH-look4.blend": {
+    "host": "5090dv23",
+    "sha256": "d206dbf3eb0e7f16bb1df87fb4fca7bedee5bb21e7f31f098ec1fd6e813e6a69",
+    "bytes": 46213117,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        487,
+        729
+      ],
+      "frame": 487,
+      "camera": "A low heroic"
+    }
+  },
+  "SEG1-look4.blend": {
+    "host": "5090dv27",
+    "sha256": "d5139ea2877abd027073c98b1b08e4c7192cb31b6d41bef624b62225a94b6741",
+    "bytes": 65669047,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        332,
+        486
+      ],
+      "frame": 332,
+      "camera": "S1A high approach"
+    }
+  },
+  "SEG2-look4.blend": {
+    "host": "5090dv24",
+    "sha256": "f425f942dc4c63ec72887b20a4f4993ea11b9225ae520cc9d223f3719a375916",
+    "bytes": 45781007,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        730,
+        989
+      ],
+      "frame": 870,
+      "camera": "S25 exchange"
+    }
+  },
+  "SEG5-look4.blend": {
+    "host": "5090dv27",
+    "sha256": "d2c537830f0122134335bab1b8f984b88a7d75c956a0d51c97d0065e93da52b1",
+    "bytes": 64558685,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        2492,
+        2979
+      ],
+      "frame": 2492,
+      "camera": "S1 2492 determined face"
+    }
+  },
+  "SHIELD-look4.blend": {
+    "host": "5090dv22",
+    "sha256": "dade449c1ed6de9e82676d61e137e96b2004b5a14b254a93839aa23a1e8af9b7",
+    "bytes": 21490864,
+    "reopened": {
+      "libs": {
+        "TITAN_rigged.blend": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4/scenes/../../../TITAN/round2/TITAN_rigged.blend"
+      },
+      "range": [
+        990,
+        1383
+      ],
+      "frame": 1312,
+      "camera": "B13"
+    }
+  },
+  "A1-look4.blend": {
+    "host": "5090dv26",
+    "sha256": "c291da5d3270616882fdeb8f1482fc2de89b54e79cc2c505e7ff144e5cbd9c3e",
+    "bytes": 48475559,
+    "reopened": {
+      "libs": {},
+      "range": [
+        1,
+        106
+      ],
+      "frame": 1,
+      "camera": "Camera"
+    }
+  },
+  "A4-look4.blend": {
+    "host": "5090dv26",
+    "sha256": "da83fd9d8a3dcb552acc9e586f4f0fdb8e4f6e7487e701cfe922d541bcd2ad45",
+    "bytes": 48548230,
+    "reopened": {
+      "libs": {},
+      "range": [
+        1,
+        103
+      ],
+      "frame": 1,
+      "camera": "Camera"
+    }
+  }
+}

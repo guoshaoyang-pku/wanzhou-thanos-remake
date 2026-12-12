@@ -1,0 +1,1408 @@
+{
+ "frame_rate_hz": 30,
+ "source_blends_sha256": {
+  "A3": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+  "CLASH": "e4fb24ec5ea12200ef44d299261224e554298a665f12536959922d129fec7cbb",
+  "SEG2-dust": "8026a32e273e04189d228c1fd0884eab1d84bc617cecc3487fb7b2b0d3326b45"
+ },
+ "shots": {
+  "A3": {
+   "source_scene": "A3",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     1280,
+     720
+    ],
+    "samples": 1,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 35,
+      "sha256": {
+       "color.f32": "71386ab26e01bc132dcc1372905c0bd0aeb199580fda703136d3820ab92cadc8",
+       "depth.f32": "46d3b412d837e84f47a9d76694262177674fef815974ce057819fb0beb6af30d",
+       "motion.f32": "b07e6c65cd2a5dd5f717081d8fd27284426171b02ac68f310da751e8ba2b7790"
+      },
+      "metadata_sha256": "8cdae90e87df1bf7b12199ed2bb50a93497190d01ad62206fe2a184b5051659e",
+      "jitter": [
+       0.0,
+       -0.16666174
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 36,
+      "sha256": {
+       "color.f32": "4c6b736d0144574b703ab48ad3266c35762f11019f0e41ab3f9b6dd666302617",
+       "depth.f32": "7704923e6e27f56a00779e68347ed4bf5828eb1438b76f19faeb988dbb003c64",
+       "motion.f32": "7787efa09fda34dd295f4da05d9c7ab396d41c0d2c6d653c75927d67f42424f5"
+      },
+      "metadata_sha256": "605b5e17bc1c34ad50fcbcfb8a3af52e024db1c5de1bce895f66c10d6fcb0006",
+      "jitter": [
+       -0.25001526,
+       0.1666832
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 37,
+      "sha256": {
+       "color.f32": "fd4a753a028d519fe2aec1ad3bcc8362a069e168f2d46bedc3aab92d0f5c7a36",
+       "depth.f32": "4c46c097da5d3129e8e880c88a7ec398a3117dd1cd3aa01fe9748555c1047a4a",
+       "motion.f32": "7b6f57fc75fc6edf86bdd37170be1e63a8fdb42ba309da97f810aecce922e4e8"
+      },
+      "metadata_sha256": "8374c9353ff5a8d36a2c0dab233544acdbba6bd38d4793f526add4dc8e1cb83f",
+      "jitter": [
+       0.25001526,
+       -0.38885593
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 38,
+      "sha256": {
+       "color.f32": "8f096a7b36b484b0805b3767fd59cfa14cdadb18f0bfbd33a4b9430e8db7252e",
+       "depth.f32": "ce7f8313b255cf8e77db8cbeacaf2b474cc54a424974fe23abc99c22da98e139",
+       "motion.f32": "e97a8767906fd56a5f13175e9f87f573d57b5811a1636758f8a229881488bc21"
+      },
+      "metadata_sha256": "1bc23b47f363602fbcfdb21b54f03013b6cb7aa524bd416d279ce73d8134f499",
+      "jitter": [
+       -0.37498474,
+       -0.05555391
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 39,
+      "sha256": {
+       "color.f32": "8c770099984284e066f750a0d2a57cf3d3db800a8596b2a584407c5b151f16b7",
+       "depth.f32": "d2f4f78a82807f4243adca66b242c34d908c51ed612ce84935142256be485002",
+       "motion.f32": "0510ead804e2967f766b3f152926abfd6bc710e76cdea5c2e377a62934b83106"
+      },
+      "metadata_sha256": "bd86a847080c98cb84c70ce9f64fac73b4fdd89bcfa73c5fa2dd3db83f0e89df",
+      "jitter": [
+       0.12500763,
+       0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 40,
+      "sha256": {
+       "color.f32": "cb3fcd68094d7285385a7f82046f90985719b4b93a8970a0406835559387aac7",
+       "depth.f32": "64d5cea8489676d6fe93ac9cc47ea9522c3e7cc55ccfd2dff783c14ee8b0e84e",
+       "motion.f32": "3500db3d12fcf569d33a0a5d2866684891b5dd8cc251412ad13c005ec22705a6"
+      },
+      "metadata_sha256": "7748282a5ae74ce317f3761aaf31fe50f5f644738b97c4ccd0b6c77916380d31",
+      "jitter": [
+       -0.12504578,
+       -0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 41,
+      "sha256": {
+       "color.f32": "7e499923056f93c8384c807987c8b44d288c92e41eb24658c48b74dd4d2cb79b",
+       "depth.f32": "6401bc829865da8c66e3d05dd9d932a6877b9887e5523d5b95989e14e5a811fe",
+       "motion.f32": "927071ca1069f0044db72dce929fbb9f2995d979bc49f782ea1bfd1b809f3711"
+      },
+      "metadata_sha256": "7a116e03e0111b8b02f180d7c96c97b556c1f288552c33e016f188cd95a78026",
+      "jitter": [
+       0.37498474,
+       0.05553246
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 42,
+      "sha256": {
+       "color.f32": "539dc1126976b6a303bb3ee935354322981dc4d28f58c6d0a5cbfb1c8ae43553",
+       "depth.f32": "da6b2ca1527f9e2e72704c85891e14125a46b1c4ab0bb3c847974cc42f43b35d",
+       "motion.f32": "40e8760b1e9b7ce766346b555f143b4ddd75355e429e66f011f490d89880335a"
+      },
+      "metadata_sha256": "e88b2f9cb2604baf9a131784c56e4fb6491ef65bd509d118435eb440c89475dc",
+      "jitter": [
+       -0.43746948,
+       0.38885593
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 43,
+      "sha256": {
+       "color.f32": "3019feac2adc20af24c5047c35630ea1080d4c78c86860f8623fa6d595e751a2",
+       "depth.f32": "d95d7731f1da23b623212c310674592cf7b14e54da334cc43d67439ba216f4e1",
+       "motion.f32": "103510e5bf55133c4cadafd93b3befdc9ff2664d146be3018a502038f3bc6977"
+      },
+      "metadata_sha256": "fa01e1707c1077f08ccf3c36b7bbf45c24d0e8a9cd32cac1c97b3fe88f2d9d64",
+      "jitter": [
+       0.06248474,
+       -0.46294928
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 44,
+      "sha256": {
+       "color.f32": "798151f51f59bdb93209a65d6edc257d80e475b47ce5af42dd55675939e78a09",
+       "depth.f32": "85657bb0183fb97165d22e80856fd989ef996d31d086b6d8847d3ab0b3fdd6a6",
+       "motion.f32": "9b4da97d4a7723b2ba6204973b3eb3e64c1471c113fda314e5e4a9bbd19dac8d"
+      },
+      "metadata_sha256": "b3f0acf1663bda4eab70e7dd3b938d2c2e4a18bd8816d9e6b819c24820332c27",
+      "jitter": [
+       -0.18753052,
+       -0.1296258
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 45,
+      "sha256": {
+       "color.f32": "73b51823a5c5cd5838984f45cfb992e2702fb11b7e82c1cda472ef74973e5bbf",
+       "depth.f32": "0deffa6b8871769128ec9f688b925291c65d444bf9d4624e3b5543a8de8c363a",
+       "motion.f32": "eec65ec7965df2802dfd77e4e9fadf935f52962a5bcaf86c63c777b2417f2938"
+      },
+      "metadata_sha256": "6cdf5df70abd8d73057cdc0fec73c9c837a1b6dec3664e57017de7fc77574e23",
+      "jitter": [
+       0.31246185,
+       0.20371914
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 46,
+      "sha256": {
+       "color.f32": "c7c8dc2382d535a18c72bc838b54a509947778d7513a634db615f88634d74e29",
+       "depth.f32": "2df1838dfe3bf1377f44ea43759d856d3c752a758907ce630245d013a4328748",
+       "motion.f32": "0320af3b38dd389ac6b2ffbb136d858fc3b7b778df0b70969a92229051dbfaf0"
+      },
+      "metadata_sha256": "031a744868fcf2aa70039530360b65995d2cb1326d2e578bd83bd9600dab7cbd",
+      "jitter": [
+       -0.3125,
+       -0.35188437
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 47,
+      "sha256": {
+       "color.f32": "e55be6f4c62d5b4fcafe53823906afb1532060205d75bdad10ebd0a849b83936",
+       "depth.f32": "52fd4d5d8de022a42846e0017849e69ef107bab47596559ae6a5ca799773d324",
+       "motion.f32": "19508786de147da91d8909e1d055d1e48fdd17c9f8ecf8014e840e6b91ddef13"
+      },
+      "metadata_sha256": "d15b09f0af74ec1d5a00d1e1d5d21d0d364760c0fa6c4cb2058e4949287c435d",
+      "jitter": [
+       0.18753052,
+       -0.01851797
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 48,
+      "sha256": {
+       "color.f32": "e901f47292209e62d8dd420113c79a9b33ac722fb22d8e8ec5ff24a0099c44a0",
+       "depth.f32": "899de9966ebeb5867bd11fceae25a9cad21782b2711b5713e3c0af7935b8ba03",
+       "motion.f32": "86e9f8ae8c5e36d6bb5e8d4cf8f271978ce7c09c76ffcca97b8764b9e65bd134"
+      },
+      "metadata_sha256": "696ed9fb12ad6ebe1cb102350a0ebb0f9dda536a3cec8d0e36e9af91fb3246c9",
+      "jitter": [
+       -0.06248474,
+       0.31482697
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 49,
+      "sha256": {
+       "color.f32": "410738aed32ab7d6fd5dbe45ac7bed1c334c89d8715717691ffccfb7621aa423",
+       "depth.f32": "f26f8ce9bc9f60dd4d9fb73bf47a48efeb456a39ee2a833270a407f38f04ef76",
+       "motion.f32": "43b4e0805ce54c797c7d508e4fc4f41416ab6c0233226ea6b58a8aab500d6d09"
+      },
+      "metadata_sha256": "206d190ead50388858a5cc6855c00af43178878d5480e4c03e430849f71ba51d",
+      "jitter": [
+       0.43746948,
+       -0.24075508
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 50,
+      "sha256": {
+       "color.f32": "66d8dd7d3b0e26ae9970b5050b47b2ecd7bd63b5815cc1093c3d718ec74d56f3",
+       "depth.f32": "bc381102eebe0738d281a7f9e3ed2213d7c8ccabeef02daeaca1540c4ea9b2c5",
+       "motion.f32": "6585b6e1a14d377331e8359fe5e590db2b25195220e5a72a29c849b2e1b6c5e7"
+      },
+      "metadata_sha256": "cf89ac9b262dfce41c0451a1cc08f8631fce8b2d99245ad7fe36c8d118d87c69",
+      "jitter": [
+       -0.46875,
+       0.0925684
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "kind": "reference",
+    "dimensions": [
+     3840,
+     2160
+    ],
+    "samples": 64,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 35,
+      "sha256": {
+       "color.f32": "9fea677ad728c1d69ff453f7b8fdde44474d837e03e17eba522a47a08b10abc7"
+      },
+      "metadata_sha256": "21402a945941c614bb94944cf64e783fcef66ed88e656da42355cd5c1c44518d"
+     },
+     {
+      "frame": 36,
+      "sha256": {
+       "color.f32": "ca1052ad8379995fa09e00cbb8d28f895c25df5421640bf2d66fa6474244ad8d"
+      },
+      "metadata_sha256": "a5bdbb76261c29418d68db398a0efa2c77ad67cbf6719eff8d889746635c4ca5"
+     },
+     {
+      "frame": 37,
+      "sha256": {
+       "color.f32": "55b2707f82f5df045b2cf3b4b1a56246e31d41a98217904a5dbab4012bda576b"
+      },
+      "metadata_sha256": "db3cb4f7598e48a769771bfc46e22d236a1e812893399d021c850b98a483a764"
+     },
+     {
+      "frame": 38,
+      "sha256": {
+       "color.f32": "d35af1b99a3e7fae597c167a41a6a7a29bd0ea21b47d2c40cda13f8c83e090dc"
+      },
+      "metadata_sha256": "b595d836645684cb11ae0b6ec5ad371fad4a572c39905bf374319b158776bed6"
+     },
+     {
+      "frame": 39,
+      "sha256": {
+       "color.f32": "4e6acf182c28c810fb9cd482f219757757b9e8f1cff217254f5407485f9bde54"
+      },
+      "metadata_sha256": "329f33f530f2e78cda4357302f58f06c0e4d8a1b6ad89e2db40f691853c4d8e4"
+     },
+     {
+      "frame": 40,
+      "sha256": {
+       "color.f32": "331a8f2e4902e2d90508fa4403b994bbc76e4d1341d9017281870579193746cc"
+      },
+      "metadata_sha256": "57897f4d5fbf9d3982a78f60ba9389e8e702ddf7c5dde9528c4d85287dc9fe54"
+     },
+     {
+      "frame": 41,
+      "sha256": {
+       "color.f32": "b158848abf7523bc4c62dc8050a4c8f1a01ae7c7be3a0f4ccb61c7e221624f34"
+      },
+      "metadata_sha256": "1a46ba78c91b859343c9d021ff0fe2b835a196f1e29c7deaa09d322fe7dda541"
+     },
+     {
+      "frame": 42,
+      "sha256": {
+       "color.f32": "a3e7c17bdd553b09fede8f27d1b10d332e4c632fb48356111a723ec34311f212"
+      },
+      "metadata_sha256": "ebace3cfa16996f287a0d2642c7016e8b7a009e342949f86eb9ff4a4f25b6b3a"
+     },
+     {
+      "frame": 43,
+      "sha256": {
+       "color.f32": "e887535d65bad244238839939543dc144a82e4d8351d1c4bb8e1043aef764607"
+      },
+      "metadata_sha256": "795c7af42e499ef63233716104a3a1662f3357977beb11286d6c1433bc87fd8d"
+     },
+     {
+      "frame": 44,
+      "sha256": {
+       "color.f32": "9b486205f4ebb64cc0992b3e286abee7386f48fb55c42584a7a4342914650e86"
+      },
+      "metadata_sha256": "47f93989aa22447e44da461fecd472e3a9a96a1bdae368572c745a1c71b64b83"
+     },
+     {
+      "frame": 45,
+      "sha256": {
+       "color.f32": "5357782937e30b349dc00d275c7da3dcf097cd98f34b25fc34be5d0e7dbe65ab"
+      },
+      "metadata_sha256": "b7d84252ac7457efc653663fa49a968ea22981e13ecbd837da1e88a8ece772b3"
+     },
+     {
+      "frame": 46,
+      "sha256": {
+       "color.f32": "1ec659e3b679fca0d2b4a49a21279571362c76d6672093a690d486ddc0bb2569"
+      },
+      "metadata_sha256": "25a41014cc37f7d8482f2057cb68d3d281332ee2176b02b62a25c7d7ce7a3d50"
+     },
+     {
+      "frame": 47,
+      "sha256": {
+       "color.f32": "9cee90543c9b401f4e328dfa76d43dbb7f961dd4a400383be683be63d71a5da9"
+      },
+      "metadata_sha256": "af04f22e77cdb0a5b1aa31fd6af287a248ab03c4af939713397fba3c0eb880ec"
+     },
+     {
+      "frame": 48,
+      "sha256": {
+       "color.f32": "642a807245aa88a46dbf088dcda5c0d1b505c62392ee5affc3d4ed34808bb142"
+      },
+      "metadata_sha256": "5ed5c1087f21585cea54fa711555844a3d92a2ba41d64db42d9a3434174177b7"
+     },
+     {
+      "frame": 49,
+      "sha256": {
+       "color.f32": "cf6f306bdcfa762c44f666aacc1eb62f547ecf8a7485622ffdefeaa9d1faaee4"
+      },
+      "metadata_sha256": "9c016ce66d4111f1df0aae55f9f46edbe7c1b92bb5e9607340bb2e8483ae00c8"
+     },
+     {
+      "frame": 50,
+      "sha256": {
+       "color.f32": "cabbac0339b32da1b9e3c8be5d544d05e07f0d94bee049dbf52783a02803956c"
+      },
+      "metadata_sha256": "9e665b4fd6383624d774a3dbfc55e73ff438eb9c53928ecb0ae2de1a68339f88"
+     }
+    ]
+   }
+  },
+  "CLASH": {
+   "source_scene": "CLASH",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     1280,
+     720
+    ],
+    "samples": 1,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 598,
+      "sha256": {
+       "color.f32": "265e34a1adf61664a0babb1b056acbe32d6d8a40a4eddccf58cc132aefe3ae84",
+       "depth.f32": "ae21bf101b19f70c05a43ab62ede53c59b1b4e39dbf3103ed814d038656048e8",
+       "motion.f32": "4162639846e14ff53fa0426eea284e50233311c1d0ab8c4540b8d95e42ca0de8"
+      },
+      "metadata_sha256": "f5257d4b4d42439ceba729e69e866f5c9f6165b3aa6f1cf5216377c957746ccd",
+      "jitter": [
+       0.0,
+       -0.16666174
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 599,
+      "sha256": {
+       "color.f32": "4421943bf478c815fcd92d0599aea7ff7e9098184fb05411855828ffbd716b19",
+       "depth.f32": "9f441b665bb57957e0b619bd855e10fe22c84611b2c66db9b510964c83d090e7",
+       "motion.f32": "ccc4a75c50573c9b1f59b9cbc94140c2ec389f73abaa0272359daeed29999dae"
+      },
+      "metadata_sha256": "181c0c0b7c683f509cf2024585122a709ad79f1673f709d3bf4493607365b65d",
+      "jitter": [
+       -0.25009155,
+       0.16666174
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 600,
+      "sha256": {
+       "color.f32": "b670b24f7997d2c64206545293d3ea5f50d8f690186f00adb55938ea8041d022",
+       "depth.f32": "b34150423060c651cb512f02c5a160cd63f69b854392538f8eb6e6d4ea8c3b52",
+       "motion.f32": "6128341f7ad31311c528b37e77ea2ce2e981926f80773745158a36554282c37b"
+      },
+      "metadata_sha256": "6ae4ad2ffb29d5972b314935f1f66dd1a91f0f117b36de9ec7e7090c1565d702",
+      "jitter": [
+       0.25005341,
+       -0.38887739
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 601,
+      "sha256": {
+       "color.f32": "5c9686b14f5278630fa1ddf91cdfc9236bcb0afcaac1c65d40b0ce3c4d2583bb",
+       "depth.f32": "bcf0f4b59257ea47456d917ee94aab4fceb4b229fb6be2a083fef4428a772fe9",
+       "motion.f32": "178e46bcb32acb2e7dcbd44973c6e5e07963753dc147d5a15e58393627b8437c"
+      },
+      "metadata_sha256": "40e5f1278d175d9989d5e4911fff1b881edd724028c03afc46f317dd43cc1507",
+      "jitter": [
+       -0.37498474,
+       -0.055511
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 602,
+      "sha256": {
+       "color.f32": "70f68cd2e91b8cb3d2cb28a9af402e41b90c6fdf0959b2fa1ac9b91f04a00808",
+       "depth.f32": "574b36665adb410da97bfa014bc68abdbf9eb732e91a9b831f18eb0a7b101fdd",
+       "motion.f32": "2e50d41e306a778617624b2761c404c57ff3c7fe2ad11f1ac2c4a123a04d29f2"
+      },
+      "metadata_sha256": "6a1222ab9c4a95413095b1ee1ecf43b858d771b0fa71b0e820a7b800f0e97e6d",
+      "jitter": [
+       0.12500763,
+       0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 603,
+      "sha256": {
+       "color.f32": "967e2b8486824302fb72530e0e5b88b9a7891bfe00f1ebe68b21327b35ab2b8a",
+       "depth.f32": "b4603844ae8696332cee59682ec77585be33b8b947155784ab521afcf5c73fc1",
+       "motion.f32": "5684ebc2ca24876ae1ea358a97fbbd1d7f147322ab8bf9b0ab3a9fecceb31c9c"
+      },
+      "metadata_sha256": "1352785f37ae37bf7704a6a584ff7fba2e51de43f6d4a506aef030ba7fff8bc4",
+      "jitter": [
+       -0.12504578,
+       -0.27776957
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 604,
+      "sha256": {
+       "color.f32": "c5e65e4ba111a65bec758300b58d58d702192477b2dccbef15c2e767e825b694",
+       "depth.f32": "dcd49e5106644423c419405dcc405b4dfa34ba5d56b095d74da67d8bdd7a8473",
+       "motion.f32": "66d4b713b37b29d33ca36295870b19983eb7b8bfcedd41a8ca38a32743e80fab"
+      },
+      "metadata_sha256": "98509c555f86a4379b0c8b8bd1e7dfea6a32b1d876f6d1e8d78599891474ff28",
+      "jitter": [
+       0.37498474,
+       0.05553246
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 605,
+      "sha256": {
+       "color.f32": "a8ad08f2209ae9828bcebbde65f538da3814cf5e4bcae873c07114d2753cf3eb",
+       "depth.f32": "7f4598bc6aa8e12c70d02a2c6c2c41c6c6b51f7b17494fc683ee1c5c95b7ea99",
+       "motion.f32": "a25d81eba66a4613698e7f2d9af276c3f122c3f12471caede19af5e5d6e9dd28"
+      },
+      "metadata_sha256": "e5a48e8ec9a908caf903086c59f2ea3baeb6ece75cc37542cf837a167061aab9",
+      "jitter": [
+       -0.43750763,
+       0.38889885
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 606,
+      "sha256": {
+       "color.f32": "25ca106355ffcde7bfe6a92bcc96d2e0ac038998a097fae8391fe460c813747f",
+       "depth.f32": "1250eba0a6293153a2d9ef6a5589bf2e61574a56056056e851b81c5a42580e1c",
+       "motion.f32": "20a98891f91c9f5bb46eb874b297d19d1fc1644a6bda15e61debb232e2e5c1ec"
+      },
+      "metadata_sha256": "8608b1ad7c3bf9e94c0b4b69009444556293f1af0e6f09b79c7a2eeb7c5f0f74",
+      "jitter": [
+       0.06244659,
+       -0.46297073
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 607,
+      "sha256": {
+       "color.f32": "324f9c68179eb50338cc75a92fa01621d976f9bb1aedadf42c0bd6c9d4b1d8dc",
+       "depth.f32": "cbf073b489916b8ce0fcc93025045d161c434dc0da0923320fa4ec1aa35f78ee",
+       "motion.f32": "ba660ccd1913cab7ac3e16a8cc55f32efda67429e1aa9d5359df5f40a9a94a4c"
+      },
+      "metadata_sha256": "bf6710525270ba14a5e257b5e35cd2a4365e201545474558c004c61eb3876def",
+      "jitter": [
+       -0.18753052,
+       -0.12960434
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 608,
+      "sha256": {
+       "color.f32": "9d21e04d860a7c3030eb1a75e2c8a95776e38fc517a1d2c681835081e833dd1e",
+       "depth.f32": "f5d4faa48fd61422a59025c8a2371eff8a2de23d7ce8510854d11c889cac3424",
+       "motion.f32": "30fe7dfc378b051e56ff69de9949245dfc7b2a5e77877aae8b02721ba9327626"
+      },
+      "metadata_sha256": "12f11c607953d5022fa1bc3f9192133bdc395faed1bbdff576bbbb2109d58ba6",
+      "jitter": [
+       0.3125,
+       0.20371914
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 609,
+      "sha256": {
+       "color.f32": "7818fe28fb0d3eb0cc3e4c8dfebe3d897e6227e78bef49b754b6a9092b652762",
+       "depth.f32": "c7144040ba9205cede9f7f3a4f3b83966a22f21c62791310288b0ef521edd68a",
+       "motion.f32": "909dbb8fc03ba253d0883c41d1cec11981972a2c5ab6d6fd7f3190367ede29f5"
+      },
+      "metadata_sha256": "7cf46ff9ca943a9b3ee67a331fff97822da23c6df8bb499bea0a5b677f863047",
+      "jitter": [
+       -0.3125,
+       -0.35181999
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 610,
+      "sha256": {
+       "color.f32": "662905561cb0de7bc948bf89869e1514a22c9811b5ce344225e349175c95c8b5",
+       "depth.f32": "c4989fac144ff0a3a819ffbdcd888ec5b49d2512d64756c0f950c71d18b4d88a",
+       "motion.f32": "987ba43f901793416910bb24bd05fd4f164d25d87c4a938308de9999520fd162"
+      },
+      "metadata_sha256": "7fe8af0a67f3b22a34401a070385ac3aa708694efce0f64025114ddfa597ef4c",
+      "jitter": [
+       0.18753052,
+       -0.01853943
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 611,
+      "sha256": {
+       "color.f32": "851791d0093d9c7a7c1b25aef1977d294f2649d38d39625260d53bf20ce0f920",
+       "depth.f32": "665d697d732d21efdfdd7aafe8ca018aaaf7051b14320e77d14ac97ac1e99e82",
+       "motion.f32": "961e0870c2e7247e1dd40772b568db56842382521654c57c4189cd4fc7c470c1"
+      },
+      "metadata_sha256": "85004f380823942f2c447b0843dcbba9bc75feb618b4a3c09653e6a3d2cdad3b",
+      "jitter": [
+       -0.06248474,
+       0.31482697
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 612,
+      "sha256": {
+       "color.f32": "a37328e9cb404f45a299f99e2b94579f915ca86881929c15ccf8440e77d84600",
+       "depth.f32": "f8e1117939e971aa5536a09e0054c8a8f6630e5e904c6c9943980f16bf6663f1",
+       "motion.f32": "e0d73ebb04bfc720048d0057671dd76ac8c53a94058f9aab975862db3ea8b431"
+      },
+      "metadata_sha256": "446281c923fb8be700629251bba38b8eb5842fd535be54162198742b3a5b12aa",
+      "jitter": [
+       0.43750763,
+       -0.24075508
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 613,
+      "sha256": {
+       "color.f32": "d5d7ed8ae4d1158185625f79f9044cb0c09d93e8520bb4937065a1afe2f30b4b",
+       "depth.f32": "632a7904579e2b0015063c8945a519073a85ee6ff60006df6bf30b683c098c78",
+       "motion.f32": "161fea19311f12b0893dddb026ced87a4acfd32f6478e2591e2ddccb71f5f3c7"
+      },
+      "metadata_sha256": "eb939c13765986abe7a077782d567830470bd6a7ca94a0e6d3ba86eea10b06f8",
+      "jitter": [
+       -0.46875,
+       0.0925684
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "kind": "reference",
+    "dimensions": [
+     3840,
+     2160
+    ],
+    "samples": 64,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 598,
+      "sha256": {
+       "color.f32": "cf25ab520c69eebf0878da03def19824e30ecd444bba69eb5ecc19d3508aaf98"
+      },
+      "metadata_sha256": "0c4034a534c595a140779a618dfe8488d9944c614039b97141a5a7f4c2534f9d"
+     },
+     {
+      "frame": 599,
+      "sha256": {
+       "color.f32": "abe8a5b930c4a5a995e64c0837ee344b6f4e846672cf9f13a7ce3605846c9b4f"
+      },
+      "metadata_sha256": "7dbf363f1f018e7086a4f76b48664e1ee2c582953323bdae9395bba98dafb5dd"
+     },
+     {
+      "frame": 600,
+      "sha256": {
+       "color.f32": "d7ed6519ea9bb67185c3419ef96008d77074e347d550ef5e2a8409676cde2e32"
+      },
+      "metadata_sha256": "2b6f5dda68b191b3651c5cdaf289f29a9a1a2970d31dbaf906ddcdb2117bbffa"
+     },
+     {
+      "frame": 601,
+      "sha256": {
+       "color.f32": "e626f45927e832ff33f4750a89f1fb3ea3183d7481af94d3f9c1b2ed47ef9c3b"
+      },
+      "metadata_sha256": "1fad6c54234357bba6c9579bb64aebded0c7f13f27d6a70f6a669e2233c8aab4"
+     },
+     {
+      "frame": 602,
+      "sha256": {
+       "color.f32": "d9adb3a65e018c8a48fbe2c3598527e26d280f1ef8ab7b4cfc477894d9599f5f"
+      },
+      "metadata_sha256": "2347ab911f27f394e902604adf93f4ba297f3d897bd5e911bb67960f901c09c0"
+     },
+     {
+      "frame": 603,
+      "sha256": {
+       "color.f32": "a71132864044afe89f37f60955d3fd93e2a9d95976650269ae0e5770a3a1bf01"
+      },
+      "metadata_sha256": "a0aff4ddeba15d0364437bc4499711ea9659e67e070fc2c725c96eb5e924fe49"
+     },
+     {
+      "frame": 604,
+      "sha256": {
+       "color.f32": "18aed9b163e89879fa85380a1b04a18870f9542396fb7d392d7d647c0ca88334"
+      },
+      "metadata_sha256": "aca9b49779991728a8bfc91114ec128f6e8f55a7f5f2150efe77426415b9572e"
+     },
+     {
+      "frame": 605,
+      "sha256": {
+       "color.f32": "975e77179c8aee7a0b9b28a40bb6cb8e7bba00bff6cd5bff7a1c625e547e331d"
+      },
+      "metadata_sha256": "20f1509d877d78a61708e0694d04130cbb479d34f31e0910c95a74e17e6b48fb"
+     },
+     {
+      "frame": 606,
+      "sha256": {
+       "color.f32": "23c1df2d664478c7aab53d77fbc057164fd3bfcc984cdafa923ab26e153480d0"
+      },
+      "metadata_sha256": "b76f4ae2c3c56fb59b94ff577d647f4eca1329f668e68fdecf76d34780e74211"
+     },
+     {
+      "frame": 607,
+      "sha256": {
+       "color.f32": "3535a87620143747476c2e5ce5892b745d6f32359e081bc4f829a30f4b6c51ca"
+      },
+      "metadata_sha256": "fab68951ed6a3de46ed4bcbc1a036cb9c30c950e626a5797e9ae82f3b041c5c5"
+     },
+     {
+      "frame": 608,
+      "sha256": {
+       "color.f32": "b07f141de061b9043aeffb6d8f06343be7f2eb19efa9e9ecaae9eccd8a152b11"
+      },
+      "metadata_sha256": "4e8e3ebb0e27968499926fff1f5d4a15ca085e695d17a102d93413e2144538b2"
+     },
+     {
+      "frame": 609,
+      "sha256": {
+       "color.f32": "c28ae3f91259c39004f4be9c7d42fc7545b32730e7c00b944fd787446bd7284b"
+      },
+      "metadata_sha256": "fd1517160f1471a2701335a00611c2bf02c008d2dd7567516d1af1d936729d3e"
+     },
+     {
+      "frame": 610,
+      "sha256": {
+       "color.f32": "d289a599f73a8d92e07fca908476580b769cc3c2f971ce0ba5b70896ea26f9da"
+      },
+      "metadata_sha256": "d14ef987ab27c4bf95fe9934f9c8de998eb5620f41f499a98ae4b7ea1dcc35a2"
+     },
+     {
+      "frame": 611,
+      "sha256": {
+       "color.f32": "746af27153689a317994ee6f848431c7e05d27c8c341487abcad602b3fa02f7d"
+      },
+      "metadata_sha256": "c5b91cec7a16891e29beecb168b6cc9c70387556c543b9545e8f93c9eb93d2c4"
+     },
+     {
+      "frame": 612,
+      "sha256": {
+       "color.f32": "1eb3aa3074ce477a4b4efd92afa10a3c8eddc82703501c0e524b5433b75e1c07"
+      },
+      "metadata_sha256": "44a6210ae7c2500c93f0d2ae1cc6940ae7823f3d0a9dc7d2990c6e1c8950abe2"
+     },
+     {
+      "frame": 613,
+      "sha256": {
+       "color.f32": "87f689c89de330b69f8b5dced8f47836022a3c1ca4fa2fc027b17597ce69fb4b"
+      },
+      "metadata_sha256": "2eeebe84c7b3dbc2d780369eeda65ac1c571a85d4cb569579bcdecd999a0f383"
+     }
+    ]
+   }
+  },
+  "SEG2-dust": {
+   "source_scene": "SEG2-dust",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     1280,
+     720
+    ],
+    "samples": 1,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 742,
+      "sha256": {
+       "color.f32": "a1558f16b67db36ba5c25bfb9a308e55a20a40eaad023fe9a866760bd7bb9957",
+       "depth.f32": "b66a5bc32dc3d86f80b61c7658a3b3671826ccf94efb39e4af22495d1263ad1b",
+       "motion.f32": "d0420c24e614f627343516f8d27d1a7bed1f03fefd3de9f379261ff907e7195d"
+      },
+      "metadata_sha256": "0cd81febe7f710cd45064ec66397298031e293bc2a9d190b41052fa996976f3d",
+      "jitter": [
+       0.0,
+       -0.16666174
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 743,
+      "sha256": {
+       "color.f32": "0e341cbe94cf86bd3311d1a081e5f4e0e18cf2f8519edf16c230d02c3bdcba8b",
+       "depth.f32": "1f881ef8328c2ff09b61328f0b9bc71ea43b9f9af5a648b634485b139693897d",
+       "motion.f32": "f2513a125df3e4484531124c22fdc34d21fd51ec22a5f1d153007dc3fa883db1"
+      },
+      "metadata_sha256": "d0a5556fbd43f3979fab6996cae5b05fd2f441eb0246c1afd71cce6503beeed9",
+      "jitter": [
+       -0.25005341,
+       0.16664028
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 744,
+      "sha256": {
+       "color.f32": "4020b2d44388ac122127f4b638fd67c896a782efaebf1df2b0dbb4d53dd8ba00",
+       "depth.f32": "7001f356c56ea4ceb5cd50acba3d1ba49ee706d1fe9f8bd9158085f18450ea5f",
+       "motion.f32": "f08d68be18d22b3a6cf357efe09d5c560373f6e268769388f72cb3d6b43705a0"
+      },
+      "metadata_sha256": "602b02d03e32f3bfcb47f4b08e28170dc4ec80f171d93f27c22784dffd763269",
+      "jitter": [
+       0.25005341,
+       -0.38892031
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 745,
+      "sha256": {
+       "color.f32": "1e3ddf1dac264aa62aea8144248cb6e8cd9d1780eb799cf5b6e5e41ce3c52547",
+       "depth.f32": "1bd95004096b1447adda03b9b46949e21c2dea6445e6192f08a54ea0a1959d59",
+       "motion.f32": "f2f9b24852c083a6417ac54ac9060a2d6468ffbc2b9a630bfad99c7f252ac120"
+      },
+      "metadata_sha256": "d13fa6b2f2672c3ab12dcf6084328357542ef69647fb1b63de74e98781701492",
+      "jitter": [
+       -0.37506104,
+       -0.05555391
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 746,
+      "sha256": {
+       "color.f32": "33505a8e9ee4bbe61cc32b8159096b963db3ed6be1057673dddd54bb696d94cb",
+       "depth.f32": "6ff17ff346b5adecc615df1bc39f6005176bdc8565b895b46bb93b8e3688d712",
+       "motion.f32": "ea8b3fb93702492a39c5752740b24b6b6458c758eecea5ef2dfed95271759abe"
+      },
+      "metadata_sha256": "f1c26e05df70d1fc88bdefe9778b49793f016191819517bc2558f618ac205226",
+      "jitter": [
+       0.12500763,
+       0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 747,
+      "sha256": {
+       "color.f32": "eff88f0658f93629b45f77085a2660bcf193508288646473871274dc1a7fa21d",
+       "depth.f32": "4c84b645c8f92e0c8acc682385f15eea355d674bb8edcb8cfb9fd9bfb54379f9",
+       "motion.f32": "418bc368b8d58e614dc0ae871c747f43c111d4e2627b5ad116c544ebfe0c1b12"
+      },
+      "metadata_sha256": "ea7e79a88952e40371a4c58c6bd3180a67b2fd748411ce0c76c88bb6aa1bdb86",
+      "jitter": [
+       -0.12504578,
+       -0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 748,
+      "sha256": {
+       "color.f32": "4315c8a7bc7dd7f88770da00f9b6c1ad3a1a1df85a1e199e7f267e33f9639922",
+       "depth.f32": "6d481186b0af429bb3010f702b63ea536cf20d0b18d86f9e6c2ba2e2fe2b863b",
+       "motion.f32": "c15ac0b82319a49eb3b17494d69aebc6a0f06361600e8d4df6b68b5aa77658bc"
+      },
+      "metadata_sha256": "38a5b4316d56fe2dbf5d3e71a4323d812acb5282c7955cd91a9bbe155e067dac",
+      "jitter": [
+       0.37498474,
+       0.05553246
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 749,
+      "sha256": {
+       "color.f32": "3a0932589ce1c4eb5db4260ba0f726904029c971aac68fc4af4ef1236430a5a0",
+       "depth.f32": "03f2ac7328eecc3c136d84b59ec79b87102df158ee31a3a268d419fba908c6d6",
+       "motion.f32": "9af6bcb045420823eaad087ce58ee2ca5c89aed2a4cccb99cd252574b8066fab"
+      },
+      "metadata_sha256": "1b70816635a46a12795a8011bf937a53cc6c82814172ccd20ad4434bf4ac60de",
+      "jitter": [
+       -0.43746948,
+       0.38885593
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 750,
+      "sha256": {
+       "color.f32": "044c9ad88963f04904b8eec4090f9ed5f9ed882397345c4ed7888d9a825ccc04",
+       "depth.f32": "637079c7a160f99281887715b6d87f2f20f3ec5e44da6a70a4b0708a5db83a4c",
+       "motion.f32": "783922b2b5d496a870ab5bd2c994cdf21ddf2205a935b0e89cd94ff092d3daa3"
+      },
+      "metadata_sha256": "4e7730568e3050de2a30d4b3f778faf4b520fd8dc682d9964d98fcf7a9d161ea",
+      "jitter": [
+       0.06244659,
+       -0.46294928
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 751,
+      "sha256": {
+       "color.f32": "372555872170ddb38ac1bf46d55430b7b200f1475a336694a33ad04a3746e80e",
+       "depth.f32": "28f808c55a16b1f876eaaed779fbc8bb82e9664933848b87c3cb5cd66fdb280f",
+       "motion.f32": "c2d8797c6484b228f74d17777a7c2b6e31fcfdf1cd3f4af72c9a334f6deaec6b"
+      },
+      "metadata_sha256": "9ab420308debcab407d8dcd237b11fddcb14769389791ed095694615cbee33d1",
+      "jitter": [
+       -0.18749237,
+       -0.1296258
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 752,
+      "sha256": {
+       "color.f32": "1a6bfa27186375ae2ce5a1b1067dc2ff75054698b9cb44ad97386202dd8b3fa2",
+       "depth.f32": "1929de0e8eda033a1f5e6a1ab3ca3287595800d09ffb86675b73ccd5e39a827f",
+       "motion.f32": "70ed57b76bc9e9c479d441821f5cedd18a625f9a3fd510639a61969c2611e9c9"
+      },
+      "metadata_sha256": "6ad0b5fddf9d9fcab814baa05be6ef1727c46d1260c2d0dcb28b77f00ecb271a",
+      "jitter": [
+       0.31253815,
+       0.20371914
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 753,
+      "sha256": {
+       "color.f32": "ea65ff6531d44eccab95728231ea1cb99f8737d81f4c5daea2cf8d5cc2f160ef",
+       "depth.f32": "4d179d2b124514840f8abb1aba7635246ea1c054183ce1113ce59dfd24bd6111",
+       "motion.f32": "ad3b6884254cdeddd81eebb272dd4a0bf74b0c83c04de8a3805993d44d7d8e02"
+      },
+      "metadata_sha256": "ee64d3dc0cff5050e4e54205d3d81db886af7d022315fe0da00614ee75c61569",
+      "jitter": [
+       -0.3125,
+       -0.35184145
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "kind": "reference",
+    "dimensions": [
+     3840,
+     2160
+    ],
+    "samples": 64,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 742,
+      "sha256": {
+       "color.f32": "9079bc58a64b09ab5f11e61654bcb12357f102edbfb0661f1ad545e82f693abb"
+      },
+      "metadata_sha256": "7a48b054f8f97cacb0f8e83eff77de2ff2f7becf2444ebce28595ff04a1beaeb"
+     },
+     {
+      "frame": 743,
+      "sha256": {
+       "color.f32": "5d9438ff5b86db06a0ef552d6ce753123e6b83457d874fdbfa481b0c35783d2b"
+      },
+      "metadata_sha256": "b3e560499705290316e3fe8a793369edb435a6a094801986e3473a9a7f5a7886"
+     },
+     {
+      "frame": 744,
+      "sha256": {
+       "color.f32": "beaca75054b0e77b26fee351c343378918add40af728d99b3f09fc1544859a10"
+      },
+      "metadata_sha256": "a9076a831875925048a501a28b646e4478512ba4a8378750f0080efc8654eb51"
+     },
+     {
+      "frame": 745,
+      "sha256": {
+       "color.f32": "92b74a6898ac8b6c785eb0e1454693cd989b1c896a1f35847d18d5693544f13b"
+      },
+      "metadata_sha256": "f877784c070405fb25ec1e719a52313e757c30b362806bcb4a4659e4d7065308"
+     },
+     {
+      "frame": 746,
+      "sha256": {
+       "color.f32": "b55dea0fd27c0f2a228f7da121693e7cba854f26ba1e3a95e6c3c0cd393ab0a3"
+      },
+      "metadata_sha256": "37b3ebf9e2ae70948bdffa6ef3d276afc45607d3f16c15d31fd3ee4bbd094b17"
+     },
+     {
+      "frame": 747,
+      "sha256": {
+       "color.f32": "a8e8bf2a0bb396e59c3008d5dc1a7ecf6307c653c599a2148880c859db3c551d"
+      },
+      "metadata_sha256": "8bf9b10457e2c1bb428d9d89188f1d0c5c30c6576caaab394b0078b7fbaae048"
+     },
+     {
+      "frame": 748,
+      "sha256": {
+       "color.f32": "66500b99bd77601343311064a242cc38cb6cec930d0c202386d216cfd3f6bebf"
+      },
+      "metadata_sha256": "166698679281954a9bd7e296e788258eb682ac8de10d611e329bfe08fe3c9b7c"
+     },
+     {
+      "frame": 749,
+      "sha256": {
+       "color.f32": "78baf819f00b491ba5be220c7fd05feed8846b2a18a962329458045dcf9ee8af"
+      },
+      "metadata_sha256": "2fdb4a3803a64262221915e611d5c15e21056d134e3bea0cca818a9d083180b6"
+     },
+     {
+      "frame": 750,
+      "sha256": {
+       "color.f32": "3050f34b5003f0d5c96056d8a8b0953a508022b73589d26787027f30e1d210fe"
+      },
+      "metadata_sha256": "bde89592cafaac1b91fde8ef94e857f4fb6f616ea0dc715151b8e3bb93ec2915"
+     },
+     {
+      "frame": 751,
+      "sha256": {
+       "color.f32": "c602b859f2751e1dfcf871ea7f782ce220c6161b87df657354f1fd8dbf74a9cf"
+      },
+      "metadata_sha256": "6d1dd3c9debabf31223c4bb603c08bd99b7b40bcf1e049b3a5d14364826160be"
+     },
+     {
+      "frame": 752,
+      "sha256": {
+       "color.f32": "fa593f96f1161c9dcd246fb382a34d268e9db357bcf4f082d24c965f3222e60d"
+      },
+      "metadata_sha256": "5936e01b5b53f084d0ad46043377e103788b19090b9a25ae216afa581f37dda3"
+     },
+     {
+      "frame": 753,
+      "sha256": {
+       "color.f32": "143ea68732d7e342e326efa8bf68b5a84fbc4b6502ed4e8c4a00a608562dc347"
+      },
+      "metadata_sha256": "4c19f83fe1b4f5d11a515d366bb43fbd5670e5fb6bbdf1984645427861344269"
+     }
+    ]
+   }
+  },
+  "A3-quality": {
+   "source_scene": "A3",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     2560,
+     1440
+    ],
+    "samples": 1,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 35,
+      "sha256": {
+       "color.f32": "5a13a9e9cc800a4874ba3817938c8b89f43b025b547b3adc83a902f02306a041",
+       "depth.f32": "d0a93f26041d2dfe85350c168a01713691ef1654a5539a9911cf7a2e3b94b420",
+       "motion.f32": "e1bc60b03ae2165af3287aa135ecfbf1ae35d902dc8fb5bd13a72f0a51d598d5"
+      },
+      "metadata_sha256": "f19148104874dcab0d00fb2260d186312ac6a1f0f40bfd920954a429e9c33cc3",
+      "jitter": [
+       0.0,
+       -0.1666832
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 36,
+      "sha256": {
+       "color.f32": "37511ff711689a92fdf2b7e484ce5aa4b54b4cc140b7181c21ed47c099f35b4a",
+       "depth.f32": "ce66e134560d0f7521ef06db973b6b6a9134c50a9537bb9f224c0a4e068ea972",
+       "motion.f32": "6fc85852b34d1b5da9b7cbed133027eda7b19ca9cea0f1a05bd662effb5d05b0"
+      },
+      "metadata_sha256": "31fe527a424e840cd4f66dd0372fc34732f3d0cfe7fc6832664c5a86a251456d",
+      "jitter": [
+       -0.24993896,
+       0.1666832
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 37,
+      "sha256": {
+       "color.f32": "94f90da1bf0b0528b66c37bd83a91955e8e6609fc3d1ed9003b15a8331049c1a",
+       "depth.f32": "01fb366f71bb890cbd3bbce992c118051fc587cd01c03816c3bb3f5b7ca3f599",
+       "motion.f32": "3b2479516c021944aec59024c48ec4994c11e1366a6181565bee7c34f0df53a7"
+      },
+      "metadata_sha256": "2bafd7fe2265e1428a94a77edf8f7169b5523b712ad3158a3f1c198cdca82306",
+      "jitter": [
+       0.25001526,
+       -0.38885593
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 38,
+      "sha256": {
+       "color.f32": "2f5ed9d8d7e11bc8b22a63dcdfb1c8d871b61d2653f5f757f9321726a1e490a1",
+       "depth.f32": "5046f8ffbd36e3c33eb394f0f3b64a0d9232aab9249be2dd182b1d145780d297",
+       "motion.f32": "46eab3ea75008f78cca2d8afbaa19c68ff2930adf7da3e6dfc283168f244b9fb"
+      },
+      "metadata_sha256": "2d459f8e967560b9da203aad56f7c881888e569a81728186cff49af1159ac6c5",
+      "jitter": [
+       -0.37506104,
+       -0.05557537
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 39,
+      "sha256": {
+       "color.f32": "981982c582fca1c0a075de44bcb39b555c3c85440dfd7a0592b50f20598e556e",
+       "depth.f32": "5b87f518145eeb6d0c673adbd666a40e9b331eabc262a99fcb4c45c0cc05a952",
+       "motion.f32": "944ab5803914c1c96213cf85243fe171cf441b046e6d8e64bcac85e0ccc38fea"
+      },
+      "metadata_sha256": "d4b97627d99145d653c6ba2981cebb3ba5b4de78c5308e682da77213e2e09934",
+      "jitter": [
+       0.12496948,
+       0.27774811
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 40,
+      "sha256": {
+       "color.f32": "2de3ff84a5ed744add09897dc1f64d08039fda86abae6f02fac1053457eab06b",
+       "depth.f32": "48dd7b288c50a818f3f28271abc651ddebc618a0dc29d4ef1285db6789876e14",
+       "motion.f32": "c1ec60e37133ae11431b14f4b116933e0bb6bfba31b278f7a3661a7ddfb238b3"
+      },
+      "metadata_sha256": "f4edfcbec4f066024db39587a455994aa88c95fc577212d59aa6e8cd82185438",
+      "jitter": [
+       -0.12496948,
+       -0.27779102
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 41,
+      "sha256": {
+       "color.f32": "44be9430b0668b5f45db5cc79a2c772e4e94efd91eba726e73413dabc4fc3d89",
+       "depth.f32": "b02e7d4be214afd30092602166a07cdfe4e675cab318952881be3dbde67b3c62",
+       "motion.f32": "ec6b804d466797499f18ec9d27075d0c7bf3c452b7bec3ecb8384722c3ca66c8"
+      },
+      "metadata_sha256": "e2c3cd1270eed1f833e72a7cc632da1f9d97c4b16a5c4ba4aec4264208d2f817",
+      "jitter": [
+       0.37506104,
+       0.05553246
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 42,
+      "sha256": {
+       "color.f32": "19d3818e8e39bffe55182334adf0823581b75c382d23161b547abab07c2a23dd",
+       "depth.f32": "692a1fda689bfa62ad29bb139b86b668f59b4641c6076d4a5b1eb6035adbd279",
+       "motion.f32": "e16c46f7982c8c7ce8ab5c7feb00af74aba6af1a76506e02006de31731a4e844"
+      },
+      "metadata_sha256": "6de50d33f740094a0cb7bb407d35afcf48e7b02b5ccea1ae75a2012d920f2a0d",
+      "jitter": [
+       -0.43746948,
+       0.38881302
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "source_shot": "A3",
+    "frames": [
+     35,
+     42
+    ]
+   }
+  },
+  "A3-dlaa": {
+   "source_scene": "A3",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     3840,
+     2160
+    ],
+    "samples": 1,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 35,
+      "sha256": {
+       "color.f32": "5e80c8ff7c74dd6c4268d35b1b3df159118e5ea650ac306b3255af9c0cf3461f",
+       "depth.f32": "2ab6fd0ee69399c307c890675a4f1202607383d65e5c94935f9c8d86666ffbc9",
+       "motion.f32": "f1c080cf71b14fd5512fbb0fb92f012ed34aa9d8d78eb252c1eba9613d22ca0a"
+      },
+      "metadata_sha256": "297a2d442c73bdeb2fcce1ccceb40f01369c543bff771b02aa06b284538a900a",
+      "jitter": [
+       0.0,
+       -0.16659737
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 36,
+      "sha256": {
+       "color.f32": "d628620fe033cd151fa46d3a8b795b66d030296b8f4293b7cd5290c3ef04520c",
+       "depth.f32": "f39be82f458761f15ae06a6790cbd41636adc8f06ce91a4a4c3565a2590870b5",
+       "motion.f32": "b663b9cd91205eb655743e05572f3058c641fd536fa81cee2847bb5ff9f488ab"
+      },
+      "metadata_sha256": "d7af0612f372cc8bee7f39409ceba305d7a559637e398d3d09068098a973dd63",
+      "jitter": [
+       -0.24993896,
+       0.16659737
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 37,
+      "sha256": {
+       "color.f32": "3eb0e66a49c4cb31d18cec17a3ddc7d134b6022416d13d37db0369c6007d5996",
+       "depth.f32": "8ddfc005beff3ea8f4e1913ee66c4452a897e339617f61cd5ab4bab0fa3bd95f",
+       "motion.f32": "4a6c35f2b8b9c6cb6edfa08f031384114a0df9e94b8b180a1878e596556569cb"
+      },
+      "metadata_sha256": "a7dbbf6f485f1c0969923caf69538460b7bd03d21607248c3ecbbe81df0f163c",
+      "jitter": [
+       0.25005341,
+       -0.38881302
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 38,
+      "sha256": {
+       "color.f32": "182c8d0f24e4f279d887c7f2b3d263aa94177d062f1d288ae14032601c195637",
+       "depth.f32": "a0e26f9e4220d48c57f4b40c41e88151b9018685c79abc69f4b165ad5d260106",
+       "motion.f32": "fb34c465549e617d3a11661f847c520d947b48cf6ce6b9cb8a9bdcb9d939d9fc"
+      },
+      "metadata_sha256": "7753cc0230cd970403cd3a91584b0aa953fac2cbe8905a0a3cba822abcb13276",
+      "jitter": [
+       -0.37513733,
+       -0.05555391
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 39,
+      "sha256": {
+       "color.f32": "8727fc1bd54c260767a1603132ddbe871376d22bdb4c813e8485c1966566b6e2",
+       "depth.f32": "2407e871647f7f0b49a5957e97d4392bbeedb9b548ba36ef11e4cf3ffb7d2f5d",
+       "motion.f32": "3b9240f3883fd7521d04d0811e8a835f2e7009fd098bbe12d55298cbd5fc1da6"
+      },
+      "metadata_sha256": "a248d0bcdbb09a0a4ad5ad9b96f92490405ce4f913d7f6f642d79a4b3863771d",
+      "jitter": [
+       0.12496948,
+       0.27770519
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 40,
+      "sha256": {
+       "color.f32": "9ceeb095f83712504fc2baab910b234dc4237cf10ed19f1f40e6065bb5e4ce20",
+       "depth.f32": "5995091ff10ac24e3e6a83cd3997728130876342a4ab1fbd43314617e7e3c071",
+       "motion.f32": "c83391c84b097c34d6de7e73190cc5dab5cb5d53097464d349eb9ef605bc96d3"
+      },
+      "metadata_sha256": "95656645d68389b5c5e2fcd44cde20688962537aee33a1e6c0822fb0d4a84062",
+      "jitter": [
+       -0.12496948,
+       -0.27776957
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 41,
+      "sha256": {
+       "color.f32": "8bf4197545db7206102acda085dcd69aedb48b79c9c8e8f78912c7fb089fadc3",
+       "depth.f32": "2ad3bdc721503e1d46b31dee8a4baa7655f04e2179dea47fdc435b2048420016",
+       "motion.f32": "b2e4101e77b1f6a77d53d51a5b7a8d0a118b0d3452cca31bbb4c267e148cfcf5"
+      },
+      "metadata_sha256": "1a272232fcab38084a31499d6ae2cd3ea60551dab5887c1cc88609eddb3977d1",
+      "jitter": [
+       0.37502289,
+       0.05548954
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 42,
+      "sha256": {
+       "color.f32": "b903b846c46df74564c1bd165ea27b07ca1f32713b600b321ab6abee1253efa4",
+       "depth.f32": "27abe1b53a5a2a534f094b5318214dd9884219b83081ba275ab08c57f45d42d2",
+       "motion.f32": "89ff4191935f392b2bfaa213763a68abd162fccaf1cc6f617e6c6d52aa522a38"
+      },
+      "metadata_sha256": "51486d7753b23da4e2b49d672fa031f1bfe4604fb97f317588e851ea190248a9",
+      "jitter": [
+       -0.43739319,
+       0.38881302
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "source_shot": "A3",
+    "frames": [
+     35,
+     42
+    ]
+   }
+  },
+  "A3-64-dlaa": {
+   "source_scene": "A3",
+   "input": {
+    "kind": "in_sequence",
+    "dimensions": [
+     3840,
+     2160
+    ],
+    "samples": 64,
+    "shadow_overflows": 0,
+    "frames": [
+     {
+      "frame": 35,
+      "sha256": {
+       "color.f32": "4e87d67f6f33f2e8930e0df1194296c9eb74afe6c0303a9dad3f81f18e455138",
+       "depth.f32": "8881640c595e40498ed6cf4c230a1b9858356c470d4fa9e8e1e128549525eb06",
+       "motion.f32": "4577fd9c96cb8e7642212fae4a9b197c6eca2a70e38190351df8777eb6e9f603"
+      },
+      "metadata_sha256": "716c8913c0f96f684b567bd9b916ff4bc9debc2bb732ad4f7edff7e3966db265",
+      "jitter": [
+       0.0,
+       -0.16659737
+      ],
+      "reset": 1
+     },
+     {
+      "frame": 36,
+      "sha256": {
+       "color.f32": "bb127c2b50808199028493e6b7c9141b200d5a6ba419adbe6978a42b9f8ea1ec",
+       "depth.f32": "e4d04bc6bea79c28fcab0c65a00c16f5e40172b7ffc5a90c26429b3cd8f2a988",
+       "motion.f32": "1d3444909d053c35ef4099268592085c4efadfc94a0cede11b822f573efaaf35"
+      },
+      "metadata_sha256": "af9478844ed71cb0fdd3891966bbf07d6611721f02f69c3d657955843f1e1e6e",
+      "jitter": [
+       -0.24993896,
+       0.16659737
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 37,
+      "sha256": {
+       "color.f32": "0f1dc29fa53e19f4830c3e9dadb3495c6d5a776187e1d01c6d16dec09ce6f294",
+       "depth.f32": "1f8a974dad4f9e6567b37232384d719b5a42d418f80b30bc388d79a81597a414",
+       "motion.f32": "0e73b18f916ac42dcc130f6a7ef6f100b85311632201b97700262cdc8496200b"
+      },
+      "metadata_sha256": "ac5f8fb84b7388d89dc24babab0bc87999b4a0c01b56362b6c4736cdaf176823",
+      "jitter": [
+       0.25005341,
+       -0.38881302
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 38,
+      "sha256": {
+       "color.f32": "e3ac2e9d0f3a2b08683819d4d363a5c2a1e3c61535170396da524a5b0268a089",
+       "depth.f32": "e2d3565e5a54da7044c7a87b0ad066397ad6952b86b727b92e12c0ddb0274cdf",
+       "motion.f32": "51dedf5fcf5523032e30a282248d6747d01bfe109d4cbcf1574d307ddb51dd08"
+      },
+      "metadata_sha256": "832972d96d22f2e075c12c47fce0ad70b0d018dd296a8f9fa92397d45799bc11",
+      "jitter": [
+       -0.37513733,
+       -0.05555391
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 39,
+      "sha256": {
+       "color.f32": "7851178386a336f43bd2814ff758ce391ee8c54830e7921342fc611e0420faf9",
+       "depth.f32": "8de70d1c89b82498e33fc5831e306bf9b440674457f323a05d05f78b26070304",
+       "motion.f32": "dbf9f160844622fe0d87b9ef6d958a5af214191450b5f8b98cddb96ad828e698"
+      },
+      "metadata_sha256": "608a55b1b7a0c2531c8495b6afcdf87f14d220629e22da56512e6f8f079caddb",
+      "jitter": [
+       0.12496948,
+       0.27770519
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 40,
+      "sha256": {
+       "color.f32": "5edb627edc93f807a05e6e8ca16204f7e7e1b23b07c19ee47a69615b4ea53990",
+       "depth.f32": "7234894bcd6590c7a1470a1d8d73c4302ab256d0c00dabcea5d72d7b3df23aee",
+       "motion.f32": "2b6b9c3e74fad2b7b8b1f4fe55b9b4f2f2c3deafe3f3e5efb4205652547acf50"
+      },
+      "metadata_sha256": "6d288d225c4c3b767c1941a789288cf6c1bc9b1bad109877ac783874357bd37d",
+      "jitter": [
+       -0.12496948,
+       -0.27776957
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 41,
+      "sha256": {
+       "color.f32": "08b9e0fafba810babed581348d4679e4f38cf035f73b361cb3bd98167e0a6d06",
+       "depth.f32": "5a819b09c74f151a1b99c426a2e8bea8a35546fc95b1ec2ac7a040f85e1734e9",
+       "motion.f32": "b83aee3b73b6b752dcf97e8e18d409623693dba07e0de2767a1f0d3bfaf6d71c"
+      },
+      "metadata_sha256": "5bc4b8a97886782c593ff0c4bded96dfb61ebd11488fdbabccef0035ce4af6d7",
+      "jitter": [
+       0.37502289,
+       0.05548954
+      ],
+      "reset": 0
+     },
+     {
+      "frame": 42,
+      "sha256": {
+       "color.f32": "858e54dac5869b83459b021b18e7280a939ef3459db89ddad41d0ddf46e33587",
+       "depth.f32": "393e39fe9a80e92e2b1f1ea422476388940c5f81ee1907a48a7f5501e5526e1b",
+       "motion.f32": "1da52d6c19873afe804b736cc26b030be4371c7da9331bb774b36432c32370a1"
+      },
+      "metadata_sha256": "fb1671303ca1e8250524193d1a9b168a58949a9c1f17bd629e4e6be49cc7ba7d",
+      "jitter": [
+       -0.43739319,
+       0.38881302
+      ],
+      "reset": 0
+     }
+    ]
+   },
+   "native_reference": {
+    "source_shot": "A3",
+    "frames": [
+     35,
+     42
+    ]
+   }
+  }
+ }
+}

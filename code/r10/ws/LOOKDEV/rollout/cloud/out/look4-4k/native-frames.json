@@ -1,0 +1,4927 @@
+{
+  "A3_19_36": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 19,
+    "last": 36,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A3 19 36 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 783974
+  },
+  "A1_91_106": {
+    "png_count": 16,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 91,
+    "last": 106,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 91 106 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=16",
+    "bytes": 552328
+  },
+  "SHIELD_1242_1259": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1242,
+    "last": 1259,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1242 1259 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 978793
+  },
+  "CLASH_649_666": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 649,
+    "last": 666,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        649,
+        666,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 649 666 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1085001
+  },
+  "SEG3_1528_1545": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1528,
+    "last": 1545,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1528 1545 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1209844
+  },
+  "SHIELD_1224_1241": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1224,
+    "last": 1241,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1224 1241 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1551081
+  },
+  "SEG6_3052_3059": {
+    "png_count": 8,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3052,
+    "last": 3059,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3052 3059 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 497430
+  },
+  "SEG3_1798_1815": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1798,
+    "last": 1815,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1798,
+        1815,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1798 1815 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1288981
+  },
+  "SEG6_3068_3075": {
+    "png_count": 8,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3068,
+    "last": 3075,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3068 3075 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 513170
+  },
+  "CLASH_595_612": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 595,
+    "last": 612,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        595,
+        612,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 595 612 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1882234
+  },
+  "SEG2_838_855": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 838,
+    "last": 855,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 838 855 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1296717
+  },
+  "SEG6_3348_3355": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3348,
+    "last": 3355,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3348 3355 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 147574
+  },
+  "SEG3_1690_1707": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1690,
+    "last": 1707,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1690 1707 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 706419
+  },
+  "SEG4_2441_2458": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2441,
+    "last": 2458,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2441,
+        2458,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2441 2458 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 463499
+  },
+  "A2_1_18": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1,
+    "last": 18,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A2 1 18 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1111169
+  },
+  "SEG6_3196_3203": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3196,
+    "last": 3203,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3196 3203 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 823883
+  },
+  "SEG6_3276_3283": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3276,
+    "last": 3283,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3276 3283 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 538099
+  },
+  "SEG4_2333_2350": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2333,
+    "last": 2350,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2333,
+        2350,
+        0.8799999952316284
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2333 2350 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 926778
+  },
+  "SEG5_2672_2689": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2672,
+    "last": 2689,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2672,
+        2689,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2672 2689 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1324389
+  },
+  "SEG5_2492_2509": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2492,
+    "last": 2509,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2492 2509 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 433180
+  },
+  "SEG4_1937_1954": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1937,
+    "last": 1954,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1937,
+        1954,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1937 1954 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1002067
+  },
+  "SEG2_820_837": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 820,
+    "last": 837,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 820 837 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1827521
+  },
+  "SHIELD_1260_1277": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1260,
+    "last": 1277,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1260 1277 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1536478
+  },
+  "SEG2_982_989": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 982,
+    "last": 989,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 982 989 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 500622
+  },
+  "SEG6_3324_3331": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3324,
+    "last": 3331,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3324 3331 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 494240
+  },
+  "A1_1_18": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1,
+    "last": 18,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 1 18 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 694895
+  },
+  "SEG5_2852_2869": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2852,
+    "last": 2869,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2852 2869 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 304212
+  },
+  "SEG6_3036_3043": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3036,
+    "last": 3043,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3036 3043 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 768351
+  },
+  "SEG1_368_385": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 368,
+    "last": 385,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        368,
+        385,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 368 385 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1496076
+  },
+  "SEG6_3092_3099": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3092,
+    "last": 3099,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3092 3099 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 602483
+  },
+  "SHIELD_1206_1223": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1206,
+    "last": 1223,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1206 1223 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1689085
+  },
+  "SEG6_3100_3107": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3100,
+    "last": 3107,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3100 3107 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 754606
+  },
+  "SEG2_964_981": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 964,
+    "last": 981,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 964 981 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 945678
+  },
+  "SEG1_476_486": {
+    "png_count": 11,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 476,
+    "last": 486,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        476,
+        486,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 476 486 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=11",
+    "bytes": 700390
+  },
+  "SEG6_3204_3211": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3204,
+    "last": 3211,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3204 3211 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 852912
+  },
+  "SEG6_3180_3187": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3180,
+    "last": 3187,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3180 3187 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 694829
+  },
+  "SEG4_2117_2134": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2117,
+    "last": 2134,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2117 2134 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1266374
+  },
+  "SEG4_2423_2440": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2423,
+    "last": 2440,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2423,
+        2440,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2423 2440 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 904928
+  },
+  "SEG6_3108_3115": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3108,
+    "last": 3115,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3108 3115 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 720730
+  },
+  "SEG5_2528_2545": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2528,
+    "last": 2545,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2528 2545 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1468617
+  },
+  "A2_37_48": {
+    "png_count": 12,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 37,
+    "last": 48,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A2 37 48 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=12",
+    "bytes": 788101
+  },
+  "SEG4_2027_2044": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2027,
+    "last": 2044,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2027,
+        2040,
+        0.8500000238418579
+      ],
+      [
+        2041,
+        2044,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2027 2044 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 976113
+  },
+  "A1_73_90": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 73,
+    "last": 90,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 73 90 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 658536
+  },
+  "SEG3_1726_1743": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1726,
+    "last": 1743,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1726 1743 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1097118
+  },
+  "SEG1_440_457": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 440,
+    "last": 457,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 440 457 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1635172
+  },
+  "SHIELD_1332_1349": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1332,
+    "last": 1349,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1332 1349 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1136246
+  },
+  "SEG3_1456_1473": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1456,
+    "last": 1473,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1456 1473 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 951816
+  },
+  "SEG5_2636_2653": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2636,
+    "last": 2653,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2636,
+        2653,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2636 2653 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1293900
+  },
+  "SEG3_1420_1437": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1420,
+    "last": 1437,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1420 1437 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1571918
+  },
+  "SEG2_856_873": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 856,
+    "last": 873,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 856 873 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1017985
+  },
+  "SEG5_2564_2581": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2564,
+    "last": 2581,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2564 2581 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 891883
+  },
+  "SEG6_3044_3051": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3044,
+    "last": 3051,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3044 3051 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 653651
+  },
+  "CLASH_613_630": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 613,
+    "last": 630,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        613,
+        630,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 613 630 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1234557
+  },
+  "SEG6_3236_3243": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3236,
+    "last": 3243,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3236 3243 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 879055
+  },
+  "SEG4_2045_2062": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2045,
+    "last": 2062,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2045 2062 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1015027
+  },
+  "SEG5_2888_2905": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2888,
+    "last": 2905,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2888,
+        2905,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2888 2905 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 757671
+  },
+  "SHIELD_1026_1043": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1026,
+    "last": 1043,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1026 1043 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 686032
+  },
+  "A1_19_36": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 19,
+    "last": 36,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 19 36 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 740790
+  },
+  "SHIELD_1098_1115": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1098,
+    "last": 1115,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1098 1115 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1388869
+  },
+  "SHIELD_1188_1205": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1188,
+    "last": 1205,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1188 1205 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1444755
+  },
+  "SEG1_350_367": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 350,
+    "last": 367,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        350,
+        367,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 350 367 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 4744523
+  },
+  "A3_37_54": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 37,
+    "last": 54,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A3 37 54 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 662566
+  },
+  "SEG5_2780_2797": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2780,
+    "last": 2797,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2780,
+        2797,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2780 2797 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 724107
+  },
+  "SEG2_946_963": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 946,
+    "last": 963,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 946 963 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1011105
+  },
+  "CLASH_703_720": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 703,
+    "last": 720,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        703,
+        720,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 703 720 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1487330
+  },
+  "SEG3_1654_1671": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1654,
+    "last": 1671,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1654 1671 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 377747
+  },
+  "SEG6_3164_3171": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3164,
+    "last": 3171,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3164 3171 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 503751
+  },
+  "SEG6_3028_3035": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3028,
+    "last": 3035,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3028 3035 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 383307
+  },
+  "SEG4_2279_2296": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2279,
+    "last": 2296,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2279,
+        2296,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2279 2296 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 4184024
+  },
+  "SEG3_1636_1653": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1636,
+    "last": 1653,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1636,
+        1646,
+        0.75
+      ],
+      [
+        1647,
+        1653,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1636 1653 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 874542
+  },
+  "SHIELD_1350_1367": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1350,
+    "last": 1367,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1350 1367 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 495362
+  },
+  "SEG1_404_421": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 404,
+    "last": 421,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        404,
+        421,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 404 421 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1867781
+  },
+  "SEG2_802_819": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 802,
+    "last": 819,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 802 819 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1810581
+  },
+  "SEG6_3308_3315": {
+    "png_count": 8,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3308,
+    "last": 3315,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3308 3315 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 490235
+  },
+  "SHIELD_1314_1331": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1314,
+    "last": 1331,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1314 1331 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 500662
+  },
+  "CLASH_577_594": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 577,
+    "last": 594,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        577,
+        587,
+        1.0
+      ],
+      [
+        588,
+        594,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 577 594 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1048156
+  },
+  "SEG5_2744_2761": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2744,
+    "last": 2761,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2744,
+        2761,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2744 2761 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1143378
+  },
+  "SEG2_892_909": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 892,
+    "last": 909,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 892 909 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 949688
+  },
+  "SEG6_3148_3155": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3148,
+    "last": 3155,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3148 3155 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 488827
+  },
+  "SEG4_2369_2386": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2369,
+    "last": 2386,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2369,
+        2386,
+        0.8799999952316284
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2369 2386 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 869796
+  },
+  "SEG3_1600_1617": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1600,
+    "last": 1617,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1600,
+        1616,
+        1.0
+      ],
+      [
+        1617,
+        1617,
+        0.75
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1600 1617 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 497640
+  },
+  "CLASH_541_558": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 541,
+    "last": 558,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 541 558 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 979198
+  },
+  "SEG4_1955_1972": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1955,
+    "last": 1972,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1955,
+        1972,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1955 1972 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 611705
+  },
+  "SHIELD_1152_1169": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1152,
+    "last": 1169,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1152 1169 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1762123
+  },
+  "SHIELD_1116_1133": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1116,
+    "last": 1133,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1116 1133 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1084090
+  },
+  "SEG5_2942_2959": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2942,
+    "last": 2959,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2942,
+        2959,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2942 2959 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 489366
+  },
+  "A4_91_103": {
+    "png_count": 13,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 91,
+    "last": 103,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 91 103 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=13",
+    "bytes": 578238
+  },
+  "SEG5_2582_2599": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2582,
+    "last": 2599,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2582 2599 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1440761
+  },
+  "SHIELD_1296_1313": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1296,
+    "last": 1313,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1296 1313 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 545812
+  },
+  "SEG3_1438_1455": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1438,
+    "last": 1455,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1438 1455 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 431911
+  },
+  "SEG6_3316_3323": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3316,
+    "last": 3323,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3316 3323 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 504457
+  },
+  "SEG6_3284_3291": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3284,
+    "last": 3291,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3284 3291 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 581797
+  },
+  "SEG3_1672_1689": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1672,
+    "last": 1689,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1672 1689 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 455356
+  },
+  "SEG6_3188_3195": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3188,
+    "last": 3195,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3188 3195 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 786639
+  },
+  "SEG4_2351_2368": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2351,
+    "last": 2368,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2351,
+        2368,
+        0.8799999952316284
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2351 2368 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 892206
+  },
+  "SEG5_2618_2635": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2618,
+    "last": 2635,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2618,
+        2635,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2618 2635 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1375079
+  },
+  "SEG2_766_783": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 766,
+    "last": 783,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 766 783 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1723978
+  },
+  "SEG6_3292_3299": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3292,
+    "last": 3299,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3292 3299 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 606529
+  },
+  "A3_55_72": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 55,
+    "last": 72,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A3 55 72 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 657510
+  },
+  "A2_19_36": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 19,
+    "last": 36,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A2 19 36 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1119959
+  },
+  "SEG4_2387_2404": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2387,
+    "last": 2404,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2387,
+        2404,
+        0.8799999952316284
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2387 2404 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1354493
+  },
+  "SEG6_3228_3235": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3228,
+    "last": 3235,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3228 3235 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 855371
+  },
+  "SEG5_2510_2527": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2510,
+    "last": 2527,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2510 2527 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 428207
+  },
+  "SEG6_3172_3179": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3172,
+    "last": 3179,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3172 3179 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 709569
+  },
+  "SEG4_2225_2242": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2225,
+    "last": 2242,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2225,
+        2242,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2225 2242 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 616687
+  },
+  "SEG2_784_801": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 784,
+    "last": 801,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 784 801 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2130332
+  },
+  "SHIELD_1080_1097": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1080,
+    "last": 1097,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1080 1097 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1188083
+  },
+  "SEG3_1546_1563": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1546,
+    "last": 1563,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1546 1563 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1183091
+  },
+  "SEG4_2459_2476": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2459,
+    "last": 2476,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2459,
+        2476,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2459 2476 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 989612
+  },
+  "SEG6_3244_3251": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3244,
+    "last": 3251,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3244 3251 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 433215
+  },
+  "SEG4_1919_1936": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1919,
+    "last": 1936,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1919,
+        1928,
+        1.0
+      ],
+      [
+        1929,
+        1936,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1919 1936 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 982917
+  },
+  "A4_1_18": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1,
+    "last": 18,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 1 18 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1263756
+  },
+  "SHIELD_1062_1079": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1062,
+    "last": 1079,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1062 1079 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 633954
+  },
+  "CLASH_487_504": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 487,
+    "last": 504,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 487 504 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 519578
+  },
+  "SEG4_1901_1918": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1901,
+    "last": 1918,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1901 1918 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1378305
+  },
+  "SEG5_2762_2779": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2762,
+    "last": 2779,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2762,
+        2779,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2762 2779 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 860106
+  },
+  "SEG5_2906_2923": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2906,
+    "last": 2923,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2906,
+        2923,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2906 2923 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 722741
+  },
+  "SEG3_1870_1882": {
+    "png_count": 13,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1870,
+    "last": 1882,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1870,
+        1882,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1870 1882 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=13",
+    "bytes": 284353
+  },
+  "SEG6_2988_2995": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2988,
+    "last": 2995,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 2988 2995 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 279624
+  },
+  "CLASH_667_684": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 667,
+    "last": 684,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        667,
+        684,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 667 684 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1572534
+  },
+  "SHIELD_1170_1187": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1170,
+    "last": 1187,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1170 1187 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1821728
+  },
+  "SEG6_3300_3307": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3300,
+    "last": 3307,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3300 3307 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 551732
+  },
+  "SEG6_3380_3381": {
+    "png_count": 2,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3380,
+    "last": 3381,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3380 3381 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=2",
+    "bytes": 9716
+  },
+  "SEG6_3260_3267": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3260,
+    "last": 3267,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3260 3267 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 441868
+  },
+  "SEG4_2261_2278": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2261,
+    "last": 2278,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2261,
+        2278,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2261 2278 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 783175
+  },
+  "SEG2_874_891": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 874,
+    "last": 891,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 874 891 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1207869
+  },
+  "SEG3_1582_1599": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1582,
+    "last": 1599,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1582 1599 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1719054
+  },
+  "SEG6_3076_3083": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3076,
+    "last": 3083,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3076 3083 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 480792
+  },
+  "SEG6_3132_3139": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3132,
+    "last": 3139,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3132 3139 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 400666
+  },
+  "SEG2_928_945": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 928,
+    "last": 945,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 928 945 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 990401
+  },
+  "SEG4_1883_1900": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1883,
+    "last": 1900,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1883 1900 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1170601
+  },
+  "SEG6_3060_3067": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3060,
+    "last": 3067,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3060 3067 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 556898
+  },
+  "SEG4_1973_1990": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1973,
+    "last": 1990,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1973,
+        1990,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1973 1990 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 299819
+  },
+  "SEG6_3084_3091": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3084,
+    "last": 3091,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3084 3091 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 564963
+  },
+  "CLASH_505_522": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 505,
+    "last": 522,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 505 522 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 872882
+  },
+  "SEG1_332_349": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 332,
+    "last": 349,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        332,
+        349,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 332 349 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2515933
+  },
+  "A3_1_18": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1,
+    "last": 18,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A3 1 18 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 167871
+  },
+  "A1_37_54": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 37,
+    "last": 54,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 37 54 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 629294
+  },
+  "SEG5_2978_2979": {
+    "png_count": 2,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2978,
+    "last": 2979,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2978,
+        2979,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2978 2979 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=2",
+    "bytes": 142593
+  },
+  "SEG3_1744_1761": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1744,
+    "last": 1761,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1744 1761 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1771907
+  },
+  "SEG6_3212_3219": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3212,
+    "last": 3219,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3212 3219 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 837217
+  },
+  "SEG6_2980_2987": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2980,
+    "last": 2987,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 2980 2987 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 261424
+  },
+  "SEG4_2135_2152": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2135,
+    "last": 2152,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2135 2152 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2369056
+  },
+  "SEG4_1991_2008": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1991,
+    "last": 2008,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1991,
+        2008,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 1991 2008 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 631400
+  },
+  "SHIELD_990_1007": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 990,
+    "last": 1007,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 990 1007 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1034523
+  },
+  "SEG5_2600_2617": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2600,
+    "last": 2617,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2600,
+        2610,
+        1.0
+      ],
+      [
+        2611,
+        2617,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2600 2617 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1420538
+  },
+  "SEG6_3364_3371": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3364,
+    "last": 3371,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3364 3371 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 62816
+  },
+  "SEG2_730_747": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 730,
+    "last": 747,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 730 747 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1487798
+  },
+  "SEG6_3356_3363": {
+    "png_count": 8,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3356,
+    "last": 3363,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3356 3363 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 128933
+  },
+  "SEG3_1780_1797": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1780,
+    "last": 1797,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1780,
+        1797,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1780 1797 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1004806
+  },
+  "TAIL_3382_3441": {
+    "png_count": 0,
+    "host": "5090dv22",
+    "media": "look4-4k TAIL 3382 3441 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=60",
+    "bytes": 21442
+  },
+  "SEG4_2297_2314": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2297,
+    "last": 2314,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2297,
+        2314,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2297 2314 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 3161264
+  },
+  "SEG4_2009_2026": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2009,
+    "last": 2026,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2009,
+        2026,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2009 2026 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1114236
+  },
+  "SEG3_1474_1491": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1474,
+    "last": 1491,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1474 1491 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 479498
+  },
+  "SEG4_2189_2206": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2189,
+    "last": 2206,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2189,
+        2206,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2189 2206 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1468946
+  },
+  "SEG5_2726_2743": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2726,
+    "last": 2743,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2726,
+        2743,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2726 2743 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1543436
+  },
+  "CLASH_523_540": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 523,
+    "last": 540,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 523 540 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1261240
+  },
+  "SEG5_2924_2941": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2924,
+    "last": 2941,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2924,
+        2941,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2924 2941 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 591868
+  },
+  "SEG4_2099_2116": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2099,
+    "last": 2116,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2099 2116 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 417994
+  },
+  "SHIELD_1008_1025": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1008,
+    "last": 1025,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1008 1025 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1282662
+  },
+  "SHIELD_1134_1151": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1134,
+    "last": 1151,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1134 1151 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1149637
+  },
+  "A4_55_72": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 55,
+    "last": 72,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 55 72 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1263292
+  },
+  "SEG1_386_403": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 386,
+    "last": 403,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        386,
+        403,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 386 403 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1433638
+  },
+  "SEG5_2798_2815": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2798,
+    "last": 2815,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2798,
+        2798,
+        0.8999999761581421
+      ],
+      [
+        2799,
+        2815,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2798 2815 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 693231
+  },
+  "SEG3_1564_1581": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1564,
+    "last": 1581,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1564 1581 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1315778
+  },
+  "SEG6_3372_3379": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3372,
+    "last": 3379,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3372 3379 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 46526
+  },
+  "SEG5_2690_2707": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2690,
+    "last": 2707,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2690,
+        2707,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2690 2707 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1319522
+  },
+  "SEG4_2063_2080": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2063,
+    "last": 2080,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2063 2080 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 753787
+  },
+  "SEG2_910_927": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 910,
+    "last": 927,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 910 927 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 943691
+  },
+  "SEG6_3020_3027": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3020,
+    "last": 3027,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3020 3027 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 291805
+  },
+  "SEG1_422_439": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 422,
+    "last": 439,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 422 439 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1003027
+  },
+  "SEG5_2546_2563": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2546,
+    "last": 2563,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2546 2563 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1082221
+  },
+  "SEG4_2153_2170": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2153,
+    "last": 2170,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2153,
+        2170,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2153 2170 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2015969
+  },
+  "SEG5_2870_2887": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2870,
+    "last": 2887,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2870,
+        2887,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2870 2887 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 210969
+  },
+  "SEG6_3004_3011": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3004,
+    "last": 3011,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3004 3011 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 277218
+  },
+  "A4_73_90": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 73,
+    "last": 90,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 73 90 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 907547
+  },
+  "SEG6_3252_3259": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3252,
+    "last": 3259,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3252 3259 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 462809
+  },
+  "SEG6_3268_3275": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3268,
+    "last": 3275,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3268 3275 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 482642
+  },
+  "SEG4_2477_2491": {
+    "png_count": 15,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2477,
+    "last": 2491,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2477,
+        2491,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2477 2491 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=15",
+    "bytes": 765706
+  },
+  "SEG6_3124_3131": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3124,
+    "last": 3131,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3124 3131 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 657156
+  },
+  "SEG6_3340_3347": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3340,
+    "last": 3347,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3340 3347 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 361309
+  },
+  "SEG6_3332_3339": {
+    "png_count": 8,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3332,
+    "last": 3339,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3332 3339 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 465087
+  },
+  "SEG3_1834_1851": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1834,
+    "last": 1851,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1834,
+        1851,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1834 1851 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2450283
+  },
+  "A1_55_72": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 55,
+    "last": 72,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A1 55 72 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 634698
+  },
+  "SEG5_2960_2977": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2960,
+    "last": 2977,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2960,
+        2977,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2960 2977 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 486257
+  },
+  "SEG4_2081_2098": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2081,
+    "last": 2098,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2081 2098 gpu=6 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 481596
+  },
+  "SEG6_3156_3163": {
+    "png_count": 8,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3156,
+    "last": 3163,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3156 3163 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 471889
+  },
+  "SEG4_2171_2188": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2171,
+    "last": 2188,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2171,
+        2188,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2171 2188 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1827122
+  },
+  "SHIELD_1368_1383": {
+    "png_count": 16,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1368,
+    "last": 1383,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1368 1383 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=16",
+    "bytes": 1118344
+  },
+  "A4_37_54": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 37,
+    "last": 54,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 37 54 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1696171
+  },
+  "SHIELD_1278_1295": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1278,
+    "last": 1295,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1278 1295 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1097501
+  },
+  "A4_19_36": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A4-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 19,
+    "last": 36,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A4 19 36 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1405798
+  },
+  "SEG5_2834_2851": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2834,
+    "last": 2851,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2834 2851 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 285421
+  },
+  "SEG4_2207_2224": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2207,
+    "last": 2224,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2207,
+        2224,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2207 2224 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1134547
+  },
+  "SEG3_1708_1725": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1708,
+    "last": 1725,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1708 1725 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 818160
+  },
+  "CLASH_631_648": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 631,
+    "last": 648,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        631,
+        648,
+        0.8500000238418579
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 631 648 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1059298
+  },
+  "CLASH_559_576": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 559,
+    "last": 576,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 559 576 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 919858
+  },
+  "CLASH_721_729": {
+    "png_count": 9,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 721,
+    "last": 729,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        721,
+        729,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 721 729 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=9",
+    "bytes": 449930
+  },
+  "SEG3_1852_1869": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1852,
+    "last": 1869,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1852,
+        1869,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1852 1869 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 646975
+  },
+  "SEG6_3220_3227": {
+    "png_count": 8,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3220,
+    "last": 3227,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3220 3227 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 825983
+  },
+  "SEG1_458_475": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG1-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 458,
+    "last": 475,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        458,
+        475,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG1 458 475 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 627441
+  },
+  "SEG2_748_765": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG2-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 748,
+    "last": 765,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG2 748 765 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1705929
+  },
+  "SEG4_2405_2422": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2405,
+    "last": 2422,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2405,
+        2422,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2405 2422 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1014553
+  },
+  "SEG5_2816_2833": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2816,
+    "last": 2833,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2816 2833 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 145069
+  },
+  "SEG3_1816_1833": {
+    "png_count": 18,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1816,
+    "last": 1833,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1816,
+        1833,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1816 1833 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1858364
+  },
+  "SEG3_1618_1635": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1618,
+    "last": 1635,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1618,
+        1635,
+        0.75
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1618 1635 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 292943
+  },
+  "SEG3_1402_1419": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1402,
+    "last": 1419,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1402 1419 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1905037
+  },
+  "SEG6_3012_3019": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3012,
+    "last": 3019,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3012 3019 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 276840
+  },
+  "CLASH_685_702": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/CLASH-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 685,
+    "last": 702,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        685,
+        701,
+        0.8500000238418579
+      ],
+      [
+        702,
+        702,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k CLASH 685 702 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1071255
+  },
+  "SEG6_3140_3147": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3140,
+    "last": 3147,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3140 3147 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 512115
+  },
+  "SEG4_2315_2332": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "bbb1fa3ef7453289caca6536e5b26d76aedaf918ce50b6b1ea394e1a256fc5ff",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2315,
+    "last": 2332,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2315,
+        2332,
+        0.8799999952316284
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2315 2332 gpu=3 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 3310410
+  },
+  "SEG4_2243_2260": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG4-look4.blend",
+    "scene_sha256": "faea9ece65ebcc1e6112b98c044fc67fbb6962f06fa4205c146ef6e9c699b1bc",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2243,
+    "last": 2260,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2243,
+        2260,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG4 2243 2260 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 953388
+  },
+  "SEG5_2708_2725": {
+    "png_count": 18,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "scene_sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2708,
+    "last": 2725,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2708,
+        2725,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2708 2725 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1431667
+  },
+  "A3_73_75": {
+    "png_count": 3,
+    "host": "5090dv23",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/A3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 73,
+    "last": 75,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k A3 73 75 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=3",
+    "bytes": 161511
+  },
+  "SEG3_1510_1527": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1510,
+    "last": 1527,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1510 1527 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1547958
+  },
+  "SEG5_2654_2671": {
+    "png_count": 18,
+    "host": "5090dv27",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG5-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2654,
+    "last": 2671,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        2654,
+        2671,
+        0.8999999761581421
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG5 2654 2671 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 1283951
+  },
+  "SEG6_2996_3003": {
+    "png_count": 8,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 2996,
+    "last": 3003,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 2996 3003 gpu=0 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 277421
+  },
+  "SEG3_1492_1509": {
+    "png_count": 18,
+    "host": "5090dv24",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1492,
+    "last": 1509,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1492 1509 gpu=4 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 497785
+  },
+  "SEG3_1384_1401": {
+    "png_count": 18,
+    "host": "5090dv26",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1384,
+    "last": 1401,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1384 1401 gpu=7 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 2167403
+  },
+  "SEG3_1762_1779": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG3-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1762,
+    "last": 1779,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [
+      [
+        1762,
+        1779,
+        1.0
+      ]
+    ],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG3 1762 1779 gpu=2 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 832185
+  },
+  "SHIELD_1044_1061": {
+    "png_count": 18,
+    "host": "5090dv25",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SHIELD-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 1044,
+    "last": 1061,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SHIELD 1044 1061 gpu=5 3840x2160 yuv420p10le Main10 hvc1 frames=18",
+    "bytes": 674777
+  },
+  "SEG6_3116_3123": {
+    "png_count": 8,
+    "host": "5090dv22",
+    "scene": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k/scenes/SEG6-look4.blend",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "samples": 64,
+    "pool_mib": 1024,
+    "png_bits": 16,
+    "first": 3116,
+    "last": 3123,
+    "view": "AgX",
+    "display": "sRGB",
+    "shadow_ranges": [],
+    "shadow_overflow_warnings": 0,
+    "media": "look4-4k SEG6 3116 3123 gpu=1 3840x2160 yuv420p10le Main10 hvc1 frames=8",
+    "bytes": 563738
+  }
+}

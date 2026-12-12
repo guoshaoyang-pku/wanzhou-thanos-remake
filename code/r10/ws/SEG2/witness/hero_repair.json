@@ -1,0 +1,744 @@
+[
+  {
+    "f": 730,
+    "elbow_deg": 0,
+    "wrist_chain_m": 1.4465643286122795e-06,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 6
+  },
+  {
+    "f": 731,
+    "elbow_deg": 0,
+    "wrist_chain_m": 3.421950362779456e-06,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 6
+  },
+  {
+    "f": 732,
+    "elbow_deg": 0,
+    "wrist_chain_m": 4.948621564433054e-06,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 34
+  },
+  {
+    "f": 733,
+    "elbow_deg": 0,
+    "wrist_chain_m": 6.9553793688214035e-06,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 61
+  },
+  {
+    "f": 734,
+    "elbow_deg": 0,
+    "wrist_chain_m": 8.907455000652633e-06,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 19
+  },
+  {
+    "f": 735,
+    "elbow_deg": 0,
+    "wrist_chain_m": 1.0899830188253739e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 3
+  },
+  {
+    "f": 736,
+    "elbow_deg": 0,
+    "wrist_chain_m": 1.2884119940529636e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 20
+  },
+  {
+    "f": 737,
+    "elbow_deg": 0,
+    "wrist_chain_m": 1.5105397579043134e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 21
+  },
+  {
+    "f": 738,
+    "elbow_deg": 45,
+    "wrist_chain_m": 1.75432175089728e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 14
+  },
+  {
+    "f": 739,
+    "elbow_deg": 0,
+    "wrist_chain_m": 2.0314343769573994e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 36
+  },
+  {
+    "f": 740,
+    "elbow_deg": 0,
+    "wrist_chain_m": 2.2273004450522313e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 32
+  },
+  {
+    "f": 741,
+    "elbow_deg": -45,
+    "wrist_chain_m": 2.4400732216810567e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 95
+  },
+  {
+    "f": 742,
+    "elbow_deg": 45,
+    "wrist_chain_m": 2.5937010998597492e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 69
+  },
+  {
+    "f": 743,
+    "elbow_deg": 0,
+    "wrist_chain_m": 2.892969014990913e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 33
+  },
+  {
+    "f": 744,
+    "elbow_deg": 0,
+    "wrist_chain_m": 3.166415059213885e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 37
+  },
+  {
+    "f": 745,
+    "elbow_deg": 45,
+    "wrist_chain_m": 3.449993095217553e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 119
+  },
+  {
+    "f": 746,
+    "elbow_deg": 0,
+    "wrist_chain_m": 3.793595668652875e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 139
+  },
+  {
+    "f": 747,
+    "elbow_deg": 0,
+    "wrist_chain_m": 4.0678598038198525e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 138
+  },
+  {
+    "f": 748,
+    "elbow_deg": 0,
+    "wrist_chain_m": 4.364738091161582e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 82
+  },
+  {
+    "f": 749,
+    "elbow_deg": 0,
+    "wrist_chain_m": 4.7124662535219244e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 21
+  },
+  {
+    "f": 750,
+    "elbow_deg": 0,
+    "wrist_chain_m": 5.0466271043764975e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 751,
+    "elbow_deg": 0,
+    "wrist_chain_m": 5.394296915606901e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 752,
+    "elbow_deg": 0,
+    "wrist_chain_m": 5.7609862601141e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 753,
+    "elbow_deg": 0,
+    "wrist_chain_m": 6.177199044906504e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 754,
+    "elbow_deg": 0,
+    "wrist_chain_m": 6.576153743162014e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 15
+  },
+  {
+    "f": 755,
+    "elbow_deg": 0,
+    "wrist_chain_m": 6.992018628392311e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 102
+  },
+  {
+    "f": 756,
+    "elbow_deg": 45,
+    "wrist_chain_m": 7.42071902871898e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 120
+  },
+  {
+    "f": 757,
+    "elbow_deg": 0,
+    "wrist_chain_m": 7.871655429959908e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 33
+  },
+  {
+    "f": 758,
+    "elbow_deg": 0,
+    "wrist_chain_m": 8.305154404604892e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 5
+  },
+  {
+    "f": 759,
+    "elbow_deg": 0,
+    "wrist_chain_m": 8.74599052318607e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 760,
+    "elbow_deg": 0,
+    "wrist_chain_m": 9.200834168550529e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 761,
+    "elbow_deg": 0,
+    "wrist_chain_m": 9.643591294891592e-05,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 3
+  },
+  {
+    "f": 762,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00010135350534844946,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 763,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00010610648454940912,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 764,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00011084760979252583,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 6
+  },
+  {
+    "f": 765,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00011588032457393073,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 12
+  },
+  {
+    "f": 766,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00012056457971845714,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 14
+  },
+  {
+    "f": 767,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001255392435382246,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 10
+  },
+  {
+    "f": 768,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001304330669676254,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 769,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00013563090288987222,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 770,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001409311996291612,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 77
+  },
+  {
+    "f": 771,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00014579287583184106,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 212
+  },
+  {
+    "f": 772,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001509331430796472,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 178
+  },
+  {
+    "f": 773,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00015644151687252205,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 128
+  },
+  {
+    "f": 774,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00016160889343525356,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 163
+  },
+  {
+    "f": 775,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00016692725590086458,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 260
+  },
+  {
+    "f": 776,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001726229956284589,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 16
+  },
+  {
+    "f": 777,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00017805382233994718,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 65
+  },
+  {
+    "f": 778,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00018502278562626534,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 96
+  },
+  {
+    "f": 779,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001892958711856789,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 47
+  },
+  {
+    "f": 780,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0001939400045857526,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 42
+  },
+  {
+    "f": 781,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00019850140138312172,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 7
+  },
+  {
+    "f": 782,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00020317061331048025,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 783,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00020778630558698313,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 16
+  },
+  {
+    "f": 784,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00021332512357506405,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 785,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0002191097549350572,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 4
+  },
+  {
+    "f": 786,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0002238347344267243,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 17
+  },
+  {
+    "f": 787,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00022825968373048867,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 15
+  },
+  {
+    "f": 788,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00023263790593197305,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 10
+  },
+  {
+    "f": 789,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00023712789341366765,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 12
+  },
+  {
+    "f": 790,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0002415136149650427,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 15
+  },
+  {
+    "f": 791,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00024649775231365124,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 28
+  },
+  {
+    "f": 792,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.000251340666501996,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 54
+  },
+  {
+    "f": 793,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0002576504657225,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 39
+  },
+  {
+    "f": 794,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00026241068573020534,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 38
+  },
+  {
+    "f": 795,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.0002688508385083235,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 40
+  },
+  {
+    "f": 796,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00027536172475419975,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 27
+  },
+  {
+    "f": 797,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0002820951321271027,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 19
+  },
+  {
+    "f": 798,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.000287547960453369,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 15
+  },
+  {
+    "f": 799,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.00029459221076079016,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 39
+  },
+  {
+    "f": 800,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003017099099719801,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 52
+  },
+  {
+    "f": 801,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003080061007409462,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 51
+  },
+  {
+    "f": 802,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00031427144009467465,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 60
+  },
+  {
+    "f": 803,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00032088745511898634,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 86
+  },
+  {
+    "f": 804,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003277409672002115,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 102
+  },
+  {
+    "f": 805,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003343746888696941,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 146
+  },
+  {
+    "f": 806,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00034136610405240727,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 142
+  },
+  {
+    "f": 807,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003481921937612158,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 129
+  },
+  {
+    "f": 808,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003549308057090377,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 116
+  },
+  {
+    "f": 809,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003617523743467605,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 119
+  },
+  {
+    "f": 810,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00036859345100296134,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 113
+  },
+  {
+    "f": 811,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00037553467834833585,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 91
+  },
+  {
+    "f": 812,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00038215757731026583,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 126
+  },
+  {
+    "f": 813,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0003887825846266678,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 127
+  },
+  {
+    "f": 814,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.000395609134431361,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 117
+  },
+  {
+    "f": 815,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00040245558004080767,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 118
+  },
+  {
+    "f": 816,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.000408932646733169,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 54
+  },
+  {
+    "f": 817,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00041567327153728764,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 4
+  },
+  {
+    "f": 818,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.00042231776509016116,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 819,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004290291983840841,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 10
+  },
+  {
+    "f": 820,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004359912681702662,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 821,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004426274832771044,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 822,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004497608080730014,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 823,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004567006872625794,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 824,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004638366551984118,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 825,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004712225301914104,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 826,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004787210450951514,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 827,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004860846159375922,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 828,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0004937412334815493,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 829,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0005011359184957111,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 830,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0005086061684310366,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 5
+  },
+  {
+    "f": 831,
+    "elbow_deg": 0,
+    "wrist_chain_m": 0.0005164114777194176,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 15
+  },
+  {
+    "f": 832,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.0005240180168122206,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 833,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.000532875858330422,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 0
+  },
+  {
+    "f": 834,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.0005419954278006744,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 19
+  },
+  {
+    "f": 835,
+    "elbow_deg": 45,
+    "wrist_chain_m": 0.0005509961945071705,
+    "blade_self_pairs": 0,
+    "outside_handle_pairs": 51
+  }
+]

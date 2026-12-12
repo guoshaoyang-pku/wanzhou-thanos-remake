@@ -1,0 +1,1209 @@
+{
+ "tag": "SEG3",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/merge/seg3_envfx/seg3_envfx.blend",
+ "range": [
+  1384,
+  1882
+ ],
+ "overrides": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SEG3.json",
+ "shots": [
+  {
+   "idx": 0,
+   "start": 1384,
+   "end": 1432,
+   "calib": 1408,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.551,
+      0.606,
+      0.704
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.7,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 1,
+   "start": 1433,
+   "end": 1450,
+   "calib": 1441,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.683,
+      0.752,
+      0.873
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3,
+     "contrast": 1.15
+    },
+    "light": {
+     "sun_screen": [
+      0.3,
+      0.22
+     ],
+     "sun_strength": 3.0
+    }
+   }
+  },
+  {
+   "idx": 2,
+   "start": 1451,
+   "end": 1453,
+   "calib": 1452,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.506,
+      0.557,
+      0.647
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3,
+     "contrast": 1.3
+    },
+    "light": {
+     "sun_screen": [
+      0.45,
+      0.0
+     ],
+     "sun_strength": 3.0
+    }
+   }
+  },
+  {
+   "idx": 3,
+   "start": 1454,
+   "end": 1456,
+   "calib": 1455,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      1.164,
+      1.28,
+      1.487
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3,
+     "contrast": 1.15
+    },
+    "light": {
+     "sun_screen": [
+      0.35,
+      0.12
+     ],
+     "sun_strength": 3.0
+    }
+   }
+  },
+  {
+   "idx": 4,
+   "start": 1457,
+   "end": 1465,
+   "calib": 1461,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.475,
+      0.523,
+      0.608
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.15,
+      0.55
+     ]
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 1466,
+   "end": 1518,
+   "calib": 1492,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.529,
+      0.582,
+      0.676
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3
+    },
+    "light": {
+     "sun_screen": [
+      0.08,
+      0.86
+     ]
+    }
+   }
+  },
+  {
+   "idx": 6,
+   "start": 1519,
+   "end": 1525,
+   "calib": 1522,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      1.458,
+      1.603,
+      1.862
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3
+    },
+    "light": {
+     "sun_screen": [
+      0.25,
+      0.65
+     ]
+    }
+   }
+  },
+  {
+   "idx": 7,
+   "start": 1526,
+   "end": 1544,
+   "calib": 1535,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      1.374,
+      1.374,
+      1.401
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.0,
+      0.6
+     ]
+    }
+   }
+  },
+  {
+   "idx": 8,
+   "start": 1545,
+   "end": 1568,
+   "calib": 1556,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      1.335,
+      1.335,
+      1.295
+     ],
+     "contrast": 1.4
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 9,
+   "start": 1569,
+   "end": 1571,
+   "calib": 1570,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.861,
+      0.861,
+      0.836
+     ],
+     "contrast": 1.4
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 10,
+   "start": 1572,
+   "end": 1583,
+   "calib": 1577,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.417,
+      0.458,
+      0.533
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.55,
+      0.95
+     ]
+    }
+   }
+  },
+  {
+   "idx": 11,
+   "start": 1584,
+   "end": 1595,
+   "calib": 1589,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      1.016,
+      1.118,
+      1.298
+     ],
+     "contrast": 1.6
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 12,
+   "start": 1596,
+   "end": 1616,
+   "calib": 1606,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.764,
+      0.841,
+      0.976
+     ],
+     "sunglow": 0.6,
+     "beams": 0.3
+    },
+    "light": {
+     "sun_screen": [
+      0.12,
+      0.75
+     ]
+    }
+   }
+  },
+  {
+   "idx": 13,
+   "start": 1617,
+   "end": 1646,
+   "calib": 1631,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.443,
+      0.486,
+      0.566
+     ],
+     "contrast": 1.3
+    },
+    "light": {
+     "sun_screen": [
+      0.35,
+      0.3
+     ],
+     "sun_strength": 3.0
+    }
+   }
+  },
+  {
+   "idx": 14,
+   "start": 1647,
+   "end": 1778,
+   "calib": 1712,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.858,
+      0.903,
+      0.993
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 15,
+   "start": 1779,
+   "end": 1836,
+   "calib": 1807,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.392,
+      0.446,
+      0.556
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 16,
+   "start": 1837,
+   "end": 1840,
+   "calib": 1838,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.19,
+      0.218,
+      0.27
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 17,
+   "start": 1841,
+   "end": 1843,
+   "calib": 1842,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.18,
+      0.206,
+      0.257
+     ]
+    },
+    "light": {
+     "sun_screen": [
+      0.5,
+      1.3
+     ]
+    }
+   }
+  },
+  {
+   "idx": 18,
+   "start": 1844,
+   "end": 1882,
+   "calib": 1863,
+   "ov": {
+    "grade": {
+     "cool_rgb": [
+      0.193,
+      0.193,
+      0.2
+     ],
+     "bloom": 0.2
+    },
+    "light": {
+     "sun_screen": [
+      0.15,
+      1.3
+     ],
+     "titan_key_strength": 6.0,
+     "rim_boost": 2.0
+    },
+    "npr": {
+     "lref_mul": 1.2
+    }
+   }
+  }
+ ],
+ "only_frames": null,
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "SEG3_L_林德薇恩_mesh",
+   "SEG3_E_艾尔妲_mesh"
+  ],
+  "lref": {
+   "1384": 2.4624,
+   "1433": 0.6777,
+   "1451": 1.0,
+   "1454": 0.6842,
+   "1457": 0.6776,
+   "1466": 0.7261,
+   "1519": 0.6987,
+   "1526": 0.6206,
+   "1545": 0.583,
+   "1569": 0.4941,
+   "1572": 0.6418,
+   "1584": 0.4177,
+   "1596": 0.127,
+   "1617": 0.1878,
+   "1647": 1.0,
+   "1779": 1.5951,
+   "1837": 1.7467,
+   "1841": 1.0,
+   "1844": 1.0
+  },
+  "lref_mul": {
+   "1844": 1.2
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.013'].inputs[0].default_value",
+   "value": 0.003,
+   "shots": {
+    "1": 0.0015,
+    "2": 0.0015,
+    "3": 0.0015
+   }
+  },
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.014'].inputs[0].default_value",
+   "value": 0.0015,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.013'].inputs[0].default_value",
+   "value": 0.006,
+   "shots": {
+    "15": 0.002,
+    "16": 0.002,
+    "17": 0.002
+   }
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Volume Scatter'].inputs[0].default_value",
+   "value": [
+    0.6,
+    0.62,
+    0.66,
+    1.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['FX3 tint mask'].inputs[2].default_value",
+   "value": 0.7,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['ENVC grade'].lift",
+   "value": [
+    1.045,
+    1.05,
+    1.065
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.lights['ENVC low warm backlight sun'].volume_factor",
+   "value": 0.25,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.lights['ENVC rear warm rim'].volume_factor",
+   "value": 0.3,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.animation_data.drivers.find('nodes[\"sky dir X\"].outputs[0].default_value').mute",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.nodes['sky dir X'].outputs[0].default_value",
+   "value": 0.3927,
+   "shots": {
+    "0": 0.3927,
+    "1": -0.4944,
+    "2": -0.265,
+    "3": -0.5929,
+    "4": -0.7259,
+    "5": -0.4192,
+    "6": -0.5536,
+    "7": -0.9008,
+    "8": -0.1916,
+    "9": -0.3995,
+    "10": -0.6179,
+    "11": 0.0,
+    "12": -0.4,
+    "13": -0.2895,
+    "14": -0.2276,
+    "15": 0.0,
+    "16": 0.0,
+    "17": -0.7756,
+    "18": 0.1672
+   }
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.animation_data.drivers.find('nodes[\"sky dir Y\"].outputs[0].default_value').mute",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.nodes['sky dir Y'].outputs[0].default_value",
+   "value": 0.7833,
+   "shots": {
+    "0": 0.7833,
+    "1": -0.3851,
+    "2": -0.6977,
+    "3": -0.2945,
+    "4": 0.6428,
+    "5": 0.8616,
+    "6": 0.8281,
+    "7": 0.4325,
+    "8": 0.5368,
+    "9": 0.4177,
+    "10": 0.581,
+    "11": 0.3,
+    "12": 0.6344,
+    "13": 0.8357,
+    "14": 0.9308,
+    "15": 0.3,
+    "16": 0.3,
+    "17": 0.5521,
+    "18": 0.9406
+   }
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.animation_data.drivers.find('nodes[\"sky dir Z\"].outputs[0].default_value').mute",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.nodes['sky dir Z'].outputs[0].default_value",
+   "value": 0.4819,
+   "shots": {
+    "0": 0.4819,
+    "1": 0.7793,
+    "2": 0.6656,
+    "3": 0.7495,
+    "4": 0.2445,
+    "5": 0.2863,
+    "6": 0.0888,
+    "7": -0.0379,
+    "8": 0.8217,
+    "9": 0.816,
+    "10": 0.5297,
+    "11": 0.954,
+    "12": 0.6615,
+    "13": 0.4667,
+    "14": 0.2861,
+    "15": 0.954,
+    "16": 0.954,
+    "17": -0.306,
+    "18": 0.2955
+   }
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.animation_data.drivers.find('nodes[\"sun power\"].outputs[0].default_value').mute",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.nodes['sun power'].outputs[0].default_value",
+   "value": 2.0,
+   "shots": {
+    "0": 2.0,
+    "1": 12.0,
+    "2": 8.0,
+    "3": 12.0,
+    "4": 4.0,
+    "5": 10.0,
+    "6": 10.0,
+    "7": 8.0,
+    "8": 3.0,
+    "9": 3.0,
+    "10": 3.0,
+    "11": 2.0,
+    "12": 8.0,
+    "13": 2.5,
+    "14": 1.5,
+    "15": 1.5,
+    "16": 1.5,
+    "17": 1.5,
+    "18": 1.5
+   }
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.animation_data.drivers.find('nodes[\"sky glow width\"].outputs[0].default_value').mute",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENVC backlit storm sky seg3'].node_tree.nodes['sky glow width'].outputs[0].default_value",
+   "value": 1.0,
+   "shots": {
+    "0": 1.0,
+    "1": 0.8,
+    "2": 0.8,
+    "3": 0.8,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0
+   }
+  }
+ ],
+ "grade_bypass": [],
+ "gain_keys": [],
+ "black": [],
+ "scale": [
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['FX3 ghosts add'].inputs[0].default_value",
+   "keys": 7,
+   "mul": 0.3
+  }
+ ],
+ "light": [
+  {
+   "start": 1384,
+   "end": 1432,
+   "calib": 1408,
+   "camera": "SEG3 C0",
+   "face_frac": 0.007,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_SEG3_L_林德薇恩_mesh",
+   "dist": 1.206,
+   "fstop": 4.4,
+   "sun_screen": [
+    0.7,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 2.903,
+   "pan_p90": 1.3512,
+   "fast": true
+  },
+  {
+   "start": 1433,
+   "end": 1450,
+   "calib": 1441,
+   "camera": "SEG3 C1",
+   "face_frac": 0.018,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_SEG3_L_林德薇恩_mesh",
+   "dist": 0.936,
+   "fstop": 11.41,
+   "sun_screen": [
+    0.3,
+    0.22
+   ],
+   "fog": 0.0,
+   "rot_p90": 5.632,
+   "pan_p90": 0.0429,
+   "fast": true
+  },
+  {
+   "start": 1451,
+   "end": 1453,
+   "calib": 1452,
+   "camera": "SEG3 C1",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.242,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.45,
+    0.0
+   ],
+   "fog": 0.0,
+   "rot_p90": 15.198,
+   "pan_p90": 0.0,
+   "fast": true
+  },
+  {
+   "start": 1454,
+   "end": 1456,
+   "calib": 1455,
+   "camera": "SEG3 C1",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.35,
+    0.12
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.369,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1457,
+   "end": 1465,
+   "calib": 1461,
+   "camera": "SEG3 C2",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.763,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.15,
+    0.55
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1466,
+   "end": 1518,
+   "calib": 1492,
+   "camera": "SEG3 C2",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 22.101,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.08,
+    0.86
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.486,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1519,
+   "end": 1525,
+   "calib": 1522,
+   "camera": "SEG3 C2",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_SEG3_E_艾尔妲_mesh",
+   "dist": 5.3,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.25,
+    0.65
+   ],
+   "fog": 0.0,
+   "rot_p90": 5.583,
+   "pan_p90": 0.8411,
+   "fast": true
+  },
+  {
+   "start": 1526,
+   "end": 1544,
+   "calib": 1535,
+   "camera": "SEG3 C2",
+   "face_frac": 0.748,
+   "closeup": true,
+   "titan": false,
+   "focus": "EPIC_eye_SEG3_E_艾尔妲_mesh",
+   "dist": 0.329,
+   "fstop": 22.0,
+   "sun_screen": [
+    0.0,
+    0.6
+   ],
+   "fog": 0.0,
+   "rot_p90": 6.474,
+   "pan_p90": 0.62,
+   "fast": true
+  },
+  {
+   "start": 1545,
+   "end": 1568,
+   "calib": 1556,
+   "camera": "SEG3 C2",
+   "face_frac": 0.906,
+   "closeup": true,
+   "titan": false,
+   "focus": "EPIC_eye_SEG3_E_艾尔妲_mesh",
+   "dist": 0.253,
+   "fstop": 22.0,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 8.874,
+   "pan_p90": 0.7332,
+   "fast": true
+  },
+  {
+   "start": 1569,
+   "end": 1571,
+   "calib": 1570,
+   "camera": "SEG3 C2",
+   "face_frac": 0.03,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_SEG3_E_艾尔妲_mesh",
+   "dist": 1.353,
+   "fstop": 4.9,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 14.419,
+   "pan_p90": 0.8562,
+   "fast": true
+  },
+  {
+   "start": 1572,
+   "end": 1583,
+   "calib": 1577,
+   "camera": "SEG3 C2",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_SEG3_E_艾尔妲_mesh",
+   "dist": 10.002,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.55,
+    0.95
+   ],
+   "fog": 0.0,
+   "rot_p90": 6.073,
+   "pan_p90": 0.0,
+   "fast": true
+  },
+  {
+   "start": 1584,
+   "end": 1595,
+   "calib": 1589,
+   "camera": "SEG3 C3",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_SEG3_E_艾尔妲_mesh",
+   "dist": 20.101,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.588,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1596,
+   "end": 1616,
+   "calib": 1606,
+   "camera": "SEG3 C4",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_SEG3_E_艾尔妲_mesh",
+   "dist": 24.113,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.12,
+    0.75
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.056,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1617,
+   "end": 1646,
+   "calib": 1631,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_SEG3_E_艾尔妲_mesh",
+   "dist": 22.432,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.35,
+    0.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0,
+   "fast": false
+  },
+  {
+   "start": 1647,
+   "end": 1778,
+   "calib": 1712,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 3.353,
+   "pan_p90": 0.4261,
+   "fast": true
+  },
+  {
+   "start": 1779,
+   "end": 1836,
+   "calib": 1807,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 22.755,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 2.778,
+   "pan_p90": 0.0352,
+   "fast": true
+  },
+  {
+   "start": 1837,
+   "end": 1840,
+   "calib": 1838,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 11.295,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 10.208,
+   "pan_p90": 0.13,
+   "fast": true
+  },
+  {
+   "start": 1841,
+   "end": 1843,
+   "calib": 1842,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.5,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 48.549,
+   "pan_p90": 1.0285,
+   "fast": true
+  },
+  {
+   "start": 1844,
+   "end": 1882,
+   "calib": 1863,
+   "camera": "SEG3 C5",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 0.783,
+   "fstop": 22.0,
+   "sun_screen": [
+    0.15,
+    1.3
+   ],
+   "fog": 0.0,
+   "rot_p90": 0.633,
+   "pan_p90": 0.3936,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 1384,
+   "calib": 1408,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1433,
+   "calib": 1441,
+   "strength": 1.0,
+   "contrast": 1.15
+  },
+  {
+   "start": 1451,
+   "calib": 1452,
+   "strength": 0.8,
+   "contrast": 1.3
+  },
+  {
+   "start": 1454,
+   "calib": 1455,
+   "strength": 1.0,
+   "contrast": 1.15
+  },
+  {
+   "start": 1457,
+   "calib": 1461,
+   "strength": 0.8,
+   "contrast": 1.12
+  },
+  {
+   "start": 1466,
+   "calib": 1492,
+   "strength": 0.8,
+   "contrast": 1.12
+  },
+  {
+   "start": 1519,
+   "calib": 1522,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1526,
+   "calib": 1535,
+   "strength": 0.7,
+   "contrast": 1.12
+  },
+  {
+   "start": 1545,
+   "calib": 1556,
+   "strength": 0.7,
+   "contrast": 1.4
+  },
+  {
+   "start": 1569,
+   "calib": 1570,
+   "strength": 1.0,
+   "contrast": 1.4
+  },
+  {
+   "start": 1572,
+   "calib": 1577,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1584,
+   "calib": 1589,
+   "strength": 1.0,
+   "contrast": 1.6
+  },
+  {
+   "start": 1596,
+   "calib": 1606,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1617,
+   "calib": 1631,
+   "strength": 1.0,
+   "contrast": 1.3
+  },
+  {
+   "start": 1647,
+   "calib": 1712,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1779,
+   "calib": 1807,
+   "strength": 0.8,
+   "contrast": 1.12
+  },
+  {
+   "start": 1837,
+   "calib": 1838,
+   "strength": 0.8,
+   "contrast": 1.12
+  },
+  {
+   "start": 1841,
+   "calib": 1842,
+   "strength": 1.0,
+   "contrast": 1.12
+  },
+  {
+   "start": 1844,
+   "calib": 1863,
+   "strength": 0.8,
+   "contrast": 1.12
+  }
+ ],
+ "fast_shots": [
+  1384,
+  1433,
+  1451,
+  1519,
+  1526,
+  1545,
+  1569,
+  1572,
+  1647,
+  1779,
+  1837,
+  1841,
+  1844
+ ],
+ "fx_lights_volume_scaled": [
+  "SEG3 actual impact point",
+  "ENVC cool overhead sky bounce",
+  "FX3 slash light",
+  "FX3 clash light",
+  "FX3 charge light",
+  "FX3 giant spear light",
+  "FX3 descending spear light"
+ ],
+ "extra_lights": [
+  "EPIC_xl_titan_rimL",
+  "EPIC_xl_titan_front"
+ ],
+ "build_s": 704.3
+}

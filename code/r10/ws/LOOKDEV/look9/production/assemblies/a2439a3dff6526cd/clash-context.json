@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 230400,
+ "audio_packets": 226,
+ "frames": 288,
+ "master": "de4d259360cf53a26ad68d6d4204d550902f98dfd3cd714f2c1ec9ac305ebc7a",
+ "original_audio_packet_start": 4172,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look9/production/clash-4K60.mp4",
+ "sha256": "364be2f68559caf697bf5916fff517fde7cd1e14d89c2ccd88075165184e2bf4",
+ "source_ranges_60fps": [
+  [
+   5340,
+   5628
+  ]
+ ],
+ "verified_video_packets": 288
+}

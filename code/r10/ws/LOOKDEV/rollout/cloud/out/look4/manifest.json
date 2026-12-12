@@ -1,0 +1,46 @@
+{
+  "files": {
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/src/wanzhou_highlights.py": "ed419a5ecb16374310190e7d833bf7dc53a98fbe848138cc24817ce18fcbb3c3",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/look3/on_gpu.sh": "ca85c5a2f4a9c08f2784644f2bf15a7bc748ffc6d21d30c5ab8e9089713261b3",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/look3/render_job.sh": "0ea2de664dfc09f6b6f93dfe1f07936cc3dd13bf03b50ce8c1d4354a391aa284",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/A1_look.json": "52bb3c947db91d9330e1730e873f8b6f0ece845acfdb730e413c4a19c63b1afe",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/A2_look.json": "ffbbd493f2fcfa6ca756f4a88cf709ff99269bd2c74dfebb7ad0c7182154d88a",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/A3_look.json": "e7bc10766954a3a5b317609f33be3329c78123d1886de8fec68e80155bbd6e30",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/A4_look.json": "1c7486d26982aef42e19118a9d28f8475f0746e2d84f120295fcce13c02f4a4e",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG1_look.json": "dfccf1069c1753de4f2fd35d2bea8c8ccccb21356ccec53919c0b35ec7d99764",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/CLASH_look.json": "114e3c0d51881e7cf65753b52496dc8ecb2b696b815c257defc1d638bc025020",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG2_look.json": "a14318d019fbb19639373b665adbb726e4fc3e2336c82f13d69bdb1bb7393d4d",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SHIELD_look.json": "ab32b481532868e0ba724dea1f1995956392fbda8e4d9a1a255ab61e4040fe71",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG3_look.json": "58097733a4f7606b8eb13585b61dcc06c248a73887d56ffb4215d3238ec9dde9",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG4_look.json": "d74078ee867c3cffe03f65d818406f721f8dd58cb5d95cba944afb663794c427",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG5_look.json": "0f878f6f19adc8d64d0b720c0c9c10f06aaf4dd85347f88a6724ece2e6285d0f",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/SEG6_look.json": "93d9e933e2f4489f83aeec75bcb4def44bbab5b197d9b756afd514c3b1749421",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/src/wanzhou_revision.py": "595c6aab3d70a51cefe56388a5bff9d741c23230c10d61de2c5cab9010da1eb5",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/src/wanzhou_edges.py": "5ed405845e979b7f894f937b68f78b5b2aeb90462c34ee8841d4cb3fad43eda5",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/src/wanzhou_readpaper.py": "d4a3f1c62a700957c13b27b2babc45a8289f456fac4ddbba8cfe8e5944a74666",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/src/wanzhou_camera.py": "574a2a1eba950f30d5bd4e1d2c17f824d13c6cfd3c62e5b44511e0741a9d4621",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/save_review_scene.py": "149d83d42095cdbd4f4c53b9bd58c235e7e03719957566c0a53f26489a457f3b",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/A1.mp4": "8107f491c0446842f00aa484da9acf163f5fc0bbc3f014091a26ed17467fcd53",
+    "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/A4.mp4": "7e187085092484c11e5b8eb5e4dd10216ea6f9cf76d7587a4a9bbd80310d4430"
+  },
+  "packs": {
+    "pack/A1.blend": "054ced5e28f7eea8f842c08fae2192d87c7897df44310f0c6a335e71208cf9c1",
+    "pack/A2.blend": "e9e110afe2e99b409587f37ed6a2d769a4cd5c302fc9ef07888d88aa98b9a587",
+    "pack/A3.blend": "b749a79342b8cb8fcc604ac9dcac05c96e6706a930a9122e8a67548d1a4a00a4",
+    "pack/A4.blend": "9975278cc321081d049f32bbc4f653813f18430f676cbf1c492a12804be9f2e9",
+    "pack/SEG1.blend": "8bd218fe45487fa8f11172c9ea48c608823aa315ebf33e3989b9b9005aa96a40",
+    "pack/CLASH.blend": "482692d4b068ca52ff8dfabddce47b9e3f0e71b65069d9ea6e4252a6eadc940e",
+    "pack/SEG2.blend": "0c9ffdd96ba36280345ace78d0a3b2265b0da96664d8de89d50186e127200a19",
+    "pack/SHIELD.blend": "bd82c4b0fb0445dbe660047cd9ed23d9ee066a7b2c324e860c115aa75fd09c05",
+    "pack/SEG3.blend": "c30e450bf811219c0efdb5fd9924b5afd43677d8d5cddb6f0ae6faecd50db944",
+    "pack/SEG4.blend": "cbf6fe6ee62621216bd0b214d767aacfafd6a0869616ba523477d06324e8d94b",
+    "pack/SEG5.blend": "c827479fcd8942f8f504b2e453ae567009a59ba2293149bab6b4aa133b7ba7e6",
+    "pack/SEG6.blend": "6770f36de6d6abdc77d360d7a8cc30b45953f4f7251c6c8180d688e594332f36",
+    "src/render_chunk.py": "ada3b2d8fc0905bf8821ae4d899414827cb42bf2484a2f61aacfb966c63da356"
+  },
+  "libraries": {
+    "Ideas/wanzhou-thanos-remake/r10/ws/SEG6/round4/assets/father.blend": "1e9da45322ba076959b1b4bd6e7f13e3e15b57fdb320724e9ce4e4e290b1927a",
+    "Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend": "241bdf6a28c318831b7f173b1bb41c0be40a964b99dfefa7564d05bd03d71a28"
+  },
+  "encoder": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+}

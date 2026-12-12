@@ -1,0 +1,5 @@
+{
+  "change": "Use streaming SHA256 on farm nodes running Python 3.10",
+  "native_unchanged": true,
+  "accepted_media": 0
+}

@@ -1,0 +1,51 @@
+{
+ "CLASH-f607-scale85": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   607
+  ]
+ },
+ "CLASH-f607-scale70": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   607
+  ]
+ },
+ "CLASH-f595-scale85": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   595
+  ]
+ },
+ "CLASH-f600-scale85": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   600
+  ]
+ },
+ "SEG4-f1985-scale85": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   1985
+  ]
+ },
+ "SEG4-f2000-scale85": {
+  "shadow_overflow_count": 0,
+  "peak_page_request": null,
+  "completed_frames": [
+   2000
+  ]
+ },
+ "CLASH-f607-fire10mm": {
+  "shadow_overflow_count": 60,
+  "peak_page_request": 5112,
+  "completed_frames": [
+   607
+  ]
+ }
+}

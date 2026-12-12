@@ -1,0 +1,142 @@
+[
+  {
+    "t": 332.5,
+    "native": 332.5,
+    "camera": "S1A high approach",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 362.5,
+    "native": 362.5,
+    "camera": "S1A high approach",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 363.5,
+    "native": 363.5,
+    "camera": "S1B low tracking",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 404.5,
+    "native": 404.5,
+    "camera": "S1B low tracking",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 405.5,
+    "native": 405.5,
+    "camera": "S1C tilt / orbit / whip",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 409.5,
+    "native": 409.5,
+    "camera": "S1C tilt / orbit / whip",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 485.5,
+    "native": 485.5,
+    "camera": "S1C tilt / orbit / whip",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u827e\u5c14\u59b2_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  }
+]

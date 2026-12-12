@@ -1,0 +1,69 @@
+{
+  "shot": "A1",
+  "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/input/A1_titan.blend",
+  "before": {
+    "actor_objects": 57,
+    "actor_materials": 13,
+    "actions": "5d30f51a0bf1167d863cc1dac9ee8f6436c83f24640e7a912f9c6eee945b4bd5",
+    "camera_all_frames": "d6678f5c4e5cd1b0141c3071ee173cf7a6b07e24ca2bfa9055c74234980cb01e",
+    "actor_all_frames": "5f994824974e48542033f48aff57da5b5ec601d04e71c71d5590ec8511e9db6e",
+    "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+    "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc"
+  },
+  "after": {
+    "actor_objects": 57,
+    "actor_materials": 13,
+    "actions": "5d30f51a0bf1167d863cc1dac9ee8f6436c83f24640e7a912f9c6eee945b4bd5",
+    "camera_all_frames": "d6678f5c4e5cd1b0141c3071ee173cf7a6b07e24ca2bfa9055c74234980cb01e",
+    "actor_all_frames": "5f994824974e48542033f48aff57da5b5ec601d04e71c71d5590ec8511e9db6e",
+    "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+    "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc"
+  },
+  "hidden_environment": [
+    "intro/distant escarpment 0",
+    "intro/distant escarpment 1",
+    "intro/distant escarpment 2",
+    "Sun behind cloud opening",
+    "Warm bright terrain bounce",
+    "Cool reflected skylight",
+    "Narrow front fill",
+    "Raking sun",
+    "intro/procedural layered sky cyclorama"
+  ],
+  "added_objects": 36,
+  "cloud_aperture_world_anchors": [
+    [
+      1,
+      [
+        -18.70006561279297,
+        85.0,
+        16.05183982849121
+      ]
+    ],
+    [
+      61,
+      [
+        -19.981239318847656,
+        85.0,
+        16.193758010864258
+      ]
+    ],
+    [
+      106,
+      [
+        -21.612926483154297,
+        85.0,
+        16.377408981323242
+      ]
+    ]
+  ],
+  "render": [
+    960,
+    540,
+    12
+  ],
+  "frame_range": [
+    1,
+    106
+  ]
+}

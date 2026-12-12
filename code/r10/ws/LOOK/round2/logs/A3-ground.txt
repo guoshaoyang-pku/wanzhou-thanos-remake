@@ -1,0 +1,16 @@
+850 205 True (6.239, 16.694, 1.767)
+800 200 True (5.164, 15.849, 1.834)
+850 425 True (2.046, 4.23, 0.376)
+800 400 True (2.427, 6.47, 0.163)
+900 450 True (1.813, 2.891, 0.507)
+675 340 True (2.068, 9.659, 0.283)
+500 200 True (0.35, 12.496, 1.774)
+Glacial shale and mud [('Principled BSDF', 'BSDF_PRINCIPLED'), ('Material Output', 'OUTPUT_MATERIAL'), ('Noise Texture', 'TEX_NOISE'), ('Color Ramp', 'VALTORGB'), ('Noise Texture.001', 'TEX_NOISE'), ('Bump', 'BUMP'), ('Geometry', 'NEW_GEOMETRY'), ('Voronoi Texture', 'TEX_VORONOI'), ('Noise Texture.002', 'TEX_NOISE'), ('Math', 'MATH'), ('Math.001', 'MATH'), ('Separate XYZ', 'SEPXYZ'), ('Math.002', 'MATH'), ('Math.003', 'MATH'), ('Math.004', 'MATH'), ('Math.005', 'MATH'), ('Math.006', 'MATH'), ('Math.007', 'MATH'), ('Geometry.001', 'NEW_GEOMETRY'), ('Separate XYZ.001', 'SEPXYZ'), ('Map Range', 'MAP_RANGE'), ('Map Range.001', 'MAP_RANGE'), ('Math.008', 'MATH'), ('Emission', 'EMISSION'), ('Math.009', 'MATH'), ('Add Shader', 'ADD_SHADER')]
+LOOK warm cloudscape [('Texture Coordinate', 'TEX_COORD'), ('Separate XYZ', 'SEPXYZ'), ('Geometry', 'NEW_GEOMETRY'), ('Separate XYZ.001', 'SEPXYZ'), ('Math', 'MATH'), ('Math.001', 'MATH'), ('Math.002', 'MATH'), ('Math.003', 'MATH'), ('Math.004', 'MATH'), ('Math.005', 'MATH'), ('Math.006', 'MATH'), ('Math.007', 'MATH'), ('Math.008', 'MATH'), ('Vector Math', 'VECT_MATH'), ('Noise Texture', 'TEX_NOISE'), ('Color Ramp', 'VALTORGB'), ('Color Ramp.001', 'VALTORGB'), ('Mix (Legacy)', 'MIX_RGB'), ('Math.009', 'MATH'), ('Math.010', 'MATH'), ('Mix (Legacy).001', 'MIX_RGB'), ('Emission', 'EMISSION'), ('Material Output', 'OUTPUT_MATERIAL')]
+PMX 艾尔妲_mesh (-0.34200000762939453, -1.1549999713897705, -0.03500000014901161) (0.6038509607315063, 0.7056112289428711, 1.9718308448791504)
+PMX 德蕾琪娜_mesh (0.3199999928474426, 2.950000047683716, 0.03999999910593033) (0.41007760167121887, 0.3455032706260681, 1.4008656740188599)
+PMX 林德薇恩_mesh (0.9100000262260437, 3.1600000858306885, 0.05999999865889549) (0.5614171028137207, 0.603987455368042, 1.6849709749221802)
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/A3_look_v3.blend"
+
+Blender quit

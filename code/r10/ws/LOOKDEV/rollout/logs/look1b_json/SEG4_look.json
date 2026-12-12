@@ -1,0 +1,485 @@
+{
+ "tag": "SEG4",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/merge/seg4_envfx/seg4_envfx.blend",
+ "range": [
+  1883,
+  2491
+ ],
+ "shots": [
+  {
+   "start": 1883,
+   "end": 1922,
+   "calib": 1902
+  },
+  {
+   "start": 1923,
+   "end": 1928,
+   "calib": 1925
+  },
+  {
+   "start": 1929,
+   "end": 1960,
+   "calib": 1944
+  },
+  {
+   "start": 1961,
+   "end": 2003,
+   "calib": 1982
+  },
+  {
+   "start": 2004,
+   "end": 2040,
+   "calib": 2022
+  },
+  {
+   "start": 2041,
+   "end": 2041,
+   "calib": 2041
+  },
+  {
+   "start": 2042,
+   "end": 2104,
+   "calib": 2073
+  },
+  {
+   "start": 2105,
+   "end": 2125,
+   "calib": 2115
+  },
+  {
+   "start": 2126,
+   "end": 2158,
+   "calib": 2142
+  },
+  {
+   "start": 2159,
+   "end": 2230,
+   "calib": 2194
+  },
+  {
+   "start": 2231,
+   "end": 2268,
+   "calib": 2249
+  },
+  {
+   "start": 2269,
+   "end": 2301,
+   "calib": 2285
+  },
+  {
+   "start": 2302,
+   "end": 2402,
+   "calib": 2352
+  },
+  {
+   "start": 2403,
+   "end": 2447,
+   "calib": 2425
+  },
+  {
+   "start": 2448,
+   "end": 2459,
+   "calib": 2453
+  },
+  {
+   "start": 2460,
+   "end": 2491,
+   "calib": 2475
+  }
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "艾尔妲_mesh",
+   "林德薇恩_mesh"
+  ],
+  "lref": {
+   "1883": 1.0,
+   "1923": 1.0,
+   "1929": 1.0,
+   "1961": 1.0,
+   "2004": 1.0,
+   "2041": 1.0,
+   "2042": 1.0801,
+   "2105": 1.0342,
+   "2126": 0.8125,
+   "2159": 1.5745,
+   "2231": 0.7896,
+   "2269": 0.4766,
+   "2302": 0.8589,
+   "2403": 1.0,
+   "2448": 1.0,
+   "2460": 0.7168
+  }
+ },
+ "light": [
+  {
+   "start": 1883,
+   "end": 1922,
+   "calib": 1902,
+   "camera": "SEG4_C00",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 4.519,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.123,
+    0.707
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 1923,
+   "end": 1928,
+   "calib": 1925,
+   "camera": "SEG4_C01",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 13.709,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.5,
+    0.9
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 1929,
+   "end": 1960,
+   "calib": 1944,
+   "camera": "SEG4_C02",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 11.458,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.496,
+    0.948
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 1961,
+   "end": 2003,
+   "calib": 1982,
+   "camera": "SEG4_C03",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 30.605,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.5,
+    0.85
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2004,
+   "end": 2040,
+   "calib": 2022,
+   "camera": "SEG4_C04",
+   "face_frac": 0.001,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 6.725,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.502,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2041,
+   "end": 2041,
+   "calib": 2041,
+   "camera": "SEG4_BLACK",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2042,
+   "end": 2104,
+   "calib": 2073,
+   "camera": "SEG4_C05",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 1.569,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.801,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2105,
+   "end": 2125,
+   "calib": 2115,
+   "camera": "SEG4_C06",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 2.346,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.85,
+    0.92
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2126,
+   "end": 2158,
+   "calib": 2142,
+   "camera": "SEG4_C07",
+   "face_frac": 0.005,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 2.505,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.501,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2159,
+   "end": 2230,
+   "calib": 2194,
+   "camera": "SEG4_C08",
+   "face_frac": 0.001,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 4.948,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.496,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2231,
+   "end": 2268,
+   "calib": 2249,
+   "camera": "SEG4_C09",
+   "face_frac": 0.002,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 5.092,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.153,
+    0.907
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2269,
+   "end": 2301,
+   "calib": 2285,
+   "camera": "SEG4_C10",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_body_林德薇恩_mesh",
+   "dist": 2.138,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.146,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2302,
+   "end": 2402,
+   "calib": 2352,
+   "camera": "SEG4_C11",
+   "face_frac": 0.001,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 6.808,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.5,
+    0.956
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2403,
+   "end": 2447,
+   "calib": 2425,
+   "camera": "SEG4_C12",
+   "face_frac": 0.001,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 8.781,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.399,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2448,
+   "end": 2459,
+   "calib": 2453,
+   "camera": "SEG4_C13",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 1.529,
+   "fstop": 2.05,
+   "sun_screen": [
+    0.499,
+    0.97
+   ],
+   "fog": 0.003
+  },
+  {
+   "start": 2460,
+   "end": 2491,
+   "calib": 2475,
+   "camera": "SEG4_C14",
+   "face_frac": 0.006,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 3.376,
+   "fstop": 1.8,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 1883,
+   "calib": 1902,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 1923,
+   "calib": 1925,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 1929,
+   "calib": 1944,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 1961,
+   "calib": 1982,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2004,
+   "calib": 2022,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2041,
+   "calib": 2041,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2042,
+   "calib": 2073,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2105,
+   "calib": 2115,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2126,
+   "calib": 2142,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2159,
+   "calib": 2194,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2231,
+   "calib": 2249,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2269,
+   "calib": 2285,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2302,
+   "calib": 2352,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2403,
+   "calib": 2425,
+   "strength": 1.0,
+   "contrast": 1.08
+  },
+  {
+   "start": 2448,
+   "calib": 2453,
+   "strength": 0.75,
+   "contrast": 1.08
+  },
+  {
+   "start": 2460,
+   "calib": 2475,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 945.7
+}

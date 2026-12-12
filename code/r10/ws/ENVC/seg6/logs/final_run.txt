@@ -1,0 +1,15 @@
+{"programs":[],"stream_groups":[],"streams":[{"width":960,"height":540,"r_frame_rate":"30/1","nb_read_frames":"402"}],"format":{"duration":"13.400000"}}
+FP_IDENTICAL 787
+seg6/logs/render.log:0
+seg6/logs/build.log:0
+     402
+S1_f2980-3029 {'src_mean': 128.4, 'new_mean': 93.1, 'src_top': 164.7, 'new_top': 87.3, 'src_bottom': 84.0, 'new_bottom': 96.4}
+S2_f3030-3089_father {'src_mean': 127.8, 'new_mean': 134.2, 'src_top': 159.7, 'new_top': 155.7, 'src_bottom': 100.3, 'new_bottom': 111.1}
+S3_f3090-3122 {'src_mean': 134.7, 'new_mean': 88.6, 'src_top': 131.8, 'new_top': 89.0, 'src_bottom': 128.4, 'new_bottom': 88.8}
+S4_f3123-3243 {'src_mean': 113.5, 'new_mean': 106.5, 'src_top': 148.4, 'new_top': 152.4, 'src_bottom': 75.5, 'new_bottom': 82.8}
+S5_f3244-3381_father {'src_mean': 141.8, 'new_mean': 137.8, 'src_top': 170.3, 'new_top': 146.6, 'src_bottom': 109.1, 'new_bottom': 129.7}
+['warm backlight', 'cool fill', 'purple fog 0', 'purple fog 1', 'purple fog 2', 'purple fog 3', 'purple fog 4', 'purple fog 5'] 27 [[22.58597183227539, 36.54951477050781]] 5 650 11630
+df2295267ad2c640e3c652608eaf017821492d34580d9f2de3628d95789df461  ../SEG6/round2/SEG6.blend
+2846e9c75a82e759e0350e5353617363e0740013dc9fa76f4bd7a80ee149f2c7  seg6/seg6_env.blend
+a0e4ef128666d2875865b1b825d0b905783fd3192861ab14c4294763a1aa7823  seg6/seg6_env_960x540.mp4
+73b45296ea85c1fb8784fef5b5849e9b1c02cc487fd85fefbbc55eafde953600  src/apply_env_seg.py

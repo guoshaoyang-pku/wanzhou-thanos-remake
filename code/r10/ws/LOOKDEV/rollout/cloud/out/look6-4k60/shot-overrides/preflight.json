@@ -1,0 +1,47 @@
+{
+  "sha256": "76ff9eb4439ec635385f63070fc99f76a23147aa63b16f2b996d8157f40b2f2c",
+  "hosts": {
+    "5090dv22": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ],
+    "5090dv23": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ],
+    "5090dv24": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ],
+    "5090dv25": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ],
+    "5090dv26": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ],
+    "5090dv27": [
+      "cut_guard.py: OK",
+      "overlay_worker.py: OK",
+      "overlay_render.py: OK",
+      "overlay_encode.py: OK",
+      "overrides.json: OK"
+    ]
+  }
+}

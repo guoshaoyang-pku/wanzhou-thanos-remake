@@ -1,0 +1,32 @@
+{
+  "affected": [
+    "B00",
+    "B09",
+    "B11",
+    "B13",
+    "B14"
+  ],
+  "frame_ranges": [
+    [
+      990,
+      998
+    ],
+    [
+      1185,
+      1221
+    ],
+    [
+      1236,
+      1261
+    ],
+    [
+      1290,
+      1335
+    ],
+    [
+      1336,
+      1383
+    ]
+  ],
+  "rationale": "B0 follow leap / B13 slow upward tilt / titan-only low angle framing"
+}

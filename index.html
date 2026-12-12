@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>挽昼大战灭霸 · Blender 复刻</title>
+<meta name="description" content="用 Blender 4.5 重做的同人打斗短片：3840×2160 / 60 fps / 114.7 秒，附渲染工程与全部渲染代码。仅限非商业使用。">
+<meta property="og:title" content="挽昼大战灭霸 · Blender 复刻">
+<meta property="og:description" content="4K60 / 114.7 秒 / 6884 帧。Blender 4.5 + EEVEE，多机渲染，DLAA 超采样。">
+<meta property="og:image" content="media/poster.jpg">
+<meta property="og:type" content="video.other">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔</text></svg>">
+<style>
+:root{
+  --bg:#07080a;
+  --panel:#0d0e11;
+  --panel-2:#12141a;
+  --line:rgba(255,255,255,.10);
+  --line-soft:rgba(255,255,255,.06);
+  --text:#e9e7e2;
+  --muted:#8b8d95;
+  --gold:#d8a94a;
+  --gold-dim:#8a6b2c;
+  --blue:#7fb2e5;
+  --display:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+  letter-spacing:.01em;
+}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:rgba(216,169,74,.3)}
+
+/* ---------- nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px clamp(18px,4vw,52px);
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  background:linear-gradient(to bottom,rgba(7,8,10,.92),rgba(7,8,10,0));
+  backdrop-filter:blur(6px);
+  transition:background .3s ease;
+}
+.nav.solid{background:rgba(7,8,10,.94);border-bottom:1px solid var(--line-soft)}
+.nav .brand{font-family:var(--display);font-size:14px;letter-spacing:.24em;color:var(--text)}
+.nav .brand b{color:var(--gold);font-weight:400}
+.nav ul{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0;color:var(--muted)}
+.nav ul a:hover{color:var(--text)}
+.nav .tag{border:1px solid var(--gold-dim);color:var(--gold);padding:3px 8px;border-radius:2px;font-size:10px;letter-spacing:.12em}
+@media (max-width:720px){.nav ul{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:560px;background:#000;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.96}
+.hero .scrim{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(120% 90% at 50% 10%,rgba(0,0,0,0) 40%,rgba(7,8,10,.75) 100%),
+    linear-gradient(to top,rgba(7,8,10,1) 2%,rgba(7,8,10,.25) 38%,rgba(7,8,10,.35) 100%);
+}
+.hero-inner{
+  position:relative;z-index:2;height:100%;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:0 clamp(18px,5vw,72px) clamp(34px,6vh,64px);
+}
+.kicker{
+  display:flex;align-items:center;gap:12px;color:var(--gold);
+  font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:22px;
+}
+.kicker::before{content:"";width:44px;height:1px;background:var(--gold-dim)}
+h1{
+  font-family:var(--display);font-weight:400;margin:0;
+  font-size:clamp(44px,9.5vw,132px);line-height:.98;letter-spacing:.02em;
+  text-shadow:0 6px 60px rgba(0,0,0,.7);
+}
+h1 .thin{color:rgba(233,231,226,.55);font-size:.58em;letter-spacing:.06em;display:block;margin-top:.18em}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:10px 34px;margin:30px 0 0;
+  font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em;
+}
+.hero-meta b{color:var(--text);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:12px 22px;border:1px solid var(--line);border-radius:2px;
+  font-size:13px;letter-spacing:.08em;background:rgba(255,255,255,.03);
+  transition:.25s ease;cursor:pointer;
+}
+.btn:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.28)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#14120c;font-weight:600}
+.btn.gold:hover{background:#e9bd68;border-color:#e9bd68}
+.play-ico{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.sound-hint{font-size:11px;color:var(--muted);letter-spacing:.1em;margin-left:4px;align-self:center}
+
+/* ---------- layout ---------- */
+section{padding:clamp(64px,10vh,130px) clamp(18px,5vw,72px)}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(28px,5vh,54px);border-bottom:1px solid var(--line-soft);padding-bottom:18px}
+.sec-num{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.2em}
+.sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.4vw,40px);margin:0;letter-spacing:.03em}
+.sec-head .en{margin-left:auto;color:var(--muted);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+@media (max-width:640px){.sec-head .en{display:none}}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,64px);align-items:center}
+.about p{color:#c6c4bf;margin:0 0 18px}
+.about p.lead{font-size:clamp(17px,1.5vw,20px);color:var(--text);line-height:1.8}
+.about .figure{position:relative;border:1px solid var(--line-soft);overflow:hidden}
+.about .figure img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.about .figure figcaption{
+  position:absolute;left:0;bottom:0;right:0;padding:14px 16px;font-size:11px;color:rgba(233,231,226,.7);
+  background:linear-gradient(to top,rgba(0,0,0,.85),transparent);letter-spacing:.06em;
+}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);margin-top:clamp(40px,7vh,80px)}
+.stats div{background:var(--bg);padding:24px 22px}
+.stats .k{font-family:var(--mono);font-size:clamp(20px,2.6vw,30px);color:var(--text)}
+.stats .k span{font-size:.55em;color:var(--muted);margin-left:4px}
+.stats .l{font-size:11px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase;margin-top:6px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- chapters ---------- */
+.chapters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(22px,4vw,54px);align-items:start}
+.ch-list{border-top:1px solid var(--line-soft)}
+.ch{
+  display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:baseline;
+  padding:20px 6px;border-bottom:1px solid var(--line-soft);
+  cursor:default;transition:background .25s ease,padding .25s ease;
+}
+.ch:hover,.ch.active{background:rgba(255,255,255,.035);padding-left:14px}
+.ch .t{font-family:var(--mono);font-size:12px;color:var(--gold);letter-spacing:.04em;white-space:nowrap}
+.ch h3{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(17px,1.6vw,21px);letter-spacing:.02em}
+.ch p{margin:6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.ch-preview{position:sticky;top:90px;border:1px solid var(--line-soft);overflow:hidden;background:#000}
+.ch-preview img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:opacity .35s ease}
+.ch-preview .cap{padding:12px 14px;font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em}
+@media (max-width:860px){.chapters{grid-template-columns:1fr}.ch-preview{display:none}}
+
+/* ---------- pipeline ---------- */
+.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.pipe article{background:var(--panel);padding:26px 22px 24px;transition:background .25s ease}
+.pipe article:hover{background:var(--panel-2)}
+.pipe .n{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.18em}
+.pipe h3{font-family:var(--display);font-weight:400;font-size:19px;margin:14px 0 10px}
+.pipe p{color:var(--muted);font-size:13.5px;margin:0 0 14px;line-height:1.7}
+.pipe code{font-family:var(--mono);font-size:11.5px;color:var(--blue);word-break:break-all}
+@media (max-width:960px){.pipe{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.pipe{grid-template-columns:1fr}}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.gal figure{margin:0;position:relative;overflow:hidden;background:#000}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s ease;filter:saturate(.95)}
+.gal figure:hover img{transform:scale(1.045);filter:saturate(1.08)}
+.gal figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:10px 12px;font-size:11px;letter-spacing:.06em;
+  color:rgba(233,231,226,.85);background:linear-gradient(to top,rgba(0,0,0,.8),transparent);opacity:0;transition:.35s ease;
+}
+.gal figure:hover figcaption{opacity:1}
+.g-a{grid-column:span 4;aspect-ratio:16/9}
+.g-b{grid-column:span 2;aspect-ratio:4/5}
+.g-c{grid-column:span 2;aspect-ratio:4/5}
+.g-d{grid-column:span 2;aspect-ratio:1/1}
+.g-e{grid-column:span 2;aspect-ratio:1/1}
+@media (max-width:760px){
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .g-a,.g-b,.g-c,.g-d,.g-e{grid-column:span 2;aspect-ratio:16/9}
+}
+
+/* ---------- downloads ---------- */
+.dl{border-top:1px solid var(--line-soft)}
+.dl-row{
+  display:grid;grid-template-columns:minmax(0,1fr) 128px 84px 26px;gap:16px;align-items:center;
+  padding:18px 8px;border-bottom:1px solid var(--line-soft);transition:background .2s ease;
+}
+.dl-row:hover{background:rgba(255,255,255,.03)}
+.dl-row .name{font-size:15px}
+.dl-row .name small{display:block;color:var(--muted);font-size:12px;margin-top:3px;letter-spacing:.04em}
+.dl-row .fmt{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.dl-row .size{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+.dl-row .go{color:var(--gold);font-size:16px;text-align:right}
+.dl-note{margin-top:22px;color:var(--muted);font-size:13px}
+.dl-note a{color:var(--blue);border-bottom:1px solid rgba(127,178,229,.3)}
+@media (max-width:640px){.dl-row{grid-template-columns:1fr 78px 22px}.dl-row .fmt{display:none}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line-soft);padding:clamp(40px,7vh,72px) clamp(18px,5vw,72px) 60px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,60px);max-width:1180px;margin:0 auto}
+.foot h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin:0 0 14px;font-weight:500}
+.foot p,.foot li{color:var(--muted);font-size:13px;line-height:1.85;margin:0}
+.foot ul{list-style:none;padding:0;margin:0}
+.foot a:hover{color:var(--text)}
+.foot .sig{font-family:var(--display);font-size:18px;color:var(--text);letter-spacing:.1em;margin-bottom:10px}
+.legal{max-width:1180px;margin:44px auto 0;padding-top:20px;border-top:1px solid var(--line-soft);color:#6d6f77;font-size:11.5px;letter-spacing:.03em;line-height:1.9}
+@media (max-width:760px){.foot{grid-template-columns:1fr}}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="brand">挽昼 <b>×</b> 灭霸</div>
+  <ul>
+    <li><a href="#film">成片</a></li>
+    <li><a href="#chapters">镜头</a></li>
+    <li><a href="#pipeline">制作</a></li>
+    <li><a href="#gallery">剧照</a></li>
+    <li><a href="#download">下载</a></li>
+  </ul>
+  <span class="tag">CC BY-NC 4.0</span>
+</nav>
+
+<header class="hero" id="film">
+  <video id="hero" poster="media/poster.jpg" playsinline preload="none" loop muted></video>
+  <div class="scrim"></div>
+  <div class="hero-inner">
+    <div class="kicker">Blender 4.5 · EEVEE · 同人复刻</div>
+    <h1>挽昼大战灭霸<span class="thin">Wanzhou vs. Thanos</span></h1>
+    <div class="hero-meta">
+      <span><b>3840×2160</b> 4K</span>
+      <span><b>60 fps</b> · 6,884 帧</span>
+      <span><b>114.73 s</b></span>
+      <span><b>HEVC</b> Main 10</span>
+      <span><b>DLAA</b> 单层超采样</span>
+    </div>
+    <div class="hero-actions">
+      <button class="btn gold" id="play"><span class="play-ico"></span>播放</button>
+      <a class="btn" href="#download">4K 母版下载</a>
+      <span class="sound-hint">点击播放，带声音</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">01</span>
+      <h2>一次对打的全部重量</h2>
+      <span class="en">The Film</span>
+    </div>
+    <div class="about">
+      <div class="rv">
+        <p class="lead">从对冲到角力，114.7 秒里没有一个镜头是随手摆的：每一处落脚都有碎石与薄尘，每一次接触都有迟滞、震退与火星。</p>
+        <p>整片在 Blender 4.5 + EEVEE 里重做，分为 8 个渲染段和 11 轮观感迭代。角色是 MMD 的挽昼系列 PMX 模型，灭霸取自 Sketchfab 的 CC-BY 资产，场景与断裂的地貌按参考原片逐帧对齐构图。</p>
+        <p>渲染走多机管线：把工程打包后同步到 6 台 5090，按 60 帧一块动态派给空闲显卡，取回后逐帧校验 PNG 完整性。最后一遍 4K60 单层 DLAA 超采样，输出交付母版。</p>
+      </div>
+      <figure class="figure rv">
+        <img src="media/stills/08-wheel.jpg" alt="轮缘压进胸甲，火星从接触区分两股飞出" loading="lazy">
+        <figcaption>86.8 – 90.9 s 角力段 · 轮缘压进胸甲，火星从接触区分两股飞出</figcaption>
+      </figure>
+    </div>
+    <div class="stats rv">
+      <div><div class="k">114.73<span>s</span></div><div class="l">Length</div></div>
+      <div><div class="k">6,884</div><div class="l">Frames @ 60</div></div>
+      <div><div class="k">8<span>段</span></div><div class="l">Cloud segments</div></div>
+      <div><div class="k">11<span>轮</span></div><div class="l">Look iterations</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="chapters" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">02</span>
+      <h2>镜头与节拍</h2>
+      <span class="en">Shot by Shot</span>
+    </div>
+    <div class="chapters">
+      <div class="ch-list" id="chlist">
+        <div class="ch" data-img="media/stills/01-thanos-close.jpg" data-cap="00:01 · 灭霸近景与断刃">
+          <div class="t">00:00 – 00:11</div>
+          <div><h3>开场</h3><p>灭霸近景、断裂的巨刃、逆光天空下的废墟地形，先把重量立起来。</p></div>
+        </div>
+        <div class="ch" data-img="media/stills/02-airborne.jpg" data-cap="00:13 · 挽昼落地前的滞空">
+          <div class="t">00:11 – 00:24</div>
+          <div><h3>落地与冲刺</h3><p>滞空、落地、冲刺，第一次兵刃接触带出迟滞与震退。</p></div>
+        </div>
+        <div class="ch" data-img="media/stills/03-first-contact.jpg" data-cap="00:25 · 第一次兵刃接触">
+          <div class="t">00:24 – 00:50</div>
+          <div><h3>落脚与盾战</h3><p>24.77、46.17、49.30 秒各有一处落脚，刹停带出碎石与薄尘；四叶草盾格挡巨刃。</p></div>
+        </div>
+        <div class="ch" data-img="media/stills/05-blue-impact.jpg" data-cap="00:50 · 蓝色冲击闪光">
+          <div class="t">00:50 – 01:13</div>
+          <div><h3>冲击与尘浪</h3><p>蓝色冲击闪光、断裂、尘浪翻滚，画面短暂去色后再回到主镜。</p></div>
+        </div>
+        <div class="ch" data-img="media/stills/08-wheel.jpg" data-cap="01:30 · 轮缘压进胸甲">
+          <div class="t">01:13 – 01:33</div>
+          <div><h3>角力</h3><p>轮缘对握杆，13 次冲击，4 次重拍带出成束火星，9 次短拍甩出金属碎屑。</p></div>
+        </div>
+        <div class="ch" data-img="media/stills/10-white-tail.jpg" data-cap="01:50 · 收势后的白场">
+          <div class="t">01:33 – 01:54.7</div>
+          <div><h3>收势与白场</h3><p>跨步收势、避开倒下的腿，倒地后补入碎石与尘土，末 2 秒纯白场。</p></div>
+        </div>
+      </div>
+      <div class="ch-preview rv">
+        <img id="chimg" src="media/stills/01-thanos-close.jpg" alt="镜头预览">
+        <div class="cap" id="chcap">00:01 · 灭霸近景与断刃</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">03</span>
+      <h2>怎么做的</h2>
+      <span class="en">Pipeline</span>
+    </div>
+    <div class="pipe rv">
+      <article>
+        <div class="n">STEP 01</div>
+        <h3>镜头工程</h3>
+        <p>脚本从源工程生成 A1–A4 四个镜头工程，不改源文件，帧号与参考原片一一对应；切点与相机动画逐帧复核。</p>
+        <code>code/r10/src/r10_patch.py</code>
+      </article>
+      <article>
+        <div class="n">STEP 02</div>
+        <h3>动作与特效</h3>
+        <p>11 轮迭代里重算手臂、肩胸与颈部，做落地支撑、金属摩擦与火星时序，每一版都留校验记录。</p>
+        <code>code/r10/ws/LOOKDEV/look11/</code>
+      </article>
+      <article>
+        <div class="n">STEP 03</div>
+        <h3>多机渲染</h3>
+        <p>打包 → 同步 → 按空闲显卡派 60 帧一块 → 取回校验每帧 PNG → 缺帧重试 → 拼接成片。</p>
+        <code>code/r10/cloud/dispatch.py</code>
+      </article>
+      <article>
+        <div class="n">STEP 04</div>
+        <h3>4K60 DLAA</h3>
+        <p>从合成母片估计光流与相对深度，按 69 个剪辑点重置历史，全片一遍单层 DLAA，输出 HEVC Main 10 交付版。</p>
+        <code>code/r10/ws/LOOKDEV/look11/dlss/handoff.py</code>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">04</span>
+      <h2>剧照</h2>
+      <span class="en">Stills</span>
+    </div>
+    <div class="gal">
+      <figure class="g-a rv"><img src="media/stills/04-flower-shield.jpg" alt="四叶草盾与巨刃相撞" loading="lazy"><figcaption>00:37 · 四叶草盾格挡</figcaption></figure>
+      <figure class="g-b rv"><img src="media/stills/02-airborne.jpg" alt="挽昼滞空" loading="lazy"><figcaption>00:13 · 滞空</figcaption></figure>
+      <figure class="g-c rv"><img src="media/stills/07-stance.jpg" alt="起手姿态" loading="lazy"><figcaption>01:12 · 角力起手</figcaption></figure>
+      <figure class="g-d rv"><img src="media/stills/09-face.jpg" alt="挽昼面部特写" loading="lazy"><figcaption>01:40 · 面部特写</figcaption></figure>
+      <figure class="g-e rv"><img src="media/stills/06-dust.jpg" alt="地面扬尘" loading="lazy"><figcaption>01:00 · 扬尘</figcaption></figure>
+      <figure class="g-a rv"><img src="media/stills/01-thanos-close.jpg" alt="灭霸近景" loading="lazy"><figcaption>00:01 · 灭霸近景</figcaption></figure>
+      <figure class="g-b rv"><img src="media/stills/10-white-tail.jpg" alt="收势白场" loading="lazy"><figcaption>01:50 · 白场</figcaption></figure>
+      <figure class="g-c rv"><img src="media/stills/03-first-contact.jpg" alt="第一次接触" loading="lazy"><figcaption>00:25 · 第一次接触</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num">05</span>
+      <h2>下载与工程</h2>
+      <span class="en">Downloads</span>
+    </div>
+    <div class="dl rv">
+      <a class="dl-row" href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/download/v1.0/R10-full-look11-DLSS-4K60-HEVC.mp4">
+        <div class="name">成片 · 4K60 DLAA 交付版<small>R10-full-look11-DLSS-4K60-HEVC.mp4</small></div>
+        <div class="fmt">3840×2160 · 60p<br>HEVC Main 10</div>
+        <div class="size">264 MiB</div><div class="go">↓</div>
+      </a>
+      <a class="dl-row" href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/download/v1.0/R10-full-look11-4K60-HEVC.mp4">
+        <div class="name">成片 · 4K60 原生渲染<small>R10-full-look11-4K60-HEVC.mp4</small></div>
+        <div class="fmt">3840×2160 · 60p<br>HEVC Main 10</div>
+        <div class="size">245 MiB</div><div class="go">↓</div>
+      </a>
+      <a class="dl-row" href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/download/v1.0/A2_r10v3.blend">
+        <div class="name">Blender 镜头工程 A1–A4<small>A1 / A2 / A3 / A4_r10v3.blend</small></div>
+        <div class="fmt">Blender 4.5<br>444 MiB 合计</div>
+        <div class="size">release</div><div class="go">↓</div>
+      </a>
+      <a class="dl-row" href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/download/v1.0/R10-mix-tail.wav">
+        <div class="name">全片混音<small>R10-mix-tail.wav</small></div>
+        <div class="fmt">WAV<br>48 kHz</div>
+        <div class="size">21 MiB</div><div class="go">↓</div>
+      </a>
+      <a class="dl-row" href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake">
+        <div class="name">渲染代码<small>code/ · 镜头补丁、多机渲染、合成与 DLAA</small></div>
+        <div class="fmt">Python<br>Blender 4.5</div>
+        <div class="size">GitHub</div><div class="go">↗</div>
+      </a>
+    </div>
+    <p class="dl-note rv">文件大小与 SHA-256 见 <a href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/blob/main/ASSETS.md">ASSETS.md</a>。
+      仓库不含参考用的 4K 原片与渲染中间帧，只保留脚本、工程与校验记录。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot">
+    <div>
+      <div class="sig">挽昼 × 灭霸</div>
+      <p>Blender 4.5 + EEVEE，8 段多机渲染，4K60 DLAA。同人复刻，非商业使用。</p>
+    </div>
+    <div>
+      <h4>许可</h4>
+      <p>代码、工程与成片以 CC BY-NC 4.0 发布：可学习、修改、转载，<b style="color:var(--text)">不可商用</b>，须署名。</p>
+      <p>MMD/PMX 模型、Sketchfab 灭霸模型与参考原片音轨版权归各自权利人，不在本许可范围内。</p>
+    </div>
+    <div>
+      <h4>链接</h4>
+      <ul>
+        <li><a href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake">GitHub 仓库</a></li>
+        <li><a href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/tag/v1.0">Release v1.0</a></li>
+        <li><a href="https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/blob/main/LICENSE">LICENSE</a></li>
+        <li><a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    本页仅为作品展示。视频音轨含参考原片的音乐与 CC0 音效，仅用于非商业研究与学习；如涉版权问题请联系删除。
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav = document.getElementById('nav');
+  var addSolid = function(){ nav.classList.toggle('solid', window.scrollY > 40); };
+  addSolid();
+  window.addEventListener('scroll', addSolid, {passive:true});
+
+  // hero: load on demand, keep sound
+  var v = document.getElementById('hero');
+  var btn = document.getElementById('play');
+  var started = false;
+  function start(){
+    if(!started){ v.src = 'media/hero-1080p.mp4'; started = true; }
+    v.muted = false;
+    v.play();
+    btn.innerHTML = '<span style="display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor"></span>暂停';
+  }
+  btn.addEventListener('click', function(){
+    if(v.paused){ start(); } else { v.pause(); btn.innerHTML = '<span class="play-ico"></span>继续'; }
+  });
+  v.addEventListener('play', function(){ document.querySelector('.sound-hint').style.display='none'; });
+
+  // chapter preview
+  var chs = document.querySelectorAll('#chlist .ch');
+  var img = document.getElementById('chimg'), cap = document.getElementById('chcap'), cur = chs[0];
+  chs.forEach(function(ch){
+    ch.addEventListener('mouseenter', function(){
+      if(cur) cur.classList.remove('active');
+      ch.classList.add('active'); cur = ch;
+      var src = ch.dataset.img;
+      if(img.getAttribute('src') !== src){
+        img.style.opacity = 0;
+        setTimeout(function(){ img.src = src; img.style.opacity = 1; }, 140);
+      }
+      cap.textContent = ch.dataset.cap || '';
+    });
+  });
+  chs[0].classList.add('active');
+
+  // reveal
+  var rv = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    rv.forEach(function(el, i){ el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>

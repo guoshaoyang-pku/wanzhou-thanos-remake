@@ -1,0 +1,20 @@
+{
+ "changed_ticks": [
+  5103,
+  5104,
+  5105,
+  5106,
+  5107,
+  5108,
+  5109,
+  5110,
+  5111,
+  5112,
+  5113
+ ],
+ "content_key": "95ce6923a1272ed1b8278feabcba4a1feaf176e830fb0c8e071487429bfb1cce",
+ "frames": 32,
+ "name": "SEG5_5084_5115",
+ "recipe": "08809fc6403f8792169b47cf4c018110b266a4a82acbea6bb7389364a41cee5c",
+ "sha256": "6a95d9969c33bcbacb5c9416af0888a513ab942f294217154a538bfebfe0b8cb"
+}

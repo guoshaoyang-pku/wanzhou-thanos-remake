@@ -1,0 +1,162 @@
+{
+  "baseline_overlap": {
+    "TITAN.shell.L": {
+      "TITAN.shell.R": 0,
+      "TITAN.shell.Chest": 131,
+      "TITAN.shell.Abdomen": 0,
+      "TITAN.body": 539,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.R": {
+      "TITAN.shell.L": 0,
+      "TITAN.shell.Chest": 77,
+      "TITAN.shell.Abdomen": 0,
+      "TITAN.body": 617,
+      "TITAN.cuff.R": 58,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.Chest": {
+      "TITAN.shell.L": 131,
+      "TITAN.shell.R": 77,
+      "TITAN.shell.Abdomen": 12,
+      "TITAN.body": 1418,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    },
+    "TITAN.shell.Abdomen": {
+      "TITAN.shell.L": 0,
+      "TITAN.shell.R": 0,
+      "TITAN.shell.Chest": 12,
+      "TITAN.body": 1432,
+      "TITAN.cuff.R": 0,
+      "TITAN.cuff.L": 0
+    }
+  },
+  "variants": {
+    "C": {
+      "fit": {
+        "TITAN.shell.L": {
+          "max_disp_m": 0.3950468505435695,
+          "edge_p99": 1.0005840347516886,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.18769142574381292
+        },
+        "TITAN.shell.R": {
+          "max_disp_m": 0.06057239052487009,
+          "edge_p99": 1.0001339381105012,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.10116370071668195
+        },
+        "TITAN.shell.Chest": {
+          "max_disp_m": 0.05637531783898387,
+          "edge_p99": 1.0000884233764031,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.05248254430521263
+        },
+        "TITAN.shell.Abdomen": {
+          "max_disp_m": 0.05254328099874176,
+          "edge_p99": 1.0000452403694806,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.03469830597826359
+        }
+      },
+      "overlap": {
+        "TITAN.shell.L": {
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 204,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 668,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.R": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.Chest": 107,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 552,
+          "TITAN.cuff.R": 59,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Chest": {
+          "TITAN.shell.L": 204,
+          "TITAN.shell.R": 107,
+          "TITAN.shell.Abdomen": 20,
+          "TITAN.body": 1063,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Abdomen": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 20,
+          "TITAN.body": 1134,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        }
+      }
+    },
+    "D": {
+      "fit": {
+        "TITAN.shell.L": {
+          "max_disp_m": 0.5533920670961686,
+          "edge_p99": 1.000855580397273,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.14326991934594382
+        },
+        "TITAN.shell.R": {
+          "max_disp_m": 0.08622847968060472,
+          "edge_p99": 1.000196530908649,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.10068909347503388
+        },
+        "TITAN.shell.Chest": {
+          "max_disp_m": 0.079832126213,
+          "edge_p99": 1.0001288396115149,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.06976346014580928
+        },
+        "TITAN.shell.Abdomen": {
+          "max_disp_m": 0.07490438375691646,
+          "edge_p99": 1.0000636418046138,
+          "edges_gt2": 0,
+          "target_fit_p50_m": 0.0398528552965063
+        }
+      },
+      "overlap": {
+        "TITAN.shell.L": {
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 141,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 612,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.R": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.Chest": 100,
+          "TITAN.shell.Abdomen": 0,
+          "TITAN.body": 503,
+          "TITAN.cuff.R": 62,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Chest": {
+          "TITAN.shell.L": 141,
+          "TITAN.shell.R": 100,
+          "TITAN.shell.Abdomen": 10,
+          "TITAN.body": 952,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        },
+        "TITAN.shell.Abdomen": {
+          "TITAN.shell.L": 0,
+          "TITAN.shell.R": 0,
+          "TITAN.shell.Chest": 10,
+          "TITAN.body": 1083,
+          "TITAN.cuff.R": 0,
+          "TITAN.cuff.L": 0
+        }
+      }
+    }
+  }
+}

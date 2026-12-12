@@ -1,0 +1,50 @@
+{
+  "host": "5090dv23",
+  "location": "/data/r10render/look3/look6-native-preflight/1797003152717223000",
+  "frame_sha256": {
+    "f_00074.png": "6b065625407c47ab036d7b79ba92010bd99249d3fd9f6861609196f7fe42524b",
+    "f_00075.png": "fdc0e6a0fe1952547cb66b1ca43c908926b3acabf8416d0ed482d405384883ea",
+    "f_00076.png": "aae1dc9ec6e8ef51003881c90f9505de58d461a0877bcfa47df431d90c237b16",
+    "f_00077.png": "f9641639ac2bb9dd7a3c02887a7e2779e3f7b1bc81f6084f8c32e38555921dec",
+    "f_00078.png": "28219205117d4e0c88da450a3fa872b9dc0899dfea0f9d3933763922a2469c4e"
+  },
+  "source": {
+    "tag": "A3",
+    "source_sha256": "809a7965da26d4f26c3fd1bac57811b7a3f5a687aa9396039dd4587ccc1ad8ca",
+    "first": 74,
+    "last": 78,
+    "source_fps": 30,
+    "scene_samples": 4,
+    "width": 320,
+    "height": 180,
+    "renderer": "BLENDER_EEVEE_NEXT",
+    "native": {
+      "74": [
+        37.0,
+        "75-frame lateral dolly",
+        1.0
+      ],
+      "75": [
+        37.5,
+        "75-frame lateral dolly",
+        1.0
+      ],
+      "76": [
+        38.0,
+        "75-frame lateral dolly",
+        1.0
+      ],
+      "77": [
+        38.5,
+        "75-frame lateral dolly",
+        1.0
+      ],
+      "78": [
+        39.0,
+        "75-frame lateral dolly",
+        1.0
+      ]
+    },
+    "shadow_factor": 1.0
+  }
+}

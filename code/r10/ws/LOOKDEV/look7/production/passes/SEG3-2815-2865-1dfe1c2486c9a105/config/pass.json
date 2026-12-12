@@ -1,0 +1,300 @@
+{
+ "assets": {
+  "footwork_keys.json": "96482541053de5f799178413679f1b62a6a2422835bb600a0be60d94216ca703",
+  "wanzhou_brace_step.py": "2220cdb061602de32ab4f122f9979ca674ba031174d9479676e9c9f209e86919"
+ },
+ "base_master": "ae4445f7a2ec9418952b4bc7c03c085dc59f643bd0d0545ae1d227ef00b925f6",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "end": 2865,
+ "jobs": {
+  "SEG3_2800_2831": {
+   "hi": 2831,
+   "host": "5090dv22",
+   "lo": 2815,
+   "settings": {
+    "2815": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2816": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2817": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2818": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2819": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2820": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2821": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2822": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2823": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2824": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2825": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2826": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2827": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2828": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2829": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2830": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2831": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG3_2832_2863": {
+   "hi": 2863,
+   "host": "5090dv24",
+   "lo": 2832,
+   "settings": {
+    "2832": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2833": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2834": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2835": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2836": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2837": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2838": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2839": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2840": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2841": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2842": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2843": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2844": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2845": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2846": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2847": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2848": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2849": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2850": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2851": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2852": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2853": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2854": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2855": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2856": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2857": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2858": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2859": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2860": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2861": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2862": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2863": [
+     "look6",
+     false,
+     1.0
+    ]
+   }
+  },
+  "SEG3_2864_2895": {
+   "hi": 2865,
+   "host": "5090dv25",
+   "lo": 2864,
+   "settings": {
+    "2864": [
+     "look6",
+     false,
+     1.0
+    ],
+    "2865": [
+     "look6",
+     true,
+     1.0
+    ]
+   }
+  }
+ },
+ "patch": "wanzhou_brace_step.py",
+ "renderer": "c48c9a9692459b265cc5e2259a0f240717d1e3d4f782c57ccf4a97a95e0c0ffb",
+ "scene": {
+  "native_range": [
+   1384,
+   1882
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG3-09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5.blend",
+  "sha256": "09db7900301a8ddb690122ca3be2841edbc268597f337ad1671bff8e15f5fed5"
+ },
+ "start": 2815,
+ "tag": "SEG3",
+ "worker": "4323aabd0aa886c46fe816552e2e31916491c27c195aa803bb2edb055034e6e1"
+}

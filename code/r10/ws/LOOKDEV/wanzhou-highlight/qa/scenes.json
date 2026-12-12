@@ -1,0 +1,243 @@
+{
+  "render": {
+    "size": [
+      1920,
+      1080
+    ],
+    "percent": 100,
+    "samples": 64,
+    "minimum_shadow_rays": 4,
+    "engine": "EEVEE"
+  },
+  "material_patch_sha256": "ed419a5ecb16374310190e7d833bf7dc53a98fbe848138cc24817ce18fcbb3c3",
+  "validation": "Opened on Linux and macOS in Blender 4.5.17. Checked image and library dependencies, each native hair/skin material link, animation curves, review settings, and SHA-256 after transfer.",
+  "scenes": [
+    {
+      "file": "A2-look3.blend",
+      "current": 1,
+      "range": [
+        1,
+        48
+      ],
+      "camera": "28mm ground observer",
+      "shots": 1,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "林德薇恩_mesh",
+        "德蕾琪娜_mesh",
+        "艾尔妲_mesh"
+      ],
+      "packed_images": 27,
+      "libraries": [],
+      "sha256": "808ee1bccc5bf3bdd21c15ee639d5df1d6326c8eb11868122998de7bf9a0b1cb",
+      "bytes": 65449616
+    },
+    {
+      "file": "A3-look3.blend",
+      "current": 1,
+      "range": [
+        1,
+        75
+      ],
+      "camera": "75-frame lateral dolly",
+      "shots": 1,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "艾尔妲_mesh",
+        "德蕾琪娜_mesh",
+        "林德薇恩_mesh"
+      ],
+      "packed_images": 27,
+      "libraries": [],
+      "sha256": "9e526ed66c22f8d2be8b1b3f3e581498ab3a0394b254f066437c229f0fa227a5",
+      "bytes": 63968065
+    },
+    {
+      "file": "CLASH-look3.blend",
+      "current": 487,
+      "range": [
+        487,
+        729
+      ],
+      "camera": "A low heroic",
+      "shots": 6,
+      "direct_texture_materials": [
+        {
+          "owner": "德蕾琪娜_mesh",
+          "materials": 22
+        }
+      ],
+      "materials": 46,
+      "owners": [
+        "艾尔妲_mesh",
+        "德蕾琪娜_mesh"
+      ],
+      "packed_images": 43,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "0dd64badbde31e4842a1ee8a21d9eef7c801c997633645695749f756177a1995",
+      "bytes": 46202396
+    },
+    {
+      "file": "SEG1-look3.blend",
+      "current": 332,
+      "range": [
+        332,
+        486
+      ],
+      "camera": "S1A high approach",
+      "shots": 7,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "德蕾琪娜_mesh",
+        "林德薇恩_mesh",
+        "艾尔妲_mesh"
+      ],
+      "packed_images": 56,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "1a9ab474a0823dd2486b71331445e02825930c2196c467ca07ec2c60ef8e62e8",
+      "bytes": 65662984
+    },
+    {
+      "file": "SEG2-look3.blend",
+      "current": 730,
+      "range": [
+        730,
+        989
+      ],
+      "camera": "S20 approach",
+      "shots": 9,
+      "direct_texture_materials": [],
+      "materials": 73,
+      "owners": [
+        "德蕾琪娜_mesh",
+        "林德薇恩_mesh"
+      ],
+      "packed_images": 48,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "6de75a48d1fc2a9f394ee47b6543b78b55a5eef239a7275840797af87560b54b",
+      "bytes": 45756975
+    },
+    {
+      "file": "SEG3-look3.blend",
+      "current": 1384,
+      "range": [
+        1384,
+        1882
+      ],
+      "camera": "SEG3 C0",
+      "shots": 19,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "德蕾琪娜_mesh",
+        "SEG3_L_林德薇恩_mesh",
+        "SEG3_E_艾尔妲_mesh"
+      ],
+      "packed_images": 58,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "e9ca4e886c8529ba91a247c06ac8adbaa4c4133d6d558e13294602ec5c2df46b",
+      "bytes": 73164624
+    },
+    {
+      "file": "SEG4-look3.blend",
+      "current": 1883,
+      "range": [
+        1883,
+        2491
+      ],
+      "camera": "SEG4_C00",
+      "shots": 16,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "德蕾琪娜_mesh",
+        "艾尔妲_mesh",
+        "林德薇恩_mesh"
+      ],
+      "packed_images": 58,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "9dd6d787fd88183962410d6e0aa9c93edba2135f090232baac76b0fadb876c0c",
+      "bytes": 71702203
+    },
+    {
+      "file": "SEG5-look3.blend",
+      "current": 2492,
+      "range": [
+        2492,
+        2979
+      ],
+      "camera": "S1 2492 determined face",
+      "shots": 10,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "林德薇恩_mesh",
+        "德蕾琪娜_mesh",
+        "艾尔妲_mesh"
+      ],
+      "packed_images": 56,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "c7bfc6ab2619e2a7804cfc54282cffd18bb2dd3ed98325ef7c996550b443273f",
+      "bytes": 64553880
+    },
+    {
+      "file": "SEG6-look3.blend",
+      "current": 2980,
+      "range": [
+        2980,
+        3381
+      ],
+      "camera": "S1 2980 Dracaene CU",
+      "shots": 6,
+      "direct_texture_materials": [],
+      "materials": 110,
+      "owners": [
+        "德蕾琪娜_mesh",
+        "艾尔妲_mesh",
+        "林德薇恩_mesh"
+      ],
+      "packed_images": 66,
+      "libraries": [
+        "//../../../SEG6/round4/assets/father.blend"
+      ],
+      "sha256": "442ba8ac61da6642c59334d06c99a376025242a26bd8ee06fb69d4491e301555",
+      "bytes": 144133916
+    },
+    {
+      "file": "SHIELD-look3.blend",
+      "current": 1312,
+      "range": [
+        990,
+        1383
+      ],
+      "camera": "B13",
+      "shots": 15,
+      "direct_texture_materials": [],
+      "materials": 31,
+      "owners": [
+        "德蕾琪娜_mesh"
+      ],
+      "packed_images": 38,
+      "libraries": [
+        "//../../../TITAN/round2/TITAN_rigged.blend"
+      ],
+      "sha256": "5f76a12b4c3e827d357787022ba5cfd024c7ff89c4b6433e730a002d45c4c08c",
+      "bytes": 21495269
+    }
+  ]
+}

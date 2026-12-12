@@ -1,0 +1,8 @@
+{"seg": "CLASH", "shots": {
+ "0": {"k": 1.0, "gain": 0.44, "pw": 0.8, "br": 1.12, "sunglow": 0, "grade": {"beams": 0, "ghosts": 0}},
+ "1": {"k": 1.0, "gain": 0.22, "pw": 0.7, "br": 1.28, "sunglow": 0, "grade": {"beams": 0, "ghosts": 0}},
+ "2": {"k": 1.0, "gain": 0.34, "pw": 1.0, "br": 0.96, "sunglow": 3.0, "grade": {"ghosts": 0}},
+ "3": {"k": 1.0, "gain": 0.30, "pw": 0.7, "br": 1.6, "sunglow": 0.8, "grade": {"ghosts": 0, "streak": 0.1, "bloom": 0.3}},
+ "4": {"k": 0.8, "gain": 1.74, "pw": 1.0, "br": 1.36, "grade": {"ghosts": 0}},
+ "5": {"k": 0.8, "gain": 0.57, "pw": 0.7, "br": 0.8, "grade": {"ghosts": 0}}
+}}

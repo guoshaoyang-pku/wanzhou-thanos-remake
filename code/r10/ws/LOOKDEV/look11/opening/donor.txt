@@ -1,0 +1,94 @@
+DATA [('EPIC_titan_recv', 10), ('EPIC_xl_titan_fill_recv', 10), ('TITAN | new bare-hand rig', 56), ('Titan | procedural', 0)]
+OBJ TITAN_ROOT False None ['TITAN | new bare-hand rig'] None TITAN_ROOTAction []
+OBJ Icosphere False TITAN_ROOT [] None None []
+OBJ Sketchfab_model False TITAN_ROOT ['TITAN | new bare-hand rig'] None None []
+OBJ root False Sketchfab_model ['TITAN | new bare-hand rig'] None None []
+OBJ GLTF_SceneRootNode False root ['TITAN | new bare-hand rig'] None None []
+OBJ Sketchfab_model_0 False GLTF_SceneRootNode ['TITAN | new bare-hand rig'] None None []
+OBJ root_1 False Sketchfab_model_0 ['TITAN | new bare-hand rig'] None None []
+OBJ GLTF_SceneRootNode_2 False root_1 ['TITAN | new bare-hand rig'] None None []
+OBJ SK_M_XLG_Jim_01_Export.ao_121_3 False GLTF_SceneRootNode_2 ['TITAN | new bare-hand rig'] None None []
+OBJ GLTF_created_0_4 False SK_M_XLG_Jim_01_Export.ao_121_3 ['TITAN | new bare-hand rig'] None None []
+OBJ TITAN_RIG False GLTF_created_0_4 ['TITAN | new bare-hand rig'] None TITAN_RIGAction []
+OBJ EPIC_eye_TITAN True TITAN_RIG ['Scene Collection'] None None []
+OBJ Object_10_10_correction False TITAN_RIG ['TITAN | new bare-hand rig'] None None []
+OBJ Object_10_10 False Object_10_10_correction ['TITAN | new bare-hand rig'] None None []
+OBJ Object_11_11_correction False TITAN_RIG ['TITAN | new bare-hand rig'] None None []
+OBJ Object_11_11 False Object_11_11_correction ['TITAN | new bare-hand rig'] None None []
+OBJ Object_7_7_correction False TITAN_RIG ['TITAN | new bare-hand rig'] None None []
+OBJ Object_7_7 False Object_7_7_correction ['TITAN | new bare-hand rig'] None None []
+OBJ Object_8_8_correction False TITAN_RIG ['TITAN | new bare-hand rig'] None None []
+OBJ Object_8_8 False Object_8_8_correction ['TITAN | new bare-hand rig'] None None []
+OBJ Object_9_9_correction False TITAN_RIG ['TITAN | new bare-hand rig'] None None []
+OBJ Object_9_9 False Object_9_9_correction ['TITAN | new bare-hand rig'] None None []
+OBJ TITAN.body False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.cuff.L False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.cuff.R False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.face False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.helmet True TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.left_bare_forearm False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.shell.Abdomen False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.shell.Chest False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.shell.L False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN.shell.R False TITAN_RIG ['EPIC_titan_recv', 'EPIC_xl_titan_fill_recv', 'TITAN | new bare-hand rig'] None None []
+OBJ TITAN_SWORD_GRIP False None ['TITAN | new bare-hand rig'] None None [('CHILD_OF', 'TITAN_RIG')]
+OBJ Box004_Cobertor_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box006_MangoMedio_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box008_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box009_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box013_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box014_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box017_MangoMedio_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box019_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box020_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box024_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box025_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box026_MangoMedio_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box027_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box028_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box029_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box030_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box031_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box032_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box033_MangoMedio_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box034_MangoSuperior_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box035_MangoLateral_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Box036_Cobertor_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Cylinder001_Empunadura_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Line001_Sable_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+OBJ Line003_Sable_0 False TITAN_SWORD_GRIP ['TITAN | new bare-hand rig'] None None []
+POSE 1 TITAN_ROOT (-0.2876, -0.8248, -0.3384) (0.0, -0.0, -0.0873) (0.2165, 0.2165, 0.2165) (-0.2876, -0.8248, -0.3384)
+POSE 1 TITAN_SWORD_GRIP (-1.5024, -2.0715, 2.159) (1.6404, 0.0061, -1.6575) (1.2838, 1.2838, 1.2838) (-1.5024, -2.0715, 2.159)
+POSE 1 TITAN.face (-0.2876, -0.8248, -0.3384) (-0.0, -0.0, -0.0873) (0.0216, 0.0216, 0.0216) (-0.3297, -1.4041, 3.1026)
+POSE 1 TITAN.shell.Chest (-0.2876, -0.8248, -0.3384) (-0.0, -0.0, -0.0873) (0.0216, 0.0216, 0.0216) (-0.3088, -1.0673, 2.6786)
+POSE 1 TITAN.body (-0.2876, -0.8248, -0.3384) (-0.0, -0.0, -0.0873) (0.0216, 0.0216, 0.0216) (-0.43, -1.0961, 1.4421)
+POSE 18 TITAN_ROOT (-0.2918, -0.8247, -0.3318) (0.0, -0.0, -0.0454) (0.2168, 0.2168, 0.2168) (-0.2918, -0.8247, -0.3318)
+POSE 18 TITAN_SWORD_GRIP (-1.4551, -2.116, 2.1592) (1.6406, 0.0032, -1.617) (1.2856, 1.2856, 1.2856) (-1.4551, -2.116, 2.1592)
+POSE 18 TITAN.face (-0.2918, -0.8247, -0.3318) (-0.0, -0.0, -0.0454) (0.0217, 0.0217, 0.0217) (-0.3106, -1.4135, 3.1113)
+POSE 18 TITAN.shell.Chest (-0.2918, -0.8247, -0.3318) (-0.0, -0.0, -0.0454) (0.0217, 0.0217, 0.0217) (-0.3028, -1.0677, 2.6883)
+POSE 18 TITAN.body (-0.2918, -0.8247, -0.3318) (-0.0, -0.0, -0.0454) (0.0217, 0.0217, 0.0217) (-0.4228, -1.0986, 1.4505)
+POSE 32 TITAN_ROOT (-0.2481, -0.828, -0.3203) (0.0, -0.0, -0.0174) (0.2166, 0.2166, 0.2166) (-0.2481, -0.828, -0.3203)
+POSE 32 TITAN_SWORD_GRIP (-1.3735, -2.1611, 2.1868) (1.6407, 0.0012, -1.5875) (1.2845, 1.2845, 1.2845) (-1.3735, -2.1611, 2.1868)
+POSE 32 TITAN.face (-0.2481, -0.828, -0.3203) (-0.0, -0.0, -0.0174) (0.0217, 0.0217, 0.0217) (-0.2575, -1.3987, 3.1346)
+POSE 32 TITAN.shell.Chest (-0.2481, -0.828, -0.3203) (-0.0, -0.0, -0.0174) (0.0217, 0.0217, 0.0217) (-0.2523, -1.0719, 2.699)
+POSE 32 TITAN.body (-0.2481, -0.828, -0.3203) (-0.0, -0.0, -0.0174) (0.0217, 0.0217, 0.0217) (-0.3713, -1.1106, 1.4617)
+POSE 48 TITAN_ROOT (-0.2233, -0.8326, -0.2547) (0.0, -0.0, -0.0129) (0.2132, 0.2132, 0.2132) (-0.2233, -0.8326, -0.2547)
+POSE 48 TITAN_SWORD_GRIP (-1.3252, -2.1502, 2.2138) (1.6407, 0.0008, -1.5829) (1.2644, 1.2644, 1.2644) (-1.3252, -2.1502, 2.2138)
+POSE 48 TITAN.face (-0.2233, -0.8326, -0.2547) (-0.0, -0.0, -0.0129) (0.0213, 0.0213, 0.0213) (-0.2303, -1.3979, 3.1434)
+POSE 48 TITAN.shell.Chest (-0.2233, -0.8326, -0.2547) (-0.0, -0.0, -0.0129) (0.0213, 0.0213, 0.0213) (-0.2264, -1.0727, 2.7173)
+POSE 48 TITAN.body (-0.2233, -0.8326, -0.2547) (-0.0, -0.0, -0.0129) (0.0213, 0.0213, 0.0213) (-0.3434, -1.1116, 1.4994)
+POSE 70 TITAN_ROOT (-0.2019, -0.837, -0.1854) (0.0, -0.0, 0.001) (0.2097, 0.2097, 0.2097) (-0.2019, -0.837, -0.1854)
+POSE 70 TITAN_SWORD_GRIP (-1.2681, -2.1368, 2.2248) (1.6407, 0.0, -1.5708) (1.2436, 1.2436, 1.2436) (-1.2681, -2.1368, 2.2248)
+POSE 70 TITAN.face (-0.2019, -0.837, -0.1854) (-0.0, -0.0, 0.001) (0.021, 0.021, 0.021) (-0.2, -1.4013, 3.1508)
+POSE 70 TITAN.shell.Chest (-0.2019, -0.837, -0.1854) (-0.0, -0.0, 0.001) (0.021, 0.021, 0.021) (-0.2017, -1.0723, 2.7359)
+POSE 70 TITAN.body (-0.2019, -0.837, -0.1854) (-0.0, -0.0, 0.001) (0.021, 0.021, 0.021) (-0.3162, -1.1074, 1.5385)
+POSE 92 TITAN_ROOT (-0.1417, -0.8425, -0.1215) (0.0, -0.0, 0.0143) (0.2059, 0.2059, 0.2059) (-0.1417, -0.8425, -0.1215)
+POSE 92 TITAN_SWORD_GRIP (-1.1708, -2.1462, 2.2679) (1.6407, -0.0011, -1.5554) (1.2212, 1.2212, 1.2212) (-1.1708, -2.1462, 2.2679)
+POSE 92 TITAN.face (-0.1417, -0.8425, -0.1215) (-0.0, -0.0, 0.0143) (0.0206, 0.0206, 0.0206) (-0.1341, -1.3877, 3.1618)
+POSE 92 TITAN.shell.Chest (-0.1417, -0.8425, -0.1215) (-0.0, -0.0, 0.0143) (0.0206, 0.0206, 0.0206) (-0.1384, -1.0746, 2.7495)
+POSE 92 TITAN.body (-0.1417, -0.8425, -0.1215) (-0.0, -0.0, 0.0143) (0.0206, 0.0206, 0.0206) (-0.2502, -1.1163, 1.573)
+POSE 106 TITAN_ROOT (-0.1199, -0.8448, -0.0818) (0.0, -0.0, 0.0175) (0.2038, 0.2038, 0.2038) (-0.1199, -0.8448, -0.0818)
+POSE 106 TITAN_SWORD_GRIP (-1.1349, -2.1312, 2.2713) (1.6407, -0.0012, -1.5535) (1.2087, 1.2087, 1.2087) (-1.1349, -2.1312, 2.2713)
+POSE 106 TITAN.face (-0.1199, -0.8448, -0.0818) (-0.0, -0.0, 0.0175) (0.0204, 0.0204, 0.0204) (-0.1118, -1.3847, 3.1663)
+POSE 106 TITAN.shell.Chest (-0.1199, -0.8448, -0.0818) (-0.0, -0.0, 0.0175) (0.0204, 0.0204, 0.0204) (-0.1159, -1.074, 2.7587)
+POSE 106 TITAN.body (-0.1199, -0.8448, -0.0818) (-0.0, -0.0, 0.0175) (0.0204, 0.0204, 0.0204) (-0.2266, -1.1125, 1.5946)

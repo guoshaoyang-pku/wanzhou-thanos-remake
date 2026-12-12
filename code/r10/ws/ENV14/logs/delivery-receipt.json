@@ -1,0 +1,37 @@
+{
+  "A1": {
+    "frames": 106,
+    "probe": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "106"
+    },
+    "first_sha": "9821d97eb7b229e2c8c2b4aa72611a1275e8a0aebe40f151620ec2683064c22f",
+    "last_sha": "98aa612356c4f292dd8d7de6fb6c785e5c6426398a4060282f4dff8b2a1aa5ff",
+    "freeze": true
+  },
+  "A4": {
+    "frames": 103,
+    "probe": {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "nb_read_frames": "103"
+    },
+    "first_sha": "0ea1d11f93007c923bc5b3f3de9ef309fe1270479b9cceb19bd153eae444eb03",
+    "last_sha": "96f060c55500679d756b81db0c9a852f4b6803e397a10f51bebe9e0a2b261a6e",
+    "freeze": true
+  },
+  "pts": {
+    "0": "0.000000",
+    "60": "2.000000",
+    "105": "3.500000",
+    "248": "8.266687",
+    "278": "9.266687",
+    "331": "11.033313"
+  },
+  "all_input_sha_unchanged": true
+}

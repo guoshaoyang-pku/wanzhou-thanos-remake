@@ -1,0 +1,53 @@
+{
+ "tag": "A3",
+ "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/round3/A3_round3.blend",
+ "range": [
+  1,
+  75
+ ],
+ "shots": [
+  {
+   "start": 1,
+   "end": 75,
+   "calib": 38
+  }
+ ],
+ "npr": {
+  "objects": [
+   "艾尔妲_mesh",
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh"
+  ],
+  "lref": {
+   "1": 1.2998
+  }
+ },
+ "light": [
+  {
+   "start": 1,
+   "end": 75,
+   "calib": 38,
+   "camera": "75-frame lateral dolly",
+   "face_frac": 0.041,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_艾尔妲_mesh",
+   "dist": 1.282,
+   "fstop": 2.34,
+   "sun_screen": [
+    0.95,
+    0.97
+   ],
+   "fog": 0.003
+  }
+ ],
+ "grade": [
+  {
+   "start": 1,
+   "calib": 38,
+   "strength": 1.0,
+   "contrast": 1.08
+  }
+ ],
+ "build_s": 193.9
+}

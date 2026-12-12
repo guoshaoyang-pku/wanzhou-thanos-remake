@@ -1,0 +1,28 @@
+{
+ "actual_changed_packets_60hz": [],
+ "audio_identical_packets": 5380,
+ "base_hvcc": "SHA256:8edef4e67f673612aeff264fcfb60e13a1e05c952585b215e89cd8d9dbe238c2",
+ "base_sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "idr_nal_types": {
+  "212": [
+   20
+  ],
+  "308": [
+   20
+  ],
+  "insert": [
+   20
+  ]
+ },
+ "insert_hvcc": "SHA256:8edef4e67f673612aeff264fcfb60e13a1e05c952585b215e89cd8d9dbe238c2",
+ "insert_sha256": "a415fcfca91d22dff43dad88364899a9bc9183b39c9d51a06db34b0dbc0451aa",
+ "inserted_source_frames": 96,
+ "replaced_range_60hz": [
+  212,
+  308
+ ],
+ "self_test": "original 96 packets reinserted",
+ "sha256": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "video_frames": 6884,
+ "video_packets_identical_outside": 6788
+}

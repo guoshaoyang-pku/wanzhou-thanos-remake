@@ -1,0 +1,198 @@
+[
+  {
+    "f": 702,
+    "deg": 120,
+    "own_steel_pairs": 104,
+    "sword_drift_m": 3.625608998714816e-07,
+    "elbow_relative_z": -0.4516637325286865
+  },
+  {
+    "f": 703,
+    "deg": 120,
+    "own_steel_pairs": 119,
+    "sword_drift_m": 4.76837158203125e-07,
+    "elbow_relative_z": -0.43558645248413086
+  },
+  {
+    "f": 704,
+    "deg": 150,
+    "own_steel_pairs": 185,
+    "sword_drift_m": 7.275674114068569e-07,
+    "elbow_relative_z": -0.4208641052246094
+  },
+  {
+    "f": 705,
+    "deg": 120,
+    "own_steel_pairs": 118,
+    "sword_drift_m": 2.6656007498500226e-07,
+    "elbow_relative_z": -0.43951940536499023
+  },
+  {
+    "f": 706,
+    "deg": 120,
+    "own_steel_pairs": 149,
+    "sword_drift_m": 3.2098083538618706e-07,
+    "elbow_relative_z": -0.3814568519592285
+  },
+  {
+    "f": 707,
+    "deg": 120,
+    "own_steel_pairs": 167,
+    "sword_drift_m": 5.364418029785156e-07,
+    "elbow_relative_z": -0.3394484519958496
+  },
+  {
+    "f": 708,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 5.840038639982171e-07,
+    "elbow_relative_z": -0.348834753036499
+  },
+  {
+    "f": 709,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 4.2981520598697533e-07,
+    "elbow_relative_z": -0.3672802448272705
+  },
+  {
+    "f": 710,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 3.5762786865234375e-07,
+    "elbow_relative_z": -0.40453433990478516
+  },
+  {
+    "f": 711,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 9.310543150790517e-07,
+    "elbow_relative_z": -0.4367074966430664
+  },
+  {
+    "f": 712,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 1.1246181883879427e-06,
+    "elbow_relative_z": -0.443784236907959
+  },
+  {
+    "f": 713,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 3.5762786865234375e-07,
+    "elbow_relative_z": -0.4286952018737793
+  },
+  {
+    "f": 714,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 7.633118912497578e-07,
+    "elbow_relative_z": -0.40111279487609863
+  },
+  {
+    "f": 715,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 5.331201499700045e-07,
+    "elbow_relative_z": -0.3586411476135254
+  },
+  {
+    "f": 716,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 5.462855929083633e-07,
+    "elbow_relative_z": -0.33628058433532715
+  },
+  {
+    "f": 717,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 4.2981520598697533e-07,
+    "elbow_relative_z": -0.3618350028991699
+  },
+  {
+    "f": 718,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 5.840038639982171e-07,
+    "elbow_relative_z": -0.40799427032470703
+  },
+  {
+    "f": 719,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 3.5762786865234375e-07,
+    "elbow_relative_z": -0.43494653701782227
+  },
+  {
+    "f": 720,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 7.539457464619588e-07,
+    "elbow_relative_z": -0.43428945541381836
+  },
+  {
+    "f": 721,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 3.769728732309794e-07,
+    "elbow_relative_z": -0.42785000801086426
+  },
+  {
+    "f": 722,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 8.678567277527473e-07,
+    "elbow_relative_z": -0.4218482971191406
+  },
+  {
+    "f": 723,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 4.2981520598697533e-07,
+    "elbow_relative_z": -0.4127786159515381
+  },
+  {
+    "f": 724,
+    "deg": 120,
+    "own_steel_pairs": 33,
+    "sword_drift_m": 8.018984822674817e-07,
+    "elbow_relative_z": -0.40564751625061035
+  },
+  {
+    "f": 725,
+    "deg": 120,
+    "own_steel_pairs": 27,
+    "sword_drift_m": 8.085167387873254e-07,
+    "elbow_relative_z": -0.40395569801330566
+  },
+  {
+    "f": 726,
+    "deg": 120,
+    "own_steel_pairs": 12,
+    "sword_drift_m": 5.364418029785156e-07,
+    "elbow_relative_z": -0.40375304222106934
+  },
+  {
+    "f": 727,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 4.915124923727108e-07,
+    "elbow_relative_z": -0.4040508270263672
+  },
+  {
+    "f": 728,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 7.539457464619588e-07,
+    "elbow_relative_z": -0.4042680263519287
+  },
+  {
+    "f": 729,
+    "deg": 120,
+    "own_steel_pairs": 0,
+    "sword_drift_m": 3.998401124775034e-07,
+    "elbow_relative_z": -0.404325008392334
+  }
+]

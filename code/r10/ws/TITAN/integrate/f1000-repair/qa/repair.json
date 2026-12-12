@@ -1,0 +1,350 @@
+{
+  "baseline_grip": {
+    "r": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.002705393359065056,
+        "within_1cm": 9,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0
+      },
+      "index": {
+        "n": 111,
+        "min_m": 1.309065191890113e-05,
+        "within_1cm": 22,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.001609775777978939
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0019293340155854821,
+        "within_1cm": 14,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.007396099143079482
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 0.00016231698100455105,
+        "within_1cm": 23,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.0033059621637221426
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 3.3149306091218023e-06,
+        "within_1cm": 23,
+        "negative_gt3mm": 4,
+        "negative_max_m": 0.010814950830535963
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 0.00010598590597510338,
+        "within_1cm": 15,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.0058409878256497905
+      }
+    },
+    "l": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.007346775848418474,
+        "within_1cm": 2,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0
+      },
+      "index": {
+        "n": 111,
+        "min_m": 9.378265986015322e-07,
+        "within_1cm": 25,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.006616652142838575
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0003877065610140562,
+        "within_1cm": 25,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.004431842149642762
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 1.5290218016161816e-06,
+        "within_1cm": 21,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.004188502905890346
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 6.26073160674423e-05,
+        "within_1cm": 25,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0006480053853010759
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 6.746537837898359e-05,
+        "within_1cm": 11,
+        "negative_gt3mm": 6,
+        "negative_max_m": 0.017836358601925895
+      }
+    }
+  },
+  "after_thumb_grip": {
+    "r": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.003363713389262557,
+        "within_1cm": 9,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.002443668014166178
+      },
+      "index": {
+        "n": 111,
+        "min_m": 1.309065191890113e-05,
+        "within_1cm": 22,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.001609775777978939
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0019293340155854821,
+        "within_1cm": 14,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.007396099143079482
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 0.00016231698100455105,
+        "within_1cm": 23,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.0033059621637221426
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 3.3149306091218023e-06,
+        "within_1cm": 23,
+        "negative_gt3mm": 4,
+        "negative_max_m": 0.010814950830535963
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 1.0954218851111364e-05,
+        "within_1cm": 16,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0016619229572825134
+      }
+    },
+    "l": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.007346775848418474,
+        "within_1cm": 2,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0
+      },
+      "index": {
+        "n": 111,
+        "min_m": 9.378265986015322e-07,
+        "within_1cm": 25,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.006616652142838575
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0003877065610140562,
+        "within_1cm": 25,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.004431842149642762
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 1.5290218016161816e-06,
+        "within_1cm": 21,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.004188502905890346
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 6.26073160674423e-05,
+        "within_1cm": 25,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0006480053853010759
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 0.0004921980435028672,
+        "within_1cm": 10,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0007179945678217337
+      }
+    }
+  },
+  "final_grip": {
+    "r": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.003363713389262557,
+        "within_1cm": 9,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.002443668014166178
+      },
+      "index": {
+        "n": 111,
+        "min_m": 1.309065191890113e-05,
+        "within_1cm": 22,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.001609775777978939
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0019293340155854821,
+        "within_1cm": 14,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.007396099143079482
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 0.00016231698100455105,
+        "within_1cm": 23,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.0033059621637221426
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 3.3149306091218023e-06,
+        "within_1cm": 23,
+        "negative_gt3mm": 4,
+        "negative_max_m": 0.010814950830535963
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 1.0954218851111364e-05,
+        "within_1cm": 16,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0016619229572825134
+      }
+    },
+    "l": {
+      "palm": {
+        "n": 151,
+        "min_m": 0.007346775848418474,
+        "within_1cm": 2,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0
+      },
+      "index": {
+        "n": 111,
+        "min_m": 9.378265986015322e-07,
+        "within_1cm": 25,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.006616652142838575
+      },
+      "middle": {
+        "n": 106,
+        "min_m": 0.0003877065610140562,
+        "within_1cm": 25,
+        "negative_gt3mm": 1,
+        "negative_max_m": 0.004431842149642762
+      },
+      "ring": {
+        "n": 106,
+        "min_m": 1.5290218016161816e-06,
+        "within_1cm": 21,
+        "negative_gt3mm": 2,
+        "negative_max_m": 0.004188502905890346
+      },
+      "pinky": {
+        "n": 110,
+        "min_m": 6.26073160674423e-05,
+        "within_1cm": 25,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0006480053853010759
+      },
+      "thumb": {
+        "n": 120,
+        "min_m": 0.0004921980435028672,
+        "within_1cm": 10,
+        "negative_gt3mm": 0,
+        "negative_max_m": 0.0007179945678217337
+      }
+    }
+  },
+  "thumb_angles_deg": {
+    "l": [
+      0.0,
+      36.7643196604832,
+      13.118482230334092
+    ],
+    "r": [
+      11.999977282041973,
+      12.16488536936276,
+      41.721244073255335
+    ]
+  },
+  "strain": {
+    "shoulder": {
+      "before": {
+        "total_valid": 21909,
+        "local_edges": 7432,
+        "local_p99": 2.8624738091833413,
+        "local_gt2": 183,
+        "local_gt2_growth_gt5cm": 82,
+        "global_gt2": 274,
+        "global_gt2_growth_gt5cm": 105
+      },
+      "target": {
+        "total_valid": 21909,
+        "local_edges": 7432,
+        "local_p99": 2.0509729685766533,
+        "local_gt2": 79,
+        "local_gt2_growth_gt5cm": 18,
+        "global_gt2": 170,
+        "global_gt2_growth_gt5cm": 41
+      },
+      "after": {
+        "total_valid": 21909,
+        "local_edges": 7432,
+        "local_p99": 2.0509724240816274,
+        "local_gt2": 79,
+        "local_gt2_growth_gt5cm": 18,
+        "global_gt2": 170,
+        "global_gt2_growth_gt5cm": 41
+      },
+      "active_vertices": 2055,
+      "max_target_displacement_m": 0.1300000000000001,
+      "max_fit_error_m": 7.752382297423339e-07
+    },
+    "wrist": {
+      "before": {
+        "total_valid": 3509,
+        "local_edges": 1114,
+        "local_p99": 2.8219637829774644,
+        "local_gt2": 52,
+        "local_gt2_growth_gt5cm": 26,
+        "global_gt2": 68,
+        "global_gt2_growth_gt5cm": 26
+      },
+      "target": {
+        "total_valid": 3509,
+        "local_edges": 1114,
+        "local_p99": 1.937340173239814,
+        "local_gt2": 10,
+        "local_gt2_growth_gt5cm": 0,
+        "global_gt2": 26,
+        "global_gt2_growth_gt5cm": 0
+      },
+      "after": {
+        "total_valid": 3509,
+        "local_edges": 1114,
+        "local_p99": 1.9373362570371433,
+        "local_gt2": 10,
+        "local_gt2_growth_gt5cm": 0,
+        "global_gt2": 26,
+        "global_gt2_growth_gt5cm": 0
+      },
+      "active_vertices": 321,
+      "max_target_displacement_m": 0.07500000000000015,
+      "max_fit_error_m": 4.2613790010277965e-07
+    }
+  }
+}

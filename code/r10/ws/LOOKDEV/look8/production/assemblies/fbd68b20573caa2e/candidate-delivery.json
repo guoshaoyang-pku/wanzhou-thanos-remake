@@ -1,0 +1,336 @@
+{
+ "bytes": 256309194,
+ "changed_chunks": 54,
+ "passes": {
+  "SEG3-3556-3685-b37472f402162885": "442fd0bf5f02f1c07f650ad71b68c7e40497887b93a5657867ba581b816d869b",
+  "SEG5-5370-5597-e531d7852cc71eef": "8596ee67dcbace7c0fb3d8fd779bc1f9c60aab9cc09cf4b977000cfe7f7b9f4c",
+  "SEG5-5598-5775-0d19484b3c9f3c22": "b3d7c68b25cb469f87bdea2a0198b5a44ebabc0e8a6cb0175151f3a3237daff9",
+  "SEG6-6060-6179-5e88ee06b304c483": "1bd16d18ec9a526094cf2b338647ff9cd98818787211dc1cd4266c4ec377d642",
+  "SEG6-6488-6763-ce693e6365fa8d2e": "4178d993506aecdce89d2c7bd93b2ad2e07193e7835c15d507778b96451e594d"
+ },
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/fbd68b20573caa2e/candidate-master.mp4",
+ "qa": {
+  "audio": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "baseline_source_frames_in_recoded_tails": 16,
+  "different_video_packets": 946,
+  "highlights": {
+   "frames": 1018,
+   "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look8/production/assemblies/fbd68b20573caa2e/candidate-highlights.mp4",
+   "sha256": "e01aed7ebd9c206c27190a43a9c2184c4d16848906c2e9b7ccfd3d88f0401232",
+   "source_ranges_60fps": [
+    [
+     3536,
+     3696
+    ],
+    [
+     5340,
+     5788
+    ],
+    [
+     6054,
+     6186
+    ],
+    [
+     6486,
+     6764
+    ]
+   ]
+  },
+  "look7_render_packets_preserved": 419,
+  "native_rendered_frames": 932,
+  "outgoing_cut_holds": [
+   {
+    "camera": "S4 2685 diagonal lunge",
+    "tag": "SEG5",
+    "tick": 5597
+   },
+   {
+    "camera": "S5 2799 slippers teaser",
+    "tag": "SEG5",
+    "tick": 5775
+   },
+   {
+    "camera": "S2 3030 father MCU",
+    "tag": "SEG6",
+    "tick": 6179
+   },
+   {
+    "camera": "S5 3244 father snap",
+    "tag": "SEG6",
+    "tick": 6763
+   }
+  ],
+  "packet_identical_outside_chunks": 5936,
+  "remote_decode": {
+   "frames": 6884,
+   "seeks": {
+    "0": "59e335b7686d23aab899b9695fcca55b",
+    "112.733334": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "114.7": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "29": "e94ad096f8ead3e1a8587a6290c8956a",
+    "47": "917499b70366d4eed330339b3a8bb53e",
+    "77": "f2b458c3bbd5d064c7710a6fb5d0c8df"
+   },
+   "white_cbcr": 512,
+   "white_frames": 120,
+   "white_y": 940
+  },
+  "render_devices": [
+   [
+    "5090dv22",
+    0
+   ],
+   [
+    "5090dv22",
+    1
+   ],
+   [
+    "5090dv22",
+    2
+   ],
+   [
+    "5090dv22",
+    3
+   ],
+   [
+    "5090dv22",
+    4
+   ],
+   [
+    "5090dv22",
+    5
+   ],
+   [
+    "5090dv22",
+    6
+   ],
+   [
+    "5090dv22",
+    7
+   ],
+   [
+    "5090dv23",
+    1
+   ],
+   [
+    "5090dv23",
+    2
+   ],
+   [
+    "5090dv23",
+    3
+   ],
+   [
+    "5090dv23",
+    4
+   ],
+   [
+    "5090dv23",
+    5
+   ],
+   [
+    "5090dv23",
+    6
+   ],
+   [
+    "5090dv23",
+    7
+   ],
+   [
+    "5090dv24",
+    0
+   ],
+   [
+    "5090dv24",
+    1
+   ],
+   [
+    "5090dv24",
+    2
+   ],
+   [
+    "5090dv24",
+    3
+   ],
+   [
+    "5090dv24",
+    4
+   ],
+   [
+    "5090dv24",
+    5
+   ],
+   [
+    "5090dv24",
+    6
+   ],
+   [
+    "5090dv24",
+    7
+   ],
+   [
+    "5090dv25",
+    0
+   ],
+   [
+    "5090dv25",
+    1
+   ],
+   [
+    "5090dv25",
+    2
+   ],
+   [
+    "5090dv25",
+    3
+   ],
+   [
+    "5090dv25",
+    4
+   ],
+   [
+    "5090dv25",
+    5
+   ],
+   [
+    "5090dv25",
+    6
+   ],
+   [
+    "5090dv25",
+    7
+   ],
+   [
+    "5090dv26",
+    1
+   ],
+   [
+    "5090dv26",
+    3
+   ],
+   [
+    "5090dv26",
+    7
+   ],
+   [
+    "5090dv27",
+    0
+   ],
+   [
+    "5090dv27",
+    1
+   ],
+   [
+    "5090dv27",
+    2
+   ],
+   [
+    "5090dv27",
+    3
+   ],
+   [
+    "5090dv27",
+    4
+   ],
+   [
+    "5090dv27",
+    5
+   ],
+   [
+    "5090dv27",
+    6
+   ],
+   [
+    "5090dv27",
+    7
+   ]
+  ],
+  "render_node_delivery": {
+   "host": "5090dv22",
+   "path": "/data/r10render/look3/look8-4k60/assemblies/fbd68b20573caa2e/delivery/R10-look8-check.mp4"
+  },
+  "unchanged_tail_psnr": {
+   "SEG3_3664_3695": {
+    "first": 3686,
+    "last": 3695,
+    "maximum_db": 53.95,
+    "minimum_db": 51.33
+   },
+   "SEG6_6174_6185": {
+    "first": 6180,
+    "last": 6185,
+    "maximum_db": 53.89,
+    "minimum_db": 51.6
+   }
+  },
+  "video": {
+   "avg_frame_rate": "60/1",
+   "bit_rate": "17602300",
+   "chroma_location": "left",
+   "closed_captions": 0,
+   "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+   "codec_name": "hevc",
+   "codec_tag": "0x31637668",
+   "codec_tag_string": "hvc1",
+   "codec_type": "video",
+   "coded_height": 2160,
+   "coded_width": 3840,
+   "color_primaries": "bt709",
+   "color_range": "tv",
+   "color_space": "bt709",
+   "color_transfer": "iec61966-2-1",
+   "display_aspect_ratio": "16:9",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "multilayer": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "114.733333",
+   "duration_ts": 1762304,
+   "extradata_size": 2409,
+   "field_order": "progressive",
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 2160,
+   "id": "0x1",
+   "index": 0,
+   "level": 153,
+   "nb_frames": "6884",
+   "pix_fmt": "yuv420p10le",
+   "profile": "Main 10",
+   "r_frame_rate": "60/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "encoder": "Lavc61.3.100 libx265",
+    "handler_name": "VideoHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/15360",
+   "view_ids_available": "",
+   "view_pos_available": "",
+   "width": 3840
+  }
+ },
+ "recipe": "54a7edd7d7ff588342f3b36804bf5b90831ff42b7fff67d2dd382323399f22a9",
+ "sha256": "a1e5fb245e0d7d91fc3eca7fc544297de0a1aa1b50ac3e50baf85ec6b58e09ce"
+}

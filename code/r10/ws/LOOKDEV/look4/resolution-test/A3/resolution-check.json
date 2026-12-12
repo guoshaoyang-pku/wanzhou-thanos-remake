@@ -1,0 +1,96 @@
+{
+  "input": "native-4k-radii.png",
+  "metrics": {
+    "发丝": {
+      "area": [
+        90,
+        154,
+        346,
+        238
+      ],
+      "mean_hd": 94.171,
+      "mean_uhd": 93.998,
+      "mean_signed": -0.174,
+      "mean_abs": 0.66,
+      "p99_abs": 6.074
+    },
+    "眼部": {
+      "area": [
+        252,
+        293,
+        508,
+        377
+      ],
+      "mean_hd": 160.178,
+      "mean_uhd": 158.979,
+      "mean_signed": -1.199,
+      "mean_abs": 2.57,
+      "p99_abs": 29.896
+    },
+    "衣领": {
+      "area": [
+        28,
+        538,
+        284,
+        622
+      ],
+      "mean_hd": 93.015,
+      "mean_uhd": 92.714,
+      "mean_signed": -0.301,
+      "mean_abs": 1.198,
+      "p99_abs": 10.85
+    },
+    "whole": {
+      "area": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "mean_hd": 116.089,
+      "mean_uhd": 115.915,
+      "mean_signed": -0.174,
+      "mean_abs": 0.712,
+      "p99_abs": 7.425
+    },
+    "mountain": {
+      "area": [
+        620,
+        184,
+        948,
+        396
+      ],
+      "mean_hd": 76.695,
+      "mean_uhd": 76.689,
+      "mean_signed": -0.006,
+      "mean_abs": 0.348,
+      "p99_abs": 1.0
+    },
+    "ground": {
+      "area": [
+        1404,
+        748,
+        1908,
+        1024
+      ],
+      "mean_hd": 100.107,
+      "mean_uhd": 99.82,
+      "mean_signed": -0.287,
+      "mean_abs": 0.585,
+      "p99_abs": 3.928
+    },
+    "sun": {
+      "area": [
+        1444,
+        324,
+        1880,
+        620
+      ],
+      "mean_hd": 190.825,
+      "mean_uhd": 190.961,
+      "mean_signed": 0.136,
+      "mean_abs": 0.496,
+      "p99_abs": 7.14
+    }
+  }
+}

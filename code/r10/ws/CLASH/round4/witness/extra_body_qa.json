@@ -1,0 +1,1097 @@
+{
+  "summary": {
+    "sample_count": 243,
+    "hand_mesh_triangles": [
+      1439,
+      1439
+    ],
+    "max_hand_hand_pairs": 277,
+    "frames_nonzero": 217,
+    "strain_samples": [
+      {
+        "f": 559,
+        "left_right_hand_triangle_pairs": 118,
+        "edge_p99_ratio": 2.1549978135952585,
+        "edges_over2": 295,
+        "edges_over2_and_growth_5cm": 146
+      },
+      {
+        "f": 588,
+        "left_right_hand_triangle_pairs": 97,
+        "edge_p99_ratio": 2.1626819673776585,
+        "edges_over2": 288,
+        "edges_over2_and_growth_5cm": 145
+      },
+      {
+        "f": 603,
+        "left_right_hand_triangle_pairs": 103,
+        "edge_p99_ratio": 2.351436444314544,
+        "edges_over2": 381,
+        "edges_over2_and_growth_5cm": 212
+      },
+      {
+        "f": 607,
+        "left_right_hand_triangle_pairs": 101,
+        "edge_p99_ratio": 2.3827636041324087,
+        "edges_over2": 397,
+        "edges_over2_and_growth_5cm": 216
+      },
+      {
+        "f": 609,
+        "left_right_hand_triangle_pairs": 101,
+        "edge_p99_ratio": 2.3680178084786143,
+        "edges_over2": 400,
+        "edges_over2_and_growth_5cm": 209
+      },
+      {
+        "f": 625,
+        "left_right_hand_triangle_pairs": 101,
+        "edge_p99_ratio": 2.2983044701871456,
+        "edges_over2": 362,
+        "edges_over2_and_growth_5cm": 190
+      },
+      {
+        "f": 665,
+        "left_right_hand_triangle_pairs": 101,
+        "edge_p99_ratio": 2.3085674769621636,
+        "edges_over2": 363,
+        "edges_over2_and_growth_5cm": 189
+      },
+      {
+        "f": 671,
+        "left_right_hand_triangle_pairs": 108,
+        "edge_p99_ratio": 2.3000018873838823,
+        "edges_over2": 357,
+        "edges_over2_and_growth_5cm": 198
+      },
+      {
+        "f": 676,
+        "left_right_hand_triangle_pairs": 113,
+        "edge_p99_ratio": 2.279370808465268,
+        "edges_over2": 345,
+        "edges_over2_and_growth_5cm": 186
+      },
+      {
+        "f": 685,
+        "left_right_hand_triangle_pairs": 117,
+        "edge_p99_ratio": 2.114844572041412,
+        "edges_over2": 269,
+        "edges_over2_and_growth_5cm": 121
+      },
+      {
+        "f": 729,
+        "left_right_hand_triangle_pairs": 0,
+        "edge_p99_ratio": 2.07504892246705,
+        "edges_over2": 250,
+        "edges_over2_and_growth_5cm": 106
+      }
+    ]
+  },
+  "rows": [
+    {
+      "f": 487,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 488,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 489,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 490,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 491,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 492,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 493,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 494,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 495,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 496,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 497,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 498,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 499,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 500,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 501,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 502,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 503,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 504,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 505,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 506,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 507,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 508,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 509,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 510,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 511,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 512,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 513,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 514,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 515,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 516,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 517,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 518,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 519,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 520,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 521,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 522,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 523,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 524,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 525,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 526,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 527,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 528,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 529,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 530,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 531,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 532,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 533,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 534,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 535,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 536,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 537,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 538,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 539,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 540,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 541,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 542,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 543,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 544,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 545,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 546,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 547,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 548,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 549,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 550,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 551,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 552,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 553,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 554,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 555,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 556,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 557,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 558,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 559,
+      "left_right_hand_triangle_pairs": 118,
+      "edge_p99_ratio": 2.1549978135952585,
+      "edges_over2": 295,
+      "edges_over2_and_growth_5cm": 146
+    },
+    {
+      "f": 560,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 561,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 562,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 563,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 564,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 565,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 566,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 567,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 568,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 569,
+      "left_right_hand_triangle_pairs": 117
+    },
+    {
+      "f": 570,
+      "left_right_hand_triangle_pairs": 114
+    },
+    {
+      "f": 571,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 572,
+      "left_right_hand_triangle_pairs": 113
+    },
+    {
+      "f": 573,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 574,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 575,
+      "left_right_hand_triangle_pairs": 114
+    },
+    {
+      "f": 576,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 577,
+      "left_right_hand_triangle_pairs": 113
+    },
+    {
+      "f": 578,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 579,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 580,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 581,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 582,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 583,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 584,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 585,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 586,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 587,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 588,
+      "left_right_hand_triangle_pairs": 97,
+      "edge_p99_ratio": 2.1626819673776585,
+      "edges_over2": 288,
+      "edges_over2_and_growth_5cm": 145
+    },
+    {
+      "f": 589,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 590,
+      "left_right_hand_triangle_pairs": 99
+    },
+    {
+      "f": 591,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 592,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 593,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 594,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 595,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 596,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 597,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 598,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 599,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 600,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 601,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 602,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 603,
+      "left_right_hand_triangle_pairs": 103,
+      "edge_p99_ratio": 2.351436444314544,
+      "edges_over2": 381,
+      "edges_over2_and_growth_5cm": 212
+    },
+    {
+      "f": 604,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 605,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 606,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 607,
+      "left_right_hand_triangle_pairs": 101,
+      "edge_p99_ratio": 2.3827636041324087,
+      "edges_over2": 397,
+      "edges_over2_and_growth_5cm": 216
+    },
+    {
+      "f": 608,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 609,
+      "left_right_hand_triangle_pairs": 101,
+      "edge_p99_ratio": 2.3680178084786143,
+      "edges_over2": 400,
+      "edges_over2_and_growth_5cm": 209
+    },
+    {
+      "f": 610,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 611,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 612,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 613,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 614,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 615,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 616,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 617,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 618,
+      "left_right_hand_triangle_pairs": 105
+    },
+    {
+      "f": 619,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 620,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 621,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 622,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 623,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 624,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 625,
+      "left_right_hand_triangle_pairs": 101,
+      "edge_p99_ratio": 2.2983044701871456,
+      "edges_over2": 362,
+      "edges_over2_and_growth_5cm": 190
+    },
+    {
+      "f": 626,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 627,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 628,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 629,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 630,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 631,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 632,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 633,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 634,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 635,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 636,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 637,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 638,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 639,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 640,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 641,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 642,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 643,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 644,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 645,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 646,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 647,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 648,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 649,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 650,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 651,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 652,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 653,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 654,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 655,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 656,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 657,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 658,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 659,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 660,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 661,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 662,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 663,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 664,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 665,
+      "left_right_hand_triangle_pairs": 101,
+      "edge_p99_ratio": 2.3085674769621636,
+      "edges_over2": 363,
+      "edges_over2_and_growth_5cm": 189
+    },
+    {
+      "f": 666,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 667,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 668,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 669,
+      "left_right_hand_triangle_pairs": 101
+    },
+    {
+      "f": 670,
+      "left_right_hand_triangle_pairs": 103
+    },
+    {
+      "f": 671,
+      "left_right_hand_triangle_pairs": 108,
+      "edge_p99_ratio": 2.3000018873838823,
+      "edges_over2": 357,
+      "edges_over2_and_growth_5cm": 198
+    },
+    {
+      "f": 672,
+      "left_right_hand_triangle_pairs": 112
+    },
+    {
+      "f": 673,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 674,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 675,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 676,
+      "left_right_hand_triangle_pairs": 113,
+      "edge_p99_ratio": 2.279370808465268,
+      "edges_over2": 345,
+      "edges_over2_and_growth_5cm": 186
+    },
+    {
+      "f": 677,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 678,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 679,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 680,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 681,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 682,
+      "left_right_hand_triangle_pairs": 118
+    },
+    {
+      "f": 683,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 684,
+      "left_right_hand_triangle_pairs": 116
+    },
+    {
+      "f": 685,
+      "left_right_hand_triangle_pairs": 117,
+      "edge_p99_ratio": 2.114844572041412,
+      "edges_over2": 269,
+      "edges_over2_and_growth_5cm": 121
+    },
+    {
+      "f": 686,
+      "left_right_hand_triangle_pairs": 115
+    },
+    {
+      "f": 687,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 688,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 689,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 690,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 691,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 692,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 693,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 694,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 695,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 696,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 697,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 698,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 699,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 700,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 701,
+      "left_right_hand_triangle_pairs": 107
+    },
+    {
+      "f": 702,
+      "left_right_hand_triangle_pairs": 102
+    },
+    {
+      "f": 703,
+      "left_right_hand_triangle_pairs": 277
+    },
+    {
+      "f": 704,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 705,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 706,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 707,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 708,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 709,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 710,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 711,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 712,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 713,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 714,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 715,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 716,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 717,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 718,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 719,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 720,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 721,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 722,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 723,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 724,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 725,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 726,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 727,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 728,
+      "left_right_hand_triangle_pairs": 0
+    },
+    {
+      "f": 729,
+      "left_right_hand_triangle_pairs": 0,
+      "edge_p99_ratio": 2.07504892246705,
+      "edges_over2": 250,
+      "edges_over2_and_growth_5cm": 106
+    }
+  ]
+}

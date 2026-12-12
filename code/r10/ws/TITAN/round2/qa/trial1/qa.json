@@ -1,0 +1,482 @@
+{
+  "T": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 1.3729571839775627,
+      "edges_gt2": 67,
+      "gt2_and_growth_gt5cm": 14
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.0,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 80.79096123861072,
+      "edges_gt2": 2115,
+      "gt2_and_growth_gt5cm": 1959
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.0000095794708013,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000109762775689,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 0.0,
+      "r": 0.0
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.030326901003718376,
+      2.004075050354004
+    ],
+    "torso_tilt_deg": -3.950248137043823
+  },
+  "f0": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 1.976456780445208,
+      "edges_gt2": 222,
+      "gt2_and_growth_gt5cm": 78
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.0991129862574573,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 41.380282515832995,
+      "edges_gt2": 1881,
+      "gt2_and_growth_gt5cm": 1659
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0000086313841985,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.0000118337559636,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000109202013765,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 3e-05,
+      "r": 2.9e-05
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.1989499181509018,
+      1.5656548738479614
+    ],
+    "torso_tilt_deg": 16.910336392457314,
+    "grip_surface_r": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.0008163232705555856,
+        "within_1cm": 19
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.01805286668241024,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.01486729085445404,
+        "within_1cm": 0
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.017436955124139786,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.02470097877085209,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.00010843900236068293,
+        "within_1cm": 7
+      }
+    }
+  },
+  "f60": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 1.9771850276696925,
+      "edges_gt2": 223,
+      "gt2_and_growth_gt5cm": 77
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.2643866867786757,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 41.380282515832995,
+      "edges_gt2": 1881,
+      "gt2_and_growth_gt5cm": 1659
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0000086313841985,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.0000118337559636,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000109202013765,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 3e-05,
+      "r": 2.9e-05
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.1989499181509018,
+      1.5656548738479614
+    ],
+    "torso_tilt_deg": 16.910336392457314,
+    "grip_surface_r": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.0008163232705555856,
+        "within_1cm": 19
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.01805286668241024,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.01486729085445404,
+        "within_1cm": 0
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.017436955124139786,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.02470097877085209,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.00010843900236068293,
+        "within_1cm": 7
+      }
+    }
+  },
+  "blink": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 1.9771850276696925,
+      "edges_gt2": 223,
+      "gt2_and_growth_gt5cm": 77
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.2523630244480066,
+      "edges_gt2": 6,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 41.380282515832995,
+      "edges_gt2": 1881,
+      "gt2_and_growth_gt5cm": 1659
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0000086313841985,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.0000118337559636,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000109202013765,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 3e-05,
+      "r": 2.9e-05
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.1989499181509018,
+      1.5656548738479614
+    ],
+    "torso_tilt_deg": 16.910336392457314,
+    "grip_surface_r": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.0008163232705555856,
+        "within_1cm": 19
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.01805286668241024,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.01486729085445404,
+        "within_1cm": 0
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.017436955124139786,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.02470097877085209,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.00010843900236068293,
+        "within_1cm": 7
+      }
+    }
+  },
+  "f248": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 2.1363224200806328,
+      "edges_gt2": 290,
+      "gt2_and_growth_gt5cm": 128
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.320294670615141,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 41.37611201217621,
+      "edges_gt2": 1912,
+      "gt2_and_growth_gt5cm": 1695
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0000101695419354,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.000009237164628,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000106322578244,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 0.000158,
+      "r": 0.000158
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.24953681230545044,
+      1.4307564496994019
+    ],
+    "torso_tilt_deg": 24.231995916016807,
+    "grip_surface_r": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.0008160264114849269,
+        "within_1cm": 19
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.018052970990538597,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.014867343939840794,
+        "within_1cm": 0
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.017437119036912918,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.02470093034207821,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.00010752098023658618,
+        "within_1cm": 7
+      }
+    }
+  },
+  "f1000": {
+    "TITAN.body": {
+      "verts": 8668,
+      "edge_p99": 2.1734913953687034,
+      "edges_gt2": 295,
+      "gt2_and_growth_gt5cm": 114
+    },
+    "TITAN.face": {
+      "verts": 2973,
+      "edge_p99": 1.1954469256043276,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.left_bare_forearm": {
+      "verts": 1420,
+      "edge_p99": 66.75374752753025,
+      "edges_gt2": 2100,
+      "gt2_and_growth_gt5cm": 1920
+    },
+    "TITAN.shell.Chest": {
+      "verts": 1332,
+      "edge_p99": 1.0000115281135162,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.L": {
+      "verts": 464,
+      "edge_p99": 1.0000088900795001,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "TITAN.shell.R": {
+      "verts": 464,
+      "edge_p99": 1.0000211460179529,
+      "edges_gt2": 0,
+      "gt2_and_growth_gt5cm": 0
+    },
+    "IK": {
+      "l": 9.1e-05,
+      "r": 8.5e-05
+    },
+    "pelvis": [
+      -8.66549089550972e-05,
+      0.03032688796520233,
+      2.8697633743286133
+    ],
+    "torso_tilt_deg": -12.889843024185772,
+    "grip_surface_r": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.0014318638714030385,
+        "within_1cm": 10
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.01847022771835327,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.016929570585489273,
+        "within_1cm": 0
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.02242191880941391,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.023799674585461617,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.002769483020529151,
+        "within_1cm": 5
+      }
+    },
+    "grip_surface_l": {
+      "palm": {
+        "n": 178,
+        "min_m": 0.003679964691400528,
+        "within_1cm": 5
+      },
+      "index": {
+        "n": 139,
+        "min_m": 0.01351644191890955,
+        "within_1cm": 0
+      },
+      "middle": {
+        "n": 132,
+        "min_m": 0.009070106782019138,
+        "within_1cm": 1
+      },
+      "ring": {
+        "n": 132,
+        "min_m": 0.01886562630534172,
+        "within_1cm": 0
+      },
+      "pinky": {
+        "n": 138,
+        "min_m": 0.02383117750287056,
+        "within_1cm": 0
+      },
+      "thumb": {
+        "n": 151,
+        "min_m": 0.006628945469856262,
+        "within_1cm": 4
+      }
+    }
+  }
+}

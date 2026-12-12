@@ -1,0 +1,50 @@
+{
+  "rig": {
+    "before": {
+      "taa_render_samples": 16,
+      "shadow_ray_count": 1,
+      "shadow_step_count": 6
+    },
+    "after": {
+      "taa_render_samples": 96,
+      "shadow_ray_count": 4,
+      "shadow_step_count": 6
+    },
+    "before_sha256": "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94",
+    "after_sha256": "a219a4453dcb60f9c7c5b06dfe5cf5b32a087796bd45baa4980783370af99ba6",
+    "unchanged_scene_fingerprint": "0761f0e266456fc391a8ef6ecc6eb639ef1b0cc073a2a41e5cf64318cfa2b8f0",
+    "reopen_pass": true
+  },
+  "A1": {
+    "before": {
+      "taa_render_samples": 12,
+      "shadow_ray_count": 1,
+      "shadow_step_count": 6
+    },
+    "after": {
+      "taa_render_samples": 96,
+      "shadow_ray_count": 4,
+      "shadow_step_count": 6
+    },
+    "before_sha256": "1abad10253b606ed54d5cf5396dec4847d9af8971d850ede656dfd28f0aca716",
+    "after_sha256": "5c58649866dd523d651103ab6640b0dc4f435f17a15038e339b510142e044777",
+    "unchanged_scene_fingerprint": "f1a90ea3649f048b6c984a21041883454c31a44490e94450fbe9840666a77a39",
+    "reopen_pass": true
+  },
+  "A4": {
+    "before": {
+      "taa_render_samples": 12,
+      "shadow_ray_count": 1,
+      "shadow_step_count": 6
+    },
+    "after": {
+      "taa_render_samples": 96,
+      "shadow_ray_count": 4,
+      "shadow_step_count": 6
+    },
+    "before_sha256": "6ffe04f45ae4a110a6b6bf41f99e7c07b986a15b1a955d24ea0cca7bde884ab6",
+    "after_sha256": "985be47b3d586462505d96dd83217a84dea7f00a7877f7c222ffdd941fadc1fc",
+    "unchanged_scene_fingerprint": "85c2746383abb6edd816f3f78b184d8fc76ac0d02a8813ee03f47c013ce674d5",
+    "reopen_pass": true
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "t": 1384.5,
+    "native": 1384.5,
+    "camera": "SEG3 C0",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1633.5,
+    "native": 1633.5,
+    "camera": "SEG3 C5",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  },
+  {
+    "t": 1881.5,
+    "native": 1881.5,
+    "camera": "SEG3 C5",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u9996"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u982d"
+      ],
+      [
+        0,
+        "pose \u5fb7\u857e\u742a\u5a1c_arm/\u5de6\u3072\u3058"
+      ]
+    ]
+  }
+]

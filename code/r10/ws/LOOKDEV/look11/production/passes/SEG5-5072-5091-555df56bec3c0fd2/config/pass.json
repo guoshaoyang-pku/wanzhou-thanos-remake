@@ -1,0 +1,179 @@
+{
+ "assets": {
+  "launch.json": "dbb74fa5c86ff7ddaf94f2ac1cedb9824bada9e972cf8143152ed2bff5a82835",
+  "launch.py": "d4a129be3f70be0e01d548e0daa14b2f028bcd4806d27c95706c1319f14ee72a"
+ },
+ "base_assembly": "e9eef7cc96be2e6b",
+ "base_master": "09e5de7d48fa2021fc70ddedbe7a42741482005b0a99bccd8a73af23af4ec243",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "canary": false,
+ "end": 5091,
+ "jobs": {
+  "SEG5_5052_5083-t5072-5077": {
+   "chunk": "SEG5_5052_5083",
+   "hi": 5077,
+   "home": "5090dv24",
+   "lo": 5072,
+   "settings": {
+    "5072": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5073": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5074": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5075": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5076": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5077": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ]
+   }
+  },
+  "SEG5_5052_5083-t5078-5083": {
+   "chunk": "SEG5_5052_5083",
+   "hi": 5083,
+   "home": "5090dv24",
+   "lo": 5078,
+   "settings": {
+    "5078": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5079": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5080": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5081": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5082": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5083": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ]
+   }
+  },
+  "SEG5_5084_5115-t5084-5091": {
+   "chunk": "SEG5_5084_5115",
+   "hi": 5091,
+   "home": "5090dv25",
+   "lo": 5084,
+   "settings": {
+    "5084": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5085": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5086": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5087": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5088": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5089": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5090": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ],
+    "5091": [
+     "look6",
+     false,
+     1.0,
+     "SEG5-5072-5369-1d0b74f718ad952d"
+    ]
+   }
+  }
+ },
+ "omitted_top_layer": null,
+ "patch": "launch.py",
+ "render_hosts": [
+  "5090dv22",
+  "5090dv24",
+  "5090dv25",
+  "5090dv26",
+  "5090dv27"
+ ],
+ "renderer": "10ba38339cddd3749d51b53a4c150ffe73177fc0ad3db8141b6b41f932c3465a",
+ "scene": {
+  "native_range": [
+   2492,
+   2979
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+  "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+ },
+ "start": 5072,
+ "supersedes": {},
+ "tag": "SEG5",
+ "worker": "da2c6e0bac4b5edd932e6789de2f9dd55514eea7c6812f46d7db48891b4ca131"
+}

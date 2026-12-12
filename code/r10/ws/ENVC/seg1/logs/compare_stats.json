@@ -1,0 +1,26 @@
+{
+ "S1A_f332-362": {
+  "src_mean": 67.2,
+  "new_mean": 49.8,
+  "src_top": 85.7,
+  "new_top": 57.1,
+  "src_bottom": 47.8,
+  "new_bottom": 43.2
+ },
+ "S1B_f363-404": {
+  "src_mean": 68.4,
+  "new_mean": 110.0,
+  "src_top": 108.5,
+  "new_top": 172.3,
+  "src_bottom": 35.7,
+  "new_bottom": 63.8
+ },
+ "S1C_f405-486": {
+  "src_mean": 92.8,
+  "new_mean": 75.8,
+  "src_top": 103.5,
+  "new_top": 69.5,
+  "src_bottom": 76.5,
+  "new_bottom": 81.7
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "bytes": 256436596,
+ "changed_chunks": 24,
+ "passes": {
+  "SEG2-1704-1909-51c50d8d44005b3e": "e59c44618e471586b2570c4b9a8454e812300527a098e8f67402d0a2ad66f1f6",
+  "SEG3-2815-2865-1dfe1c2486c9a105": "f8ea89894e109a83f83f4dc59748a4ee10d504b09435b1da128f6670b09a92f0",
+  "SEG5-5776-5837-7edeba2a927f9d7d": "2ba1d8035f0bca013ae67f1d9d03ee96e3316f8f1aa548972ed809deedd5e845",
+  "SEG6-5960-6059-a12bae04895db59f": "4c6171b767d7a4efb398c09d2c90dee63639a2dfe80746ffc833660b353956cd"
+ },
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-full-look7-4K60-HEVC.mp4",
+ "qa": {
+  "audio": "d107f1cf213ffc3ac2d37ce016a7e479df95647db5e9462a14bdc7f33510fb48",
+  "baseline_source_frames_in_recoded_tails": 54,
+  "different_video_packets": 473,
+  "highlights": {
+   "frames": 528,
+   "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/R10-look7-highlights-4K60.mp4",
+   "sha256": "1d63816b24d9ec89d5de20f8626c1acc3e2dd28790342281e20f56f1b3264daa",
+   "source_ranges_60fps": [
+    [
+     1684,
+     1914
+    ],
+    [
+     2800,
+     2896
+    ],
+    [
+     5756,
+     5852
+    ],
+    [
+     5960,
+     6066
+    ]
+   ]
+  },
+  "native_rendered_frames": 419,
+  "outgoing_cut_holds": [
+   {
+    "camera": "S25 exchange",
+    "tag": "SEG2",
+    "tick": 1909
+   },
+   {
+    "camera": "SEG3 C0",
+    "tag": "SEG3",
+    "tick": 2865
+   },
+   {
+    "camera": "S6 2888 Lindverne reaction",
+    "tag": "SEG5",
+    "tick": 5837
+   },
+   {
+    "camera": "S1 2980 Dracaene CU",
+    "tag": "SEG6",
+    "tick": 6059
+   }
+  ],
+  "packet_identical_outside_chunks": 6411,
+  "remote_decode": {
+   "frames": 6884,
+   "seeks": {
+    "0": "59e335b7686d23aab899b9695fcca55b",
+    "112.733334": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "114.7": "db79cd9b13e132d31b56eaf93c26d5a5",
+    "29": "e94ad096f8ead3e1a8587a6290c8956a",
+    "47": "917499b70366d4eed330339b3a8bb53e",
+    "77": "f2b458c3bbd5d064c7710a6fb5d0c8df"
+   },
+   "white_cbcr": 512,
+   "white_frames": 120,
+   "white_y": 940
+  },
+  "render_devices": [
+   [
+    "5090dv22",
+    0
+   ],
+   [
+    "5090dv22",
+    1
+   ],
+   [
+    "5090dv22",
+    2
+   ],
+   [
+    "5090dv23",
+    1
+   ],
+   [
+    "5090dv23",
+    2
+   ],
+   [
+    "5090dv23",
+    3
+   ],
+   [
+    "5090dv23",
+    4
+   ],
+   [
+    "5090dv24",
+    0
+   ],
+   [
+    "5090dv24",
+    1
+   ],
+   [
+    "5090dv24",
+    2
+   ],
+   [
+    "5090dv24",
+    4
+   ],
+   [
+    "5090dv24",
+    5
+   ],
+   [
+    "5090dv24",
+    7
+   ],
+   [
+    "5090dv25",
+    0
+   ],
+   [
+    "5090dv25",
+    1
+   ],
+   [
+    "5090dv25",
+    2
+   ],
+   [
+    "5090dv25",
+    3
+   ],
+   [
+    "5090dv25",
+    4
+   ],
+   [
+    "5090dv25",
+    5
+   ],
+   [
+    "5090dv26",
+    1
+   ],
+   [
+    "5090dv26",
+    3
+   ],
+   [
+    "5090dv27",
+    1
+   ]
+  ],
+  "unchanged_tail_psnr": {
+   "SEG2_1882_1913": {
+    "first": 1910,
+    "last": 1913,
+    "maximum_db": 54.06,
+    "minimum_db": 52.96
+   },
+   "SEG3_2864_2895": {
+    "first": 2866,
+    "last": 2895,
+    "maximum_db": 62.17,
+    "minimum_db": 57.67
+   },
+   "SEG5_5820_5851": {
+    "first": 5838,
+    "last": 5851,
+    "maximum_db": 54.1,
+    "minimum_db": 52.33
+   },
+   "SEG6_6054_6065": {
+    "first": 6060,
+    "last": 6065,
+    "maximum_db": 64.05,
+    "minimum_db": 56.95
+   }
+  },
+  "video": {
+   "avg_frame_rate": "60/1",
+   "bit_rate": "17611185",
+   "chroma_location": "left",
+   "closed_captions": 0,
+   "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+   "codec_name": "hevc",
+   "codec_tag": "0x31637668",
+   "codec_tag_string": "hvc1",
+   "codec_type": "video",
+   "coded_height": 2160,
+   "coded_width": 3840,
+   "color_primaries": "bt709",
+   "color_range": "tv",
+   "color_space": "bt709",
+   "color_transfer": "iec61966-2-1",
+   "display_aspect_ratio": "16:9",
+   "disposition": {
+    "attached_pic": 0,
+    "captions": 0,
+    "clean_effects": 0,
+    "comment": 0,
+    "default": 1,
+    "dependent": 0,
+    "descriptions": 0,
+    "dub": 0,
+    "forced": 0,
+    "hearing_impaired": 0,
+    "karaoke": 0,
+    "lyrics": 0,
+    "metadata": 0,
+    "multilayer": 0,
+    "non_diegetic": 0,
+    "original": 0,
+    "still_image": 0,
+    "timed_thumbnails": 0,
+    "visual_impaired": 0
+   },
+   "duration": "114.733333",
+   "duration_ts": 1762304,
+   "extradata_size": 2409,
+   "field_order": "progressive",
+   "film_grain": 0,
+   "has_b_frames": 0,
+   "height": 2160,
+   "id": "0x1",
+   "index": 0,
+   "level": 153,
+   "nb_frames": "6884",
+   "pix_fmt": "yuv420p10le",
+   "profile": "Main 10",
+   "r_frame_rate": "60/1",
+   "refs": 1,
+   "sample_aspect_ratio": "1:1",
+   "start_pts": 0,
+   "start_time": "0.000000",
+   "tags": {
+    "encoder": "Lavc61.3.100 libx265",
+    "handler_name": "VideoHandler",
+    "language": "und",
+    "vendor_id": "[0][0][0][0]"
+   },
+   "time_base": "1/15360",
+   "view_ids_available": "",
+   "view_pos_available": "",
+   "width": 3840
+  }
+ },
+ "recipe": "d316e0091a28149d74033a023202b92839faa75e168e2315246bdad0036796ce",
+ "sha256": "f1239fcdf4aa45a9aba2d9d9b1cd1c95d0d58724e1b031c91540f3e81c2f7724"
+}

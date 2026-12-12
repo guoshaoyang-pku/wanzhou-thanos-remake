@@ -1,0 +1,844 @@
+{
+  "source_path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+  "source_sha256": "aa43cc1fdd8e3b71596cb471fc15339fdef8c0ae14419043083106c866c7cd94",
+  "objects": [
+    {
+      "reference": "TITAN_ROOT",
+      "name": "TITAN_ROOT",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": null,
+      "parent_override": false,
+      "constraints": [],
+      "local_action": "R3 local shot TITAN_ROOT"
+    },
+    {
+      "reference": "Sketchfab_model",
+      "name": "Sketchfab_model",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_ROOT",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "root",
+      "name": "root",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Sketchfab_model",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "GLTF_SceneRootNode",
+      "name": "GLTF_SceneRootNode",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "root",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Sketchfab_model_0",
+      "name": "Sketchfab_model_0",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "GLTF_SceneRootNode",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "root_1",
+      "name": "root_1",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Sketchfab_model_0",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "GLTF_SceneRootNode_2",
+      "name": "GLTF_SceneRootNode_2",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "root_1",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "SK_M_XLG_Jim_01_Export.ao_121_3",
+      "name": "SK_M_XLG_Jim_01_Export.ao_121_3",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "GLTF_SceneRootNode_2",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "GLTF_created_0_4",
+      "name": "GLTF_created_0_4",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "SK_M_XLG_Jim_01_Export.ao_121_3",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN_RIG",
+      "name": "TITAN_RIG",
+      "type": "ARMATURE",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "GLTF_created_0_4",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": "R3 local shot TITAN_RIG"
+    },
+    {
+      "reference": "Object_10_10_correction",
+      "name": "Object_10_10_correction",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_10_10",
+      "name": "Object_10_10",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Object_10_10_correction",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_11_11_correction",
+      "name": "Object_11_11_correction",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_11_11",
+      "name": "Object_11_11",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Object_11_11_correction",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_7_7_correction",
+      "name": "Object_7_7_correction",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_7_7",
+      "name": "Object_7_7",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Object_7_7_correction",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_8_8_correction",
+      "name": "Object_8_8_correction",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_8_8",
+      "name": "Object_8_8",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Object_8_8_correction",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_9_9_correction",
+      "name": "Object_9_9_correction",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Object_9_9",
+      "name": "Object_9_9",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": "Object_9_9_correction",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.body",
+      "name": "TITAN.body",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.cuff.L",
+      "name": "TITAN.cuff.L",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.cuff.R",
+      "name": "TITAN.cuff.R",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.face",
+      "name": "TITAN.face",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.helmet",
+      "name": "TITAN.helmet",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.left_bare_forearm",
+      "name": "TITAN.left_bare_forearm",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.shell.Abdomen",
+      "name": "TITAN.shell.Abdomen",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.shell.Chest",
+      "name": "TITAN.shell.Chest",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.shell.L",
+      "name": "TITAN.shell.L",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN.shell.R",
+      "name": "TITAN.shell.R",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_RIG",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "TITAN_SWORD_GRIP",
+      "name": "TITAN_SWORD_GRIP",
+      "type": "EMPTY",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": null,
+      "parent": null,
+      "parent_override": false,
+      "constraints": [
+        [
+          "Right hand / grip center",
+          "CHILD_OF",
+          "TITAN_RIG",
+          true,
+          "hand_r_61_63"
+        ]
+      ],
+      "local_action": null
+    },
+    {
+      "reference": "Box004_Cobertor_0",
+      "name": "Box004_Cobertor_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box006_MangoMedio_0",
+      "name": "Box006_MangoMedio_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box008_MangoSuperior_0",
+      "name": "Box008_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box009_MangoLateral_0",
+      "name": "Box009_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box013_MangoSuperior_0",
+      "name": "Box013_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box014_MangoLateral_0",
+      "name": "Box014_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box017_MangoMedio_0",
+      "name": "Box017_MangoMedio_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box019_MangoSuperior_0",
+      "name": "Box019_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box020_MangoLateral_0",
+      "name": "Box020_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box024_MangoSuperior_0",
+      "name": "Box024_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box025_MangoLateral_0",
+      "name": "Box025_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box026_MangoMedio_0",
+      "name": "Box026_MangoMedio_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box027_MangoLateral_0",
+      "name": "Box027_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box028_MangoSuperior_0",
+      "name": "Box028_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box029_MangoSuperior_0",
+      "name": "Box029_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box030_MangoLateral_0",
+      "name": "Box030_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box031_MangoSuperior_0",
+      "name": "Box031_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box032_MangoLateral_0",
+      "name": "Box032_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box033_MangoMedio_0",
+      "name": "Box033_MangoMedio_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box034_MangoSuperior_0",
+      "name": "Box034_MangoSuperior_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box035_MangoLateral_0",
+      "name": "Box035_MangoLateral_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Box036_Cobertor_0",
+      "name": "Box036_Cobertor_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Cylinder001_Empunadura_0",
+      "name": "Cylinder001_Empunadura_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Line001_Sable_0",
+      "name": "Line001_Sable_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    },
+    {
+      "reference": "Line003_Sable_0",
+      "name": "Line003_Sable_0",
+      "type": "MESH",
+      "ref_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "data_lib": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+      "parent": "TITAN_SWORD_GRIP",
+      "parent_override": true,
+      "constraints": [],
+      "local_action": null
+    }
+  ],
+  "override_count": 56,
+  "root_scale": [
+    0.20319078862667084,
+    0.20319078862667084,
+    0.20319078862667084
+  ],
+  "armature_world_scale": [
+    0.02031908743083477,
+    0.02031908556818962,
+    0.020319081842899323
+  ],
+  "bone_count": 133,
+  "pose_constraint_targets": [
+    [
+      "lowerarm_l_36_34",
+      "Two hand IK",
+      "target",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "hand_l_33_35",
+      "Two hand wrist",
+      "target",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "calf_l_108_119",
+      "Foot IK (2 bone, no stretch)",
+      "target",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "calf_l_108_119",
+      "Foot IK (2 bone, no stretch)",
+      "pole_target",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "calf_r_115_126",
+      "Foot IK (2 bone, no stretch)",
+      "target",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "calf_r_115_126",
+      "Foot IK (2 bone, no stretch)",
+      "pole_target",
+      "TITAN_RIG",
+      true
+    ]
+  ],
+  "driver_targets": [
+    [
+      "pose.bones[\"C_jaw_86_104\"].rotation_euler",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"C_jaw_86_104\"].rotation_euler",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"C_jaw_86_104\"].rotation_euler",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_brow_mid_70_93\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_brow_mid_70_93\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_brow_mid_70_93\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_lip_corner_75_98\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_lip_corner_75_98\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_lip_corner_75_98\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_upper_mid_90_114\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_upper_mid_90_114\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_upper_mid_90_114\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_lower_mid_91_115\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_lower_mid_91_115\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"L_eye_lid_lower_mid_91_115\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_brow_mid_77_100\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_brow_mid_77_100\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_brow_mid_77_100\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_lip_corner_80_103\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_lip_corner_80_103\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_lip_corner_80_103\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_upper_mid_87_111\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_upper_mid_87_111\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_upper_mid_87_111\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_lower_mid_88_112\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_lower_mid_88_112\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"R_eye_lid_lower_mid_88_112\"].location",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"lowerarm_l_36_34\"].constraints[\"Two hand IK\"].influence",
+      "TITAN_RIG",
+      true
+    ],
+    [
+      "pose.bones[\"hand_l_33_35\"].constraints[\"Two hand wrist\"].influence",
+      "TITAN_RIG",
+      true
+    ]
+  ],
+  "sword_constraint_targets": [
+    [
+      "Right hand / grip center",
+      "CHILD_OF",
+      "TITAN_RIG",
+      true,
+      "hand_r_61_63"
+    ]
+  ],
+  "no_qa_camera_light": true,
+  "two_hand": 1.0
+}

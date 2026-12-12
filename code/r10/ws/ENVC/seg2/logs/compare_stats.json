@@ -1,0 +1,58 @@
+{
+ "S20_f730-760": {
+  "src_mean": 81.3,
+  "new_mean": 82.9,
+  "src_top": 96.9,
+  "new_top": 80.4,
+  "src_bottom": 66.7,
+  "new_bottom": 82.6
+ },
+ "S21_f761-778": {
+  "src_mean": 130.2,
+  "new_mean": 107.8,
+  "src_top": 171.4,
+  "new_top": 111.1,
+  "src_bottom": 87.0,
+  "new_bottom": 107.8
+ },
+ "S22_f779-795": {
+  "src_mean": 122.4,
+  "new_mean": 92.4,
+  "src_top": 167.7,
+  "new_top": 91.1,
+  "src_bottom": 70.2,
+  "new_bottom": 94.6
+ },
+ "S23_f796-835": {
+  "src_mean": 99.9,
+  "new_mean": 80.5,
+  "src_top": 149.6,
+  "new_top": 91.9,
+  "src_bottom": 54.3,
+  "new_bottom": 75.7
+ },
+ "S24_f836-851": {
+  "src_mean": 83.1,
+  "new_mean": 81.4,
+  "src_top": 133.5,
+  "new_top": 78.8,
+  "src_bottom": 41.4,
+  "new_bottom": 81.9
+ },
+ "S25_f852-954": {
+  "src_mean": 84.6,
+  "new_mean": 80.1,
+  "src_top": 111.4,
+  "new_top": 79.1,
+  "src_bottom": 60.7,
+  "new_bottom": 84.3
+ },
+ "B00_f955-989": {
+  "src_mean": 102.2,
+  "new_mean": 87.9,
+  "src_top": 151.0,
+  "new_top": 83.3,
+  "src_bottom": 52.5,
+  "new_bottom": 86.5
+ }
+}

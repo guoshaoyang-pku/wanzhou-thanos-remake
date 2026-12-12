@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 96000,
+ "audio_packets": 94,
+ "frames": 120,
+ "master": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "original_audio_packet_start": 3393,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look11/production/recoil-4K60.mp4",
+ "sha256": "331c1ce9321a6355eac701fbeb1fcee82bcf5144852eee97a0e46a34f746c3ae",
+ "source_ranges_60fps": [
+  [
+   4342,
+   4462
+  ]
+ ],
+ "verified_video_packets": 120
+}

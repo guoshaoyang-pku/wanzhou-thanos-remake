@@ -1,0 +1,21 @@
+COMPOSITOR False None
+CAM (-0.10999999940395355, -2.0999999046325684, 1.5199999809265137) 43.0 200.0 camera view [(0.5, 0.28125, -1.1944444179534912), (0.5, -0.28125, -1.1944444179534912), (-0.5, -0.28125, -1.1944444179534912), (-0.5, 0.28125, -1.1944444179534912)]
+RAY 780 22 dir (0.261, 0.951, 0.163) hit LOOK low moving dust (0.741, 1.0, 2.052) dist 3.258
+RAY 850 205 dir (0.32, 0.947, 0.012) hit LOOK low moving dust (0.937, 1.0, 1.561) dist 3.272
+RAY 800 200 dir (0.282, 0.959, 0.017) hit LOOK low moving dust (0.801, 1.0, 1.574) dist 3.232
+RAY 850 425 dir (0.318, 0.933, -0.169) hit LOOK low moving dust (0.946, 1.0, 0.96) dist 3.322
+RAY 205 220 dir (-0.219, 0.976, 0.0) hit 艾尔妲_mesh (-0.313, -1.197, 1.52) dist 0.925
+RAY 280 360 dir (-0.158, 0.98, -0.12) hit 424_Skn_L_Cape_D_01_1锤 (-0.232, -1.341, 1.427) dist 0.774
+RAY 675 340 dir (0.181, 0.978, -0.103) hit LOOK low moving dust (0.464, 1.0, 1.194) dist 3.17
+GROUND/SKY Ground and integrated ridges 38817 (120.0, 92.0, 9.234837532043457) (0.0, 0.0, 0.0) False
+LIGHT Sun through dust (8.0, 14.0, 4.0) 1.5 rot (1.3334860801696777, -1.498642099306835e-08, 2.6224465370178223)
+LIGHT Face read (-2.0, -4.0, 4.0) 170.0 rot (1.0625293254852295, 9.992263905189702e-09, -0.3805064558982849)
+LIGHT Sun edge (4.0, 4.0, 4.0) 1150.0 rot (1.0831800699234009, -3.422321981361165e-08, 2.356194496154785)
+GROUND/SKY LOOK distant sky wall 4 (170.0, 52.0, 0.0) (0.0, 92.0, 14.0) False
+LIGHT LOOK small fire (5.400000095367432, 9.600000381469727, 0.6148578524589539) 8.0 rot (0.0, 0.0, 0.0)
+LIGHT LOOK small fire.001 (-4.199999809265137, 11.399999618530273, 2.092047929763794) 8.0 rot (0.0, 0.0, 0.0)
+LIGHT LOOK small fire.002 (7.300000190734863, 15.0, 1.2890198230743408) 8.0 rot (0.0, 0.0, 0.0)
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOK/A3_look_v3.blend"
+
+Blender quit

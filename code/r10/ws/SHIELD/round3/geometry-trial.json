@@ -1,0 +1,753 @@
+{
+ "summary": {
+  "frames": 19,
+  "camera_mismatch": 0,
+  "collision_frames": {
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 9,
+   "titan_grip": 19
+  },
+  "minimum_z_m": {
+   "hero_min_z": 0.0029998121317476034,
+   "shield_min_z": 0.005000026896595955,
+   "titan_min_z": 0.00976965669542551,
+   "sword_min_z": 0.01200007926672697
+  },
+  "nine_anchor_distances_m": {
+   "1020": [
+    9.985294309444726e-05,
+    0.0
+   ],
+   "1095": [
+    9.89574400591664e-05,
+    0.0
+   ],
+   "1130": [
+    9.928849613061175e-05,
+    0.0
+   ],
+   "1232": [
+    9.826898894971237e-05,
+    0.0
+   ],
+   "1260": [
+    9.952512482414022e-05,
+    0.0
+   ],
+   "1262": [
+    9.88223691820167e-05,
+    0.0
+   ]
+  },
+  "max_contact_anchor_sword_distance_m": 9.985294309444726e-05,
+  "max_sword_center_error_m": 6.419616707723741e-07,
+  "link": {
+   "rig_override": "TITAN_RIG",
+   "rig_data_library": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/TITAN/round2/TITAN_rigged.blend",
+   "root_override": "TITAN_ROOT",
+   "sword_override": "TITAN_SWORD_GRIP",
+   "sword_constraint_target_is_override": true,
+   "linked_asset_meshes": 34,
+   "qa_cam_lights": []
+  }
+ },
+ "frames": {
+  "994": {
+   "camera": "B00",
+   "expected_camera": "B00",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 215,
+   "hero_min_z": 0.059052154421806335,
+   "titan_min_z": 0.35911211371421814,
+   "sword_min_z": 0.8038540482521057,
+   "shield_min_z": 0.9550634622573853,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0008987865876406431,
+   "anchor_shield_distance_m": 3.44844651222229,
+   "sword_center_error_m": 3.4240261593687705e-07,
+   "shield_front_camera_dot": -0.9929815488867462,
+   "hero_head_uv": [
+    -0.036313340067863464,
+    1.0050428099930286,
+    3.949463367462158
+   ],
+   "titan_head_uv": [
+    0.5085226893424988,
+    0.06321179866790771,
+    3.3280701637268066
+   ],
+   "body_parts": {}
+  },
+  "1006": {
+   "camera": "B01",
+   "expected_camera": "B01",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 785,
+   "hero_min_z": 0.04581727087497711,
+   "titan_min_z": 0.9871078729629517,
+   "sword_min_z": 3.3794565200805664,
+   "shield_min_z": 0.9403070211410522,
+   "contact": false,
+   "anchor_sword_distance_m": 1.150734543800354,
+   "anchor_shield_distance_m": 5.933347225189209,
+   "sword_center_error_m": 2.980232238769531e-07,
+   "shield_front_camera_dot": -0.8595279413275421,
+   "hero_head_uv": [
+    -1.6103225946426392,
+    0.5061920881271362,
+    1.3591959476470947
+   ],
+   "titan_head_uv": [
+    0.5348443388938904,
+    0.04301750659942627,
+    4.228683948516846
+   ],
+   "body_parts": {}
+  },
+  "1014": {
+   "camera": "B02",
+   "expected_camera": "B02",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 748,
+   "hero_min_z": 0.40636318922042847,
+   "titan_min_z": 0.208346888422966,
+   "sword_min_z": 1.2682194709777832,
+   "shield_min_z": 0.9157662987709045,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0009006350883282721,
+   "anchor_shield_distance_m": 0.8857913017272949,
+   "sword_center_error_m": 2.4027400458748785e-07,
+   "shield_front_camera_dot": -0.8646959201432765,
+   "hero_head_uv": [
+    0.28198230266571045,
+    0.25747936964035034,
+    2.493429183959961
+   ],
+   "titan_head_uv": [
+    0.616240382194519,
+    -0.12822401523590088,
+    4.552381992340088
+   ],
+   "body_parts": {}
+  },
+  "1020": {
+   "camera": "B03",
+   "expected_camera": "B03",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 17,
+   "titan_grip": 845,
+   "hero_min_z": 0.006354853510856628,
+   "titan_min_z": 0.013362779282033443,
+   "sword_min_z": 0.6917070150375366,
+   "shield_min_z": 0.022899452596902847,
+   "contact": true,
+   "anchor_sword_distance_m": 9.985294309444726e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 3.272323497533463e-07,
+   "shield_front_camera_dot": -0.9473077608272433,
+   "hero_head_uv": [
+    0.39309102296829224,
+    0.5506411194801331,
+    2.3598392009735107
+   ],
+   "titan_head_uv": [
+    0.5283290147781372,
+    -0.16537487506866455,
+    4.113859176635742
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     14
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     3
+    ]
+   }
+  },
+  "1052": {
+   "camera": "B03",
+   "expected_camera": "B03",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 33,
+   "titan_grip": 879,
+   "hero_min_z": 0.0063431463204324245,
+   "titan_min_z": 0.00976965669542551,
+   "sword_min_z": 0.7310765981674194,
+   "shield_min_z": 0.060812562704086304,
+   "contact": true,
+   "anchor_sword_distance_m": 9.982560732169077e-05,
+   "anchor_shield_distance_m": 8.429369557916289e-08,
+   "sword_center_error_m": 2.476687750010887e-07,
+   "shield_front_camera_dot": -0.9496896527707577,
+   "hero_head_uv": [
+    0.46603885293006897,
+    0.5381939709186554,
+    2.3624918460845947
+   ],
+   "titan_head_uv": [
+    0.6032421588897705,
+    -0.15747785568237305,
+    4.079359531402588
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     24
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     9
+    ]
+   }
+  },
+  "1095": {
+   "camera": "B04",
+   "expected_camera": "B04",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 217,
+   "hero_min_z": 0.004843316972255707,
+   "titan_min_z": 0.05534380301833153,
+   "sword_min_z": 0.5835490822792053,
+   "shield_min_z": 0.06165279075503349,
+   "contact": true,
+   "anchor_sword_distance_m": 9.89574400591664e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 2.9200193199910854e-07,
+   "shield_front_camera_dot": 0.3954445794224739,
+   "hero_head_uv": [
+    0.706223726272583,
+    0.25178980827331543,
+    1.731273889541626
+   ],
+   "titan_head_uv": [
+    8.180191993713379,
+    -59.477569580078125,
+    -0.019473642110824585
+   ],
+   "body_parts": {}
+  },
+  "1108": {
+   "camera": "B05",
+   "expected_camera": "B05",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 1562,
+   "hero_min_z": 0.0031808505300432444,
+   "titan_min_z": 0.05583551153540611,
+   "sword_min_z": 1.2688217163085938,
+   "shield_min_z": 0.2197517603635788,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0008984534069895744,
+   "anchor_shield_distance_m": 2.0411481857299805,
+   "sword_center_error_m": 5.127385417844431e-07,
+   "shield_front_camera_dot": 0.6623555384576321,
+   "hero_head_uv": [
+    0.6072685122489929,
+    0.48729366064071655,
+    2.1349079608917236
+   ],
+   "titan_head_uv": [
+    -0.3915577232837677,
+    -1.057736873626709,
+    2.0229082107543945
+   ],
+   "body_parts": {}
+  },
+  "1130": {
+   "camera": "B06",
+   "expected_camera": "B06",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 43,
+   "titan_grip": 860,
+   "hero_min_z": 0.0069699957966804504,
+   "titan_min_z": 0.023121975362300873,
+   "sword_min_z": 0.6248475909233093,
+   "shield_min_z": 0.00625753216445446,
+   "contact": true,
+   "anchor_sword_distance_m": 9.928849613061175e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 4.974064746640479e-07,
+   "shield_front_camera_dot": -0.9866643804125488,
+   "hero_head_uv": [
+    0.41220536828041077,
+    0.8875830620527267,
+    0.7902038097381592
+   ],
+   "titan_head_uv": [
+    0.5161629915237427,
+    -0.16987395286560059,
+    2.5759263038635254
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     26
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     17
+    ]
+   }
+  },
+  "1135": {
+   "camera": "B06",
+   "expected_camera": "B06",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 263,
+   "hero_min_z": 0.006790269631892443,
+   "titan_min_z": 0.02727392315864563,
+   "sword_min_z": 1.6520538330078125,
+   "shield_min_z": 0.06434451788663864,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0005302756908349693,
+   "anchor_shield_distance_m": 2.4433352947235107,
+   "sword_center_error_m": 5.364418029785156e-07,
+   "shield_front_camera_dot": -0.9899162763376808,
+   "hero_head_uv": [
+    0.4259757101535797,
+    0.7025749981403351,
+    0.7070165872573853
+   ],
+   "titan_head_uv": [
+    0.6213809847831726,
+    -0.21626651287078857,
+    3.1432347297668457
+   ],
+   "body_parts": {}
+  },
+  "1160": {
+   "camera": "B07",
+   "expected_camera": "B07",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 4,
+   "titan_grip": 806,
+   "hero_min_z": 0.006785383448004723,
+   "titan_min_z": 0.10384485870599747,
+   "sword_min_z": 1.2226394414901733,
+   "shield_min_z": 0.13392126560211182,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0008993805968202651,
+   "anchor_shield_distance_m": 1.6086431741714478,
+   "sword_center_error_m": 6.419616707723741e-07,
+   "shield_front_camera_dot": -0.7369711473584175,
+   "hero_head_uv": [
+    0.3860207200050354,
+    0.651524007320404,
+    6.591322422027588
+   ],
+   "titan_head_uv": [
+    0.5923739075660706,
+    0.22093623876571655,
+    7.05871057510376
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     4
+    ]
+   }
+  },
+  "1175": {
+   "camera": "B08",
+   "expected_camera": "B08",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 270,
+   "titan_grip": 1488,
+   "hero_min_z": 0.006951507180929184,
+   "titan_min_z": 0.09212551265954971,
+   "sword_min_z": 1.2512496709823608,
+   "shield_min_z": 0.08625509589910507,
+   "contact": false,
+   "anchor_sword_distance_m": 0.00090087263379246,
+   "anchor_shield_distance_m": 0.7397708892822266,
+   "sword_center_error_m": 3.2098083538618706e-07,
+   "shield_front_camera_dot": 0.4381791679188609,
+   "hero_head_uv": [
+    0.26525601744651794,
+    0.38253074884414673,
+    1.4757676124572754
+   ],
+   "titan_head_uv": [
+    -0.8516887426376343,
+    2.802340030670166,
+    -0.7210145592689514
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     96
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     92
+    ],
+    "TITAN.shell.Chest": [
+     0,
+     0,
+     82
+    ]
+   }
+  },
+  "1203": {
+   "camera": "B09",
+   "expected_camera": "B09",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 764,
+   "hero_min_z": 0.005739953834563494,
+   "titan_min_z": 0.020137378945946693,
+   "sword_min_z": 0.7897223830223083,
+   "shield_min_z": 0.016569428145885468,
+   "contact": false,
+   "anchor_sword_distance_m": 0.03542089834809303,
+   "anchor_shield_distance_m": 0.12307515740394592,
+   "sword_center_error_m": 2.4755668231600746e-07,
+   "shield_front_camera_dot": -0.26598762907087803,
+   "hero_head_uv": [
+    -0.7815677523612976,
+    0.7939416915178299,
+    0.928680419921875
+   ],
+   "titan_head_uv": [
+    0.4475092589855194,
+    0.16128146648406982,
+    2.71940541267395
+   ],
+   "body_parts": {}
+  },
+  "1232": {
+   "camera": "B10",
+   "expected_camera": "B10",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 412,
+   "titan_grip": 2451,
+   "hero_min_z": 0.0029998121317476034,
+   "titan_min_z": 0.05195672810077667,
+   "sword_min_z": 0.6587914228439331,
+   "shield_min_z": 0.018557269126176834,
+   "contact": true,
+   "anchor_sword_distance_m": 9.826898894971237e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 1.9715903136729064e-07,
+   "shield_front_camera_dot": 0.3649105140939355,
+   "hero_head_uv": [
+    -0.009905656799674034,
+    2.720784902572632,
+    1.0021401643753052
+   ],
+   "titan_head_uv": [
+    0.0688139945268631,
+    -0.3938676118850708,
+    -0.4703570604324341
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     112
+    ],
+    "TITAN.cuff.L": [
+     0,
+     0,
+     103
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     65
+    ],
+    "TITAN.left_bare_forearm": [
+     0,
+     0,
+     132
+    ]
+   }
+  },
+  "1249": {
+   "camera": "B11",
+   "expected_camera": "B11",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 793,
+   "hero_min_z": 0.0029999606776982546,
+   "titan_min_z": 0.047622282058000565,
+   "sword_min_z": 2.119058847427368,
+   "shield_min_z": 0.04165200889110565,
+   "contact": false,
+   "anchor_sword_distance_m": 0.19256839156150818,
+   "anchor_shield_distance_m": 3.2750368118286133,
+   "sword_center_error_m": 5.462855929083633e-07,
+   "shield_front_camera_dot": 0.16065024584531784,
+   "hero_head_uv": [
+    0.44909927248954773,
+    0.8401169329881668,
+    4.412563800811768
+   ],
+   "titan_head_uv": [
+    0.6574612855911255,
+    -0.04763460159301758,
+    4.225808620452881
+   ],
+   "body_parts": {}
+  },
+  "1260": {
+   "camera": "B11",
+   "expected_camera": "B11",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 33,
+   "titan_grip": 865,
+   "hero_min_z": 0.002999878954142332,
+   "titan_min_z": 0.031516313552856445,
+   "sword_min_z": 0.6941030621528625,
+   "shield_min_z": 0.030140088871121407,
+   "contact": true,
+   "anchor_sword_distance_m": 9.952512482414022e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 3.129243850708008e-07,
+   "shield_front_camera_dot": 0.12113613169640303,
+   "hero_head_uv": [
+    0.23842380940914154,
+    1.1692505180835724,
+    3.9933388233184814
+   ],
+   "titan_head_uv": [
+    0.44638699293136597,
+    0.48262566328048706,
+    4.692063331604004
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     26
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     7
+    ]
+   }
+  },
+  "1262": {
+   "camera": "B12",
+   "expected_camera": "B12",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 45,
+   "titan_grip": 843,
+   "hero_min_z": 0.002999835181981325,
+   "titan_min_z": 0.03358712047338486,
+   "sword_min_z": 0.6235345005989075,
+   "shield_min_z": 0.005000026896595955,
+   "contact": true,
+   "anchor_sword_distance_m": 9.88223691820167e-05,
+   "anchor_shield_distance_m": 0.0,
+   "sword_center_error_m": 2.9950963321688443e-07,
+   "shield_front_camera_dot": -0.4670732319355011,
+   "hero_head_uv": [
+    0.4767768085002899,
+    0.6971423029899597,
+    8.314988136291504
+   ],
+   "titan_head_uv": [
+    0.5991237759590149,
+    0.3239060640335083,
+    7.927280902862549
+   ],
+   "body_parts": {
+    "TITAN.body": [
+     0,
+     0,
+     22
+    ],
+    "TITAN.cuff.R": [
+     0,
+     0,
+     23
+    ]
+   }
+  },
+  "1276": {
+   "camera": "B12",
+   "expected_camera": "B12",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 211,
+   "hero_min_z": 0.11813491582870483,
+   "titan_min_z": 0.2212897688150406,
+   "sword_min_z": 0.01200007926672697,
+   "shield_min_z": 0.3181248903274536,
+   "contact": false,
+   "anchor_sword_distance_m": 0.20566913485527039,
+   "anchor_shield_distance_m": 1.4806420803070068,
+   "sword_center_error_m": 1.3328003749250113e-07,
+   "shield_front_camera_dot": 0.5381150171160698,
+   "hero_head_uv": [
+    0.37554651498794556,
+    0.7511596828699112,
+    8.315393447875977
+   ],
+   "titan_head_uv": [
+    0.6214796304702759,
+    0.3877919316291809,
+    7.808909893035889
+   ],
+   "body_parts": {}
+  },
+  "1313": {
+   "camera": "B13",
+   "expected_camera": "B13",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 0,
+   "titan_grip": 215,
+   "hero_min_z": 0.11886781454086304,
+   "titan_min_z": 0.22488351166248322,
+   "sword_min_z": 0.05669891834259033,
+   "shield_min_z": 0.3181248903274536,
+   "contact": false,
+   "anchor_sword_distance_m": 0.0008995188982225955,
+   "anchor_shield_distance_m": 2.326274871826172,
+   "sword_center_error_m": 2.2302015940987714e-07,
+   "shield_front_camera_dot": 0.7813946232199669,
+   "hero_head_uv": [
+    0.4691449701786041,
+    0.32591962814331055,
+    2.232450008392334
+   ],
+   "titan_head_uv": [
+    -6.537959098815918,
+    -6.023857116699219,
+    0.4647848308086395
+   ],
+   "body_parts": {}
+  },
+  "1360": {
+   "camera": "B14",
+   "expected_camera": "B14",
+   "hero_shield": 0,
+   "hero_sword": 0,
+   "shield_sword": 0,
+   "titan_shield": 0,
+   "titan_hero": 0,
+   "titan_blade": 11,
+   "titan_grip": 845,
+   "hero_min_z": 0.11912903934717178,
+   "titan_min_z": 0.15576200187206268,
+   "sword_min_z": 2.5204262733459473,
+   "shield_min_z": 0.3181248903274536,
+   "contact": false,
+   "anchor_sword_distance_m": 1.189417839050293,
+   "anchor_shield_distance_m": 4.583529472351074,
+   "sword_center_error_m": 8.429369702178807e-08,
+   "shield_front_camera_dot": -0.065753523260355,
+   "hero_head_uv": [
+    -0.49565985798835754,
+    0.9259973913431168,
+    1.7027391195297241
+   ],
+   "titan_head_uv": [
+    0.5388298034667969,
+    -0.11297404766082764,
+    3.566586494445801
+   ],
+   "body_parts": {
+    "TITAN.cuff.R": [
+     0,
+     0,
+     11
+    ]
+   }
+  }
+ }
+}

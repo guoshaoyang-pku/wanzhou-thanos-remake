@@ -1,0 +1,211 @@
+{
+ "tag": "SEG1",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/SEG1_in.blend",
+ "range": [
+  332,
+  486
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SEG1.json",
+ "shots": [
+  {
+   "idx": 4,
+   "start": 363,
+   "end": 404,
+   "calib": 383,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      0.1494,
+      0.1666,
+      0.1943
+     ],
+     "contrast": 0.8,
+     "sunglow": 0.34,
+     "ghosts": 0
+    },
+    "light": {
+     "sun_screen": [
+      0.4,
+      0.95
+     ],
+     "titan_key_strength": 35.0,
+     "fog_density": 0.0004
+    }
+   }
+  },
+  {
+   "idx": 5,
+   "start": 405,
+   "end": 480,
+   "calib": 442,
+   "ov": {
+    "grade": {
+     "cool": 1.0,
+     "cool_rgb": [
+      1.0545,
+      1.176,
+      1.3716
+     ],
+     "contrast": 0.89,
+     "sunglow": 0.0,
+     "beams": 0,
+     "ghosts": 0
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  370,
+  395,
+  420,
+  442,
+  465
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh",
+   "林德薇恩_mesh",
+   "艾尔妲_mesh"
+  ],
+  "lref": {
+   "363": 1.0,
+   "405": 0.8037
+  },
+  "lref_mul": {}
+ },
+ "set": [],
+ "grade_bypass": [],
+ "gain_keys": [
+  {
+   "shot": 4,
+   "keys": [
+    [
+     370,
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    [
+     395,
+     [
+      0.72,
+      0.72,
+      0.72
+     ]
+    ]
+   ]
+  },
+  {
+   "shot": 5,
+   "keys": [
+    [
+     420,
+     [
+      2.15,
+      2.0,
+      1.85
+     ]
+    ],
+    [
+     442,
+     [
+      1.7,
+      1.6,
+      1.5
+     ]
+    ],
+    [
+     465,
+     [
+      0.55,
+      0.55,
+      0.54
+     ]
+    ]
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "path": "bpy.data.materials['ENVC distance layered dust air'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.35
+  },
+  {
+   "path": "bpy.data.materials['ENVC low moving dust belt'].node_tree.nodes['Math.013'].inputs[1].default_value",
+   "keys": 0,
+   "mul": 0.4
+  }
+ ],
+ "light": [
+  {
+   "start": 363,
+   "end": 404,
+   "calib": 383,
+   "camera": "S1B low tracking",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 5.916,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.4,
+    0.95
+   ],
+   "fog": 0.0004,
+   "rot_p90": 0.0,
+   "pan_p90": 0.0787,
+   "fast": true
+  },
+  {
+   "start": 405,
+   "end": 480,
+   "calib": 442,
+   "camera": "S1C tilt / orbit / whip",
+   "face_frac": 0.072,
+   "closeup": true,
+   "titan": false,
+   "focus": "EPIC_eye_林德薇恩_mesh",
+   "dist": 1.962,
+   "fstop": 6.67,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.001,
+   "rot_p90": 7.21,
+   "pan_p90": 0.2101,
+   "fast": true
+  }
+ ],
+ "cool": 1.0,
+ "grade": [
+  {
+   "start": 363,
+   "calib": 383,
+   "strength": 0.8,
+   "contrast": 0.8
+  },
+  {
+   "start": 405,
+   "calib": 442,
+   "strength": 0.7,
+   "contrast": 0.89
+  }
+ ],
+ "fast_shots": [
+  363,
+  405
+ ],
+ "fx_lights_volume_scaled": [
+  "ENVC cool overhead sky bounce"
+ ],
+ "extra_lights": [
+  "EPIC_xl_thanos_face_s4"
+ ],
+ "build_s": 54.4
+}

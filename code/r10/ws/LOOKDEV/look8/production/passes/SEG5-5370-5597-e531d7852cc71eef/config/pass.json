@@ -1,0 +1,1662 @@
+{
+ "assets": {
+  "clash.py": "e876248f4a1c4e144e6d27ea4ccba4ba1118910f05b89b1b099548e12e967220",
+  "poses.json": "766268420a24125edb920a677350b0770354f89c01a73537b98dbcd75ab919e3"
+ },
+ "base_master": "f1239fcdf4aa45a9aba2d9d9b1cd1c95d0d58724e1b031c91540f3e81c2f7724",
+ "base_recipe": "2391f9fdc86c6ce9a2901aa33e24246d70448f995ce71ff00f3bbfeaea4d00b1",
+ "end": 5597,
+ "jobs": {
+  "SEG5_5340_5371-t5370-5371": {
+   "chunk": "SEG5_5340_5371",
+   "hi": 5371,
+   "home": "5090dv22",
+   "host": "5090dv22",
+   "lo": 5370,
+   "settings": {
+    "5370": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5371": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5372_5403-t5372-5379": {
+   "chunk": "SEG5_5372_5403",
+   "hi": 5379,
+   "home": "5090dv23",
+   "host": "5090dv23",
+   "lo": 5372,
+   "settings": {
+    "5372": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5373": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5374": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5375": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5376": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5377": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5378": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5379": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5372_5403-t5380-5387": {
+   "chunk": "SEG5_5372_5403",
+   "hi": 5387,
+   "home": "5090dv23",
+   "host": "5090dv23",
+   "lo": 5380,
+   "settings": {
+    "5380": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5381": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5382": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5383": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5384": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5385": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5386": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5387": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5372_5403-t5388-5395": {
+   "chunk": "SEG5_5372_5403",
+   "hi": 5395,
+   "home": "5090dv23",
+   "host": "5090dv24",
+   "lo": 5388,
+   "settings": {
+    "5388": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5389": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5390": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5391": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5392": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5393": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5394": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5395": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5372_5403-t5396-5403": {
+   "chunk": "SEG5_5372_5403",
+   "hi": 5403,
+   "home": "5090dv23",
+   "host": "5090dv25",
+   "lo": 5396,
+   "settings": {
+    "5396": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5397": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5398": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5399": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5400": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5401": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5402": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5403": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5404_5435-t5404-5411": {
+   "chunk": "SEG5_5404_5435",
+   "hi": 5411,
+   "home": "5090dv23",
+   "host": "5090dv22",
+   "lo": 5404,
+   "settings": {
+    "5404": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5405": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5406": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5407": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5408": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5409": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5410": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5411": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5404_5435-t5412-5419": {
+   "chunk": "SEG5_5404_5435",
+   "hi": 5419,
+   "home": "5090dv23",
+   "host": "5090dv24",
+   "lo": 5412,
+   "settings": {
+    "5412": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5413": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5414": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5415": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5416": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5417": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5418": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5419": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5404_5435-t5420-5427": {
+   "chunk": "SEG5_5404_5435",
+   "hi": 5427,
+   "home": "5090dv23",
+   "host": "5090dv25",
+   "lo": 5420,
+   "settings": {
+    "5420": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5421": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5422": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5423": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5424": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5425": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5426": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5427": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5404_5435-t5428-5435": {
+   "chunk": "SEG5_5404_5435",
+   "hi": 5435,
+   "home": "5090dv23",
+   "host": "5090dv22",
+   "lo": 5428,
+   "settings": {
+    "5428": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5429": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5430": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5431": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5432": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5433": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5434": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5435": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5436_5467-t5436-5443": {
+   "chunk": "SEG5_5436_5467",
+   "hi": 5443,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5436,
+   "settings": {
+    "5436": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5437": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5438": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5439": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5440": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5441": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5442": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5443": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5436_5467-t5444-5451": {
+   "chunk": "SEG5_5436_5467",
+   "hi": 5451,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5444,
+   "settings": {
+    "5444": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5445": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5446": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5447": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5448": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5449": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5450": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5451": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5436_5467-t5452-5459": {
+   "chunk": "SEG5_5436_5467",
+   "hi": 5459,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5452,
+   "settings": {
+    "5452": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5453": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5454": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5455": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5456": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5457": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5458": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5459": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5436_5467-t5460-5467": {
+   "chunk": "SEG5_5436_5467",
+   "hi": 5467,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5460,
+   "settings": {
+    "5460": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5461": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5462": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5463": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5464": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5465": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5466": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5467": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5468_5499-t5468-5475": {
+   "chunk": "SEG5_5468_5499",
+   "hi": 5475,
+   "home": "5090dv27",
+   "host": "5090dv27",
+   "lo": 5468,
+   "settings": {
+    "5468": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5469": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5470": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5471": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5472": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5473": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5474": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5475": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5468_5499-t5476-5483": {
+   "chunk": "SEG5_5468_5499",
+   "hi": 5483,
+   "home": "5090dv27",
+   "host": "5090dv27",
+   "lo": 5476,
+   "settings": {
+    "5476": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5477": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5478": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5479": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5480": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5481": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5482": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5483": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5468_5499-t5484-5491": {
+   "chunk": "SEG5_5468_5499",
+   "hi": 5491,
+   "home": "5090dv27",
+   "host": "5090dv27",
+   "lo": 5484,
+   "settings": {
+    "5484": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5485": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5486": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5487": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5488": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5489": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5490": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5491": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5468_5499-t5492-5499": {
+   "chunk": "SEG5_5468_5499",
+   "hi": 5499,
+   "home": "5090dv27",
+   "host": "5090dv24",
+   "lo": 5492,
+   "settings": {
+    "5492": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5493": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5494": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5495": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5496": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5497": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5498": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5499": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5500_5531-t5500-5507": {
+   "chunk": "SEG5_5500_5531",
+   "hi": 5507,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5500,
+   "settings": {
+    "5500": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5501": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5502": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5503": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5504": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5505": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5506": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5507": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5500_5531-t5508-5515": {
+   "chunk": "SEG5_5500_5531",
+   "hi": 5515,
+   "home": "5090dv25",
+   "host": "5090dv22",
+   "lo": 5508,
+   "settings": {
+    "5508": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5509": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5510": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5511": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5512": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5513": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5514": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5515": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5500_5531-t5516-5523": {
+   "chunk": "SEG5_5500_5531",
+   "hi": 5523,
+   "home": "5090dv25",
+   "host": "5090dv24",
+   "lo": 5516,
+   "settings": {
+    "5516": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5517": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5518": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5519": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5520": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5521": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5522": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5523": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5500_5531-t5524-5531": {
+   "chunk": "SEG5_5500_5531",
+   "hi": 5531,
+   "home": "5090dv25",
+   "host": "5090dv22",
+   "lo": 5524,
+   "settings": {
+    "5524": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5525": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5526": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5527": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5528": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5529": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5530": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5531": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5532_5563-t5532-5539": {
+   "chunk": "SEG5_5532_5563",
+   "hi": 5539,
+   "home": "5090dv25",
+   "host": "5090dv24",
+   "lo": 5532,
+   "settings": {
+    "5532": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5533": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5534": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5535": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5536": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5537": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5538": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5539": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5532_5563-t5540-5547": {
+   "chunk": "SEG5_5532_5563",
+   "hi": 5547,
+   "home": "5090dv25",
+   "host": "5090dv22",
+   "lo": 5540,
+   "settings": {
+    "5540": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5541": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5542": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5543": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5544": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5545": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5546": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5547": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5532_5563-t5548-5555": {
+   "chunk": "SEG5_5532_5563",
+   "hi": 5555,
+   "home": "5090dv25",
+   "host": "5090dv24",
+   "lo": 5548,
+   "settings": {
+    "5548": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5549": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5550": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5551": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5552": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5553": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5554": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5555": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5532_5563-t5556-5563": {
+   "chunk": "SEG5_5532_5563",
+   "hi": 5563,
+   "home": "5090dv25",
+   "host": "5090dv22",
+   "lo": 5556,
+   "settings": {
+    "5556": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5557": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5558": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5559": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5560": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5561": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5562": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5563": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5564_5595-t5564-5571": {
+   "chunk": "SEG5_5564_5595",
+   "hi": 5571,
+   "home": "5090dv25",
+   "host": "5090dv24",
+   "lo": 5564,
+   "settings": {
+    "5564": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5565": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5566": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5567": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5568": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5569": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5570": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5571": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5564_5595-t5572-5579": {
+   "chunk": "SEG5_5564_5595",
+   "hi": 5579,
+   "home": "5090dv25",
+   "host": "5090dv25",
+   "lo": 5572,
+   "settings": {
+    "5572": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5573": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5574": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5575": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5576": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5577": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5578": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5579": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5564_5595-t5580-5587": {
+   "chunk": "SEG5_5564_5595",
+   "hi": 5587,
+   "home": "5090dv25",
+   "host": "5090dv22",
+   "lo": 5580,
+   "settings": {
+    "5580": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5581": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5582": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5583": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5584": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5585": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5586": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5587": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5564_5595-t5588-5595": {
+   "chunk": "SEG5_5564_5595",
+   "hi": 5595,
+   "home": "5090dv25",
+   "host": "5090dv23",
+   "lo": 5588,
+   "settings": {
+    "5588": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5589": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5590": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5591": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5592": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5593": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5594": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5595": [
+     "look6",
+     false,
+     1.0,
+     null
+    ]
+   }
+  },
+  "SEG5_5596_5627-t5596-5597": {
+   "chunk": "SEG5_5596_5627",
+   "hi": 5597,
+   "home": "5090dv24",
+   "host": "5090dv24",
+   "lo": 5596,
+   "settings": {
+    "5596": [
+     "look6",
+     false,
+     1.0,
+     null
+    ],
+    "5597": [
+     "look6",
+     true,
+     1.0,
+     null
+    ]
+   }
+  }
+ },
+ "patch": "clash.py",
+ "renderer": "533dc81f248d5aade76cb9568ba86af1d8e502e6d7a7340461a9f35c59247d00",
+ "scene": {
+  "native_range": [
+   2492,
+   2979
+  ],
+  "remote": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/look4-4k-catalog/scenes/SEG5-218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3.blend",
+  "sha256": "218a59d1c727a0f8ef7b36120ec465f0d3d24069decb5eb0510df0ca3f5886e3"
+ },
+ "start": 5370,
+ "tag": "SEG5",
+ "worker": "2f5ec6965667d903e1c723c703e37a2685fb3068dd23d9c034d6144b7ca5fad2"
+}

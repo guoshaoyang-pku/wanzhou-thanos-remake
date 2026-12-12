@@ -1,0 +1,537 @@
+{
+  "A3": {
+    "local_frame": 38,
+    "full_frame": 191,
+    "seconds": 6.367,
+    "inputs": {
+      "reference": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/lighting/_src/s_0191.png",
+      "look2": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look2b/A3/f_0038.png",
+      "preview": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/wanzhou-highlight/preview/A3/f_0038.png"
+    },
+    "delivered_RGB_MAD": {
+      "190": 5.73,
+      "191": 2.3,
+      "192": 3.21
+    },
+    "regions": {
+      "发丝": {
+        "reference_box": [
+          28,
+          52,
+          60,
+          78
+        ],
+        "render_box": [
+          44,
+          53,
+          75,
+          75
+        ],
+        "values": {
+          "reference": {
+            "Y50": 129.7,
+            "Y90": 135.1,
+            "spread_90_10": 13.1,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              126.3,
+              128.1,
+              139.9
+            ]
+          },
+          "look2": {
+            "Y50": 212.8,
+            "Y90": 215.1,
+            "spread_90_10": 11.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              199.4,
+              200.9,
+              204.2
+            ]
+          },
+          "preview": {
+            "Y50": 173.8,
+            "Y90": 177.0,
+            "spread_90_10": 22.4,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              159.2,
+              163.6,
+              170.5
+            ]
+          }
+        }
+      },
+      "脸颊": {
+        "reference_box": [
+          91,
+          115,
+          107,
+          129
+        ],
+        "render_box": [
+          86,
+          102,
+          101,
+          116
+        ],
+        "values": {
+          "reference": {
+            "Y50": 223.0,
+            "Y90": 224.2,
+            "spread_90_10": 4.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              236.8,
+              218.1,
+              198.9
+            ]
+          },
+          "look2": {
+            "Y50": 210.7,
+            "Y90": 210.8,
+            "spread_90_10": 0.3,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              218.6,
+              209.0,
+              203.0
+            ]
+          },
+          "preview": {
+            "Y50": 194.5,
+            "Y90": 195.8,
+            "spread_90_10": 2.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              207.6,
+              191.5,
+              182.4
+            ]
+          }
+        }
+      }
+    },
+    "background_box": [
+      196,
+      110,
+      230,
+      137
+    ],
+    "background": {
+      "look2": {
+        "Y50": 66.3,
+        "Y90": 72.1,
+        "spread_90_10": 9.4,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          74.0,
+          65.4,
+          55.8
+        ]
+      },
+      "preview": {
+        "Y50": 66.3,
+        "Y90": 72.1,
+        "spread_90_10": 9.4,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          74.0,
+          65.4,
+          55.8
+        ]
+      },
+      "mean_absolute_luma_change": 0.02
+    }
+  },
+  "SHIELD": {
+    "local_frame": 1312,
+    "full_frame": 1312,
+    "seconds": 43.733,
+    "inputs": {
+      "reference": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/lighting/src/src_1312.png",
+      "look2": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look2b/SHIELD/f_1312.png",
+      "preview": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/wanzhou-highlight/preview/SHIELD/f_1312.png"
+    },
+    "delivered_RGB_MAD": {
+      "1311": 9.12,
+      "1312": 1.79,
+      "1313": 9.14
+    },
+    "regions": {
+      "刘海": {
+        "reference_box": [
+          140,
+          68,
+          177,
+          98
+        ],
+        "render_box": [
+          165,
+          64,
+          204,
+          94
+        ],
+        "values": {
+          "reference": {
+            "Y50": 217.2,
+            "Y90": 226.3,
+            "spread_90_10": 58.8,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              212.1,
+              205.2,
+              203.9
+            ]
+          },
+          "look2": {
+            "Y50": 250.1,
+            "Y90": 251.9,
+            "spread_90_10": 38.4,
+            "pct_Y245": 84.5,
+            "mean_RGB": [
+              243.0,
+              242.3,
+              242.1
+            ]
+          },
+          "preview": {
+            "Y50": 202.1,
+            "Y90": 207.1,
+            "spread_90_10": 69.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              190.3,
+              190.4,
+              191.4
+            ]
+          }
+        }
+      },
+      "上臂": {
+        "reference_box": [
+          289,
+          70,
+          310,
+          81
+        ],
+        "render_box": [
+          244,
+          48,
+          256,
+          57
+        ],
+        "values": {
+          "reference": {
+            "Y50": 228.4,
+            "Y90": 229.5,
+            "spread_90_10": 2.6,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              249.5,
+              224.4,
+              202.6
+            ]
+          },
+          "look2": {
+            "Y50": 248.3,
+            "Y90": 249.1,
+            "spread_90_10": 1.6,
+            "pct_Y245": 100.0,
+            "mean_RGB": [
+              253.8,
+              246.8,
+              243.9
+            ]
+          },
+          "preview": {
+            "Y50": 228.0,
+            "Y90": 228.8,
+            "spread_90_10": 1.6,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              236.8,
+              226.2,
+              222.0
+            ]
+          }
+        }
+      }
+    },
+    "background_box": [
+      35,
+      65,
+      80,
+      100
+    ],
+    "background": {
+      "look2": {
+        "Y50": 40.3,
+        "Y90": 43.2,
+        "spread_90_10": 5.3,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          47.7,
+          39.3,
+          30.6
+        ]
+      },
+      "preview": {
+        "Y50": 40.3,
+        "Y90": 43.2,
+        "spread_90_10": 5.3,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          47.7,
+          39.3,
+          30.6
+        ]
+      },
+      "mean_absolute_luma_change": 0.02
+    }
+  },
+  "SEG4": {
+    "local_frame": 2249,
+    "full_frame": 2249,
+    "seconds": 74.967,
+    "inputs": {
+      "reference": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/lighting/SEG4/src_full/s_2249.png",
+      "look2": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look2b/SEG4/f_2249.png",
+      "preview": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/wanzhou-highlight/preview/SEG4/f_2249.png"
+    },
+    "delivered_RGB_MAD": {
+      "2248": 7.57,
+      "2249": 1.68,
+      "2250": 5.84
+    },
+    "regions": {
+      "背光头发": {
+        "reference_box": [
+          72,
+          125,
+          80,
+          136
+        ],
+        "render_box": [
+          144,
+          137,
+          152,
+          150
+        ],
+        "values": {
+          "reference": {
+            "Y50": 157.1,
+            "Y90": 192.1,
+            "spread_90_10": 127.0,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              150.7,
+              143.2,
+              146.6
+            ]
+          },
+          "look2": {
+            "Y50": 65.6,
+            "Y90": 76.0,
+            "spread_90_10": 16.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              66.8,
+              65.8,
+              67.9
+            ]
+          },
+          "preview": {
+            "Y50": 75.5,
+            "Y90": 84.4,
+            "spread_90_10": 20.9,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              74.0,
+              73.5,
+              76.7
+            ]
+          }
+        }
+      }
+    },
+    "background_box": [
+      359,
+      175,
+      408,
+      211
+    ],
+    "background": {
+      "look2": {
+        "Y50": 43.4,
+        "Y90": 44.6,
+        "spread_90_10": 3.2,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          44.7,
+          42.7,
+          42.4
+        ]
+      },
+      "preview": {
+        "Y50": 43.4,
+        "Y90": 45.4,
+        "spread_90_10": 4.2,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          44.7,
+          42.6,
+          42.4
+        ]
+      },
+      "mean_absolute_luma_change": 0.22
+    }
+  },
+  "SEG6": {
+    "local_frame": 3003,
+    "full_frame": 3003,
+    "seconds": 100.1,
+    "inputs": {
+      "reference": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/lighting/SEG6/src/src_3003.png",
+      "look2": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/out/look2b/SEG6/f_3003.png",
+      "preview": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/wanzhou-highlight/preview/SEG6/f_3003.png"
+    },
+    "delivered_RGB_MAD": {
+      "3002": 3.18,
+      "3003": 1.92,
+      "3004": 3.18
+    },
+    "regions": {
+      "刘海": {
+        "reference_box": [
+          221,
+          49,
+          241,
+          67
+        ],
+        "render_box": [
+          205,
+          14,
+          221,
+          27
+        ],
+        "values": {
+          "reference": {
+            "Y50": 231.5,
+            "Y90": 237.3,
+            "spread_90_10": 34.8,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              231.7,
+              224.0,
+              216.2
+            ]
+          },
+          "look2": {
+            "Y50": 231.7,
+            "Y90": 231.9,
+            "spread_90_10": 2.0,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              231.2,
+              231.5,
+              230.4
+            ]
+          },
+          "preview": {
+            "Y50": 200.6,
+            "Y90": 201.6,
+            "spread_90_10": 6.6,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              198.3,
+              199.9,
+              200.4
+            ]
+          }
+        }
+      },
+      "脸颊": {
+        "reference_box": [
+          214,
+          103,
+          231,
+          113
+        ],
+        "render_box": [
+          182,
+          44,
+          197,
+          53
+        ],
+        "values": {
+          "reference": {
+            "Y50": 228.1,
+            "Y90": 230.5,
+            "spread_90_10": 4.0,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              249.3,
+              223.9,
+              199.9
+            ]
+          },
+          "look2": {
+            "Y50": 228.3,
+            "Y90": 229.1,
+            "spread_90_10": 1.0,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              234.5,
+              227.2,
+              222.3
+            ]
+          },
+          "preview": {
+            "Y50": 217.3,
+            "Y90": 217.4,
+            "spread_90_10": 0.8,
+            "pct_Y245": 0.0,
+            "mean_RGB": [
+              225.0,
+              215.6,
+              208.4
+            ]
+          }
+        }
+      }
+    },
+    "background_box": [
+      337,
+      81,
+      381,
+      117
+    ],
+    "background": {
+      "look2": {
+        "Y50": 172.9,
+        "Y90": 182.9,
+        "spread_90_10": 34.1,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          183.0,
+          167.8,
+          148.7
+        ]
+      },
+      "preview": {
+        "Y50": 172.9,
+        "Y90": 182.9,
+        "spread_90_10": 34.1,
+        "pct_Y245": 0.0,
+        "mean_RGB": [
+          183.0,
+          167.8,
+          148.7
+        ]
+      },
+      "mean_absolute_luma_change": 0.02
+    }
+  }
+}

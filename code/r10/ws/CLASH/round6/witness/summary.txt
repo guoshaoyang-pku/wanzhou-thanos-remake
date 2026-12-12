@@ -1,0 +1,84 @@
+state vector per frame 17298 floats; same camera names outside C: True
+max |R5-R4| outside C (A,B,D,E): 5.960464477539062e-07  inside C: 76.8313980102539
+spear_blade_vs_steel {"max": 0, "frames": []}
+spear_vs_titan_sword {"max": 0, "frames": []}
+spear_vs_titan_body {"max": 0, "frames": []}
+hero_body_vs_titan_sword {"max": 0, "frames": []}
+hero_body_vs_titan_body {"max": 0, "frames": []}
+titan_steel_vs_own_body {"max": 284, "frames": [603.25, 603.5, 603.75, 604.25, 604.5, 604.75, 605.25, 605.5, 605.75, 606.25, 606.5, 606.75, 607.25, 607.5, 607.75]}
+spearhead_vs_hero_body {"max": 0, "frames": []}
+spear_shaft_vs_hero_body_outside_grips {"max": 0, "frames": []}
+contact_f607_gap_m 0.002000075066462159
+bind_max_gap_m 0.002000396139919758
+bind_tip_to_authored_contact_max_m 0.002000340005905864
+precontact_min_gap_m 0.26100289821624756
+sword_min_z -0.33645763993263245
+cuts [588, 702]
+feet_hero {"L": {"stance_frames": 100, "min_gap_m": 0.0012029856443405151, "max_stance_slip_m": 0.20991815086414456}, "R": {"stance_frames": 97, "min_gap_m": 0.0009591132402420044, "max_stance_slip_m": 0.20994148699865944}}
+feet_titan {"l": {"stance_frames": 86, "min_gap_m": 0.003996684681624174, "max_stance_slip_m": 0.13319981098455438}, "r": {"stance_frames": 85, "min_gap_m": 0.0038335174322128296, "max_stance_slip_m": 0.1331696511596024}}
+rest_pose_min_dev_deg {"hero_armR": 23.696050419606106, "hero_armL": 12.928545768573438, "titan_armR": 35.670379487541034, "titan_armL": 8.278323316517916}
+hero_wrist_chain_max_m {"右": 0.01875190894093536, "左": 1.228781230931777e-07}
+speeds_m_s {"hero_588_597": 2.0002782347315327, "hero_597_606": 6.034373702024313, "titan_588_606": 14.661014806663703, "hero_666_701": 1.3425973624648055, "titan_666_701": 0.25594395728810493}
+hero vx f600-607 (per-frame, m/s): min 6.03 max 6.03  titan vx f600-607: -14.66..-14.66
+VEL f590  hero  +1.34  titan -14.66 m/s
+VEL f592  hero  +0.61  titan -14.66 m/s
+VEL f594  hero  +1.80  titan -14.66 m/s
+VEL f596  hero  +3.00  titan -14.66 m/s
+VEL f598  hero  +6.03  titan -14.66 m/s
+VEL f600  hero  +6.03  titan -14.66 m/s
+VEL f602  hero  +6.03  titan -14.66 m/s
+VEL f604  hero  +6.03  titan -14.66 m/s
+VEL f605  hero  +6.03  titan -14.66 m/s
+VEL f606  hero  +6.03  titan -14.66 m/s
+VEL f607  hero  +6.03  titan -14.66 m/s
+VEL f608  hero  +0.00  titan  +0.00 m/s
+VEL f609  hero  +0.00  titan  +0.00 m/s
+VEL f610  hero  +1.15  titan  +1.40 m/s
+VEL f611  hero  +2.75  titan  +3.29 m/s
+VEL f612  hero  +3.29  titan  +3.61 m/s
+VEL f613  hero  +2.75  titan  +2.72 m/s
+VEL f614  hero  +1.15  titan  +0.70 m/s
+VEL f615  hero  -0.09  titan  -0.62 m/s
+VEL f616  hero  -0.21  titan  -0.31 m/s
+VEL f618  hero  -0.09  titan  +0.03 m/s
+VEL f620  hero  +0.00  titan  +0.04 m/s
+VEL f622  hero  +0.00  titan  +0.05 m/s
+VEL f624  hero  +0.00  titan  +0.06 m/s
+VEL f626  hero  +0.00  titan  +0.07 m/s
+VEL f628  hero  +0.00  titan  +0.07 m/s
+VEL f630  hero  -0.41  titan  -0.33 m/s
+VEL f632  hero  -0.66  titan  -0.58 m/s
+VEL f634  hero  -0.58  titan  -0.50 m/s
+VEL f636  hero  -0.15  titan  -0.08 m/s
+VEL f638  hero  +0.00  titan  +0.07 m/s
+VEL f640  hero  +0.00  titan  +0.07 m/s
+VEL f642  hero  +0.00  titan  +0.06 m/s
+VEL f644  hero  +0.00  titan  +0.05 m/s
+VEL f646  hero  +0.13  titan  +0.17 m/s
+VEL f648  hero  +0.50  titan  +0.53 m/s
+VEL f650  hero  +0.67  titan  +0.68 m/s
+VEL f652  hero  +0.61  titan  +0.60 m/s
+VEL f654  hero  +0.34  titan  +0.32 m/s
+VEL f656  hero  +0.00  titan  -0.04 m/s
+VEL f658  hero  +0.00  titan  -0.04 m/s
+VEL f660  hero  +0.00  titan  -0.04 m/s
+VEL f662  hero  +0.00  titan  -0.03 m/s
+VEL f664  hero  +0.00  titan  -0.02 m/s
+VEL f666  hero  -7.26  titan  +6.28 m/s
+VEL f668  hero  -5.46  titan  +2.55 m/s
+VEL f670  hero  -4.10  titan  +0.50 m/s
+VEL f672  hero  -3.08  titan  +1.42 m/s
+VEL f674  hero  -2.32  titan  +1.90 m/s
+VEL f676  hero  -1.74  titan  +0.22 m/s
+VEL f678  hero  -1.31  titan  -0.29 m/s
+VEL f680  hero  -0.98  titan  -0.13 m/s
+VEL f682  hero  -0.74  titan  -0.06 m/s
+VEL f684  hero  -0.56  titan  -0.07 m/s
+VEL f686  hero  -0.42  titan  -0.15 m/s
+VEL f688  hero  -0.31  titan  -0.73 m/s
+VEL f690  hero  -0.24  titan  -0.56 m/s
+VEL f692  hero  -0.18  titan  -0.53 m/s
+VEL f694  hero  -0.13  titan  -0.38 m/s
+VEL f696  hero  -0.10  titan  -0.23 m/s
+VEL f698  hero  -0.08  titan  -0.11 m/s
+VEL f700  hero  -0.06  titan  -0.00 m/s

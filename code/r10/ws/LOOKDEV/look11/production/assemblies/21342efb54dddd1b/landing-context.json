@@ -1,0 +1,16 @@
+{
+ "audio_duration_samples": 51200,
+ "audio_packets": 51,
+ "frames": 64,
+ "master": "bc58369e9eea70cded8e60087336069b96b84eab4f12d0392fc34fada99a8650",
+ "original_audio_packet_start": 1141,
+ "path": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/review/qa/look11/production/landing-4K60.mp4",
+ "sha256": "fb53253893d008be6458fabe45a84ce563c2596c844eca373971e198088fcf0d",
+ "source_ranges_60fps": [
+  [
+   1460,
+   1524
+  ]
+ ],
+ "verified_video_packets": 64
+}

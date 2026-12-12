@@ -1,0 +1,77 @@
+{
+  "shot": "A4",
+  "input": "/Users/guoshaoyang/Desktop/workdir/Ideas/wanzhou-thanos-remake/r10/ws/ENV14/input/A4_titan.blend",
+  "before": {
+    "actor_objects": 57,
+    "actor_materials": 13,
+    "actions": "436110bdfbaa9201dadce8aba8ff463449bd360aaa15cc1bdad2a7956b460eaf",
+    "camera_all_frames": "0faea8a0f1b9530b1e6d07c23de5010074acb55387c04ef0012898d00772114c",
+    "actor_all_frames": "4c6a552638b254083bb5f0784c11672bf54be1d4b174511088c57e2fafc3d533",
+    "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+    "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc"
+  },
+  "after": {
+    "actor_objects": 57,
+    "actor_materials": 13,
+    "actions": "436110bdfbaa9201dadce8aba8ff463449bd360aaa15cc1bdad2a7956b460eaf",
+    "camera_all_frames": "0faea8a0f1b9530b1e6d07c23de5010074acb55387c04ef0012898d00772114c",
+    "actor_all_frames": "4c6a552638b254083bb5f0784c11672bf54be1d4b174511088c57e2fafc3d533",
+    "actor_geometry": "e855a6a666d3b29046a1b646c7f008205aaf97ed096c72aed263486b22e45278",
+    "actor_material_nodes": "bffb6e5295d40e8cbaf217d21be063e8acfa83958837dcdc4a979eda6b05b5bc"
+  },
+  "hidden_environment": [
+    "intro/distant escarpment 0",
+    "intro/distant escarpment 1",
+    "intro/distant escarpment 2",
+    "Sun behind cloud opening",
+    "Warm bright terrain bounce",
+    "Cool reflected skylight",
+    "Narrow front fill",
+    "Raking sun",
+    "intro/procedural layered sky cyclorama"
+  ],
+  "added_objects": 36,
+  "cloud_aperture_world_anchors": [
+    [
+      1,
+      [
+        -10.476896286010742,
+        85.00000762939453,
+        17.136371612548828
+      ]
+    ],
+    [
+      20,
+      [
+        -23.763484954833984,
+        85.0,
+        17.630939483642578
+      ]
+    ],
+    [
+      50,
+      [
+        -41.87369155883789,
+        85.0,
+        18.667686462402344
+      ]
+    ],
+    [
+      103,
+      [
+        -53.06346893310547,
+        85.0,
+        19.82408905029297
+      ]
+    ]
+  ],
+  "render": [
+    960,
+    540,
+    12
+  ],
+  "frame_range": [
+    1,
+    103
+  ]
+}

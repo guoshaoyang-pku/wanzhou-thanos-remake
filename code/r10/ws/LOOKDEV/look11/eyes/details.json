@@ -1,0 +1,445 @@
+{
+ "目影.001": {
+  "diffuse": [
+   0.5,
+   0.5,
+   0.5,
+   0.30000001192092896
+  ],
+  "custom": {
+   "mmd_material": "<bpy id prop: owner=\"MA目影.001\", name=\"mmd_material\", address=0x7fcdc788bae0>",
+   "npr_class": "line"
+  },
+  "nodes": {
+   "mmd_shader": {
+    "Ambient Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "Diffuse Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "Reflect": "1.0",
+    "Base Tex Fac": "1.0",
+    "Base Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Toon Tex Fac": "1.0",
+    "Toon Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Tex Fac": "0.0",
+    "Sphere Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Mul/Add": "0.0",
+    "Double Sided": "1.0",
+    "Alpha": "0.30000001192092896",
+    "Base Alpha": "1.0",
+    "Toon Alpha": "1.0",
+    "Sphere Alpha": "1.0"
+   },
+   "mmd_tex_uv": {},
+   "NPR_ctrl": {},
+   "NPR_base": {
+    "Factor": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "A": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "B": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "NPR_lit_scale": {
+    "Value": "0.5"
+   },
+   "NPR_flat_scale": {
+    "Vector": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Scale": "NPR_lit_scale:Value"
+   },
+   "NPR_emit": {
+    "Color": "NPR_flat_scale:Vector",
+    "Strength": "1.0",
+    "Weight": "0.0"
+   },
+   "NPR_transp": {
+    "Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Weight": "0.0"
+   },
+   "NPR_alpha_mix": {
+    "Fac": "mmd_shader:Alpha"
+   },
+   "Wanzhou shot lighting": {}
+  },
+  "img_packed": null
+ },
+ "目光2.001": {
+  "diffuse": [
+   1.0,
+   1.0,
+   1.0,
+   0.5
+  ],
+  "custom": {
+   "mmd_material": "<bpy id prop: owner=\"MA目光2.001\", name=\"mmd_material\", address=0x7fcdc783dba0>",
+   "npr_class": "eyehl"
+  },
+  "nodes": {
+   "mmd_shader": {
+    "Ambient Color": [
+     0.7529411911964417,
+     0.7529411911964417,
+     0.7529411911964417,
+     1.0
+    ],
+    "Diffuse Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "Reflect": "1.0",
+    "Base Tex Fac": "1.0",
+    "Base Tex": "mmd_base_tex:Color",
+    "Toon Tex Fac": "1.0",
+    "Toon Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Tex Fac": "0.0",
+    "Sphere Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Mul/Add": "0.0",
+    "Double Sided": "1.0",
+    "Alpha": "0.5",
+    "Base Alpha": "mmd_base_tex:Alpha",
+    "Toon Alpha": "1.0",
+    "Sphere Alpha": "1.0"
+   },
+   "mmd_tex_uv": {},
+   "NPR_ctrl": {},
+   "NPR_base": {
+    "Factor": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "A": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "B": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "NPR_lit_scale": {
+    "Value": "0.5"
+   },
+   "NPR_eyeglow": {
+    "Value": "0.5"
+   },
+   "NPR_eyehl_scale": {
+    "Vector": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Scale": "NPR_eyeglow:Value"
+   },
+   "NPR_emit": {
+    "Color": "NPR_eyehl_scale:Vector",
+    "Strength": "1.0",
+    "Weight": "0.0"
+   },
+   "NPR_transp": {
+    "Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Weight": "0.0"
+   },
+   "NPR_alpha_mix": {
+    "Fac": "mmd_shader:Alpha"
+   },
+   "Wanzhou shot lighting": {}
+  },
+  "img_packed": "dbf7aaa7c016b021fff2022eb42ec12ac1c2f3e2831e160ad4dd83b4f26c056b"
+ },
+ "目光.001": {
+  "diffuse": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "custom": {
+   "mmd_material": "<bpy id prop: owner=\"MA目光.001\", name=\"mmd_material\", address=0x7fcdc76ecc60>",
+   "npr_class": "eyehl"
+  },
+  "nodes": {
+   "mmd_shader": {
+    "Ambient Color": [
+     0.7529411911964417,
+     0.7529411911964417,
+     0.7529411911964417,
+     1.0
+    ],
+    "Diffuse Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "Reflect": "1.0",
+    "Base Tex Fac": "1.0",
+    "Base Tex": "mmd_base_tex:Color",
+    "Toon Tex Fac": "1.0",
+    "Toon Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Tex Fac": "0.0",
+    "Sphere Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Mul/Add": "0.0",
+    "Double Sided": "1.0",
+    "Alpha": "1.0",
+    "Base Alpha": "mmd_base_tex:Alpha",
+    "Toon Alpha": "1.0",
+    "Sphere Alpha": "1.0"
+   },
+   "mmd_tex_uv": {},
+   "NPR_ctrl": {},
+   "NPR_base": {
+    "Factor": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "A": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "B": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "NPR_lit_scale": {
+    "Value": "0.5"
+   },
+   "NPR_eyeglow": {
+    "Value": "0.5"
+   },
+   "NPR_eyehl_scale": {
+    "Vector": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Scale": "NPR_eyeglow:Value"
+   },
+   "NPR_emit": {
+    "Color": "NPR_eyehl_scale:Vector",
+    "Strength": "1.0",
+    "Weight": "0.0"
+   },
+   "NPR_transp": {
+    "Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Weight": "0.0"
+   },
+   "NPR_alpha_mix": {
+    "Fac": "mmd_shader:Alpha"
+   },
+   "Wanzhou shot lighting": {}
+  },
+  "img_packed": "dbf7aaa7c016b021fff2022eb42ec12ac1c2f3e2831e160ad4dd83b4f26c056b"
+ },
+ "目.001": {
+  "diffuse": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "custom": {
+   "mmd_material": "<bpy id prop: owner=\"MA目.001\", name=\"mmd_material\", address=0x7fcdc6f97d20>",
+   "npr_class": "eye"
+  },
+  "nodes": {
+   "mmd_shader": {
+    "Ambient Color": [
+     0.7529411911964417,
+     0.7529411911964417,
+     0.7529411911964417,
+     1.0
+    ],
+    "Diffuse Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Specular Color": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "Reflect": "1.0",
+    "Base Tex Fac": "1.0",
+    "Base Tex": "mmd_base_tex:Color",
+    "Toon Tex Fac": "1.0",
+    "Toon Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Tex Fac": "0.0",
+    "Sphere Tex": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Sphere Mul/Add": "0.0",
+    "Double Sided": "1.0",
+    "Alpha": "1.0",
+    "Base Alpha": "mmd_base_tex:Alpha",
+    "Toon Alpha": "1.0",
+    "Sphere Alpha": "1.0"
+   },
+   "mmd_tex_uv": {},
+   "NPR_ctrl": {},
+   "NPR_base": {
+    "Factor": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "A": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "B": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "NPR_lit_scale": {
+    "Value": "0.5"
+   },
+   "NPR_flat_scale": {
+    "Vector": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Scale": "NPR_lit_scale:Value"
+   },
+   "NPR_eye_lift": {
+    "Vector": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Scale": "1.1200000047683716"
+   },
+   "NPR_emit": {
+    "Color": "NPR_eye_lift:Vector",
+    "Strength": "1.0",
+    "Weight": "0.0"
+   },
+   "NPR_transp": {
+    "Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Weight": "0.0"
+   },
+   "NPR_alpha_mix": {
+    "Fac": "mmd_shader:Alpha"
+   },
+   "Wanzhou shot lighting": {}
+  },
+  "img_packed": "dbf7aaa7c016b021fff2022eb42ec12ac1c2f3e2831e160ad4dd83b4f26c056b"
+ }
+}

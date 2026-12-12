@@ -1,0 +1,132 @@
+[
+  {
+    "file": "page_01.jpg",
+    "frames": [
+      487,
+      499,
+      511,
+      523,
+      535
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_02.jpg",
+    "frames": [
+      547,
+      559,
+      571,
+      583,
+      595
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_03.jpg",
+    "frames": [
+      607,
+      619,
+      631,
+      643,
+      655
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_04.jpg",
+    "frames": [
+      667,
+      679,
+      691,
+      703,
+      715
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_05.jpg",
+    "frames": [
+      727
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_06.jpg",
+    "frames": [
+      487,
+      489,
+      492,
+      496,
+      497
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_07.jpg",
+    "frames": [
+      505,
+      508,
+      512,
+      514,
+      520
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_08.jpg",
+    "frames": [
+      563,
+      588,
+      603,
+      607,
+      665
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_09.jpg",
+    "frames": [
+      666,
+      671,
+      672,
+      675,
+      679,
+      680,
+      681
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_10.jpg",
+    "frames": [
+      701,
+      702,
+      704,
+      706,
+      707
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  },
+  {
+    "file": "page_11.jpg",
+    "frames": [
+      707,
+      713,
+      720,
+      725,
+      729
+    ],
+    "top": "4K source local PTS",
+    "bottom": "R10 round4 render"
+  }
+]

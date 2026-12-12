@@ -1,0 +1,28 @@
+{
+  "shot": "A2",
+  "actions_before": "c7143df8dd6a5d429f4c5b295e139d7d1a0953f3f6967fcb9cec75721574b0fc",
+  "actions_after": "c7143df8dd6a5d429f4c5b295e139d7d1a0953f3f6967fcb9cec75721574b0fc",
+  "camera_before": "466d8495f9b39baaa4c0f29ab7b64bdbed56ebb239a5844c0a4383040a8abbf7",
+  "camera_after": "466d8495f9b39baaa4c0f29ab7b64bdbed56ebb239a5844c0a4383040a8abbf7",
+  "skin_materials": [
+    "\u4f53\u808c+",
+    "\u624b",
+    "\u624b\u808c+",
+    "\u808c\u4e0a",
+    "\u808c\u4e0a.001",
+    "\u808c\u4e0b",
+    "\u808c\u4e0b.001",
+    "\u8116",
+    "\u8116.001",
+    "\u8116.002",
+    "\u8116\u808c+",
+    "\u989c",
+    "\u989c.001",
+    "\u989c.002"
+  ],
+  "new_environment_objects": 50,
+  "range": [
+    1,
+    48
+  ]
+}

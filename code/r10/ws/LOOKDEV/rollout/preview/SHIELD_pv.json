@@ -1,0 +1,374 @@
+{
+ "tag": "SHIELD",
+ "input": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/cloud/pack/SHIELD_in.blend",
+ "range": [
+  990,
+  1383
+ ],
+ "overrides": "/data/r10render/proj/Ideas/wanzhou-thanos-remake/r10/ws/LOOKDEV/rollout/src/../overrides/SHIELD.json",
+ "shots": [
+  {
+   "idx": 3,
+   "start": 1015,
+   "end": 1088,
+   "calib": 1051,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.03,
+      0.75
+     ]
+    }
+   }
+  },
+  {
+   "idx": 9,
+   "start": 1185,
+   "end": 1221,
+   "calib": 1203,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.02,
+      0.55
+     ],
+     "titan_key_strength": 6.0,
+     "titan_key_side": 20.0,
+     "focus": "titan",
+     "titan_key_up": 10.0
+    },
+    "grade": {
+     "sunglow": 0.3,
+     "contrast": 1.05
+    }
+   }
+  },
+  {
+   "idx": 13,
+   "start": 1290,
+   "end": 1335,
+   "calib": 1312,
+   "ov": {
+    "grade": {
+     "sunglow": 0,
+     "beams": 0,
+     "ghosts": 0,
+     "bloom": 0.05,
+     "streak": 0,
+     "contrast": 1.3
+    },
+    "npr": {
+     "lref_mul": 0.55
+    },
+    "light": {
+     "rim_boost": 0.8
+    }
+   }
+  },
+  {
+   "idx": 14,
+   "start": 1336,
+   "end": 1383,
+   "calib": 1359,
+   "ov": {
+    "light": {
+     "sun_screen": [
+      0.1,
+      0.75
+     ]
+    },
+    "grade": {
+     "contrast": 1.1
+    }
+   }
+  }
+ ],
+ "only_frames": [
+  1030,
+  1051,
+  1203,
+  1215,
+  1312,
+  1325,
+  1359
+ ],
+ "npr": {
+  "objects": [
+   "德蕾琪娜_mesh"
+  ],
+  "lref": {
+   "1015": 0.4922,
+   "1185": 1.0,
+   "1290": 2.8066,
+   "1336": 1.0
+  },
+  "lref_mul": {
+   "1290": 0.55
+  }
+ },
+ "set": [
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.exposure",
+   "value": 0.25,
+   "shots": {
+    "0": -0.6,
+    "1": 0.0,
+    "2": -0.15,
+    "3": 0.25,
+    "4": 0.65,
+    "5": -0.1,
+    "6": -0.75,
+    "7": -0.05,
+    "8": -0.3,
+    "9": -0.6,
+    "10": 1.35,
+    "11": -0.35,
+    "12": 0.15,
+    "13": 0.4,
+    "14": -0.75
+   }
+  },
+  {
+   "path": "bpy.data.materials['ENV14 low moving dust belt'].node_tree.nodes['Math.009'].inputs[1].default_value",
+   "value": 0.007,
+   "early": true
+  },
+  {
+   "path": "bpy.data.materials['ENV14 low moving dust belt'].node_tree.nodes['Volume Scatter'].inputs['Color'].default_value",
+   "value": [
+    0.62,
+    0.63,
+    0.66,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.materials['ENV14 windblown charcoal and rubble'].node_tree.nodes['Math.004'].inputs[1].default_value",
+   "value": 0.2,
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[0].color",
+   "value": [
+    1.1,
+    0.98,
+    0.85,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[1].color",
+   "value": [
+    0.7,
+    0.66,
+    0.6,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[2].color",
+   "value": [
+    0.4,
+    0.4,
+    0.42,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[3].color",
+   "value": [
+    0.18,
+    0.2,
+    0.24,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Color Ramp.001'].color_ramp.elements[4].color",
+   "value": [
+    0.08,
+    0.09,
+    0.11,
+    1.0
+   ],
+   "early": true
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.use_curve_mapping",
+   "value": true,
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.curve_mapping.black_level",
+   "value": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].view_settings.curve_mapping.white_level",
+   "value": [
+    0.93,
+    0.93,
+    0.93
+   ],
+   "shots": {}
+  },
+  {
+   "path": "bpy.data.worlds['ENV14 shield cool ambient'].node_tree.nodes['Value.004'].outputs[0].default_value",
+   "value": 2.0,
+   "early": true
+  },
+  {
+   "path": "bpy.data.scenes['Scene'].node_tree.nodes['Glare'].inputs['Strength'].default_value",
+   "value": 0.3,
+   "shots": {
+    "13": 0.0
+   }
+  }
+ ],
+ "grade_bypass": [],
+ "gain_keys": [],
+ "black": [
+  [
+   3,
+   0.016
+  ],
+  [
+   9,
+   0.0
+  ],
+  [
+   13,
+   0.008
+  ],
+  [
+   14,
+   0.008
+  ]
+ ],
+ "scale": [],
+ "light": [
+  {
+   "start": 1015,
+   "end": 1088,
+   "calib": 1051,
+   "camera": "B03",
+   "face_frac": 0.019,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 1.582,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.03,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.285,
+   "pan_p90": 0.0007,
+   "fast": false
+  },
+  {
+   "start": 1185,
+   "end": 1221,
+   "calib": 1203,
+   "camera": "B09",
+   "face_frac": 0.009,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 3.14,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.02,
+    0.55
+   ],
+   "fog": 0.0006,
+   "rot_p90": 1.069,
+   "pan_p90": 0.0034,
+   "fast": false
+  },
+  {
+   "start": 1290,
+   "end": 1335,
+   "calib": 1312,
+   "camera": "B13",
+   "face_frac": 0.024,
+   "closeup": false,
+   "titan": false,
+   "focus": "EPIC_eye_德蕾琪娜_mesh",
+   "dist": 2.173,
+   "fstop": 5.09,
+   "sun_screen": [
+    0.15,
+    0.92
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.168,
+   "pan_p90": 0.0004,
+   "fast": false
+  },
+  {
+   "start": 1336,
+   "end": 1383,
+   "calib": 1359,
+   "camera": "B14",
+   "face_frac": 0.0,
+   "closeup": false,
+   "titan": true,
+   "focus": "EPIC_eye_TITAN",
+   "dist": 4.187,
+   "fstop": 4.0,
+   "sun_screen": [
+    0.1,
+    0.75
+   ],
+   "fog": 0.0006,
+   "rot_p90": 0.131,
+   "pan_p90": 0.0005,
+   "fast": false
+  }
+ ],
+ "cool": 1.5,
+ "grade": [
+  {
+   "start": 1015,
+   "calib": 1051,
+   "strength": 1.0,
+   "contrast": 1.15
+  },
+  {
+   "start": 1185,
+   "calib": 1203,
+   "strength": 0.9,
+   "contrast": 1.05
+  },
+  {
+   "start": 1290,
+   "calib": 1312,
+   "strength": 1.0,
+   "contrast": 1.3
+  },
+  {
+   "start": 1336,
+   "calib": 1359,
+   "strength": 0.9,
+   "contrast": 1.1
+  }
+ ],
+ "fast_shots": [],
+ "fx_lights_volume_scaled": [],
+ "extra_lights": [
+  "EPIC_xl_titan_face_fill",
+  "EPIC_xl_titan_face_fill9"
+ ],
+ "build_s": 58.0
+}

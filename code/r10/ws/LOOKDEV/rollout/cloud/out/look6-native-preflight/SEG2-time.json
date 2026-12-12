@@ -1,0 +1,142 @@
+[
+  {
+    "t": 730.5,
+    "native": 730.5,
+    "camera": "S20 approach",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 760.5,
+    "native": 760.5,
+    "camera": "S20 approach",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 761.5,
+    "native": 761.5,
+    "camera": "S21 blade clash",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 778.5,
+    "native": 778.5,
+    "camera": "S21 blade clash",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 779.5,
+    "native": 779.5,
+    "camera": "S22 counter close",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 859.5,
+    "native": 859.5,
+    "camera": "S25 exchange",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  },
+  {
+    "t": 988.5,
+    "native": 988.5,
+    "camera": "B00",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u53f3\u3072\u3058"
+      ],
+      [
+        0,
+        "pose \u6b66\u5668_arm.001/\u4e0a\u534a\u8eab"
+      ],
+      [
+        0,
+        "pose \u6797\u5fb7\u8587\u6069_arm/\u9996"
+      ]
+    ]
+  }
+]

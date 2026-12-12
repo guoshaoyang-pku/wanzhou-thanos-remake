@@ -1,0 +1,496 @@
+{
+ "beats": [
+  {
+   "beat": "C1 crouch run",
+   "f": [
+    588,
+    597
+   ],
+   "source": {
+    "median_shift_pct_width_per_s": 10.563512045641623,
+    "mean_shift_pct_width_per_s": 20.33698490533429,
+    "mean_abs_frame_diff": 4.897108342912462
+   },
+   "R5": {
+    "median_shift_pct_width_per_s": 9.963286029201514,
+    "mean_shift_pct_width_per_s": 13.870633172392663,
+    "mean_abs_frame_diff": 9.502939701080322
+   },
+   "ratio_R5_over_source": 0.6820398027022415
+  },
+  {
+   "beat": "C2 sprint push-in",
+   "f": [
+    598,
+    606
+   ],
+   "source": {
+    "median_shift_pct_width_per_s": 72.7593329268741,
+    "mean_shift_pct_width_per_s": 64.24376353666929,
+    "mean_abs_frame_diff": 12.632623612880707
+   },
+   "R5": {
+    "median_shift_pct_width_per_s": 40.677077026803076,
+    "mean_shift_pct_width_per_s": 46.9426750521435,
+    "mean_abs_frame_diff": 18.97933840751648
+   },
+   "ratio_R5_over_source": 0.7306962180904826
+  },
+  {
+   "beat": "C3 contact",
+   "f": [
+    607,
+    627
+   ],
+   "source": {
+    "median_shift_pct_width_per_s": 43.54328587108549,
+    "mean_shift_pct_width_per_s": 46.38415820673434,
+    "mean_abs_frame_diff": 12.559019899368286
+   },
+   "R5": {
+    "median_shift_pct_width_per_s": 18.459853466938384,
+    "mean_shift_pct_width_per_s": 26.651273215680412,
+    "mean_abs_frame_diff": 15.688750910758973
+   },
+   "ratio_R5_over_source": 0.5745770591954176
+  },
+  {
+   "beat": "C4 bind",
+   "f": [
+    628,
+    665
+   ],
+   "source": {
+    "median_shift_pct_width_per_s": 13.231324230965791,
+    "mean_shift_pct_width_per_s": 16.389605227167216,
+    "mean_abs_frame_diff": 12.23508731738941
+   },
+   "R5": {
+    "median_shift_pct_width_per_s": 10.291647633517673,
+    "mean_shift_pct_width_per_s": 12.420163153796883,
+    "mean_abs_frame_diff": 8.309480061402192
+   },
+   "ratio_R5_over_source": 0.757807340789964
+  },
+  {
+   "beat": "C6 apart",
+   "f": [
+    681,
+    701
+   ],
+   "source": {
+    "median_shift_pct_width_per_s": 19.388839527833404,
+    "mean_shift_pct_width_per_s": 17.767842411460183,
+    "mean_abs_frame_diff": 21.93583664894104
+   },
+   "R5": {
+    "median_shift_pct_width_per_s": 10.692915910190695,
+    "mean_shift_pct_width_per_s": 12.461353576389053,
+    "mean_abs_frame_diff": 21.24383418560028
+   },
+   "ratio_R5_over_source": 0.7013430943281854
+  }
+ ],
+ "framing": [
+  {
+   "f": 588,
+   "her_head_uv": [
+    0.3568205079117509,
+    0.474967594808994
+   ],
+   "her_head_src": [
+    0.37,
+    0.47
+   ],
+   "thanos_head_uv": [
+    0.6191030214463399,
+    0.3304743911832408
+   ],
+   "thanos_head_src": [
+    0.63,
+    0.3
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.11758161960068508,
+   "span_src": 0.13,
+   "span_ratio": 0.9044739969283467,
+   "her_head_to_hips_R5": 0.2744294923437176,
+   "her_head_to_hips_src": 0.28,
+   "her_span_ratio": 0.9801053297989913
+  },
+  {
+   "f": 596,
+   "her_head_uv": [
+    0.39195397789373243,
+    0.448744264359693
+   ],
+   "her_head_src": [
+    0.4,
+    0.43
+   ],
+   "thanos_head_uv": [
+    0.627822952456023,
+    0.2931904900644422
+   ],
+   "thanos_head_src": [
+    0.64,
+    0.3
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.15886424916228442,
+   "span_src": 0.12,
+   "span_ratio": 1.3238687430190368,
+   "her_head_to_hips_R5": 0.24508494242108742,
+   "her_head_to_hips_src": 0.26999999999999996,
+   "her_span_ratio": 0.9077220089669905
+  },
+  {
+   "f": 600,
+   "her_head_uv": [
+    0.4443686907611996,
+    0.4700296350496771
+   ],
+   "her_head_src": [
+    0.44,
+    0.46
+   ],
+   "thanos_head_uv": [
+    0.6266259303313078,
+    0.2900468774710713
+   ],
+   "thanos_head_src": [
+    0.64,
+    0.31
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.19948695269011452,
+   "span_src": 0.15000000000000002,
+   "span_ratio": 1.3299130179340966,
+   "her_head_to_hips_R5": 0.21316274789142498,
+   "her_head_to_hips_src": 0.22000000000000003,
+   "her_span_ratio": 0.9689215813246589
+  },
+  {
+   "f": 604,
+   "her_head_uv": [
+    0.5304703944040945,
+    0.4840208459838968
+   ],
+   "her_head_src": [
+    0.5,
+    0.52
+   ],
+   "thanos_head_uv": [
+    0.622101635601661,
+    0.2508955750640541
+   ],
+   "thanos_head_src": [
+    0.64,
+    0.28
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.2597868023527727,
+   "span_src": 0.19999999999999996,
+   "span_ratio": 1.2989340117638637,
+   "her_head_to_hips_R5": 0.18937178961850126,
+   "her_head_to_hips_src": 0.09999999999999998,
+   "her_span_ratio": 1.893717896185013
+  },
+  {
+   "f": 606,
+   "her_head_uv": [
+    0.5569953925163732,
+    0.5169714192746946
+   ],
+   "her_head_src": [
+    0.52,
+    0.55
+   ],
+   "thanos_head_uv": [
+    0.6206386919079461,
+    0.24163078025551815
+   ],
+   "thanos_head_src": [
+    0.66,
+    0.27
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.3004688667920054,
+   "span_src": 0.25,
+   "span_ratio": 1.2018754671680216,
+   "her_head_to_hips_R5": 0.19710967937549184,
+   "her_head_to_hips_src": 0.10999999999999999,
+   "her_span_ratio": 1.7919061761408352
+  },
+  {
+   "f": 612,
+   "her_head_uv": [
+    0.43156006502109134,
+    0.5164866212550997
+   ],
+   "her_head_src": [
+    0.42,
+    0.52
+   ],
+   "thanos_head_uv": [
+    0.5874160841837208,
+    0.21932411020677456
+   ],
+   "thanos_head_src": [
+    0.62,
+    0.25
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.39044531623121237,
+   "span_src": 0.37,
+   "span_ratio": 1.055257611435709,
+   "her_head_to_hips_R5": 0.2656529275929769,
+   "her_head_to_hips_src": 0.22999999999999998,
+   "her_span_ratio": 1.1550127286651168
+  },
+  {
+   "f": 617,
+   "her_head_uv": [
+    0.4392800976481628,
+    0.4597836505775139
+   ],
+   "her_head_src": [
+    0.45,
+    0.42
+   ],
+   "thanos_head_uv": [
+    0.5838905215967085,
+    0.15962563318642542
+   ],
+   "thanos_head_src": [
+    0.62,
+    0.21
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.43333018413001745,
+   "span_src": 0.39,
+   "span_ratio": 1.1111030362308139,
+   "her_head_to_hips_R5": 0.3122855118656571,
+   "her_head_to_hips_src": 0.36000000000000004,
+   "her_span_ratio": 0.8674597551823808
+  },
+  {
+   "f": 627,
+   "her_head_uv": [
+    0.38520577497638087,
+    0.5280020952967573
+   ],
+   "her_head_src": [
+    0.4,
+    0.5
+   ],
+   "thanos_head_uv": [
+    0.526973965351749,
+    0.2184757278352112
+   ],
+   "thanos_head_src": [
+    0.55,
+    0.27
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.43222212512212776,
+   "span_src": 0.41000000000000003,
+   "span_ratio": 1.0542003051759212,
+   "her_head_to_hips_R5": 0.33258295547705263,
+   "her_head_to_hips_src": 0.35,
+   "her_span_ratio": 0.9502370156487219
+  },
+  {
+   "f": 640,
+   "her_head_uv": [
+    0.3040264888775206,
+    0.5925600520519488
+   ],
+   "her_head_src": [
+    0.31,
+    0.54
+   ],
+   "thanos_head_uv": [
+    0.45799257874149324,
+    0.2916476395449373
+   ],
+   "thanos_head_src": [
+    0.47,
+    0.38
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.40561520205102913,
+   "span_src": 0.36,
+   "span_ratio": 1.126708894586192,
+   "her_head_to_hips_R5": 0.3136680014193879,
+   "her_head_to_hips_src": 0.36,
+   "her_span_ratio": 0.8713000039427442
+  },
+  {
+   "f": 652,
+   "her_head_uv": [
+    0.25470325310668634,
+    0.5728316935365263
+   ],
+   "her_head_src": [
+    0.26,
+    0.53
+   ],
+   "thanos_head_uv": [
+    0.4160061326392681,
+    0.28551516575514135
+   ],
+   "thanos_head_src": [
+    0.43,
+    0.36
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.4005267101030867,
+   "span_src": 0.38,
+   "span_ratio": 1.0540176581660177,
+   "her_head_to_hips_R5": 0.3060662309334844,
+   "her_head_to_hips_src": 0.32999999999999996,
+   "her_span_ratio": 0.927473427071165
+  },
+  {
+   "f": 665,
+   "her_head_uv": [
+    0.25882005393557794,
+    0.5805445049802102
+   ],
+   "her_head_src": [
+    0.24,
+    0.52
+   ],
+   "thanos_head_uv": [
+    0.4423679722266922,
+    0.2932274100116926
+   ],
+   "thanos_head_src": [
+    0.48,
+    0.4
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.3960644023070019,
+   "span_src": 0.32999999999999996,
+   "span_ratio": 1.2001951585060666,
+   "her_head_to_hips_R5": 0.28978222131137665,
+   "her_head_to_hips_src": 0.33999999999999997,
+   "her_span_ratio": 0.8523006509158138
+  },
+  {
+   "f": 681,
+   "her_head_uv": [
+    0.21939060939976623,
+    0.4649924116535309
+   ],
+   "her_head_src": [
+    0.2,
+    0.42
+   ],
+   "thanos_head_uv": [
+    0.4746114348674271,
+    0.30076288922805344
+   ],
+   "thanos_head_src": [
+    0.48,
+    0.42
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.3512154776789324,
+   "span_src": 0.27999999999999997,
+   "span_ratio": 1.254340991710473,
+   "her_head_to_hips_R5": 0.3986757942675434,
+   "her_head_to_hips_src": 0.43,
+   "her_span_ratio": 0.9271530099245195
+  },
+  {
+   "f": 686,
+   "her_head_uv": [
+    0.24198151101281112,
+    0.48717446207660464
+   ],
+   "her_head_src": [
+    0.24,
+    0.46
+   ],
+   "thanos_head_uv": [
+    0.4828259706297549,
+    0.2540550071518656
+   ],
+   "thanos_head_src": [
+    0.48,
+    0.33
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.33999518279831276,
+   "span_src": 0.29,
+   "span_ratio": 1.1723971820631476,
+   "her_head_to_hips_R5": 0.40152791502281293,
+   "her_head_to_hips_src": 0.42,
+   "her_span_ratio": 0.9560188452924118
+  },
+  {
+   "f": 690,
+   "her_head_uv": [
+    0.26617583991865823,
+    0.44639620948375386
+   ],
+   "her_head_src": [
+    0.27,
+    0.42
+   ],
+   "thanos_head_uv": [
+    0.48850510008696696,
+    0.25455248208485626
+   ],
+   "thanos_head_src": [
+    0.49,
+    0.33
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.32841722955177355,
+   "span_src": 0.26999999999999996,
+   "span_ratio": 1.2163601094510132,
+   "her_head_to_hips_R5": 0.4103908627076767,
+   "her_head_to_hips_src": 0.43,
+   "her_span_ratio": 0.9543973551341319
+  },
+  {
+   "f": 698,
+   "her_head_uv": [
+    0.29423834204885135,
+    0.5440801358746904
+   ],
+   "her_head_src": [
+    0.28,
+    0.52
+   ],
+   "thanos_head_uv": [
+    0.49586133045779107,
+    0.3346476130898606
+   ],
+   "thanos_head_src": [
+    0.51,
+    0.43
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.2744227455780658,
+   "span_src": 0.23000000000000004,
+   "span_ratio": 1.1931423720785468,
+   "her_head_to_hips_R5": 0.26134970139987124,
+   "her_head_to_hips_src": 0.22999999999999998,
+   "her_span_ratio": 1.1363030495646576
+  },
+  {
+   "f": 701,
+   "her_head_uv": [
+    0.30293834120552876,
+    0.5762708716141125
+   ],
+   "her_head_src": [
+    0.29,
+    0.54
+   ],
+   "thanos_head_uv": [
+    0.5006426749294614,
+    0.3455621656481326
+   ],
+   "thanos_head_src": [
+    0.51,
+    0.43
+   ],
+   "thanos_head_to_pelvis_span_R5": 0.2605350431848309,
+   "span_src": 0.24000000000000005,
+   "span_ratio": 1.0855626799367952,
+   "her_head_to_hips_R5": 0.2332416360857532,
+   "her_head_to_hips_src": 0.21999999999999997,
+   "her_span_ratio": 1.060189254935242
+  }
+ ]
+}

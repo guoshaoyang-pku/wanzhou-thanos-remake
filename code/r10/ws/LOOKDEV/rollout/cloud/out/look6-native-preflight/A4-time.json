@@ -1,0 +1,62 @@
+[
+  {
+    "t": 1.5,
+    "native": 1.5,
+    "camera": "Camera",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_r_66_87"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_l_38_59"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_01_r_65_86"
+      ]
+    ]
+  },
+  {
+    "t": 52.5,
+    "native": 52.5,
+    "camera": "Camera",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_r_66_87"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_l_38_59"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_01_r_65_86"
+      ]
+    ]
+  },
+  {
+    "t": 102.5,
+    "native": 102.5,
+    "camera": "Camera",
+    "changed": 0,
+    "max": [
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_r_66_87"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_02_l_38_59"
+      ],
+      [
+        0,
+        "pose TITAN_RIG/upperarm_twist_01_r_65_86"
+      ]
+    ]
+  }
+]
