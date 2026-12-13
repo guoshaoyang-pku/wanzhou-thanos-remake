@@ -7,6 +7,7 @@
 **仅限非商业使用**（见 [LICENSE](LICENSE)）。
 
 **[▶ 在线观看](https://guoshaoyang-pku.github.io/wanzhou-thanos-remake/)** ｜
+[哔哩哔哩](https://www.bilibili.com/video/BV1geyNzhEdR) ｜
 [4K 成片下载](https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/tag/v1.0) ｜
 [资产清单](ASSETS.md)
 
