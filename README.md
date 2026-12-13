@@ -21,7 +21,7 @@
 | `hero-1080p.mp4` | 1920×1080 / 60p / H.264 | 45 MiB | 网页播放用，位于 [`media/`](media) |
 
 成片音频 = 参考原片的音轨 + 按接触帧对齐的 CC0 打击音效（`code/r10/src/audio_mix.py`）。
-两条 4K 母版、四个镜头工程（.blend）与混音音轨放在
+两条 4K 母版、四个开场镜头工程、8 段分段工程（.blend）与混音音轨放在
 [Release v1.0](https://github.com/guoshaoyang-pku/wanzhou-thanos-remake/releases/tag/v1.0)，
 文件大小与 SHA-256 见 [ASSETS.md](ASSETS.md)。
 
